@@ -1,8 +1,8 @@
 {
-  "packageMarker": "glp001-qa6-static-runtime-v1",
-  "preparedAtUtc": "2026-11-28T20:59:54.339608+00:00",
-  "previousQaCommit": "17e6b6d2dd4c8dd5f9ddee909507065002c1e934",
-  "sourceCommit": "72c74a0a21365bbd80e8e01dedac08b9b466fc3c",
+  "packageMarker": "glp001-qa6-static-runtime-v2",
+  "preparedAtUtc": "2026-11-28T22:00:56.634007+00:00",
+  "previousQaCommit": "2e157645aa0ccf473d81bf252a7f7970ab9744e0",
+  "sourceCommit": "8d97a2c031585a189d56feb9e47ff9bca581e1fe",
   "sourceRuntimeFilesSha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "articles/app.bundle.mjs": "eedf42a8c35091dc814e4728d2f7daa7fcca9ec7db5c4aa7c92e967161c25ac1",
@@ -333,152 +333,157 @@
     {
       "path": "articles/article.html",
       "sourceSha256": "c52ef9545250d1f48d1f0cc15881341cd10c2b1932bcd59484e971f6663d2db6",
-      "previewSha256": "b7ae275bd84182181cb6f153ba40230b1c4912b0e9c58dbae6853686899d2da8"
+      "previewSha256": "0649968d29d37da70339e20add7867285ce9fe7c20ae473e4a62eb288ff05257"
     },
     {
       "path": "articles/index.html",
       "sourceSha256": "08d05fd7caf18b1d9cb7f511629ede61a3ade0232798c55e956a7f1ba1c077b5",
-      "previewSha256": "2bdbb04fd9cad4d0a54647cdd4847043170ea8aac696e599179e5f7e8435ab72"
+      "previewSha256": "138917cb5d2c19d9398f5bcb7aa72e65113fdd8af47bc2027d1d5af255939d34"
     },
     {
       "path": "breathing.html",
       "sourceSha256": "9aef4479e1ee78ad0d484a40bd358bd1e9cd3bcf94c5c7fd575516592ac64b61",
-      "previewSha256": "e47da8b48270b3d0da2bcf8d681e765a30bf801c0e1a02a4eecd34b83a46a543"
+      "previewSha256": "5c7fb517fd2fc9a2074199babe9cb4ffded3182cbde418658099388cb0593424"
     },
     {
       "path": "collections/dasam/index.html",
       "sourceSha256": "9268a7856ab37b350ad9255723fb1a15306cc437d93adfa1ee7012cf27b6f932",
-      "previewSha256": "99eb4d09f1990a1e0e4c4a2ffebc62a821754c111c20def8c6b84a1db6e01bc2"
+      "previewSha256": "861fd6cd399686dc8b860712cfe9fc894e1662535727dc497ffd73ad4bf6077b"
     },
     {
       "path": "collections/dasam/read.html",
       "sourceSha256": "32b506ddcf1622ab5b8056fe168a8afe6ebdc88d68cbbe69de89becfe5249406",
-      "previewSha256": "a97f68ac47424ce993bcae55e63c8904ceffec2c1f46e07e58a19896ce61926e"
+      "previewSha256": "9ed9fe81a93dbc787ceae988be4fc84d5f32a521812744a7e21c993bc08baf85"
     },
     {
       "path": "collections/sggs/index.html",
       "sourceSha256": "00d7aa568e1eb236cef0ec7587d22a1c63af9f15dd018af0a2f3e4339313b229",
-      "previewSha256": "e86add4749a6e4884c89d0a9efe026ecf364e93f3637b5c987d8a38b68737d42"
+      "previewSha256": "6ee2bbaf25689c56c4cb5b036b7810260d1890216991fff8c4bbabf1fdb1026a"
     },
     {
       "path": "full-japji.html",
       "sourceSha256": "38606bd101be77b9586bbd9e42f0dfac0abac8694b1c864ef56b4342bff87bb2",
-      "previewSha256": "75c6f6dc71f2f91b62f65d893164936d95e23151363a794a6e6a5c761b3fb76d"
+      "previewSha256": "b6fd27c1e55d8ee764f0f433a71d57d907dab5ff49bf63497b42e887966cf525"
     },
     {
       "path": "gurdwara.html",
       "sourceSha256": "f4896a2767a8b60dad2cecd34faa4bee8a235ba12ee15980741d63b0ba0fd25c",
-      "previewSha256": "98792dfa9d6d6c836db84cb971e94c5266f7d798e89551150c29df2ad42336ba"
+      "previewSha256": "3ab24c4ed573b8d9f4502dd206cbeb34b6f7aaa09b1969bb9bab2c43faa06040"
     },
     {
       "path": "gurdwaras.html",
       "sourceSha256": "5fa302ee2564cbe7189f7cea594d6634cadd939dac8071c08844eadfb826159e",
-      "previewSha256": "109ad28de32986f1a17d6835c05c2786072805dc8be6b1fe400731263ef9c77c"
+      "previewSha256": "114008b032db6d9c7742aeeea89438f4cd9abc111d1e49677cb7eb6aa0e27008"
     },
     {
       "path": "gurmat-breath.html",
       "sourceSha256": "36c36850b85fc953a00321a2be694d622b6a3696739a533554fd11963a8df60e",
-      "previewSha256": "22a056f718414b9880fc96b5efe0df4a1503a76ff4f1070a5fbe4c1fbc3afe42"
+      "previewSha256": "567fe340b1b57ef6e9a9da7d361d35de4dd353a63710fb41b39792a42cf9d487"
     },
     {
       "path": "hukamnama/index.html",
       "sourceSha256": "e5043bf222c647fb9b7e01d5d86e940efbb690199e913df94de46d653e25a138",
-      "previewSha256": "83cd9b3d7fc416bddca4aac3505d72f10793edb0d3b88925f3010e36379bcecf"
+      "previewSha256": "328dca169527442b6ece333d5b202d441b0ad1906bebcb542ee7a3c4f1f9465c"
     },
     {
       "path": "index.html",
       "sourceSha256": "7879a96d2a8d96e36ce0ad61602c800ccfb076e77db27d5c274557aa3824af3a",
-      "previewSha256": "dba6a43f84e84739906937db875502007d1a41a6bbea9bf0a34b1444df54a280"
+      "previewSha256": "62cfa6c9b83409c723d43928dac3aaa68935784f1ce1081a71ebdf39b0ced364"
     },
     {
       "path": "knowledge/index.html",
       "sourceSha256": "45ffa7579391434cab80661f5ad824aabccb98041a1148b13bf98537d569135b",
-      "previewSha256": "4b706ad74235d64c4e815f17c6e486d727f5aa9844703e31489163d7d82258eb"
+      "previewSha256": "c700ca3f43686247b8862bb4a37698f071250c84dcb478fcf6fe5ec81637a7d5"
     },
     {
       "path": "listen/index.html",
       "sourceSha256": "02e905c48e5649effede1fa590f2af0681531df99282f3b0015646b7b11de0ef",
-      "previewSha256": "52dfc9a5257f15646560ec08737709af4907ae67182f5d533882fcd2f88c7668"
+      "previewSha256": "f622e3e5a5015899f45b58163d14bc4b2433a00ae2c97776ac269162a03d2091"
     },
     {
       "path": "meditation.html",
       "sourceSha256": "f4c62a9626989b9fedb54cc495824cdee8de8cd054cbb2cec8e0b628b74828f6",
-      "previewSha256": "1303140d3c3965a2f977503ff724f4cede6c97bdecbe5dae6547d2cb54842ed2"
+      "previewSha256": "b9edd7a831684bc1eee2045d21c34badfbcfdfadfa83a28b0a0e33a05638affe"
     },
     {
       "path": "nitnem/index.html",
       "sourceSha256": "e145df520e67ab10890e7d91c680d82a0da642dcf77c3b6018df5cae67e1bf42",
-      "previewSha256": "a86e25b38622868d8dddda751960d9c24815fac539c414ec0c620c5ddacc0817"
+      "previewSha256": "e78fc5d3cd78748a7c8fb915b6da5de37eefbb039121c1b5c555627acdaf46cf"
     },
     {
       "path": "pauri-2-lesson.html",
       "sourceSha256": "fa66b2481a80646f2a01be1648f4bc3d14b1902c8b36257b2d092934d4254fea",
-      "previewSha256": "81cd4d4be8b0dc57581797ab1022056f9cbd3f3c946ae0ef24ff9df6d5333242"
+      "previewSha256": "936d0c24609f817c2bafda715ae6f22f186739a1ddc0c9d6779c067db857f727"
     },
     {
       "path": "practice-sources.html",
       "sourceSha256": "4ac0ae7cb4c641590f8c896d19d3515d71dbd19540d9439e15bf58dcce452720",
-      "previewSha256": "c05b02e68b614029b16649145afacc29687ac0979dd3ba6853688d59a497c0bf"
+      "previewSha256": "17d227c8498a3ead5f4cc6ba99d4e4f02e475c6f77710fedab44ef14ab21a603"
     },
     {
       "path": "preview.html",
-      "sourceSha256": "f480a9cf8c5a7e01fc84de85ee5fe33d62547b309f1565708a86ca437c671e9d",
-      "previewSha256": "4bfc88de5e11b71ea2faa3e2a2eebad6d5bf9166253c6a815fdb25f483c29b93"
+      "sourceSha256": "983f0b239551babf866224d28c43ec513f8b9e2de3e77c8de4472408fdd302d5",
+      "previewSha256": "e342780bf18e0160d313a184c1daef7ce0ab23ea5c238804c23b369a9610752d"
     },
     {
       "path": "private-library/index.html",
       "sourceSha256": "28fe57401ca8b9f4cedabad9af10f87bf789500f2fe5eb27247efab6f16ae087",
-      "previewSha256": "6e8e2b4495a68f292e753ee08d07b1ae41ab978f1060f3326c0c956c15c80eef"
+      "previewSha256": "0b6eb3db28b8ee031000b989d38af6f441fb865dc6a936aa165b8d7a6e5b5b14"
     },
     {
       "path": "psychology/attention.html",
       "sourceSha256": "179233a853afb3ac08a4e6478cce0c74b5d0ea3520b71800f89e89ab04111f9d",
-      "previewSha256": "75ec86a3260dbbced0647392ad6ea31ee82ed264dd7ef844d919d00d3a1518a4"
+      "previewSha256": "34e26e31d13e10504b47d52006b858895d5ba7bdf23d46118c38151387c52fd7"
     },
     {
       "path": "psychology/emotion-regulation.html",
       "sourceSha256": "2d4b64a71efdf79e6fbd665b99a1e392256e43d676060864958dc2aa63e99b7b",
-      "previewSha256": "125d903510477c8eddf6e9e084e1189de9a952772bd1b1b3a8550e8e3f4680e8"
+      "previewSha256": "ceb04ba19e805fbe5e11cfb6d540c8344cb066119937c436b5c247c5dc24bb5a"
     },
     {
       "path": "psychology/index.html",
       "sourceSha256": "3b3eaa617fc5fe588e52ff2a35dd3ac4bd6fc7af2b60b670267f28f3e4176d27",
-      "previewSha256": "ba46c88af45903acfde482442f0e2cbf17f19dad7197690081e4e9ad5fb0df95"
+      "previewSha256": "49a42c1d3b1acaa19bfebe2bf8742c353278fa48b4b6725a7ceac0176b644293"
     },
     {
       "path": "psychology/intellectual-humility.html",
       "sourceSha256": "886a2a374074a8595732751b814ccd3a9be35fe39b8a0e57947b491813e19b7d",
-      "previewSha256": "3260aa36d56851c9e8e71badb754369b82274c01dbc02e15a2694f59df0211c7"
+      "previewSha256": "fbb59db29c280ad6e2025db115e72960206a0b1c966324779adf54f5f7646dd6"
     },
     {
       "path": "salok-farid/index.html",
       "sourceSha256": "e3a219c4ea6d1d9911c082be8a54b07d5fd6f91062699543fd74f357b008a830",
-      "previewSha256": "2b108078a4cde77996d89aebfbf3bcfa3de30e48b98fb6f38c21e10db2f46c2c"
+      "previewSha256": "bbeedf40ec6eba7afadff79e4225c39f27063586a1b90563223f08f5bd741f2e"
     },
     {
       "path": "salok-kabir/index.html",
       "sourceSha256": "90792ccf283ad79fcec2fefd794b5f5d5feebf74052057cd8779410d0a482fae",
-      "previewSha256": "8c0438c65c5c3a1f1d5d757a4b047f513716e0dbaf87d9507e723b4916808919"
+      "previewSha256": "b5a073ed58f9ee03484ee4bbbc547f336a7c65455cf2669b8d29d6af55a50716"
     },
     {
       "path": "salok-mahalla9/index.html",
       "sourceSha256": "4e93939302c27b55754f7d6be052ac36414438e20fd82f2ce66894e89b1c2595",
-      "previewSha256": "00abe0acbecd5c6aa63933e390affbb23027b385bbea424450665908b8bea186"
+      "previewSha256": "944f473c6d6dcdde829987d4969c4c3b7c19c4f153179f92307dfa7774f316ad"
     },
     {
       "path": "simran.html",
       "sourceSha256": "495468796b4c31a1d238b3016f6e4a6861f0096efb91a035d525f6367b60dbfa",
-      "previewSha256": "d9f6df659270d2523e66b775f65532ef6f3df50af33c51c2d0e7c6dcdad3f6ac"
+      "previewSha256": "7c6edab170451cfcea68546e24aaedef7e1908ab6b3fe5651e1d050c10bc3b75"
     },
     {
       "path": "sukhmani.html",
       "sourceSha256": "cda9aeac46232f3c6a72ac065eb9dafcb7480ebb71fb04a96cc7c0a6c10e65c8",
-      "previewSha256": "c5a63c0c4af99b4c532c1163a16c047387d9f572d11c54fc16a6e11af2241153"
+      "previewSha256": "7298d95cda84664e6a894e464f730392d36449cf9839ae9c04be6e16934df3ae"
+    },
+    {
+      "path": "welcome.html",
+      "sourceSha256": "983f0b239551babf866224d28c43ec513f8b9e2de3e77c8de4472408fdd302d5",
+      "previewSha256": "e342780bf18e0160d313a184c1daef7ce0ab23ea5c238804c23b369a9610752d"
     }
   ],
   "workerLogicUnchangedFromIntegratedSource": true,
   "sourceOfflineAssets": 139,
-  "cacheAssetCount": 142,
+  "cacheAssetCount": 145,
   "cacheFingerprintsMatch": true,
   "manifestIdentityPreserved": true,
   "privateAndOnDemandAssetsExcludedFromPublicShell": true,
@@ -496,27 +501,27 @@
     "private plaintext and PIN"
   ],
   "validation": {
-    "htmlPages": 29,
-    "localReferencesVerified": 487,
-    "scriptPinsVerified": 65
+    "htmlPages": 30,
+    "localReferencesVerified": 576,
+    "scriptPinsVerified": 68
   },
   "physicalDeviceTesting": "NOT_PERFORMED",
   "publishedFilesSha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "7f2548c5596cfdb7579bf7d7eb8f3e6dc7225eddda14de3aa4c3c40feaa97c23",
+    "README.md": "ea19a0fbd1fa3b080dc5be40dd739c5833bd64fe6060056ed7c01da13e9887b7",
     "articles/app.bundle.mjs": "eedf42a8c35091dc814e4728d2f7daa7fcca9ec7db5c4aa7c92e967161c25ac1",
     "articles/app.mjs": "f0b3b240c70ed23388d24d83d06c1f770ced7856a4bab689357e06a4932174b8",
-    "articles/article.html": "b7ae275bd84182181cb6f153ba40230b1c4912b0e9c58dbae6853686899d2da8",
+    "articles/article.html": "0649968d29d37da70339e20add7867285ce9fe7c20ae473e4a62eb288ff05257",
     "articles/articles.css": "e17b935719ccc6058c5e4f8e87d273e587c885c185c615273ccd36c354906ac7",
     "articles/catalog.json": "f4dba5709c478d61f9d2313b784239e77f35ed028c03bcc0a1a560391886a35f",
     "articles/core.mjs": "c27144526ac32550fc4e9a03da181d7413db4c54929d04d72772c52bef351124",
-    "articles/index.html": "2bdbb04fd9cad4d0a54647cdd4847043170ea8aac696e599179e5f7e8435ab72",
+    "articles/index.html": "138917cb5d2c19d9398f5bcb7aa72e65113fdd8af47bc2027d1d5af255939d34",
     "articles/source-contracts.mjs": "abb640e5e3e10f123c50b5fdbe16d3a42fbf2fdfe29e9090ad4f1016523d04d0",
-    "breathing.html": "e47da8b48270b3d0da2bcf8d681e765a30bf801c0e1a02a4eecd34b83a46a543",
+    "breathing.html": "5c7fb517fd2fc9a2074199babe9cb4ffded3182cbde418658099388cb0593424",
     "collections/collections.css": "e0235b8eea260b0adb85a8676188c34b71db9842cc75f8fd4edeae1b4d163b09",
-    "collections/dasam/index.html": "99eb4d09f1990a1e0e4c4a2ffebc62a821754c111c20def8c6b84a1db6e01bc2",
-    "collections/dasam/read.html": "a97f68ac47424ce993bcae55e63c8904ceffec2c1f46e07e58a19896ce61926e",
-    "collections/sggs/index.html": "e86add4749a6e4884c89d0a9efe026ecf364e93f3637b5c987d8a38b68737d42",
+    "collections/dasam/index.html": "861fd6cd399686dc8b860712cfe9fc894e1662535727dc497ffd73ad4bf6077b",
+    "collections/dasam/read.html": "9ed9fe81a93dbc787ceae988be4fc84d5f32a521812744a7e21c993bc08baf85",
+    "collections/sggs/index.html": "6ee2bbaf25689c56c4cb5b036b7810260d1890216991fff8c4bbabf1fdb1026a",
     "collections/source-data/dasam/chunks/c0001.json": "3585c5bd996f28297def529a5a38a347200f166e94cdc4855b546037dcf0f18e",
     "collections/source-data/dasam/chunks/c0002.json": "0abbac76cbe1a65123cec166114f864435833f8a86223de036f32cac58b31d98",
     "collections/source-data/dasam/chunks/c0003.json": "717543e32a0d2a10eb0328cdd74ce0d0e3734e425dc022ca44519c4c5a970b05",
@@ -700,14 +705,14 @@
     "css/simran.css": "2eeff6264e09d2d6846d7a3a21cc6fb860453165a9ead5fa93f24f05dff4d67b",
     "css/sukhmani.css": "3c3e81f9592d215809e52458f708314bd5624a0c1bd3eb13c22f2b8ab2c9cf3f",
     "docs/SHABADOS_ORIGINAL_SOURCE_NOTICE_20261127.md": "98543d09f47f68dde53827080c0fcdc66dd385aadbfaa2daef8177095a048278",
-    "full-japji.html": "75c6f6dc71f2f91b62f65d893164936d95e23151363a794a6e6a5c761b3fb76d",
-    "gurdwara.html": "98792dfa9d6d6c836db84cb971e94c5266f7d798e89551150c29df2ad42336ba",
-    "gurdwaras.html": "109ad28de32986f1a17d6835c05c2786072805dc8be6b1fe400731263ef9c77c",
-    "gurmat-breath.html": "22a056f718414b9880fc96b5efe0df4a1503a76ff4f1070a5fbe4c1fbc3afe42",
+    "full-japji.html": "b6fd27c1e55d8ee764f0f433a71d57d907dab5ff49bf63497b42e887966cf525",
+    "gurdwara.html": "3ab24c4ed573b8d9f4502dd206cbeb34b6f7aaa09b1969bb9bab2c43faa06040",
+    "gurdwaras.html": "114008b032db6d9c7742aeeea89438f4cd9abc111d1e49677cb7eb6aa0e27008",
+    "gurmat-breath.html": "567fe340b1b57ef6e9a9da7d361d35de4dd353a63710fb41b39792a42cf9d487",
     "hukamnama/core.mjs": "b93d06e8d3347e39dba5524b04c36c629a762f001e571822f662d0f3cd7bab6d",
     "hukamnama/delivery.mjs": "c6edc3356a656a668f05f8efc9519f7a5798749f3e6c14d8bea66e76d25c509e",
     "hukamnama/events/2026-11-27.json": "620fb3809fa5348e1ab5bc89f13b57060b1d67b5e1af1c0de038792458cbf9dd",
-    "hukamnama/index.html": "83cd9b3d7fc416bddca4aac3505d72f10793edb0d3b88925f3010e36379bcecf",
+    "hukamnama/index.html": "328dca169527442b6ece333d5b202d441b0ad1906bebcb542ee7a3c4f1f9465c",
     "hukamnama/json.mjs": "123efc807da6442e7d800863648ad4e196748f355bf1a00fc48a7b453174d5d5",
     "hukamnama/learning.mjs": "b27aa14332dcb07f589faecf4616a31f90414afcdd628ab6d66399328d203d54",
     "hukamnama/publication-key.mjs": "e4c830924caa89fb6d64a0b2770b47340e1be0b8e10536e2684398adce2481c3",
@@ -718,7 +723,7 @@
     "icons/icon-180.png": "98ec275ff591dee5d3f9c62993e32d07121c0a5ba24c09a5220e37fe21f671a7",
     "icons/icon-192.png": "25f35d2932f58f6cb3cdf224b0d8cffee122a71452f3b00eb91b9b451054b739",
     "icons/icon-512.png": "6177c056e2e0fc5e6a1b3aafff4f1f8b7882efcfe6a9f3ed49a5ffdd37bfda0c",
-    "index.html": "dba6a43f84e84739906937db875502007d1a41a6bbea9bf0a34b1444df54a280",
+    "index.html": "62cfa6c9b83409c723d43928dac3aaa68935784f1ce1081a71ebdf39b0ced364",
     "js/app.js": "fe18e2b5846dd329a0ab2d49fb3f30f7557bcc1ba9c676e70d649d1409aeae55",
     "js/arrivals.js": "e820a555cd4fe98027938dc1a63439c8de595509f0b648fe7b01a1dd7e7a0118",
     "js/breathing-core.js": "de3f074eff4a7ab7113aba0f00132e3336902efb051f56f672c8aca3eaf9ee11",
@@ -747,7 +752,7 @@
     "knowledge/app.bundle.mjs": "190127810890d9abe264a9b511d139edf92933673b6b771de09e2bc45ed158f3",
     "knowledge/app.mjs": "f96665029c95b391869d2c21f13cf22e8286573d09aa35c2e527e247627dba1c",
     "knowledge/core.mjs": "a9133a7e438314406076605e374d58cd0f60d8c310abd3799644a67553812c07",
-    "knowledge/index.html": "4b706ad74235d64c4e815f17c6e486d727f5aa9844703e31489163d7d82258eb",
+    "knowledge/index.html": "c700ca3f43686247b8862bb4a37698f071250c84dcb478fcf6fe5ec81637a7d5",
     "knowledge/journey.mjs": "3cde739f749904e593ce41e4992e0f96054fc6ccbe6099c1906e06778fe42532",
     "knowledge/json.mjs": "123efc807da6442e7d800863648ad4e196748f355bf1a00fc48a7b453174d5d5",
     "knowledge/kinds.mjs": "42bea1237464d25f99e7ad53dc00a1721b2cb391eed9e0f21baff6363ee55297",
@@ -769,10 +774,10 @@
     "library/passage-ui.mjs": "7accf3d87d049e469701d13db06697ca4b8b953eb4300a1f3935b48477938900",
     "library/passages.mjs": "58973fe1097e764b75cf9dff0315ef6a1b3455e2633bc585d1ba1a468cd01a7d",
     "library/search.mjs": "2e8538c8fbe2a417cb6b414ff7cbe5aa9f11cb8743c97780f3ae67da5f26ef0c",
-    "listen/index.html": "52dfc9a5257f15646560ec08737709af4907ae67182f5d533882fcd2f88c7668",
+    "listen/index.html": "f622e3e5a5015899f45b58163d14bc4b2433a00ae2c97776ac269162a03d2091",
     "listen/read-along.css": "e1cf07b27a0f3518f4cd9633e7f26112f2f5b72f7545d35b2f0c4508dcb75573",
     "manifest.webmanifest": "b7634590f7d4c2cb82d5bd12784403e22dadd411071ff03a68d1fd1458fa65e6",
-    "meditation.html": "1303140d3c3965a2f977503ff724f4cede6c97bdecbe5dae6547d2cb54842ed2",
+    "meditation.html": "b9edd7a831684bc1eee2045d21c34badfbcfdfadfa83a28b0a0e33a05638affe",
     "nitnem/appearance.css": "01cef2268ca54a5ada570878f96a640090364bc1b82fda22a74e16bba05e7377",
     "nitnem/appearance.js": "38cbe64a0f2e2302ea48f74085ac437d01096d4fa89729415fb501b6f8ceb5cc",
     "nitnem/continuous-core.js": "9b48fa24327076bd35693dfdd5144cbbf004de488a9a6b962f3fa61d6174d78c",
@@ -783,50 +788,53 @@
     "nitnem/data/rehras.json": "81bff60d8c942a7eafc30a0b7f3ba994816c6e86a0c8d8daeb7c1ca2f2cebc3b",
     "nitnem/data/savaiye.json": "7d5e6fe9ac801b7649e4ef3547a25a79ee1f543f70c4f6bb52492d2d8f37cfaa",
     "nitnem/data/sohila.json": "7fe21aec71a889c452d639141994087ee2a1390d800c78b59bf604c4496df673",
-    "nitnem/index.html": "a86e25b38622868d8dddda751960d9c24815fac539c414ec0c620c5ddacc0817",
+    "nitnem/index.html": "e78fc5d3cd78748a7c8fb915b6da5de37eefbb039121c1b5c555627acdaf46cf",
     "nitnem/learning/course.complete.json": "5f9f877b37e2e0dba58076cdf6bfb5ec9201b2b5f02619d7b52821ec12d0e10c",
     "nitnem/learning/learning-ui.js": "ce683cf611245a218b456eee32ea971ce089da809160905143eb39fe3e7a8d84",
     "nitnem/local-learning.js": "8002c72c164737265019795b32aa4aff4065dda86f0cce7132983657de2f4e29",
     "nitnem/offline.js": "0eb4401ec4c22b5a0490450f2760be792236156a7dae9d99c946ecbbc6e5f690",
     "nitnem/reader.css": "73977e4d6e3cd78286807a0af8d8bc58e7008daf96e8b84f364811a6a5076d57",
     "nitnem/reader.js": "2efb9cc7731fe6f0d2326f627bd5a3fdc0c15f59c0c77371f86cd3b1a78e39cd",
-    "pauri-2-lesson.html": "81cd4d4be8b0dc57581797ab1022056f9cbd3f3c946ae0ef24ff9df6d5333242",
+    "pauri-2-lesson.html": "936d0c24609f817c2bafda715ae6f22f186739a1ddc0c9d6779c067db857f727",
     "practice-data/breathing/box.json": "3d98eee9dc98bca8c49b28d272b96e568d23e07fe4528840abc0e7dcd4b39617",
     "practice-data/breathing/cyclic-sigh.json": "31c59703f0c0078f72dac87ef3cb9afadc485650b740ca247a96f94166be832c",
     "practice-data/breathing/even.json": "342be4f330a205654f7a7467f42c85c61e94abd72dacb3628b4167971be86e46",
     "practice-data/breathing/interface.json": "18cd3c37ddb67307a18a64af36e470d743829cabeb67fe1cc4ba26955974949c",
     "practice-data/breathing/longer-exhale.json": "0c6d49d69e79088415e739d32b35d1b6d8937e16179230240225b7bd395b9395",
     "practice-data/gurmat-breath.json": "95cf478b406e03ae0cdfe288d5554be9e6354fca238d6e0774d9f758a1c8f377",
-    "practice-sources.html": "c05b02e68b614029b16649145afacc29687ac0979dd3ba6853688d59a497c0bf",
-    "preview.html": "4bfc88de5e11b71ea2faa3e2a2eebad6d5bf9166253c6a815fdb25f483c29b93",
+    "practice-sources.html": "17d227c8498a3ead5f4cc6ba99d4e4f02e475c6f77710fedab44ef14ab21a603",
+    "preview.html": "e342780bf18e0160d313a184c1daef7ce0ab23ea5c238804c23b369a9610752d",
     "private-library/app.mjs": "1f553882551e6b6c6dc2a4c7a15f9fd5e13b5c41248fd69011d8c435605bd280",
     "private-library/collection.enc.json": "dee685bf4fce060b9f3f8eb625ad18d18c56748afd7584f44ef5e15668e220b9",
-    "private-library/index.html": "6e8e2b4495a68f292e753ee08d07b1ae41ab978f1060f3326c0c956c15c80eef",
+    "private-library/index.html": "0b6eb3db28b8ee031000b989d38af6f441fb865dc6a936aa165b8d7a6e5b5b14",
     "private-library/private-library.css": "bb12a11bd35a0d99c0f11bb229f259270da28240db7ce71364823bed2bd0eede",
-    "psychology/attention.html": "75ec86a3260dbbced0647392ad6ea31ee82ed264dd7ef844d919d00d3a1518a4",
-    "psychology/emotion-regulation.html": "125d903510477c8eddf6e9e084e1189de9a952772bd1b1b3a8550e8e3f4680e8",
-    "psychology/index.html": "ba46c88af45903acfde482442f0e2cbf17f19dad7197690081e4e9ad5fb0df95",
-    "psychology/intellectual-humility.html": "3260aa36d56851c9e8e71badb754369b82274c01dbc02e15a2694f59df0211c7",
+    "psychology/attention.html": "34e26e31d13e10504b47d52006b858895d5ba7bdf23d46118c38151387c52fd7",
+    "psychology/emotion-regulation.html": "ceb04ba19e805fbe5e11cfb6d540c8344cb066119937c436b5c247c5dc24bb5a",
+    "psychology/index.html": "49a42c1d3b1acaa19bfebe2bf8742c353278fa48b4b6725a7ceac0176b644293",
+    "psychology/intellectual-humility.html": "fbb59db29c280ad6e2025db115e72960206a0b1c966324779adf54f5f7646dd6",
     "psychology/study.css": "cba1bfba66f02af746bf3acade8b2e734aa38f3ec636252e136a3d2f279d7fce",
-    "qa-banner.css": "401f2a00884d9db061cfbe8cc46b9e9fbe647613e748deef3400f41d6992045d",
-    "qa-build.json": "caded9eccc4bf63d13abf4779aff8acfbe1652ba698f5931aa1433c7c2c1df8a",
+    "qa-banner.css": "973a56855b160a332100e39c09d1d7a66e9645c75b7d5296469a5c8a2ea97115",
+    "qa-build.json": "c86b8712bf70441b788001af96038bd14d3c89f89333eeae23b92dab8cd8c12d",
+    "qa-home.css": "8ddcd860ab73256db59fb353b3d48fb3ecfdd486df4aae775e5077d600590134",
+    "qa-home.js": "5bb155ff50d683f0508558b42ec2297f8980288d36719455b62b4c9e2f699b05",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
     "salok-farid/data/library.json": "f239e62d2e55fb54c060d827f3596b94ca85ccf3833fa4525315684788ac538c",
     "salok-farid/data/salok-farid.json": "4141000d0d1b408d277163408d92fa88d530050ad5f89cc1ea1ad0330e01d643",
-    "salok-farid/index.html": "2b108078a4cde77996d89aebfbf3bcfa3de30e48b98fb6f38c21e10db2f46c2c",
+    "salok-farid/index.html": "bbeedf40ec6eba7afadff79e4225c39f27063586a1b90563223f08f5bd741f2e",
     "salok-farid/learning/course.draft.json": "c62c1684a2a7225fdb1c7b9f9dd24aa93c77156038092e906bc1a083988f7230",
     "salok-kabir/data/library.json": "eae1fdfdd3e9fedd7937bf95ec6bbe64f35b8112ece472a8a4b252bdf40d6c8d",
     "salok-kabir/data/salok-kabir.json": "34698bcbbaa8c54416de495011ee38493f549a5c0b92720e684f8c399dcf64f2",
-    "salok-kabir/index.html": "8c0438c65c5c3a1f1d5d757a4b047f513716e0dbaf87d9507e723b4916808919",
+    "salok-kabir/index.html": "b5a073ed58f9ee03484ee4bbbc547f336a7c65455cf2669b8d29d6af55a50716",
     "salok-kabir/learning/course.complete.json": "909002381a351de0944cacb86ef2fd8b38438177e294a3fdd2b303a2ffbe86b9",
     "salok-mahalla9/data/library.json": "abba1e752d13bd6a3dadef63d287d992fd20ac8a2408163239d501db2971769e",
     "salok-mahalla9/data/salok-mahalla9.json": "f72690bb730b24e6631fbbabf574798e5451837987d227a807a3bcf49a366e75",
-    "salok-mahalla9/index.html": "00abe0acbecd5c6aa63933e390affbb23027b385bbea424450665908b8bea186",
+    "salok-mahalla9/index.html": "944f473c6d6dcdde829987d4969c4c3b7c19c4f153179f92307dfa7774f316ad",
     "salok-mahalla9/learning/course.complete.json": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
-    "simran.html": "d9f6df659270d2523e66b775f65532ef6f3df50af33c51c2d0e7c6dcdad3f6ac",
-    "sukhmani.html": "c5a63c0c4af99b4c532c1163a16c047387d9f572d11c54fc16a6e11af2241153",
-    "sw.js": "77cf3a1a64a172ec81c5775c733c75ae08182853a3f4354e52b01ea581221cec",
+    "simran.html": "7c6edab170451cfcea68546e24aaedef7e1908ab6b3fe5651e1d050c10bc3b75",
+    "sukhmani.html": "7298d95cda84664e6a894e464f730392d36449cf9839ae9c04be6e16934df3ae",
+    "sw.js": "68669fe06990d4a25550cb65306e7896a55b0830ccafb865a94dcc5b352b7ac1",
     "vendor/opengranth/LICENSE": "7c8ad948da650fdec6bca1dc769a1a80f8cdf527f9248e1df56aed46e75c3dc2",
-    "vendor/opengranth/NOTICE": "7b2776c739ed3baa5e424597ad2b304d729dd2dfb87b657deffe3ef06e8155bf"
+    "vendor/opengranth/NOTICE": "7b2776c739ed3baa5e424597ad2b304d729dd2dfb87b657deffe3ef06e8155bf",
+    "welcome.html": "e342780bf18e0160d313a184c1daef7ce0ab23ea5c238804c23b369a9610752d"
   }
 }

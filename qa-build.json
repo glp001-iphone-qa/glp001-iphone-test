@@ -1,9 +1,9 @@
 {
-  "buildId": "qa6-72c74a0",
-  "preparedAtUtc": "2026-11-28T20:59:54.339608+00:00",
+  "buildId": "qa6-8d97a2c",
+  "preparedAtUtc": "2026-11-28T22:00:56.634007+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "72c74a0a21365bbd80e8e01dedac08b9b466fc3c",
-  "integrationCheckoutHead": "72c74a0a21365bbd80e8e01dedac08b9b466fc3c",
+  "sourceCommit": "8d97a2c031585a189d56feb9e47ff9bca581e1fe",
+  "integrationCheckoutHead": "8d97a2c031585a189d56feb9e47ff9bca581e1fe",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
@@ -19,11 +19,14 @@
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "17e6b6d2dd4c8dd5f9ddee909507065002c1e934",
-  "cacheVersion": "iphone-qa6-72c74a0-20261128-205954",
+  "previousQaCommit": "2e157645aa0ccf473d81bf252a7f7970ab9744e0",
+  "cacheVersion": "iphone-qa6-8d97a2c-20261128-220056",
   "sourceRuntimeDigest": "009cc3214280f436319c7a4ecdb2629d920ea920d1bd8128e156325606cf3d61",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
-  "phoneGuide": "preview.html",
+  "phoneGuide": "welcome.html",
+  "previousGuideAlias": "preview.html",
+  "previewEntrance": "quiet-home",
+  "newVisitorAppearance": "amrit",
   "fullOriginalCollectionsIncluded": true,
   "privateEncryptedCollectionIncluded": true,
   "privatePinIncluded": false,
@@ -43,5 +46,5 @@
   "physicalIphoneAcceptance": "NOT_RECORDED",
   "physicalIpadAcceptance": "NOT_RECORDED",
   "familySiteRelease": false,
-  "previewAuthorization": "Founder requested one integrated phone and iPad preview, 28 November 2026."
+  "previewAuthorization": "Founder requested the integrated phone/iPad preview and a return to the quiet navy-and-gold entrance, 28 November 2026."
 }

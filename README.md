@@ -2,11 +2,11 @@
 
 TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.
 
-Open https://glp001-iphone-qa.github.io/glp001-iphone-test/preview.html for the feature guide and update controls.
+Open https://glp001-iphone-qa.github.io/glp001-iphone-test/welcome.html for the quiet entrance and optional update controls. The previous preview.html link remains an alias.
 
 Exact source provenance and current limitations are in `qa-build.json`. Runtime file digests, script pins, subpath references and overlay adaptations are recorded in `qa-verification.json`.
 
-Previous QA commit: `17e6b6d2dd4c8dd5f9ddee909507065002c1e934`. PWA identity, storage keys and source worker behavior are preserved. Only QA labels, noindex metadata, Test PWA names, the guide and regenerated cache fingerprints are adapted.
+Previous QA commit: `2e157645aa0ccf473d81bf252a7f7970ab9744e0`. PWA identity, storage keys and source worker behavior are preserved. Only QA labels, noindex metadata, Test PWA names, the preview entrance/appearance and regenerated cache fingerprints are adapted.
 
 Rollback restores the complete predecessor runtime in a new commit with a fresh cache version and regenerated hashes. Never force-push or clear device storage.
 

@@ -1,314 +1,107 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="amrit">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#f5f0e6">
-  <meta name="color-scheme" content="light">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Start here · Preview 6 · Gurbani Learning Library</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="icons/icon-180.png">
-  <style>
-    body.preview-guide{margin:0;background:#f5f0e6;color:#233d36;font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
-    .preview-guide *{box-sizing:border-box}
-    .preview-guide .guide-shell{width:min(1120px,100%);margin:0 auto;padding:0 clamp(18px,4vw,48px)}
-    .preview-guide .guide-skip{position:absolute;left:16px;top:-100px;z-index:100;padding:12px 18px;border-radius:10px;background:#173f36;color:#fff}
-    .preview-guide .guide-skip:focus{top:12px}
-    .preview-guide .guide-shell a{color:#185445;text-underline-offset:4px;text-decoration-thickness:1px}
-    .preview-guide .guide-shell a:focus-visible,.preview-guide .guide-shell button:focus-visible,.preview-guide .guide-shell summary:focus-visible{outline:3px solid #a86122;outline-offset:4px}
-    .preview-guide .guide-masthead{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:28px 0 22px;border-bottom:1px solid #d5d8cb}
-    .preview-guide .guide-brand{font-size:.77rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;line-height:1.5}
-    .preview-guide .guide-edition{font-size:.8rem;color:#5a6559;white-space:nowrap}
-    .preview-guide .guide-hero{padding:48px 0 32px;max-width:800px}
-    .preview-guide .guide-eyebrow{font-size:.72rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase;color:#735a30;margin:0 0 12px}
-    .preview-guide .guide-hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 24px;max-width:700px;text-wrap:balance}
-    .preview-guide .guide-hero .guide-intro{font-size:1.13rem;line-height:1.7;max-width:660px;margin:0 0 22px;color:#45554b}
-    .preview-guide .guide-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
-    .preview-guide .guide-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 18px;border:1px solid #b9c6ba;border-radius:10px;background:#fcfaf4;color:#1d503f;font:inherit;font-size:.92rem;font-weight:650;text-decoration:none;cursor:pointer;line-height:1.4;text-align:center}
-    .preview-guide .guide-button.guide-primary{background:#1e4f40;color:#fff;border-color:#1e4f40}
-    .preview-guide .guide-button:hover{background:#e7eee5}
-    .preview-guide .guide-button.guide-primary:hover{background:#153e32}
-    .preview-guide .guide-button[hidden]{display:none}
-    .preview-guide .guide-orientation{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #d5d8cb;background:#edeedc;border-radius:14px;margin:0 0 28px}
-    .preview-guide .guide-orientation p{margin:0;padding:18px 22px;font-size:.88rem;line-height:1.6;color:#465344}
-    .preview-guide .guide-orientation p+p{border-left:1px solid #d5d8cb}
-    .preview-guide .guide-orientation strong{display:block;color:#294735;margin-bottom:2px}
-    .preview-guide .guide-jumps{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 22px;border-bottom:1px solid #d5d8cb}
-    .preview-guide .guide-jumps a{display:flex;align-items:center;min-height:44px;padding:8px 15px;border:1px solid #c9d0c1;border-radius:999px;color:#344c3d;font-size:.85rem;font-weight:650;text-decoration:none;background:rgba(255,255,255,.35)}
-    .preview-guide .guide-jumps a:hover{background:#e5eadf}
-    .preview-guide .guide-section{padding:38px 0 8px;scroll-margin-top:20px}
-    .preview-guide .guide-section-head{display:flex;gap:20px;align-items:baseline;justify-content:space-between;margin-bottom:18px}
-    .preview-guide .guide-section h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.8rem,3.7vw,2.25rem);font-weight:400;letter-spacing:-.025em;line-height:1.25;margin:0}
-    .preview-guide .guide-section-head>p{font-size:.85rem;color:#627060;margin:0;max-width:450px}
-    .preview-guide .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .preview-guide .guide-card{display:flex;flex-direction:column;min-width:0;border:1px solid #d6d9ce;border-radius:16px;background:#fdfbf6;padding:24px}
-    .preview-guide .guide-card.guide-accent{background:#e9eee3;border-color:#c9d3c3}
-    .preview-guide .guide-card.guide-wide{grid-column:1/-1}
-    .preview-guide .guide-card h3{font-size:1.17rem;line-height:1.4;letter-spacing:-.015em;margin:0 0 10px;color:#233f34}
-    .preview-guide .guide-card>p{margin:0 0 16px;font-size:.94rem;color:#4c5c50;max-width:75ch}
-    .preview-guide .guide-card .guide-status{align-self:flex-start;font-size:.68rem;letter-spacing:.09em;font-weight:750;text-transform:uppercase;margin:0 0 12px;color:#44634d}
-    .preview-guide .guide-card .guide-status.guide-amber{color:#805326}
-    .preview-guide .guide-card .guide-link{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;align-self:flex-start;min-height:44px;padding:7px 0;font-size:.93rem;font-weight:650;text-decoration:none}
-    .preview-guide .guide-card .guide-link::after{content:"→";font-size:1.1em;line-height:1;flex:none}
-    .preview-guide .guide-card .guide-link:hover{text-decoration:underline}
-    .preview-guide .guide-card .guide-links{list-style:none;padding:0;margin:1px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
-    .preview-guide .guide-card .guide-links li{min-width:0;border-top:1px solid #e0e3d8}
-    .preview-guide .guide-card .guide-links a{display:flex;align-items:center;min-height:46px;padding:9px 0;font-size:.9rem;text-decoration:none;line-height:1.5;overflow-wrap:anywhere}
-    .preview-guide .guide-card .guide-links a:hover{text-decoration:underline}
-    .preview-guide .guide-card .guide-links.guide-one-column{grid-template-columns:1fr}
-    .preview-guide .guide-card .guide-note{font-size:.8rem;line-height:1.6;color:#64705f;margin:13px 0 0}
-    .preview-guide .guide-card .guide-inline-links{display:flex;flex-wrap:wrap;column-gap:20px;row-gap:0;margin-top:4px}
-    .preview-guide .guide-card .guide-inline-links a{display:inline-flex;align-items:center;min-height:44px;font-size:.84rem}
-    .preview-guide .guide-pill-list{display:flex;gap:7px;flex-wrap:wrap;list-style:none;margin:0 0 12px;padding:0}
-    .preview-guide .guide-pill-list li{font-size:.76rem;color:#50624c;background:#e9eee2;padding:5px 10px;border-radius:999px}
-    .preview-guide .guide-accent .guide-pill-list li{background:#fcfaf3}
-    .preview-guide .guide-wide-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px}
-    .preview-guide .guide-wide-layout p{margin:0 0 14px;font-size:.94rem;color:#4c5c50}
-    .preview-guide .guide-wide-layout h3{margin-top:0}
-    .preview-guide .guide-checklist{list-style:none;counter-reset:try;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0;margin:22px 0 0}
-    .preview-guide .guide-checklist li{counter-increment:try;border-top:1px solid #c9d3c3;padding-top:16px;font-size:.88rem;color:#4f5e4e}
-    .preview-guide .guide-checklist li::before{content:counter(try,decimal-leading-zero);display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;color:#7a633f;margin-bottom:6px}
-    .preview-guide .guide-pending{margin-top:34px;padding:23px 24px;border:1px dashed #bfc9b8;border-radius:14px}
-    .preview-guide .guide-pending h2{font-family:inherit;font-size:1rem;font-weight:700;letter-spacing:0;margin:0 0 9px}
-    .preview-guide .guide-pending p{margin:0;font-size:.87rem;color:#5b6958;max-width:85ch}
-    .preview-guide .guide-update{margin:34px 0 0;padding:26px 0 30px;border-top:1px solid #d5d8cb}
-    .preview-guide .guide-update h2{font-family:inherit;font-size:1rem;font-weight:700;margin:0 0 8px}
-    .preview-guide .guide-update p{font-size:.87rem;color:#5b6958;max-width:76ch;margin:0 0 10px}
-    .preview-guide .guide-update .guide-update-state{font-size:.81rem;color:#52664e;margin-top:12px}
-    .preview-guide .guide-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #d5d8cb;padding:22px 0 calc(30px + env(safe-area-inset-bottom));font-size:.8rem;color:#677260}
-    .preview-guide .guide-footer p{margin:0}
-    .preview-guide .guide-footer a{display:inline-flex;align-items:center;min-height:44px}
-    @media(max-width:720px){.preview-guide .guide-hero{padding-top:34px}.preview-guide .guide-grid{grid-template-columns:1fr}.preview-guide .guide-card.guide-wide{grid-column:auto}.preview-guide .guide-wide-layout{grid-template-columns:1fr;gap:16px}.preview-guide .guide-section-head{display:block}.preview-guide .guide-section-head>p{margin-top:8px}.preview-guide .guide-orientation{grid-template-columns:1fr}.preview-guide .guide-orientation p+p{border-left:0;border-top:1px solid #d5d8cb}.preview-guide .guide-checklist{grid-template-columns:1fr;gap:8px}.preview-guide .guide-checklist li{padding-top:10px}.preview-guide .guide-checklist li::before{display:inline;margin-right:10px}.preview-guide .guide-card{padding:21px}.preview-guide .guide-masthead{padding-top:22px}.preview-guide .guide-jumps{gap:7px}.preview-guide .guide-jumps a{padding:8px 12px}}
-    @media(max-width:370px){.preview-guide .guide-masthead{align-items:flex-start}.preview-guide .guide-edition{font-size:.73rem}.preview-guide .guide-card .guide-links{grid-template-columns:1fr}.preview-guide .guide-hero h1{font-size:2.6rem}.preview-guide .guide-button{width:100%}.preview-guide .guide-card{padding:19px}.preview-guide .guide-hero .guide-intro{font-size:1.03rem}}
-    @media(prefers-reduced-motion:reduce){.preview-guide *{scroll-behavior:auto}}
-    @media print{.preview-guide .guide-jumps,.preview-guide .guide-update,.preview-guide .guide-skip{display:none}.preview-guide .guide-card{break-inside:avoid}.preview-guide .guide-hero{padding-top:15px}.preview-guide .guide-shell{width:100%;padding:0}.preview-guide .guide-grid{gap:12px}.preview-guide .guide-card{background:#fff}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#111a2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="A quiet place to read Gurbani, explore its meaning and return to your own reflections.">
+<title>A moment with Gurbani · Preview 6</title>
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="qa-home.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="qa-banner.css">
 </head>
-<body class="preview-guide">
-<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview"><strong>TEST COPY — DEVELOPMENT PREVIEW</strong><small>Preview 6 · 28 Nov 2026 · Phone and iPad</small><small>Use made-up notes while testing · Teaching status is shown in each reader</small><small><a href="preview.html">Preview guide and update help</a></small></aside>
+<body class="preview-home" data-theme="amrit">
+<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview"><a href="welcome.html#preview-details">Test preview · Details &amp; updates</a></aside>
 
-  <a class="guide-skip" href="#guide-main">Skip to the preview guide</a>
-  <div class="guide-shell" id="top">
-    <header class="guide-masthead">
-      <span class="guide-brand">Gurbani<br>Learning Library</span>
-      <span class="guide-edition">Preview 6 · 28 November 2026</span>
-    </header>
-    <main id="guide-main">
-      <section class="guide-hero" aria-labelledby="guide-title">
-        <p class="guide-eyebrow">Your phone &amp; iPad start here</p>
-        <h1 id="guide-title">Your library,<br>together.</h1>
-        <p class="guide-intro">Read, practise, explore, and return to your learning. This separate test preview brings the current readers, new rooms and learning tools into one place.</p>
-        <div class="guide-actions">
-          <a class="guide-button guide-primary" href="index.html?view=today" data-route-id="library-today">Open the library <span aria-hidden="true">→</span></a>
-          <a class="guide-button" href="#practice">Try the new rooms</a>
-        </div>
-      </section>
-
-      <aside class="guide-orientation" aria-label="Using this preview">
-        <p><strong>One guide to return to.</strong>Use the <b>Test Preview</b> banner on any page to come back here. On your phone or iPad, open this link in Safari and try both portrait and landscape.</p>
-        <p><strong>Your learning stays on this device.</strong>Saved places and reflections are separate from the family site and do not sync between devices. Use each reader’s export and import controls to move a backup.</p>
-      </aside>
-
-      <nav class="guide-jumps" aria-label="Preview sections">
-        <a href="#read">Read</a>
-        <a href="#practice">Meditation &amp; breathing</a>
-        <a href="#listen">Listen along</a>
-        <a href="#explore">Explore &amp; learn</a>
-        <a href="#saved">Saved &amp; private</a>
-        <a href="#update">Update preview</a>
-      </nav>
-
-      <section class="guide-section" id="read" aria-labelledby="read-title">
-        <div class="guide-section-head"><h2 id="read-title">Read, at your own pace.</h2><p>Original text, named sources and the teaching currently available.</p></div>
-        <div class="guide-grid">
-          <article class="guide-card guide-accent">
-            <p class="guide-status">New teaching · English &amp; Punjabi</p>
-            <h3>Salok Sheikh Farid Ji</h3>
-            <p>Read all 130 Saloks. Meanings and study are available for <strong>1–64</strong>; Saloks 65–130 retain the original text with explanations pending.</p>
-            <a class="guide-link" href="salok-farid/index.html?bani=salok-farid" data-route-id="farid">Open the Farid reader</a>
-            <div class="guide-inline-links"><a href="salok-farid/index.html?bani=salok-farid&amp;unit=49" data-route-id="farid-49">Try Salok 49</a><a href="salok-farid/index.html?bani=salok-farid&amp;unit=64" data-route-id="farid-64">Try Salok 64</a></div>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Daily Hukamnama · Dated reading</p>
-            <h3>Return to the daily selection.</h3>
-            <p>The verified reading included here is <strong>27 November 2026</strong>. Open its original text and try the questions and reflections attached to that date.</p>
-            <a class="guide-link" href="hukamnama/index.html?date=2026-11-27" data-route-id="daily-dated">Open 27 November’s reading</a>
-            <div class="guide-inline-links"><a href="hukamnama/index.html" data-route-id="daily-today">Check today’s availability</a><a href="https://hs.sgpc.net/" target="_blank" rel="noopener noreferrer">Official SGPC publication <span class="guide-external" aria-label="opens in a new tab">↗</span></a></div>
-            <p class="guide-note">Dates follow Amritsar. Today’s screen will say when a verified selection has not yet been added.</p>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Full original text · Online loading</p>
-            <h3>Sri Guru Granth Sahib Ji</h3>
-            <p>Read the named digital edition across all 1,430 source-reported Angs, with complete source groups kept together. The opening groups also offer English/Punjabi study at three depths.</p>
-            <a class="guide-link" href="collections/sggs/index.html?page=1" data-route-id="sggs">Open the full SGGS reader</a>
-            <p class="guide-note">Use the page and section controls, then try Save place and Resume. Full original-text data loads online; full-corpus explanations are still being developed.</p>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Full original text · Online loading</p>
-            <h3>Sri Dasam Granth</h3>
-            <p>Explore all 17 sections of the named digital edition, across source-reported pages 1–1428. The full collection is original text; explanations are a separate next layer.</p>
-            <a class="guide-link" href="collections/dasam/read.html?page=1" data-route-id="dasam-reader">Open the full Dasam reader</a>
-            <div class="guide-inline-links"><a href="collections/dasam/index.html" data-route-id="dasam-overview">Collection overview &amp; Nitnem links</a></div>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Your existing readers</p>
-            <h3>Japji, Sukhmani &amp; the Saloks</h3>
-            <p>Return to the familiar reading layouts, draft meanings, study controls, saved lines and personal reflections.</p>
-            <ul class="guide-links">
-              <li><a href="full-japji.html" data-route-id="japji">Japji Sahib</a></li>
-              <li><a href="sukhmani.html" data-route-id="sukhmani">Sukhmani Sahib</a></li>
-              <li><a href="salok-mahalla9/index.html?bani=salok-mahalla9" data-route-id="mahalla9">Salok Mahalla 9</a></li>
-              <li><a href="salok-kabir/index.html?bani=salok-kabir" data-route-id="kabir">Kabir Saloks</a></li>
-              <li><a href="pauri-2-lesson.html" data-route-id="pauri2">Pauri 2 lesson</a></li>
-              <li><a href="index.html?view=read" data-route-id="library-read">Browse all readings</a></li>
-            </ul>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Six existing Bani readers</p>
-            <h3>Daily Nitnem</h3>
-            <p>Choose a Bani directly, or open the collection. Try continuous reading, passage view and the reading tools.</p>
-            <ul class="guide-links">
-              <li><a href="nitnem/index.html?bani=jaap" data-route-id="jaap">Jaap Sahib</a></li>
-              <li><a href="nitnem/index.html?bani=savaiye" data-route-id="savaiye">Tav-Prasad Savaiye</a></li>
-              <li><a href="nitnem/index.html?bani=chaupai" data-route-id="chaupai">Benti Chaupai</a></li>
-              <li><a href="nitnem/index.html?bani=anand" data-route-id="anand">Anand Sahib</a></li>
-              <li><a href="nitnem/index.html?bani=rehras" data-route-id="rehras">Rehras Sahib</a></li>
-              <li><a href="nitnem/index.html?bani=sohila" data-route-id="sohila">Sohila Sahib</a></li>
-            </ul>
-            <a class="guide-link" href="nitnem/index.html" data-route-id="nitnem">Open the Nitnem collection</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="guide-section" id="practice" aria-labelledby="practice-title">
-        <div class="guide-section-head"><h2 id="practice-title">A little room to return.</h2><p>Gurmat study, a quiet space and optional physical breathing guides.</p></div>
-        <div class="guide-grid">
-          <article class="guide-card guide-accent">
-            <p class="guide-status">New room · English &amp; Punjabi</p>
-            <h3>Meditation &amp; attention</h3>
-            <p>Enter the new room, change language, and explore a short untimed attention guide. You can choose natural breathing or your surroundings and keep your eyes open.</p>
-            <a class="guide-link" href="meditation.html" data-route-id="meditation">Open the meditation room</a>
-            <div class="guide-inline-links"><a href="meditation.html#natural-attention" data-route-id="attention-guide">Go to the attention guide</a></div>
-          </article>
-          <article class="guide-card guide-accent">
-            <p class="guide-status">Visual guidance · English &amp; Punjabi</p>
-            <h3>Guided breathing</h3>
-            <p>Choose a rhythm and follow the screen. Box holds are optional. Cyclic sigh starts at your own pace, with a separate choice to follow a visual pace.</p>
-            <ul class="guide-pill-list" aria-label="Available breathing guides"><li>Even breathing</li><li>Longer exhale</li><li>Box breathing</li><li>Cyclic sigh</li></ul>
-            <a class="guide-link" href="breathing.html" data-route-id="breathing">Try the breathing guide</a>
-            <p class="guide-note">Read the comfort guidance on the page. These are optional adaptations with stated evidence limits.</p>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Gurbani · Context &amp; remembrance</p>
-            <h3>Breath and Naam in Gurmat</h3>
-            <p>Read checked Gurmukhi passages with Punjabi and English explanations, including breath-by-breath remembrance and the limits of breath control. Follow links into the complete original context.</p>
-            <a class="guide-link" href="gurmat-breath.html" data-route-id="gurmat-breath">Study breath and remembrance</a>
-            <div class="guide-inline-links"><a href="practice-sources.html" data-route-id="practice-sources">Research, traditions &amp; limitations</a></div>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Existing quiet space</p>
-            <h3>Simran room</h3>
-            <p>A silent space with an optional time boundary and the clock out of view. The room remains separate from the timed breathing guides.</p>
-            <a class="guide-link" href="simran.html" data-route-id="simran">Enter the Simran room</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="guide-section" id="listen" aria-labelledby="listen-title">
-        <div class="guide-section-head"><h2 id="listen-title">Read beside a recording.</h2><p>The companion is included; embedded playback still needs configuration.</p></div>
-        <div class="guide-grid">
-          <article class="guide-card guide-wide">
-            <p class="guide-status guide-amber">Text ready · YouTube connection pending</p>
-            <div class="guide-wide-layout">
-              <div><h3>Listen-along companion</h3><p>Open original text for eight named Banis, Morning Nitnem, or a complete SGGS/Dasam passage. The companion includes line marking, replay and timing-file save, export and import.</p><a class="guide-link" href="listen/index.html" data-route-id="listen">Open listen-along</a></div>
-              <div><p><strong>What to expect in this preview:</strong> you can open and read the text now. Embedded YouTube playback and live timing need the site’s YouTube configuration. Until that is connected, the page offers an external <b>Watch on YouTube</b> link for a recording you enter.</p><p class="guide-note">A video link does not supply automatic Gurbani timings. Timing maps are created by marking the lines while a recording plays.</p></div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="guide-section" id="explore" aria-labelledby="explore-title">
-        <div class="guide-section-head"><h2 id="explore-title">Follow a question.</h2><p>Source passages, connected learning and places to explore.</p></div>
-        <div class="guide-grid">
-          <article class="guide-card">
-            <p class="guide-status">Working pilot · Selected passages</p>
-            <h3>Knowledge library</h3>
-            <p>Try English, Gurmukhi or first-letter search, follow source-linked words and topics, and open the Haumai reading and reflection journey.</p>
-            <a class="guide-link" href="knowledge/index.html" data-route-id="knowledge">Explore the Knowledge pilot</a>
-            <div class="guide-inline-links"><a href="knowledge/index.html#item=journey.haumai.v1" data-route-id="haumai-journey">Haumai reading &amp; reflection</a></div>
-            <p class="guide-note">This pilot contains three selected Saloks and two topic lessons. It is not a search of the full 1,430-Ang corpus.</p>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Research &amp; reflection</p>
-            <h3>Psychology studies</h3>
-            <p>Three short studies with practical examples, reflection questions, primary sources and limits. Psychology is presented separately from explanations of Gurbani.</p>
-            <ul class="guide-links guide-one-column">
-              <li><a href="psychology/intellectual-humility.html" data-route-id="psychology-humility">Intellectual humility</a></li>
-              <li><a href="psychology/attention.html" data-route-id="psychology-attention">Attention</a></li>
-              <li><a href="psychology/emotion-regulation.html" data-route-id="psychology-emotion">Emotion regulation</a></li>
-            </ul>
-            <a class="guide-link" href="psychology/index.html" data-route-id="psychology">Open psychology</a>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Two complete source reading sheets</p>
-            <h3>Study by topic</h3>
-            <p>Read the complete selected Saloks for Haumai and Dubidha, with their source records and selection criteria. The sheets’ explanation sections remain pending.</p>
-            <ul class="guide-links"><li><a href="articles/article.html?id=haumai-source-sheet" data-route-id="haumai-sheet">Haumai source sheet</a></li><li><a href="articles/article.html?id=dubidha-source-sheet" data-route-id="dubidha-sheet">Dubidha source sheet</a></li></ul>
-            <div class="guide-inline-links"><a href="articles/index.html" data-route-id="source-sheets">All source sheets</a><a href="index.html?view=explore" data-route-id="library-explore">Library Explore</a></div>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Places &amp; official destinations</p>
-            <h3>Visit a Gurdwara</h3>
-            <p>Explore the existing place pages and their deliberate links to official websites and listening sources.</p>
-            <ul class="guide-links guide-one-column"><li><a href="gurdwara.html?place=harmandir" data-route-id="harmandir">Sri Harmandir Sahib</a></li><li><a href="gurdwara.html?place=fremont" data-route-id="fremont">Gurdwara Sahib Fremont</a></li><li><a href="gurdwara.html?place=sanjose" data-route-id="sanjose">Sikh Gurdwara Sahib · San Jose</a></li></ul>
-            <a class="guide-link" href="gurdwaras.html" data-route-id="gurdwaras">Open the places directory</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="guide-section" id="saved" aria-labelledby="saved-title">
-        <div class="guide-section-head"><h2 id="saved-title">Keep your own place.</h2><p>Personal learning and the separate PIN entrance.</p></div>
-        <div class="guide-grid">
-          <article class="guide-card">
-            <p class="guide-status">Saved in this browser</p>
-            <h3>Your learning</h3>
-            <p>Open saved lines and reflections in their own readers. Daily Hukamnama and Knowledge learning each have separate saved views and backup controls.</p>
-            <ul class="guide-links guide-one-column"><li><a href="index.html?view=saved" data-route-id="saved">Saved Bani learning</a></li><li><a href="hukamnama/index.html?learning=saved" data-route-id="daily-saved">Saved Daily Hukamnama learning</a></li><li><a href="knowledge/index.html#item=knowledge.saved" data-route-id="knowledge-saved">Saved Knowledge learning</a></li></ul>
-            <p class="guide-note">A new device or browser starts with its own local learning. Export a backup before clearing browser data.</p>
-          </article>
-          <article class="guide-card">
-            <p class="guide-status">Your existing six-digit PIN</p>
-            <h3>Private comparative reading</h3>
-            <p>Open the encrypted Bible and Dhammapada collection with your existing PIN. The Tibetan reading remains a link to the publisher’s reading room.</p>
-            <a class="guide-link" href="private-library/index.html" data-route-id="private-reading">Open private reading</a>
-            <p class="guide-note">The collection loads online and unlocks on your device. It is separate from public search and offline reading.</p>
-          </article>
-        </div>
-        <ol class="guide-checklist" aria-label="Three useful things to try on your device">
-          <li>Open a reader, change text size and rotate your phone or iPad.</li>
-          <li>Try a new room, switch to Punjabi and check that the controls stay comfortable to reach.</li>
-          <li>Save a small test reflection, leave the page and return to its Saved view.</li>
-        </ol>
-      </section>
-
-      <aside class="guide-pending" aria-labelledby="pending-title">
-        <h2 id="pending-title">Still in preparation</h2>
-        <p>The Kartarpur history chapter and full-corpus research search have draft source records and research tools. They do not yet have finished reading screens in this preview. New teaching elsewhere keeps its draft and source-review labels.</p>
-      </aside>
-
-      <section class="guide-update" id="update" aria-labelledby="update-title">
-        <h2 id="update-title">Return here for preview updates.</h2>
-        <p>Before loading an update, finish and save any edits in other tabs. Export learning you want to keep as a backup. <strong>Do not clear website data to update this preview.</strong></p>
-        <div class="guide-actions"><button class="guide-button" type="button" id="check-update">Check for an update</button><button class="guide-button guide-primary" type="button" id="apply-update" hidden>Load available update</button></div>
-        <p class="guide-update-state" id="offline-status" role="status" aria-live="polite">Open this guide online to check for a preview update.</p>
-        <noscript><p>The guide’s links work without JavaScript. Update controls and interactive readers need JavaScript enabled.</p></noscript>
-      </section>
-    </main>
-    <footer class="guide-footer"><p>Gurbani Learning Library · Preview 6 · Personal device testing</p><a href="#top">Back to the top ↑</a></footer>
+<a class="skip" href="#destinations">Skip to the library</a>
+<div class="page-shell">
+<header class="home-header">
+ <a class="wordmark" href="welcome.html" aria-current="page">GURBANI <span>LEARNING LIBRARY</span></a>
+ <button id="home-theme" type="button" aria-label="Switch to Day appearance" aria-pressed="true">☀ Day</button>
+</header>
+<main id="home-main">
+<section class="home-hero" aria-labelledby="home-title">
+ <p class="opening" lang="pa">ੴ</p>
+ <p class="smallline">A QUIET PLACE TO RETURN</p>
+ <h1 id="home-title">A moment with <em>Gurbani.</em></h1>
+ <p class="hero-copy">Read the original words. Understand their meaning. Carry a teaching with you.</p>
+ <div class="hero-rule" aria-hidden="true"></div>
+</section>
+<section id="destinations" aria-label="Choose a reading">
+ <a class="nitnem-card" href="nitnem/index.html" aria-label="Open Daily Nitnem">
+  <div class="nitnem-text">
+   <span class="section-kicker"><span lang="pa">ਨਿਤਨੇਮ</span> · NITNEM</span>
+   <h2>Daily Nitnem <span lang="pa">ਨਿਤਨੇਮ</span></h2>
+   <p>All seven banis, from morning to night. Read the Gurmukhi, explore Punjabi and English meanings, and return to your saved place.</p>
+   <span class="feature-link">Open Nitnem</span>
+   <span class="card-foot">Seven banis · Reading, Meaning &amp; Study</span>
   </div>
-  <script src="js/pwa.js" integrity="sha256-fZQFd710r8Zrhgyn9/E1k8GQx0ao5qgvPU7fAOELQ2U=" crossorigin="anonymous"></script>
+  <span class="card-mark" aria-hidden="true">ੴ</span>
+ </a>
+ <a class="sukhmani-home-link" href="sukhmani.html">
+  <span class="section-kicker">READ &amp; LEARN · <span lang="pa">ਸੁਖਮਨੀ ਸਾਹਿਬ</span></span>
+  <h2>Sukhmani Sahib</h2>
+  <p>All 24 Ashtpadis, with original Gurmukhi, Punjabi and English meanings, and deeper study.</p>
+  <span class="feature-link">Open Sukhmani Sahib</span>
+ </a>
+ <div class="reading-links"><a href="full-japji.html">Open Japji Sahib</a><a href="index.html?view=read">Browse all readings</a></div>
+ <a class="daily-link" href="hukamnama/index.html"><span class="section-kicker">SRI HARMANDIR SAHIB</span><h2>Daily Hukamnama</h2><p>Read the verified daily selection and return to your reflections.</p></a>
+</section>
+<section class="home-rooms" id="rooms" aria-labelledby="rooms-title">
+ <div class="quiet-heading"><p class="smallline">A LITTLE SPACE FOR YOURSELF</p><h2 id="rooms-title">Pause. Be here.</h2></div>
+ <div class="room-grid">
+  <a class="room-card" href="simran.html"><span class="section-kicker"><span lang="pa">ਸਿਮਰਨ</span> · STILLNESS</span><h3>Simran Room</h3><p>A quiet space for remembrance, at your own pace.</p><span class="feature-link">Enter Simran</span></a>
+  <a class="room-card" href="meditation.html"><span class="section-kicker">ATTENTION &amp; BREATHING</span><h3>Meditation Room</h3><p>Follow a gentle visual guide, or simply settle into the moment.</p><span class="feature-link">Explore the room</span></a>
+ </div>
+ <p class="quiet-link"><a href="breathing.html">Open guided breathing</a><span aria-hidden="true"> · </span><a href="gurmat-breath.html">Breath &amp; remembrance in Gurbani</a></p>
+</section>
+<section class="home-discover" aria-labelledby="discover-title">
+ <div class="quiet-heading"><p class="smallline">KEEP EXPLORING</p><h2 id="discover-title">Follow your curiosity.</h2></div>
+ <div class="discover-list">
+  <a href="listen/index.html"><span class="discover-name">Listen Along</span><span class="discover-copy">Original text beside a Gurbani recording</span></a>
+  <a href="collections/sggs/index.html"><span class="discover-name">Sri Guru Granth Sahib Ji</span><span class="discover-copy">Read the original text, Ang by Ang</span></a>
+  <a href="salok-farid/index.html?bani=salok-farid"><span class="discover-name">The Saloks of Farid Ji</span><span class="discover-copy">Read, reflect and explore the teaching drafts</span></a>
+  <a href="knowledge/index.html"><span class="discover-name">Wisdom Library</span><span class="discover-copy">Begin with a question, a passage or a teaching</span></a>
+ </div>
+ <details class="home-details" id="all-spaces"><summary>Everything in the library</summary><p class="details-intro">The full collection is here whenever you want to explore further.</p><div class="shelf-grid"><section><h3>Reading</h3><ul><li><a href="full-japji.html">Japji Sahib</a></li><li><a href="nitnem/index.html?bani=jaap">Jaap Sahib</a></li><li><a href="nitnem/index.html?bani=savaiye">Tav-Prasad Savaiye</a></li><li><a href="nitnem/index.html?bani=chaupai">Benti Chaupai</a></li><li><a href="nitnem/index.html?bani=anand">Anand Sahib</a></li><li><a href="nitnem/index.html?bani=rehras">Rehras Sahib</a></li><li><a href="nitnem/index.html?bani=sohila">Sohila Sahib</a></li><li><a href="salok-mahalla9/index.html?bani=salok-mahalla9">Salok Mahalla 9</a></li><li><a href="salok-kabir/index.html?bani=salok-kabir">Kabir Saloks</a></li><li><a href="salok-farid/index.html?bani=salok-farid">Open the Farid reader</a></li><li><a href="salok-farid/index.html?bani=salok-farid&amp;unit=49">Try Salok 49</a></li><li><a href="salok-farid/index.html?bani=salok-farid&amp;unit=64">Try Salok 64</a></li><li><a href="collections/sggs/index.html?page=1">Open the full SGGS reader</a></li><li><a href="collections/dasam/index.html">Collection overview &amp; Nitnem links</a></li><li><a href="pauri-2-lesson.html">Pauri 2 lesson</a></li></ul></section>
+<section><h3>Quiet rooms</h3><ul><li><a href="meditation.html">Open the meditation room</a></li><li><a href="meditation.html#natural-attention">Go to the attention guide</a></li><li><a href="breathing.html">Try the breathing guide</a></li><li><a href="gurmat-breath.html">Study breath and remembrance</a></li><li><a href="practice-sources.html">Research, traditions &amp; limitations</a></li><li><a href="simran.html">Enter the Simran room</a></li><li><a href="listen/index.html">Open listen-along</a></li></ul></section>
+<section><h3>Learning and places</h3><ul><li><a href="knowledge/index.html">Explore the Knowledge pilot</a></li><li><a href="knowledge/index.html#item=journey.haumai.v1">Haumai reading &amp; reflection</a></li><li><a href="psychology/index.html">Open psychology</a></li><li><a href="psychology/intellectual-humility.html">Intellectual humility</a></li><li><a href="psychology/attention.html">Attention</a></li><li><a href="psychology/emotion-regulation.html">Emotion regulation</a></li><li><a href="articles/index.html">All source sheets</a></li><li><a href="articles/article.html?id=haumai-source-sheet">Haumai source sheet</a></li><li><a href="articles/article.html?id=dubidha-source-sheet">Dubidha source sheet</a></li><li><a href="gurdwaras.html">Open the places directory</a></li><li><a href="gurdwara.html?place=harmandir">Sri Harmandir Sahib</a></li><li><a href="gurdwara.html?place=fremont">Gurdwara Sahib Fremont</a></li><li><a href="gurdwara.html?place=sanjose">Sikh Gurdwara Sahib · San Jose</a></li></ul></section>
+<section><h3>Your library</h3><ul><li><a href="index.html?view=today">Open the library</a></li><li><a href="index.html?view=read">Browse all readings</a></li><li><a href="index.html?view=explore">Library Explore</a></li><li><a href="index.html?view=saved">Saved Bani learning</a></li><li><a href="hukamnama/index.html?learning=saved">Saved Daily Hukamnama learning</a></li><li><a href="knowledge/index.html#item=knowledge.saved">Saved Knowledge learning</a></li><li><a href="private-library/index.html">Open private reading</a></li><li><a href="hukamnama/index.html?date=2026-11-27">Open 27 November’s reading</a></li></ul></section>
+<section><h3>Collections</h3><ul><li><a href="hukamnama/index.html">Check today’s availability</a></li><li><a href="collections/dasam/read.html?page=1">Open the full Dasam reader</a></li><li><a href="sukhmani.html">Sukhmani Sahib</a></li><li><a href="nitnem/index.html">Open the Nitnem collection</a></li></ul></section></div></details>
+</section>
+</main>
+<footer class="home-footer">
+ <p>Original Gurbani at the center.<br>Meanings and study material are educational drafts.</p>
+ <details class="home-details" id="preview-details">
+  <summary>Preview details &amp; updates</summary>
+  <div class="preview-details-content">
+   <p><strong>Preview 6 · Separate test copy.</strong> Use made-up reflections while trying the preview. Source and teaching review labels remain in each reader.</p>
+   <p><strong>Listen Along:</strong> text selection works now. Embedded YouTube playback still needs the site’s API key connected. A recording link alone does not provide line timings.</p>
+   <p><strong>Daily Hukamnama:</strong> the available verified reading is <a href="hukamnama/index.html?date=2026-11-27">27 November 2026</a>. This preview does not yet publish a new reading automatically.</p>
+   <p><strong>Farid Ji:</strong> all 130 originals are included, with Punjabi and English teaching drafts for Saloks 1–64. The history chapter and full-corpus research search are still in preparation.</p>
+   <p><strong>Your learning:</strong> notes and reading places stay in their own reader on this device. Export learning from its reader to keep a separate backup. Private reading uses your existing PIN.</p>
+   <p>To update, finish and save edits in any other tabs, then check below. Use the update controls without clearing website data.</p>
+   <div class="update-actions"><button id="check-update" type="button">Check for an update</button><button id="apply-update" type="button" hidden>Load available update</button></div>
+   <p id="offline-status" role="status" aria-live="polite">Open online to check for an update.</p>
+   <p>On iPhone or iPad, open in Safari and use Share, then Add to Home Screen if you want a shortcut.</p>
+  </div>
+ </details>
+ <p class="footer-small">A family learning project · no accounts, streaks or scores.</p>
+</footer>
+</div>
+<nav class="home-dock" aria-label="Library">
+ <a href="welcome.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></a>
+ <a href="index.html?view=read"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v15"/></svg><span>Read</span></a>
+ <a href="index.html?view=explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a>
+ <a href="index.html?view=saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Saved</span></a>
+</nav>
+<script src="qa-home.js" integrity="sha256-W7FV/1DWg/BQhVi0LsIpf4mAKI02cZRVtitMni9pmwU=" crossorigin="anonymous"></script>
+<script src="js/pwa.js" integrity="sha256-fZQFd710r8Zrhgyn9/E1k8GQx0ao5qgvPU7fAOELQ2U=" crossorigin="anonymous"></script>
 </body>
 </html>
