@@ -1,32 +1,47 @@
 {
-  "buildId": "qa5-7f36c30",
-  "preparedAtUtc": "2026-11-27T16:56:54.064936+00:00",
-  "preparedAtPacific": "2026-11-27T08:56:54.064936-08:00",
+  "buildId": "qa6-72c74a0",
+  "preparedAtUtc": "2026-11-28T20:59:54.339608+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "7f36c3039ca95fac6e69ca28f631b9e3734c70e9",
-  "sourcePullRequest": 62,
-  "independentReviewCommit": "539aff478cbe5f90892de274b7f1518ce0a6ddfd",
-  "independentReviews": [
-    "RT-021",
-    "RT-022",
-    "RT-023",
-    "RT-024",
-    "RT-025",
-    "RT-026",
-    "CHAIN-02"
+  "sourceCommit": "72c74a0a21365bbd80e8e01dedac08b9b466fc3c",
+  "integrationCheckoutHead": "72c74a0a21365bbd80e8e01dedac08b9b466fc3c",
+  "sourceState": "COMMITTED_INTEGRATION",
+  "componentHeads": {
+    "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
+    "PR76_source_learning_and_psychology": "cfded3e2186c1f6e325d135f1fa62da1f03d34bb",
+    "PR78_listen_along_B1_L6_repairs": "dee066bf1e89bc3f0e0f88a52ceaae3c11b5dcfb",
+    "PR82_meditation_Gurmat_and_paced_sigh": "f3193ec498e7f89abff28e95aaf206c77832b71e",
+    "PR83_Farid_1_to_64_reader": "27ac7565f8308d1f34d866bbc86c141b08eceee5"
+  },
+  "componentHeadsAreAncestors": {
+    "PR75_collections_PIN_and_integrated_library": true,
+    "PR76_source_learning_and_psychology": true,
+    "PR78_listen_along_B1_L6_repairs": true,
+    "PR82_meditation_Gurmat_and_paced_sigh": true,
+    "PR83_Farid_1_to_64_reader": true
+  },
+  "previousQaCommit": "17e6b6d2dd4c8dd5f9ddee909507065002c1e934",
+  "cacheVersion": "iphone-qa6-72c74a0-20261128-205954",
+  "sourceRuntimeDigest": "009cc3214280f436319c7a4ecdb2629d920ea920d1bd8128e156325606cf3d61",
+  "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
+  "phoneGuide": "preview.html",
+  "fullOriginalCollectionsIncluded": true,
+  "privateEncryptedCollectionIncluded": true,
+  "privatePinIncluded": false,
+  "faridTeachingSaloks": [
+    1,
+    64
   ],
-  "previousQaCommit": "63780b0a15c56a974c9dafd41d3308c0b82c1bf7",
-  "cacheVersion": "iphone-qa5-7f36c30-20261127",
-  "runtimeScriptureChanges": false,
-  "physicalIphoneAcceptance": "NOT_RECORDED",
-  "qualifiedHumanReview": "STATUS_UNCHANGED",
-  "pdfCopyInteroperability": "OPEN",
-  "knowledgePilotIncluded": true,
+  "meditationAndBreathingIncluded": true,
+  "gurmatBreathStudyIncluded": true,
+  "listenAlongIncluded": true,
+  "youtubeProviderKeyConfigured": false,
   "dailyDatedReaderIncluded": true,
+  "dailyAvailableDates": [
+    "2026-11-27"
+  ],
   "automaticDailyPublisherEnabled": false,
-  "haumaiPrivateJourneyIncluded": false,
-  "haumaiPrivateJourneyPendingPullRequest": 66,
-  "sourceBranchMerge": false,
+  "physicalIphoneAcceptance": "NOT_RECORDED",
+  "physicalIpadAcceptance": "NOT_RECORDED",
   "familySiteRelease": false,
-  "previewAuthorization": "Founder requested staging reviewed reader work on the isolated preview, 27 November 2026."
+  "previewAuthorization": "Founder requested one integrated phone and iPad preview, 28 November 2026."
 }

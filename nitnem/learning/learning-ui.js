@@ -18,7 +18,7 @@ function references(course,keys){
   if(source.scope)item.append(elt('span','reference-scope',' — '+source.scope));list.append(item);
  }return list;
 }
-function coverageText(course,bani){const r=course?.coverage?.byBani?.[bani];return r?r.draftLessons+' passage studies · '+r.firstLineNotes+(bani==='rehras'?' source records explained':' English / Punjabi meaning pairs'):'Learning could not load.';}
+function coverageText(course,bani){const r=course?.coverage?.byBani?.[bani];return r?r.draftLessons+' passage studies · '+r.firstLineNotes+(bani==='rehras'?' source records explained':' English / Punjabi meaning pairs')+(bani==='salok-farid'?' · Saloks 65–130: explanations pending':''):'Learning could not load.';}
 function overview(node,course,bani,mode){
  node.replaceChildren();node.hidden=mode==='read';if(mode==='read')return;
  if(!course?.banis?.[bani]){node.append(note('The teaching material could not load. You can still read the Gurmukhi.'));return;}
@@ -35,7 +35,9 @@ function overview(node,course,bani,mode){
  }
  intro.append(elt('p','learn-coverage',coverageText(course,bani)));
  if(bani==='rehras')intro.append(note('Some stored Rehras passages contain several verse lines. Their meanings are labeled “Passage context.” Recurring Chaupai and Anand passages retain their own place within Rehras.'));
- intro.append(note(bani==='salok-kabir'
+ intro.append(note(bani==='salok-farid'
+  ?'Saloks 1–64 have English and Punjabi line explanations and passage studies. The collection title, invocation and eleven Mahalla headings have context. Saloks 65–130 remain available to read while their explanations are prepared.'
+  :bani==='salok-kabir'
   ?'All 243 Saloks have English and Punjabi line explanations and passage-study drafts. The original Mahalla headings and named voices are preserved. Qualified Gurbani and Punjabi review is pending. Pronunciation teaching and recordings are planned separately.'
   :bani==='salok-mahalla9'
   ?'All 57 Saloks have English and Punjabi line explanations and passage-study drafts. Qualified Gurbani and Punjabi review is pending. Pronunciation teaching and recordings are planned separately.'
@@ -51,13 +53,22 @@ function sourceDetails(course,bani,unit){
  appendText(details,'p','','Gurmukhi source: '+lesson.sourceAnchor.id);
  appendText(details,'p','source-hash','Source SHA-256: '+lesson.sourceAnchor.sha256);
  if(lesson.provenance)appendText(details,'p','source-reference','This passage shares an explanation with the same text in '+lesson.provenance.bani+'. Its place within Rehras is kept distinct.');
- appendText(details,'p','','Qualified human review is pending. References support the research; they do not imply approval of this explanation. The full reference list is under “About this bani.”');
+ appendText(details,'p','','Qualified human review is pending. References support the research; they do not imply approval of this explanation. '+(bani==='salok-farid'?'References for this passage appear below.':'The full reference list is under “About this bani.”'));
  if(lesson.sourceKeys?.length)details.append(references(course,lesson.sourceKeys));
  return details;
 }
 function unitLesson(course,bani,u,mode,view){
  if(mode==='read')return null;
- const e=course?.unitLessons?.[bani+'|'+u.id];if(!e)return view==='continuous'?null:note('The study for this passage could not load.');
+ const e=course?.unitLessons?.[bani+'|'+u.id];
+ if(!e){
+  if(bani==='salok-farid'&&course?.banis?.[bani]&&u.ordinal>64){
+   const pending=elt('aside','pending-meaning');pending.setAttribute('role','note');
+   pending.dataset.pendingUnit=u.id;
+   pending.append(paragraph('Explanation pending for '+u.title+'. The complete original Gurbani is available above.','en'),paragraph('ਇਸ ਸਲੋਕ ਦੇ ਅਰਥ ਹਾਲੇ ਤਿਆਰ ਨਹੀਂ ਹਨ। ਪੂਰਾ ਮੂਲ ਗੁਰਬਾਣੀ ਪਾਠ ਉੱਪਰ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।','pa'));
+   return pending;
+  }
+  return view==='continuous'?null:note('The study for this passage could not load.');
+ }
  if(mode==='meaning'){
   const card=elt('section','passage-summary');card.dataset.lessonUnit=u.id;
   card.append(elt('p','meaning-label','Passage summary · educational draft'),paragraph(e.simple.en,'en'),paragraph(e.simple.pa,'pa'));

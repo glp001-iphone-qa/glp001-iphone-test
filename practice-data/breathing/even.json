@@ -1,0 +1,82 @@
+{
+  "schema": "glp.breathing-practice.v1",
+  "id": "even",
+  "order": 10,
+  "mode": "paced",
+  "sourceIds": [
+    "study-marchant",
+    "study-fincham"
+  ],
+  "name": {
+    "en": "Even breathing",
+    "pa": "ਬਰਾਬਰ ਲੈਅ ਵਿੱਚ ਸਾਹ"
+  },
+  "description": {
+    "en": "Give the in-breath and out-breath equal space, with no holding.",
+    "pa": "ਸਾਹ ਅੰਦਰ ਲੈਣ ਅਤੇ ਬਾਹਰ ਛੱਡਣ ਲਈ ਬਰਾਬਰ ਸਮਾਂ ਰੱਖੋ। ਸਾਹ ਨਾ ਰੋਕੋ।"
+  },
+  "evidence": {
+    "en": "Researchers have studied this rhythm. Changes in heart-rate variability do not guarantee that you will feel calmer.",
+    "pa": "ਖੋਜਕਰਤਾਵਾਂ ਨੇ ਇਸ ਲੈਅ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਹੈ। ਦਿਲ ਦੀਆਂ ਧੜਕਣਾਂ ਵਿਚਕਾਰ ਸਮੇਂ ਦੇ ਫ਼ਰਕ ਵਿੱਚ ਤਬਦੀਲੀ ਆਉਣ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਤੁਹਾਨੂੰ ਲਾਜ਼ਮੀ ਸ਼ਾਂਤੀ ਮਹਿਸੂਸ ਹੋਵੇਗੀ।"
+  },
+  "choiceNote": {
+    "en": "A gentle starting point · No holds",
+    "pa": "ਹੌਲੀ ਸ਼ੁਰੂਆਤ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "The standard timings have been studied. No single pace suits everyone.",
+    "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Breathe in",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "A gentle, ordinary breath",
+        "pa": "ਸਾਹ ਹੌਲੀ ਅਤੇ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Breathe out",
+        "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Out",
+        "pa": "ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Let the air leave gently",
+        "pa": "ਸਾਹ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        5000,
+        5000
+      ],
+      "evidenceRelationship": "studied-pattern",
+      "sourceId": "study-marchant"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        4000,
+        4000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

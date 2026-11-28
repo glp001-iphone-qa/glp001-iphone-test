@@ -1,0 +1,116 @@
+{
+  "schema": "glp.breathing-practice.v1",
+  "id": "box",
+  "order": 30,
+  "mode": "paced",
+  "sourceIds": [
+    "study-mcallister",
+    "study-marchant"
+  ],
+  "name": {
+    "en": "Box breathing",
+    "pa": "ਚਾਰ ਪੜਾਅ ਵਾਲਾ ਸਾਹ"
+  },
+  "description": {
+    "en": "Four equal phases: breathe in, hold, breathe out, hold. The holds are always optional.",
+    "pa": "ਚਾਰ ਬਰਾਬਰ ਪੜਾਅ: ਸਾਹ ਅੰਦਰ ਲਓ, ਰੋਕੋ, ਬਾਹਰ ਛੱਡੋ, ਰੋਕੋ। ਸਾਹ ਰੋਕਣਾ ਹਮੇਸ਼ਾ ਤੁਹਾਡੀ ਚੋਣ ਹੈ।"
+  },
+  "evidence": {
+    "en": "A small 2026 laboratory trial found less stress reactivity with box breathing. That does not establish lasting benefits or an ideal pattern for everyone.",
+    "pa": "੨੦੨੬ ਦੇ ਇੱਕ ਛੋਟੇ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਤਣਾਅ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਘੱਟ ਮਿਲੀ। ਇਸ ਨਾਲ ਲੰਮੇ ਸਮੇਂ ਦੇ ਲਾਭ ਜਾਂ ਹਰ ਕਿਸੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵੀਂ ਲੈਅ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "choiceNote": {
+    "en": "Includes holds · Choose deliberately",
+    "pa": "ਸਾਹ ਰੋਕਣ ਦੇ ਪੜਾਅ ਹਨ · ਸੋਚ ਕੇ ਚੁਣੋ"
+  },
+  "adaptation": {
+    "en": "The standard timings have been studied. No single pace suits everyone.",
+    "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Breathe in",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "A gentle, ordinary breath",
+        "pa": "ਸਾਹ ਹੌਲੀ ਅਤੇ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ"
+      }
+    },
+    {
+      "kind": "hold-in",
+      "label": {
+        "en": "Hold after inhaling",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲੈਣ ਤੋਂ ਬਾਅਦ ਰੋਕੋ"
+      },
+      "shortLabel": {
+        "en": "Hold",
+        "pa": "ਰੋਕੋ"
+      },
+      "detail": {
+        "en": "Only while comfortable",
+        "pa": "ਕੇਵਲ ਓਨਾ ਚਿਰ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Breathe out",
+        "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Out",
+        "pa": "ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Let the air leave gently",
+        "pa": "ਸਾਹ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ"
+      }
+    },
+    {
+      "kind": "hold-out",
+      "label": {
+        "en": "Hold after exhaling",
+        "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡਣ ਤੋਂ ਬਾਅਦ ਰੋਕੋ"
+      },
+      "shortLabel": {
+        "en": "Hold",
+        "pa": "ਰੋਕੋ"
+      },
+      "detail": {
+        "en": "Only while comfortable",
+        "pa": "ਕੇਵਲ ਓਨਾ ਚਿਰ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "evidenceRelationship": "studied-pattern",
+      "sourceId": "study-marchant"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

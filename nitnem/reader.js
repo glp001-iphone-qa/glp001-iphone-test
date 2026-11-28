@@ -14,18 +14,22 @@ const NAMES=['jaap','savaiye','chaupai','anand','rehras','sohila'];
 const collectionId=document.documentElement.dataset.readerCollection||'nitnem';
 const salokCollection=collectionId==='salok-mahalla9';
 const kabirCollection=collectionId==='salok-kabir';
-if(!['nitnem','salok-mahalla9','salok-kabir'].includes(collectionId)){
+const faridCollection=collectionId==='salok-farid';
+if(!['nitnem','salok-mahalla9','salok-kabir','salok-farid'].includes(collectionId)){
  document.getElementById('collection-status').textContent='This reading collection is not recognised.';return;
 }
 const SALOK_SOURCE_MANIFEST='abba1e752d13bd6a3dadef63d287d992fd20ac8a2408163239d501db2971769e';
 const SALOK_TEACHING='e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79';
 const KABIR_SOURCE_MANIFEST='eae1fdfdd3e9fedd7937bf95ec6bbe64f35b8112ece472a8a4b252bdf40d6c8d';
 const KABIR_TEACHING='909002381a351de0944cacb86ef2fd8b38438177e294a3fdd2b303a2ffbe86b9';
-const collectionManifest=salokCollection?SALOK_SOURCE_MANIFEST:kabirCollection?KABIR_SOURCE_MANIFEST:EXPECTED_LIBRARY;
-const collectionTeaching=salokCollection?SALOK_TEACHING:kabirCollection?KABIR_TEACHING:EXPECTED_LEARNING;
-const collectionCommit=(salokCollection||kabirCollection)?'34d2a7cab032c8ea24d21ff20f64653bd03766f4':EXPECTED_SOURCE_COMMIT;
-const collectionRelease=salokCollection?'salok-mahalla9-complete-draft-20261126':kabirCollection?'salok-kabir-complete-draft-20261126':RELEASE;
-const collectionNames=salokCollection?['salok-mahalla9']:kabirCollection?['salok-kabir']:NAMES;
+const FARID_SOURCE_MANIFEST='f239e62d2e55fb54c060d827f3596b94ca85ccf3833fa4525315684788ac538c';
+const FARID_TEACHING='c62c1684a2a7225fdb1c7b9f9dd24aa93c77156038092e906bc1a083988f7230';
+const FARID_AUTHORING_INPUTS='2cb7e7aac10557dd2e037ba2d25d03e63656e6ef71c70185589783de3512cfc3';
+const collectionManifest=salokCollection?SALOK_SOURCE_MANIFEST:kabirCollection?KABIR_SOURCE_MANIFEST:faridCollection?FARID_SOURCE_MANIFEST:EXPECTED_LIBRARY;
+const collectionTeaching=salokCollection?SALOK_TEACHING:kabirCollection?KABIR_TEACHING:faridCollection?FARID_TEACHING:EXPECTED_LEARNING;
+const collectionCommit=(salokCollection||kabirCollection||faridCollection)?'34d2a7cab032c8ea24d21ff20f64653bd03766f4':EXPECTED_SOURCE_COMMIT;
+const collectionRelease=salokCollection?'salok-mahalla9-complete-draft-20261126':kabirCollection?'salok-kabir-complete-draft-20261126':faridCollection?'salok-farid-source-only-20261127':RELEASE;
+const collectionNames=salokCollection?['salok-mahalla9']:kabirCollection?['salok-kabir']:faridCollection?['salok-farid']:NAMES;
 const $=id=>document.getElementById(id),C=window.GLPContinuousCore,L=window.GLP_NitnemLearning;
 const codec=new TextDecoder('utf-8',{fatal:true});
 const state={library:null,pack:null,model:null,units:[],bani:null,unit:0,index:0,token:0,playing:false,timeout:0,mode:'read',
@@ -116,10 +120,23 @@ async function verifyPack(x,entry,name){
     'sourceDisplayOrder' in u||u.sourceDigest!==await digest([...u.metricalHeadings,...u.lines].map(l=>l.id+'\t'+l.sha256).join('\n')))throw Error('Kabir identity or whole-passage binding changed');
   }
  }
+ if(name==='salok-farid'){
+  const original=[...x.preface,...x.units.flatMap(u=>[...u.metricalHeadings,...u.lines])];
+  if(x.unitCount!==130||x.originalLineCount!==284||original.length!==297||x.sourceOccurrenceCount!==297||
+   new Set(original.map(l=>l.id)).size!==297||x.releaseChannel!=='DEVELOPMENT_REVIEW'||x.translationApproved!==false||
+   await digest(original.map(l=>l.text).join('\n'))!=='1f76efa45d938db1623bc1f88ab3b3367305be19d59051ee2dab45e57ac8e60e')throw Error('Farid source sequence or review status changed');
+  if(await digest(JSON.stringify([x.preface,x.units,x.sourceAudit]))!=='79088bc12a6ec32ad4cb7f1be502500ca7c259f5947fb21bc70f82a1f4153449')throw Error('Farid source structure, attribution or selection record changed');
+  for(const [index,u]of x.units.entries()){
+   const id='sggs.salok-farid.salok'+String(index+1).padStart(3,'0');
+   if(u.id!==id||u.ordinal!==index+1||u.authorId!==null||u.lines.some((l,i)=>l.id!==id+'.line'+String(i+1).padStart(2,'0'))||
+    'sourceDisplayOrder' in u||u.sourceDigest!==await digest([...u.metricalHeadings,...u.lines].map(l=>l.id+'\t'+l.sha256).join('\n')))throw Error('Farid complete-passage binding changed');
+  }
+ }
  return x;
 }
 async function teachingCourse(pack){
- if(!coursePromise)coursePromise=jsonBytes('learning/course.complete.json',collectionTeaching).catch(error=>{coursePromise=null;throw error;});
+ const faridTeaching=pack.compositionId==='salok-farid';
+ if(!coursePromise)coursePromise=jsonBytes(faridTeaching?'learning/course.draft.json':'learning/course.complete.json',collectionTeaching).catch(error=>{coursePromise=null;throw error;});
  const course=await coursePromise;
  if(course?.meta?.schema!=='GLP-NITNEM-TEACHING-DRAFT-V2'||course.meta.releaseId!==collectionRelease||
     course.meta.editorialStatus!=='DRAFT_AI_UNREVIEWED'||
@@ -135,7 +152,7 @@ async function teachingCourse(pack){
   const source=unitMap.get(entry.unitId);
   if(key!==pack.compositionId+'|'+entry.unitId||!source||entry.status!=='DRAFT_AI_UNREVIEWED'||!source.lines.some(l=>l.id===entry.sourceAnchor.id&&l.sha256===entry.sourceAnchor.sha256))
    throw Error('Educational unit is not bound to this exact Gurmukhi source: '+key);
-  if((salokCollection||kabirCollection)&&entry.sourcePassageSha256!==source.sourceDigest)throw Error('Salok lesson does not match the complete passage: '+key);
+  if((salokCollection||kabirCollection||faridTeaching)&&entry.sourcePassageSha256!==source.sourceDigest)throw Error('Salok lesson does not match the complete passage: '+key);
  }
  for(const [key,note] of Object.entries(course.closeTextNotes||{})){
   if(!key.startsWith(pack.compositionId+'|'))continue;
@@ -144,14 +161,35 @@ async function teachingCourse(pack){
    throw Error('Simple lesson is not bound to this exact safe original occurrence: '+key);
  }
  for(const unit of pack.units){
+  if(faridTeaching&&unit.ordinal>64)continue;
   if(!course.unitLessons[pack.compositionId+'|'+unit.id])throw Error('Missing passage study: '+unit.id);
   for(const line of unit.lines)if(!course.closeTextNotes[pack.compositionId+'|'+line.id])throw Error('Missing meaning: '+line.id);
  }
  if((salokCollection||kabirCollection)&&(course.meta.publicationAllowed!==false||course.meta.reviewer!==null||
   Object.keys(course.unitLessons).length!==(kabirCollection?243:57)||Object.keys(course.closeTextNotes).length!==(kabirCollection?486:114)))throw Error('Salok draft coverage or review status changed');
- if(salokCollection||kabirCollection){
+ if(faridTeaching){
+  const coverage=course.coverage,expectedUnits=pack.units.slice(0,64),prefix=pack.compositionId+'|';
+  const sameKeys=(object,keys)=>JSON.stringify(Object.keys(object||{}).sort())===JSON.stringify(keys.sort());
+  const inputPins=[['001-016','640ecbe1fdfb480e4186b1c269f80a8955cb0931e27ccd555965abf76b380e1c'],['017-032','f9395ac59bbc5acdaa32c82fc71d3e1e94df26c3e63af2d9f8493db308d02fbd'],['033-048','496ceb9cecf59f9169583858828c857e6a4503c7009dab4a0b94c4ea01c8c430'],['049-064','3c3d8d12c688c44003aa0c7944b516723c3f0ef45e8d51fcadc19c3688fc16d7']];
+  const inputs=course.meta.authoringInputs;
+  if(!Array.isArray(inputs)||inputs.length!==18||await digest(JSON.stringify(inputs))!==FARID_AUTHORING_INPUTS||new Set(inputs.map(i=>i.path)).size!==inputs.length||
+   inputPins.some(([range,pin])=>!inputs.some(i=>i.path==='research/salok-farid/teaching-'+range+'.json'&&i.sha256===pin&&i.role==='FROZEN_CLAUDE_AUTHORED_DRAFT'))||
+   course.meta.inputCommit!=='ae896d59bffe8100ffbe0313f166fa101d62d310'||course.meta.teachingId!=='farid-teaching-001-064-20261128')throw Error('Farid reviewed input identity changed');
+  if(course.meta.publicationAllowed!==false||course.meta.reviewer!==null||course.meta.qualifiedHumanReviewed!==false||
+   course.meta.sourceOriginalUnchanged!==true||course.meta.absentLessonsAlwaysLabelledPending!==true||
+   course.meta.independentAiReview!=='CHATGPT_REVIEW_WITH_EXPLICIT_AMENDMENTS'||
+   coverage.unitTotal!==130||coverage.sourceLineTotal!==284||coverage.sourceOccurrenceTotal!==297||
+   coverage.writtenUnitLessons!==64||coverage.closeTextOccurrenceNotes!==141||coverage.headingContextDrafts!==13||coverage.pendingUnitLessons!==66||
+   JSON.stringify(coverage.draftedOrdinals)!==JSON.stringify(expectedUnits.map(u=>u.ordinal))||
+   !sameKeys(course.banis,[pack.compositionId])||
+   !sameKeys(course.unitLessons,expectedUnits.map(u=>prefix+u.id))||
+   !sameKeys(course.closeTextNotes,expectedUnits.flatMap(u=>u.lines.map(l=>prefix+l.id))))throw Error('Farid partial teaching coverage or review status changed');
+  const ownCoverage=coverage.byBani?.[pack.compositionId];
+  if(ownCoverage?.draftLessons!==64||ownCoverage.firstLineNotes!==141||ownCoverage.reviewedLessons!==0)throw Error('Farid displayed coverage changed');
+ }
+ if(salokCollection||kabirCollection||faridTeaching){
   const headings=[...pack.preface.map(h=>({heading:h,unit:pack.units[0]})),...pack.units.flatMap(unit=>unit.metricalHeadings.map(heading=>({heading,unit})))];
-  if(Object.keys(course.headingNotes||{}).length!==(kabirCollection?8:3))throw Error('Salok heading context coverage changed');
+  if(Object.keys(course.headingNotes||{}).length!==(faridTeaching?13:kabirCollection?8:3))throw Error('Salok heading context coverage changed');
   for(const {heading,unit}of headings){const note=course.headingNotes[pack.compositionId+'|'+heading.id];
    if(!note||note.unitId!==unit.id||note.headingSha256!==heading.sha256||note.status!=='DRAFT_AI_UNREVIEWED')throw Error('Heading explanation is not bound to its source');}
  }
@@ -206,6 +244,9 @@ function toggleMode(mode,persist=true){
   :mode==='study'
    ?'Study the passage, explore its words and context, and reflect on its teaching. Explanations are educational drafts.'
    :'';
+ if(faridCollection&&mode!=='read')pane.textContent=state.learning
+  ?'English and Punjabi teaching covers Saloks 1–64. Explanations for 65–130 are pending. Tap a line meaning for its named interpretations and passage study.'
+  :'The teaching material could not load. You can still read all 130 Saloks in the original Gurmukhi.';
  if(mode==='study'&&state.playing)pause();
  if(state.sourceVerified){
   L.overview($('learning-overview'),state.learning,state.bani,mode);
@@ -324,7 +365,7 @@ function passage(index){
  if(index===0)for(const p of state.pack.preface||[]){
   const element=document.createElement('p');element.className='original-preface';element.lang='pa';
   element.textContent=p.text;section.append(element);
-  if((salokCollection||kabirCollection)&&state.mode!=='read'){const note=L.headingNote(state.learning,state.bani,u,p);if(note)section.append(note);}
+  if((salokCollection||kabirCollection||faridCollection)&&state.mode!=='read'){const note=L.headingNote(state.learning,state.bani,u,p);if(note)section.append(note);}
  }
  const appendHeading=heading=>{
   const h=document.createElement('p');h.className='meter-heading';h.lang='pa';h.textContent=heading.text;
@@ -510,8 +551,8 @@ async function chooseBani(name,{savedEntry=false}={}){
   loadSaved(pack);
   $('collection').hidden=true;$('reader').hidden=false;$('dock').hidden=false;$('library-back').hidden=false;
   $('bani-title-en').textContent=pack.title;$('bani-title-pa').textContent=pack.titleGurmukhi;
-  $('bani-subtitle').textContent=pack.unitCount+((salokCollection||kabirCollection)?' Saloks':' passages')+' · Read, Meaning and Study';
-  $('bani-variant').textContent=pack.reference+' · '+(kabirCollection?'Original headings retained. Documented source differences; qualified collation pending.':pack.caveat)+(['savaiye','chaupai'].includes(name)?' The Gurmukhi text is awaiting comparison with a named printed edition.':name==='rehras'?' The Chaupai, Swaiya and Dohra sections are awaiting comparison with a named printed edition.':'');
+  $('bani-subtitle').textContent=pack.unitCount+((salokCollection||kabirCollection||faridCollection)?' Saloks':' passages')+(faridCollection?(state.learning?' · Bilingual teaching for Saloks 1–64':' · Original Gurmukhi · teaching could not load'):' · Read, Meaning and Study');
+  $('bani-variant').textContent=pack.reference+' · '+(faridCollection?'Original Mahalla headings retained. Selected digital source; six witness differences remain documented.':kabirCollection?'Original headings retained. Documented source differences; qualified collation pending.':pack.caveat)+(['savaiye','chaupai'].includes(name)?' The Gurmukhi text is awaiting comparison with a named printed edition.':name==='rehras'?' The Chaupai, Swaiya and Dohra sections are awaiting comparison with a named printed edition.':'');
   const url=new URL(location.href),requested=!savedEntry&&url.searchParams.get('bani')===name?url.searchParams.get('unit'):null;
   const fromURL=requested===null?null:Number(requested);
   const selected=fromURL!==null&&Number.isInteger(fromURL)&&fromURL>=1&&fromURL<=pack.unitCount?fromURL-1:null;
@@ -827,7 +868,7 @@ window.NITNEM_INTERNAL_QA=Object.freeze({
   unitCount:state.units.length,lineCount:state.model?.lines.length||0,unit:state.unit,
   index:state.index,token:state.token,playing:state.playing,mode:state.mode,pace:state.pace,
   notes:Object.keys(state.notes).length,bookmarks:state.bookmarks.length,view:state.view,
-  sourceApproved:false,translationApproved:false,releaseAuthorized:!(salokCollection||kabirCollection),savingBlocked:state.savingBlocked,
+  sourceApproved:false,translationApproved:false,releaseAuthorized:!(salokCollection||kabirCollection||faridCollection),savingBlocked:state.savingBlocked,
   teachingAvailable:!!state.learning,
   authoredLessons:state.learning?.coverage?.byBani?.[state.bani]?.draftLessons||0,
   sourceUnitCount:state.pack?.unitCount||0,

@@ -1,0 +1,82 @@
+{
+  "schema": "glp.breathing-practice.v1",
+  "id": "longer-exhale",
+  "order": 20,
+  "mode": "paced",
+  "sourceIds": [
+    "study-marchant",
+    "study-fincham"
+  ],
+  "name": {
+    "en": "Longer exhale",
+    "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡਣ ਲਈ ਵੱਧ ਸਮਾਂ"
+  },
+  "description": {
+    "en": "Let the out-breath take a little longer, without pushing the air out.",
+    "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡਣ ਲਈ ਥੋੜ੍ਹਾ ਵੱਧ ਸਮਾਂ ਲਓ। ਹਵਾ ਨੂੰ ਜ਼ੋਰ ਨਾਲ ਬਾਹਰ ਨਾ ਧੱਕੋ।"
+  },
+  "evidence": {
+    "en": "This is another studied rhythm. A longer out-breath is an option, not a requirement or a promise of greater benefit.",
+    "pa": "ਇਸ ਲੈਅ ਦਾ ਵੀ ਅਧਿਐਨ ਹੋਇਆ ਹੈ। ਸਾਹ ਬਾਹਰ ਛੱਡਣ ਲਈ ਵੱਧ ਸਮਾਂ ਲੈਣਾ ਇੱਕ ਚੋਣ ਹੈ; ਇਹ ਲਾਜ਼ਮੀ ਨਹੀਂ ਅਤੇ ਵੱਧ ਲਾਭ ਦਾ ਵਾਅਦਾ ਵੀ ਨਹੀਂ।"
+  },
+  "choiceNote": {
+    "en": "An unhurried out-breath · No holds",
+    "pa": "ਸਾਹ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "The standard timings have been studied. No single pace suits everyone.",
+    "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Breathe in",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "A gentle, ordinary breath",
+        "pa": "ਸਾਹ ਹੌਲੀ ਅਤੇ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Breathe out",
+        "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Out",
+        "pa": "ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Let the air leave gently",
+        "pa": "ਸਾਹ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        4000,
+        6000
+      ],
+      "evidenceRelationship": "studied-pattern",
+      "sourceId": "study-marchant"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        3000,
+        4000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

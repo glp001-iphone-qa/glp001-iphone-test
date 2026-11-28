@@ -1,0 +1,142 @@
+{
+  "schema": "glp.gurmat-breath.lesson.v1",
+  "version": 1,
+  "editorialStatus": "EDITORIAL_DRAFT",
+  "source": {
+    "collectionId": "sggs",
+    "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+    "manifestPath": "collections/source-data/sggs/manifest.json",
+    "bytes": 1116397,
+    "sha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def"
+  },
+  "title": {
+    "en": "Every breath, in remembrance.",
+    "pa": "ਸਾਹ, ਨਾਮ ਅਤੇ ਗੁਰਮਤਿ"
+  },
+  "introduction": {
+    "en": "In these passages, breath belongs to a life of remembrance: learning from the Guru, loving the Divine, loosening self-importance, and carrying that orientation into ordinary activity. A breathing exercise may help someone settle. Gurbani asks the deeper question of what guides the person and how they live.",
+    "pa": "ਇਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਾਹ, ਸਿਮਰਨ-ਭਰੇ ਜੀਵਨ ਦਾ ਹਿੱਸਾ ਹੈ: ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਲੈਣੀ, ਪ੍ਰਭੂ ਨਾਲ ਪ੍ਰੇਮ ਕਰਨਾ, ਹਉਮੈ ਘਟਾਉਣੀ ਅਤੇ ਰੋਜ਼ ਦੇ ਕੰਮਾਂ ਵਿੱਚ ਵੀ ਇਹ ਸੁਰਤ ਬਣਾਈ ਰੱਖਣੀ। ਸਾਹ ਦੀ ਕੋਈ ਕਸਰਤ ਟਿਕਣ ਵਿੱਚ ਸਹਾਇਕ ਹੋ ਸਕਦੀ ਹੈ। ਗੁਰਬਾਣੀ ਹੋਰ ਡੂੰਘਾ ਸਵਾਲ ਰੱਖਦੀ ਹੈ: ਮਨੁੱਖ ਦੀ ਅਗਵਾਈ ਕੀ ਕਰਦੀ ਹੈ ਅਤੇ ਉਹ ਜੀਵਨ ਕਿਵੇਂ ਜੀਉਂਦਾ ਹੈ?"
+  },
+  "editorialNote": {
+    "en": "The Gurmukhi quotations are the exact text of the named digital edition. The Punjabi and English explanations are this library’s original editorial readings, offered for study and open to correction. They are not a line-by-line translation or a claim to settle every Sikh interpretive tradition.",
+    "pa": "ਗੁਰਮੁਖੀ ਹਵਾਲੇ ਹੇਠ ਦਿੱਤੇ ਡਿਜਿਟਲ ਸੰਸਕਰਣ ਦੇ ਹੂ-ਬ-ਹੂ ਪਾਠ ਹਨ। ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿਆਖਿਆ ਇਸ ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਆਪਣੀ ਸੰਪਾਦਕੀ ਸਮਝ ਹੈ—ਪੜ੍ਹਨ, ਵਿਚਾਰਨ ਅਤੇ ਸੋਧ ਲਈ। ਇਹ ਪੰਕਤੀ-ਦਰ-ਪੰਕਤੀ ਅਨੁਵਾਦ ਨਹੀਂ, ਨਾ ਹੀ ਸਿੱਖ ਵਿਆਖਿਆ ਦੀ ਹਰ ਪਰੰਪਰਾ ਬਾਰੇ ਅੰਤਿਮ ਫ਼ੈਸਲਾ ਹੈ।"
+  },
+  "sections": [
+    {
+      "id": "remembrance",
+      "title": {"en": "Listen to the Guru. Remember with each breath.", "pa": "ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਸੁਣੋ; ਸਾਹ ਸਾਹ ਨਾਲ ਯਾਦ ਰੱਖੋ।"},
+      "locator": {"en": "Guru Arjan · Sukhmani Sahib · Ashtpadi 24, Pauri 1 · Ang 295", "pa": "ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ · ਸੁਖਮਨੀ ਸਾਹਿਬ · ਅਸ਼ਟਪਦੀ ੨੪, ਪਉੜੀ ੧ · ਅੰਗ ੨੯੫"},
+      "contextUnits": [
+        {"id": "G4N", "sha256": "7af16b957d092e049fca0be946f003023dca20e4600b9cb29baeb8906c897117", "label": {"en": "The preceding Salok", "pa": "ਪਹਿਲਾਂ ਆਉਂਦਾ ਸਲੋਕ"}},
+        {"id": "RR5", "sha256": "af26e5d339c38c06b068967819a1e2d506a6c48496ec9b28cae03ccbc038bfdf", "label": {"en": "The complete first Pauri of Ashtpadi 24", "pa": "ਅਸ਼ਟਪਦੀ ੨੪ ਦੀ ਪੂਰੀ ਪਹਿਲੀ ਪਉੜੀ"}}
+      ],
+      "focusGroups": [
+        {"label": {"en": "The opening teaching", "pa": "ਪਉੜੀ ਦਾ ਆਰੰਭ"}, "unitId": "RR5", "lineIds": ["C3AK", "6W93", "JGL5", "9YG6"]}
+      ],
+      "paragraphs": [
+        {"en": "The invitation to remember Gobind with every breath comes after listening to the complete Guru’s instruction and recognising the Divine as near. The rest of the Pauri turns to releasing passing desires, humility, prayer, the company of the holy, and the wealth of Naam. Breath is held within this whole way of life.", "pa": "ਸਾਹ ਸਾਹ ਨਾਲ ਗੋਬਿੰਦ ਨੂੰ ਸਿਮਰਨ ਦਾ ਉਪਦੇਸ਼, ਪੂਰੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਨੇੜੇ ਜਾਣਨ ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ। ਅੱਗੇ ਪਉੜੀ ਨਾਸਵੰਤ ਆਸਾਂ ਛੱਡਣ, ਨਿਮਰਤਾ, ਬੇਨਤੀ, ਸਾਧਸੰਗਤ ਅਤੇ ਨਾਮ-ਧਨ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਸਾਹ ਦੀ ਗੱਲ ਇਸ ਪੂਰੀ ਜੀਵਨ-ਜਾਚ ਵਿੱਚ ਰੱਖੀ ਗਈ ਹੈ।"},
+        {"en": "The passage gives no number of seconds, breath-hold ratio, or instruction to divide a sacred word across inhaling and exhaling. Here, “with every breath” can be studied as an invitation to continuing remembrance. The line about concern lifting belongs to this spiritual teaching; it is not a clinical promise that a breathing pattern will remove anxiety.", "pa": "ਇਸ ਪਉੜੀ ਵਿੱਚ ਸਕਿੰਟਾਂ ਦੀ ਗਿਣਤੀ, ਸਾਹ ਰੋਕਣ ਦਾ ਅਨੁਪਾਤ ਜਾਂ ਕਿਸੇ ਪਵਿੱਤਰ ਸ਼ਬਦ ਨੂੰ ਸਾਹ ਅੰਦਰ-ਬਾਹਰ ਕਰਨ ਨਾਲ ਵੰਡਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ ਹੈ। ਇੱਥੇ “ਸਾਹ ਸਾਹ ਨਾਲ” ਨੂੰ ਲਗਾਤਾਰ ਯਾਦ ਵਿੱਚ ਰਹਿਣ ਦੇ ਸੱਦੇ ਵਜੋਂ ਵਿਚਾਰਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਚਿੰਤਾ ਉਤਰਨ ਵਾਲੀ ਪੰਕਤੀ ਇਸ ਆਤਮਕ ਸਿੱਖਿਆ ਦਾ ਹਿੱਸਾ ਹੈ; ਇਹ ਕਿਸੇ ਸਾਹ-ਕ੍ਰਮ ਨਾਲ ਚਿੰਤਾ-ਰੋਗ ਠੀਕ ਹੋਣ ਦਾ ਡਾਕਟਰੀ ਵਾਅਦਾ ਨਹੀਂ ਹੈ।"}
+      ],
+      "takeaway": {"en": "Read “each breath” together with Guru, nearness, humility and Sangat.", "pa": "“ਸਾਹ ਸਾਹ” ਨੂੰ ਗੁਰੂ, ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ, ਨਿਮਰਤਾ ਅਤੇ ਸੰਗਤ ਨਾਲ ਜੋੜ ਕੇ ਪੜ੍ਹੋ।"},
+      "sources": [{"label": "Prof. Sahib Singh · Sri Guru Granth Darpan · Ang 295", "url": "https://www.gurugranthdarpan.net/0295.html"}]
+    },
+    {
+      "id": "daily-life",
+      "title": {"en": "With each breath and morsel: remembrance in daily life.", "pa": "ਸਾਸਿ ਗਿਰਾਸਿ: ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਯਾਦ।"},
+      "locator": {"en": "Guru Ram Das · Gauri Ki Vaar · Salok · Angs 305–306", "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਸਾਹਿਬ · ਗਉੜੀ ਕੀ ਵਾਰ · ਸਲੋਕ · ਅੰਗ ੩੦੫–੩੦੬"},
+      "contextUnits": [
+        {"id": "3UX", "sha256": "71876d3f56bd29d449f37a64a38bf0fd9566b5466fc0e6949ed64c7eba251e20", "label": {"en": "The complete Salok, including its continuation on Ang 306", "pa": "ਪੂਰਾ ਸਲੋਕ, ਅੰਗ ੩੦੬ ਉੱਤੇ ਆਉਂਦੇ ਅੰਤ ਸਮੇਤ"}}
+      ],
+      "focusGroups": [
+        {"label": {"en": "From daily activity to continuing remembrance", "pa": "ਰੋਜ਼ ਦੇ ਕੰਮਾਂ ਤੋਂ ਨਿਰੰਤਰ ਯਾਦ ਤੱਕ"}, "unitId": "3UX", "lineIds": ["BEPU", "B310"]}
+      ],
+      "paragraphs": [
+        {"en": "Sās refers to breath; girās to a morsel or taking food. Together, the expression carries remembrance into the recurring acts that sustain life. This Salok moves through rising in the morning, receiving the Guru’s teaching, singing Gurbani, and remembering while sitting and rising. Its closing lines turn to grace and to the person who remembers and helps others remember.", "pa": "ਸਾਸ ਦਾ ਸੰਬੰਧ ਸਾਹ ਨਾਲ ਅਤੇ ਗਿਰਾਸ ਦਾ ਗਰਾਹੀ ਜਾਂ ਭੋਜਨ ਲੈਣ ਨਾਲ ਹੈ। ਇਹ ਜੋੜ ਜੀਵਨ ਨੂੰ ਚਲਾਉਣ ਵਾਲੇ ਮੁੜ-ਮੁੜ ਆਉਂਦੇ ਕੰਮਾਂ ਵਿੱਚ ਵੀ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਰੱਖਣ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਸਲੋਕ ਸਵੇਰੇ ਉੱਠਣ, ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਲੈਣ, ਗੁਰਬਾਣੀ ਗਾਉਣ ਅਤੇ ਬੈਠਦਿਆਂ-ਉੱਠਦਿਆਂ ਨਾਮ ਧਿਆਉਣ ਤੋਂ ਲੰਘਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ਕਿਰਪਾ ਅਤੇ ਆਪ ਜਪਣ ਨਾਲ ਹੋਰਨਾਂ ਨੂੰ ਵੀ ਨਾਮ ਨਾਲ ਜੋੜਨ ਦੀ ਗੱਲ ਹੈ।"},
+        {"en": "This is a picture of the Gursikh’s life, not merely a session beside a breathing display. A quiet moment may begin the reflection; the question continues into work, meals, speech and relationships. The phrase does not prescribe a measured respiratory pattern.", "pa": "ਇਹ ਗੁਰਸਿੱਖ ਦੇ ਜੀਵਨ ਦੀ ਤਸਵੀਰ ਹੈ। ਸ਼ਾਂਤ ਬੈਠਣ ਦਾ ਪਲ ਵਿਚਾਰ ਦੀ ਸ਼ੁਰੂਆਤ ਬਣ ਸਕਦਾ ਹੈ; ਇਹ ਵਿਚਾਰ ਕੰਮ, ਭੋਜਨ, ਬੋਲਚਾਲ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਵੀ ਨਾਲ ਚੱਲਦਾ ਹੈ। “ਸਾਸਿ ਗਿਰਾਸਿ” ਆਪਣੇ ਆਪ ਵਿੱਚ ਮਾਪਿਆ ਹੋਇਆ ਸਾਹ-ਕ੍ਰਮ ਨਹੀਂ ਦੱਸਦਾ।"}
+      ],
+      "takeaway": {"en": "Let the meaning travel beyond the screen and into ordinary conduct.", "pa": "ਇਸ ਅਰਥ ਨੂੰ ਸਕ੍ਰੀਨ ਤੋਂ ਅੱਗੇ, ਰੋਜ਼ਾਨਾ ਦੇ ਆਚਰਨ ਵਿੱਚ ਲੈ ਜਾਓ।"},
+      "sources": [
+        {"label": "Prof. Sahib Singh · Sri Guru Granth Darpan · Ang 305", "url": "https://www.gurugranthdarpan.net/0305.html"},
+        {"label": "Continuation · Ang 306", "url": "https://www.gurugranthdarpan.net/0306.html"}
+      ]
+    },
+    {
+      "id": "breath-control",
+      "title": {"en": "What does skill amount to without love of Naam?", "pa": "ਨਾਮ ਨਾਲ ਪ੍ਰੇਮ ਬਿਨਾ ਹੁਨਰ ਦਾ ਕੀ ਮੁੱਲ?"},
+      "locator": {"en": "Guru Arjan · Gauri Baavan Akhri · Pauri 16 · Ang 253", "pa": "ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ · ਗਉੜੀ ਬਾਵਨ ਅਖਰੀ · ਪਉੜੀ ੧੬ · ਅੰਗ ੨੫੩"},
+      "contextUnits": [
+        {"id": "8YE", "sha256": "052dfc7617d7b9c569b5e7c4f6ff21029f9eb34371397feace9e47a6cd7f40f9", "label": {"en": "The preceding Salok", "pa": "ਪਹਿਲਾਂ ਆਉਂਦਾ ਸਲੋਕ"}},
+        {"id": "F3C", "sha256": "cea332cf88e3d3112ce7298fe943bae6d46201266c45b2e3176a4787ad5e2374", "label": {"en": "The complete Pauri 16", "pa": "ਪੂਰੀ ਪਉੜੀ ੧੬"}}
+      ],
+      "focusGroups": [
+        {"label": {"en": "Learning and technique, then the decisive question", "pa": "ਵਿੱਦਿਆ ਤੇ ਕਿਰਿਆ ਤੋਂ ਅੱਗੇ ਪ੍ਰੇਮ ਦਾ ਸਵਾਲ"}, "unitId": "F3C", "lineIds": ["D6L2", "U6MW", "02WR", "T429", "4ZGW", "RYNE", "VEX3", "5T7Y"]}
+      ],
+      "paragraphs": [
+        {"en": "The Pauri names scriptural learning, pūraka, kumbhaka and rechaka, contemplation, pilgrim bathing and strict purity observances. It then asks whether the mind has love for Ram Naam. The preceding Salok has already questioned the worth of beauty, high social standing, cleverness and wealth when love of the Divine is absent. Breath skill is one instance of a much wider challenge to outward accomplishment.", "pa": "ਪਉੜੀ ਸ਼ਾਸਤਰਾਂ ਦੀ ਜਾਣਕਾਰੀ, ਪੂਰਕ-ਕੁੰਭਕ-ਰੇਚਕ, ਗਿਆਨ-ਧਿਆਨ, ਤੀਰਥ-ਇਸ਼ਨਾਨ ਅਤੇ ਸੁੱਚ ਦੇ ਕਰੜੇ ਨੇਮ ਗਿਣਾਉਂਦੀ ਹੈ। ਫਿਰ ਮੂਲ ਸਵਾਲ ਆਉਂਦਾ ਹੈ: ਕੀ ਮਨ ਵਿੱਚ ਰਾਮ ਨਾਮ ਨਾਲ ਪ੍ਰੇਮ ਹੈ? ਪਹਿਲਾਂ ਦਾ ਸਲੋਕ ਵੀ ਸੁੰਦਰਤਾ, ਉੱਚੀ ਕੁਲ, ਚਤੁਰਾਈ ਅਤੇ ਧਨ ਦੇ ਮਾਣ ਨੂੰ ਪ੍ਰਭੂ-ਪ੍ਰੇਮ ਦੀ ਕਸਵੱਟੀ ਉੱਤੇ ਰੱਖਦਾ ਹੈ। ਸਾਹ ਦੀ ਕਿਰਿਆ ਉਸ ਵੱਡੇ ਸਵਾਲ ਦੀ ਇਕ ਮਿਸਾਲ ਹੈ।"},
+        {"en": "The ending reverses inherited social rank: a person whom society treats as low is called higher when Gopal dwells in their heart. Reading that ending matters. The passage is not endorsing caste hierarchy, nor offering a medical judgement on every exercise. It refuses to make religious expertise or bodily technique a substitute for love of Naam.", "pa": "ਅੰਤ ਵਿੱਚ ਸਮਾਜ ਦੇ ਬਣਾਏ ਉੱਚ-ਨੀਚ ਦੇ ਮਾਪ ਨੂੰ ਉਲਟਿਆ ਗਿਆ ਹੈ: ਜਿਸ ਨੂੰ ਸਮਾਜ ਨੀਵਾਂ ਮੰਨਦਾ ਹੈ, ਉਸ ਦੇ ਮਨ ਵਿੱਚ ਗੋਪਾਲ ਵੱਸੇ ਤਾਂ ਉਸ ਨੂੰ ਉੱਤਮ ਕਿਹਾ ਗਿਆ ਹੈ। ਇਸ ਅੰਤ ਨੂੰ ਨਾਲ ਪੜ੍ਹਨਾ ਜ਼ਰੂਰੀ ਹੈ। ਪਉੜੀ ਜਾਤੀ ਦੀ ਉੱਚ-ਨੀਚ ਨੂੰ ਮੰਨਤਾ ਨਹੀਂ ਦਿੰਦੀ ਅਤੇ ਹਰ ਕਸਰਤ ਬਾਰੇ ਡਾਕਟਰੀ ਫ਼ੈਸਲਾ ਵੀ ਨਹੀਂ ਕਰਦੀ। ਧਾਰਮਿਕ ਜਾਣਕਾਰੀ ਜਾਂ ਸਰੀਰਕ ਕਿਰਿਆ ਨਾਮ ਦੇ ਪ੍ਰੇਮ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦੀ।"}
+      ],
+      "takeaway": {"en": "Technique is assessed in relation to love, inward orientation and the Guru’s teaching.", "pa": "ਕਿਰਿਆ ਨੂੰ ਪ੍ਰੇਮ, ਮਨ ਦੀ ਦਿਸ਼ਾ ਅਤੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਵੇਖਿਆ ਗਿਆ ਹੈ।"},
+      "sources": [{"label": "Prof. Sahib Singh · Sri Guru Granth Darpan · Ang 253", "url": "https://www.gurugranthdarpan.net/0253.html"}]
+    },
+    {
+      "id": "love-and-shabad",
+      "title": {"en": "Forceful practice cannot stand in for love and Shabad.", "pa": "ਹਠ ਦੀ ਕਿਰਿਆ ਪ੍ਰੇਮ ਅਤੇ ਸ਼ਬਦ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦੀ।"},
+      "locator": {"en": "Guru Nanak · Maaroo · Shabad across Angs 1042–1043", "pa": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ · ਮਾਰੂ · ਅੰਗ ੧੦੪੨–੧੦੪੩ ਉੱਤੇ ਪੂਰਾ ਸ਼ਬਦ"},
+      "contextUnits": [
+        {"id": "3Q6", "sha256": "85475ac881cbc6cb1bf2c839a1a698cb7efaf919f714a1badca6997c304821c5", "label": {"en": "The complete Shabad, including the Ang 1042 beginning", "pa": "ਅੰਗ ੧੦੪੨ ਦੇ ਆਰੰਭ ਸਮੇਤ ਪੂਰਾ ਸ਼ਬਦ"}}
+      ],
+      "focusGroups": [
+        {"label": {"en": "Stanza 14, read with the whole Shabad", "pa": "ਪੂਰੇ ਸ਼ਬਦ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਬੰਦ ੧੪"}, "unitId": "3Q6", "lineIds": ["DW00", "U6CW", "7G36"]}
+      ],
+      "paragraphs": [
+        {"en": "The Shabad’s criticism is not isolated to breathing. Nearby stanzas describe religious reading, outward marks and austerities while anger, ego or confusion remain within. Stanza 14 names cleansing and breath practices pursued through stubborn force, then places love of Hari and the Guru’s Shabad at the centre of the judgement.", "pa": "ਸ਼ਬਦ ਦੀ ਪਰਖ ਸਿਰਫ਼ ਸਾਹ ਦੀ ਕਿਰਿਆ ਤੱਕ ਸੀਮਤ ਨਹੀਂ। ਨੇੜਲੇ ਬੰਦ ਧਾਰਮਿਕ ਪਾਠ, ਬਾਹਰਲੇ ਚਿੰਨ੍ਹ ਅਤੇ ਤਪ ਦੇ ਨਾਲ ਅੰਦਰ ਰਹਿ ਜਾਂਦੇ ਕ੍ਰੋਧ, ਹਉਮੈ ਅਤੇ ਭਰਮ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਬੰਦ ੧੪ ਵਿੱਚ ਹਠ ਨਾਲ ਕੀਤੀਆਂ ਸਫ਼ਾਈ ਅਤੇ ਸਾਹ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ; ਫਿਰ ਹਰਿ-ਪ੍ਰੇਮ ਅਤੇ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਪਰਖ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"},
+        {"en": "The closing stanza turns toward seeing the Divine throughout creation through the Guru’s Shabad. In this setting, an impressive physical performance does not establish spiritual union. That is a different claim from saying that every form of movement, relaxation or respiratory care is forbidden. A modern app should make this distinction explicit instead of presenting a breath-hold routine as Gurmat attainment.", "pa": "ਆਖ਼ਰੀ ਬੰਦ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਸਾਰੀ ਕੁਦਰਤ ਵਿੱਚ ਬ੍ਰਹਮ ਦੀ ਪਛਾਣ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਸ ਸੰਦਰਭ ਵਿੱਚ ਸਰੀਰਕ ਕਰਤੱਬ ਆਪਣੇ ਆਪ ਆਤਮਕ ਮਿਲਾਪ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਦਾ। ਇਸ ਤੋਂ ਹਰ ਹਿਲਜੁਲ, ਆਰਾਮ ਜਾਂ ਸਾਹ-ਸੰਬੰਧੀ ਦੇਖਭਾਲ ਉੱਤੇ ਮਨਾਹੀ ਕੱਢਣਾ ਠੀਕ ਨਹੀਂ। ਇਸ ਲਈ ਐਪ ਵਿੱਚ ਸਾਹ ਰੋਕਣ ਦੀ ਕਿਰਿਆ ਨੂੰ ਗੁਰਮਤਿ ਦੀ ਪ੍ਰਾਪਤੀ ਵਜੋਂ ਪੇਸ਼ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।"}
+      ],
+      "takeaway": {"en": "Read the critique with its inward test: love, ego and recognition through Shabad.", "pa": "ਇਸ ਪਰਖ ਨੂੰ ਪ੍ਰੇਮ, ਹਉਮੈ ਅਤੇ ਸ਼ਬਦ ਰਾਹੀਂ ਪਛਾਣ ਦੇ ਸਵਾਲ ਨਾਲ ਜੋੜ ਕੇ ਪੜ੍ਹੋ।"},
+      "sources": [
+        {"label": "Prof. Sahib Singh · Sri Guru Granth Darpan · complete Shabad beginning on Ang 1042", "url": "https://www.gurugranthdarpan.net/1042.html"},
+        {"label": "SriGranth · original text on Ang 1043", "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1043"}
+      ]
+    },
+    {
+      "id": "rahao",
+      "title": {"en": "Let the Rahao guide the reading.", "pa": "ਰਹਾਉ ਨੂੰ ਨਾਲ ਰੱਖ ਕੇ ਸ਼ਬਦ ਵਿਚਾਰੋ।"},
+      "locator": {"en": "Guru Nanak · Prabhati · Ang 1343", "pa": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ · ਪ੍ਰਭਾਤੀ · ਅੰਗ ੧੩੪੩"},
+      "contextUnits": [
+        {"id": "19D", "sha256": "2c5f5550734ea72f8769d3446a1c268c5a92d7e7648b20c99d44b6f75e0a801e", "label": {"en": "The complete Shabad, with the two-line Rahao stanza", "pa": "ਦੋ ਪੰਕਤੀਆਂ ਵਾਲੇ ਰਹਾਉ ਦੇ ਬੰਦ ਸਮੇਤ ਪੂਰਾ ਸ਼ਬਦ"}}
+      ],
+      "focusGroups": [
+        {"label": {"en": "The opening stanza", "pa": "ਪਹਿਲਾ ਬੰਦ"}, "unitId": "19D", "lineIds": ["19HH", "1QC9", "FM9D", "WTTK"]},
+        {"label": {"en": "The complete Rahao stanza", "pa": "ਰਹਾਉ ਦਾ ਪੂਰਾ ਬੰਦ"}, "unitId": "19D", "lineIds": ["KDKN", "NP4K"]}
+      ],
+      "paragraphs": [
+        {"en": "The opening names cleansing and breath-control practices, then asks whether inner understanding and the heart’s impurity have changed. In the first Rahao line, the unstained Naam itself becomes the speaker’s “six religious duties”, redirecting the opening discussion of technique toward remembrance. The two-line Rahao addresses the Divine as the ocean of virtues and acknowledges the speaker’s own shortcomings. Read together, these lines move the reader from confidence in a technique toward humility and reliance on Naam.", "pa": "ਆਰੰਭ ਵਿੱਚ ਸਫ਼ਾਈ ਅਤੇ ਸਾਹ-ਨਿਯੰਤਰਣ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਦਾ ਨਾਮ ਲੈ ਕੇ ਅੰਦਰਲੀ ਸੋਝੀ ਅਤੇ ਮਨ ਦੀ ਮੈਲ ਦਾ ਸਵਾਲ ਕੀਤਾ ਗਿਆ ਹੈ। ਰਹਾਉ ਦੀ ਪਹਿਲੀ ਪੰਕਤੀ ਵਿੱਚ ਬੋਲਣ ਵਾਲੇ ਲਈ ਨਿਰੰਜਨ ਨਾਮ ਹੀ “ਖਟੁ ਕਰਮ”, ਅਰਥਾਤ ਛੇ ਧਾਰਮਿਕ ਕਰਮ, ਹੈ; ਇਸ ਨਾਲ ਪਹਿਲੇ ਬੰਦ ਦੀ ਕਿਰਿਆਵਾਂ ਬਾਰੇ ਗੱਲ ਨਾਮ ਦੀ ਯਾਦ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਦੋ ਪੰਕਤੀਆਂ ਵਾਲੇ ਰਹਾਉ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਗੁਣਾਂ ਦਾ ਸਮੁੰਦਰ ਆਖਦਿਆਂ ਆਪਣੇ ਅਵਗੁਣ ਮੰਨੇ ਗਏ ਹਨ। ਇਹ ਪੰਕਤੀਆਂ ਇਕੱਠੀਆਂ ਪੜ੍ਹ ਕੇ ਕਿਰਿਆ ਉੱਤੇ ਮਾਣ ਤੋਂ ਨਿਮਰਤਾ ਅਤੇ ਨਾਮ ਦੇ ਆਸਰੇ ਵੱਲ ਧਿਆਨ ਜਾਂਦਾ ਹੈ।"},
+        {"en": "The rest of the Shabad returns to the Satguru, truth in the heart, recognising the One within and outside, praise, the company of the holy, and grace. Its discussion of liberation therefore cannot be reduced to bodily control. The historical language of purity and social exclusion is part of that critique of inward impurity, not a warrant to treat any community as inferior.", "pa": "ਬਾਕੀ ਸ਼ਬਦ ਸਤਿਗੁਰੂ, ਹਿਰਦੇ ਦੇ ਸੱਚ, ਅੰਦਰ-ਬਾਹਰ ਇਕ ਦੀ ਪਛਾਣ, ਸਿਫ਼ਤਿ-ਸਾਲਾਹ, ਸੰਤ-ਸੰਗਤ ਅਤੇ ਨਦਰਿ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਇਸ ਲਈ ਇੱਥੇ ਮੁਕਤੀ ਦੀ ਗੱਲ ਨੂੰ ਸਰੀਰ ਉੱਤੇ ਕਾਬੂ ਤੱਕ ਘਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਸੁੱਚ ਅਤੇ ਸਮਾਜਕ ਛੂਤ-ਛਾਤ ਨਾਲ ਜੁੜੀ ਪੁਰਾਣੀ ਬੋਲੀ ਅੰਦਰਲੀ ਮੈਲ ਦੀ ਪਰਖ ਵਿੱਚ ਆਉਂਦੀ ਹੈ; ਇਹ ਕਿਸੇ ਭਾਈਚਾਰੇ ਨੂੰ ਨੀਵਾਂ ਸਮਝਣ ਦੀ ਆਗਿਆ ਨਹੀਂ ਹੈ।"}
+      ],
+      "takeaway": {"en": "Keep both Rahao lines and the full Shabad beside the often-quoted opening.", "pa": "ਅਕਸਰ ਦਿੱਤੇ ਜਾਂਦੇ ਆਰੰਭਕ ਹਵਾਲੇ ਨਾਲ ਰਹਾਉ ਦੀਆਂ ਦੋਵੇਂ ਪੰਕਤੀਆਂ ਅਤੇ ਪੂਰਾ ਸ਼ਬਦ ਰੱਖੋ।"},
+      "sources": [{"label": "Prof. Sahib Singh · Sri Guru Granth Darpan · Ang 1343", "url": "https://www.gurugranthdarpan.net/1343.html"}]
+    }
+  ],
+  "concordance": {
+    "query": "ਸਾਸਿ ਗਿਰਾਸਿ",
+    "expectedCount": 23,
+    "lineIds": ["BXPG", "03JN", "WCXB", "XT5V", "B310", "H97G", "8TPZ", "W8A6", "GZCL", "JRBJ", "GMWW", "SEGJ", "76U0", "F6E2", "9BYR", "AWJD", "C0WY", "LUJG", "TXK3", "U85C", "88KK", "GFT2", "2XSH"],
+    "description": {
+      "en": "The exact phrase ਸਾਸਿ ਗਿਰਾਸਿ occurs in 23 source rows in this pinned digital edition. The same 23 rows match when its editorial pause punctuation is ignored. This is a count of this phrase, not of all Gurbani references to breath or remembrance. Each entry opens its complete owning passage in the reader.",
+      "pa": "ਇਸ ਨਿਰਧਾਰਤ ਡਿਜਿਟਲ ਸੰਸਕਰਣ ਵਿੱਚ ਹੂ-ਬ-ਹੂ “ਸਾਸਿ ਗਿਰਾਸਿ” ਵਾਲੀਆਂ ੨੩ ਸਰੋਤ-ਪੰਕਤੀਆਂ ਮਿਲਦੀਆਂ ਹਨ। ਸੰਸਕਰਣ ਦੇ ਠਹਿਰਾਉ-ਚਿੰਨ੍ਹ ਹਟਾ ਕੇ ਖੋਜਣ ਉੱਤੇ ਵੀ ਇਹੋ ੨੩ ਪੰਕਤੀਆਂ ਹਨ। ਇਹ ਇਸ ਖ਼ਾਸ ਜੋੜ ਦੀ ਗਿਣਤੀ ਹੈ; ਗੁਰਬਾਣੀ ਵਿੱਚ ਸਾਹ ਜਾਂ ਸਿਮਰਨ ਦੇ ਸਾਰੇ ਹਵਾਲਿਆਂ ਦੀ ਨਹੀਂ। ਹਰ ਹਵਾਲੇ ਤੋਂ ਪਾਠਕ ਵਿੱਚ ਉਸ ਦਾ ਪੂਰਾ ਸੰਬੰਧਿਤ ਸ਼ਬਦ ਜਾਂ ਪਾਠ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  "reflection": {
+    "title": {"en": "Carry the teaching into the next ordinary moment.", "pa": "ਇਸ ਸਿੱਖਿਆ ਨੂੰ ਅਗਲੇ ਸਧਾਰਨ ਪਲ ਵਿੱਚ ਨਾਲ ਲੈ ਜਾਓ।"},
+    "introduction": {"en": "These are optional questions for reflection, written by this library. Read a passage in full, then take the question that is useful to you. There is no counted breath or timed sacred recitation here.", "pa": "ਇਹ ਲਾਇਬ੍ਰੇਰੀ ਵੱਲੋਂ ਲਿਖੇ, ਵਿਚਾਰ ਲਈ ਇੱਛਿਕ ਸਵਾਲ ਹਨ। ਪਹਿਲਾਂ ਪੂਰਾ ਪਾਠ ਪੜ੍ਹੋ, ਫਿਰ ਆਪਣੇ ਲਈ ਲਾਭਕਾਰੀ ਸਵਾਲ ਲਓ। ਇੱਥੇ ਸਾਹਾਂ ਦੀ ਗਿਣਤੀ ਜਾਂ ਪਵਿੱਤਰ ਬਾਣੀ ਨੂੰ ਸਮੇਂ ਨਾਲ ਬੰਨ੍ਹ ਕੇ ਉਚਾਰਨ ਨਹੀਂ ਕਰਵਾਇਆ ਜਾਂਦਾ।"},
+    "questions": [
+      {"en": "What in this passage asks me to listen or learn, rather than take pride in what I can perform?", "pa": "ਇਸ ਪਾਠ ਵਿੱਚ ਕਿਹੜੀ ਗੱਲ ਮੈਨੂੰ ਆਪਣੀ ਕਿਰਿਆ ਉੱਤੇ ਮਾਣ ਕਰਨ ਦੀ ਥਾਂ ਸੁਣਨ ਅਤੇ ਸਿੱਖਣ ਲਈ ਆਖਦੀ ਹੈ?"},
+      {"en": "How might remembrance shape the way I speak or respond in my next conversation?", "pa": "ਅਗਲੀ ਗੱਲਬਾਤ ਵਿੱਚ ਮੇਰੇ ਬੋਲਣ ਜਾਂ ਜਵਾਬ ਦੇਣ ਦੇ ਢੰਗ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਕਿਵੇਂ ਦਿਸ਼ਾ ਦੇ ਸਕਦੀ ਹੈ?"},
+      {"en": "What would humility, kindness or service look like in the task already in front of me?", "pa": "ਜਿਹੜਾ ਕੰਮ ਇਸ ਵੇਲੇ ਮੇਰੇ ਸਾਹਮਣੇ ਹੈ, ਉਸ ਵਿੱਚ ਨਿਮਰਤਾ, ਦਇਆ ਜਾਂ ਸੇਵਾ ਦਾ ਰੂਪ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?"}
+    ]
+  },
+  "appBoundary": {
+    "en": "The breathing guide offers optional physical pacing with its own evidence and limits. This lesson studies Gurbani in its Sikh frame. Neither a comfortable breath nor a difficult one measures spiritual worth, and a breath timer does not establish liberation. This page does not synchronise Gurbani or Naam to inhaling, holding or exhaling.",
+    "pa": "ਸਾਹ ਦੀ ਗਾਈਡ ਆਪਣੇ ਸਬੂਤਾਂ ਅਤੇ ਹੱਦਾਂ ਨਾਲ ਸਰੀਰਕ ਗਤੀ ਲਈ ਇੱਛਿਕ ਸਹਾਇਤਾ ਦਿੰਦੀ ਹੈ। ਇਹ ਪਾਠ ਗੁਰਬਾਣੀ ਨੂੰ ਉਸ ਦੇ ਸਿੱਖ ਸੰਦਰਭ ਵਿੱਚ ਵਿਚਾਰਦਾ ਹੈ। ਸੌਖਾ ਜਾਂ ਔਖਾ ਸਾਹ ਕਿਸੇ ਦੀ ਆਤਮਕ ਕਦਰ ਨਹੀਂ ਮਾਪਦਾ ਅਤੇ ਸਾਹ ਦਾ ਟਾਈਮਰ ਮੁਕਤੀ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਦਾ। ਇਸ ਪੰਨੇ ਉੱਤੇ ਗੁਰਬਾਣੀ ਜਾਂ ਨਾਮ ਨੂੰ ਸਾਹ ਅੰਦਰ ਲੈਣ, ਰੋਕਣ ਜਾਂ ਬਾਹਰ ਛੱਡਣ ਨਾਲ ਸਮੇਂ ਵਿੱਚ ਨਹੀਂ ਬੰਨ੍ਹਿਆ ਗਿਆ।"
+  }
+}

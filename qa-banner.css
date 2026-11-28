@@ -19,3 +19,6 @@
 .qa-preview li{margin:7px 0}
 @media(prefers-color-scheme:dark){.glp-qa-banner{background:#3d271b;color:#ffe4b0;border-bottom-color:#e8a662}}
 @media print{.glp-qa-banner{display:none}.qa-preview .qa-actions{display:none}.qa-preview{background:#fff;color:#000}}
+
+/* Keep the breathing focus view limited to its existing guide controls. */
+html[data-focus-guide=on] .glp-qa-banner{display:none}

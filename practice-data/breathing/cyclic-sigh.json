@@ -1,0 +1,99 @@
+{
+  "schema": "glp.breathing-practice.v1",
+  "id": "cyclic-sigh",
+  "order": 40,
+  "mode": "manual",
+  "sourceIds": [
+    "study-balban",
+    "study-wang"
+  ],
+  "name": {
+    "en": "Cyclic sighing",
+    "pa": "ਦੋ ਵਾਰ ਅੰਦਰ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ"
+  },
+  "description": {
+    "en": "A gentle inhale, an optional small second sip of air, then a slow exhale. Read all three steps before practising at your own pace.",
+    "pa": "ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ, ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ। ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਅਭਿਆਸ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨੇ ਪੜਾਅ ਪੜ੍ਹੋ।"
+  },
+  "evidence": {
+    "en": "In one small 2023 trial, cyclic sighing improved positive mood more than that study’s mindfulness comparison. This does not establish it as the best method or promise a benefit.",
+    "pa": "੨੦੨੩ ਦੇ ਇੱਕ ਛੋਟੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਚੰਗੇ ਮਨੋਭਾਵਾਂ ਵਿੱਚ ਵਾਧਾ ਉਸ ਅਧਿਐਨ ਦੇ ਧਿਆਨ ਵਾਲੇ ਤੁਲਨਾ-ਗਰੁੱਪ ਤੋਂ ਵੱਧ ਸੀ। ਇਸ ਨਾਲ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+  },
+  "choiceNote": {
+    "en": "Your own pace first · Optional visual pace",
+    "pa": "ਪਹਿਲਾਂ ਆਪਣੀ ਲੈਅ · ਚਾਹੋ ਤਾਂ ਦ੍ਰਿਸ਼ ਲੈਅ ਚੁਣੋ"
+  },
+  "adaptation": {
+    "en": "A gentle, self-paced introduction. The 2023 study used repeated practice for five minutes; it did not prescribe seconds for each phase. This introduction avoids maximal breaths and fixed timing, so it is an adaptation. The optional visual pace draws its timing from a different 2026 study. This guide has not been clinically tested.",
+    "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਸੌਖਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ੨੦੨੩ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇਸ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਚਾਹੋ ਤਾਂ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਲੈਅ ਦਾ ਸਮਾਂ ੨੦੨੬ ਦੇ ਇੱਕ ਵੱਖਰੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "A gentle inhale",
+        "pa": "ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "Inhale",
+        "pa": "ਅੰਦਰ ਲਓ"
+      },
+      "detail": {
+        "en": "Breathe in gently through your nose, only as far as comfortable.",
+        "pa": "ਨੱਕ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ, ਕੇਵਲ ਓਨਾ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ।"
+      }
+    },
+    {
+      "kind": "top-up",
+      "label": {
+        "en": "A small second sip",
+        "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "Small second sip",
+        "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "If comfortable, add a small second sip of air without breathing out between the two.",
+        "pa": "ਜੇ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਵਿਚਕਾਰ ਸਾਹ ਬਾਹਰ ਛੱਡੇ ਬਿਨਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ।"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "A slow exhale",
+        "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Exhale",
+        "pa": "ਬਾਹਰ ਛੱਡੋ"
+      },
+      "detail": {
+        "en": "Let the air out slowly through your mouth. Repeat only while comfortable; never force the breath. Nose-only breathing is also an option.",
+        "pa": "ਮੂੰਹ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ। ਕੇਵਲ ਆਰਾਮ ਨਾਲ ਹੋਣ ਤੱਕ ਹੀ ਦੁਹਰਾਓ; ਸਾਹ ਨਾਲ ਜ਼ੋਰ ਨਾ ਕਰੋ। ਚਾਹੋ ਤਾਂ ਸਾਹ ਨੱਕ ਰਾਹੀਂ ਵੀ ਬਾਹਰ ਛੱਡ ਸਕਦੇ ਹੋ।"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        4000,
+        1000,
+        8000
+      ],
+      "evidenceRelationship": "study-timing-adaptation",
+      "sourceId": "study-wang"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        3000,
+        1000,
+        6000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

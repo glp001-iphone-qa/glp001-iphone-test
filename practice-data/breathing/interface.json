@@ -1,0 +1,257 @@
+{
+  "schema": "glp.breathing-interface.v1",
+  "languages": [
+    "en",
+    "pa"
+  ],
+  "messages": {
+    "readyPhase": {
+      "en": "Ready when you are",
+      "pa": "ਜਦੋਂ ਤੁਸੀਂ ਤਿਆਰ ਹੋ"
+    },
+    "pausedPhase": {
+      "en": "Breathe naturally",
+      "pa": "ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ"
+    },
+    "readyDetail": {
+      "en": "No need to follow a pace",
+      "pa": "ਕਿਸੇ ਲੈਅ ਦੀ ਪਾਲਣਾ ਕਰਨੀ ਲਾਜ਼ਮੀ ਨਹੀਂ"
+    },
+    "pausedDetail": {
+      "en": "Restart when comfortable",
+      "pa": "ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "begin": {
+      "en": "Begin breathing guide",
+      "pa": "ਸਾਹ ਦੀ ਗਾਈਡ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "restart": {
+      "en": "Restart breathing guide",
+      "pa": "ਸਾਹ ਦੀ ਗਾਈਡ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "pause": {
+      "en": "Pause guide",
+      "pa": "ਗਾਈਡ ਨੂੰ ਵਿਰਾਮ ਦਿਓ"
+    },
+    "stop": {
+      "en": "Stop",
+      "pa": "ਬੰਦ ਕਰੋ"
+    },
+    "focus": {
+      "en": "Focus view",
+      "pa": "ਕੇਂਦਰਿਤ ਦ੍ਰਿਸ਼"
+    },
+    "leaveFocus": {
+      "en": "Leave focus view",
+      "pa": "ਕੇਂਦਰਿਤ ਦ੍ਰਿਸ਼ ਤੋਂ ਬਾਹਰ ਆਓ"
+    },
+    "skipHolds": {
+      "en": "Switch to no holds",
+      "pa": "ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ ਤਰੀਕਾ ਚੁਣੋ"
+    },
+    "nextInstruction": {
+      "en": "Next instruction",
+      "pa": "ਅਗਲੀ ਹਦਾਇਤ"
+    },
+    "firstInstruction": {
+      "en": "Read the first step again",
+      "pa": "ਪਹਿਲਾ ਪੜਾਅ ਫਿਰ ਪੜ੍ਹੋ"
+    },
+    "readyStatus": {
+      "en": "Ready. The guide is silent and saves nothing.",
+      "pa": "ਤਿਆਰ। ਗਾਈਡ ਚੁੱਪ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਦੀ ਨਹੀਂ।"
+    },
+    "stoppedStatus": {
+      "en": "Stopped. Return to your normal breathing whenever you choose.",
+      "pa": "ਗਾਈਡ ਬੰਦ ਹੈ। ਜਦੋਂ ਚਾਹੋ ਆਪਣੇ ਸੁਭਾਵਿਕ ਸਾਹ ਵੱਲ ਮੁੜ ਆਓ।"
+    },
+    "pausedStatus": {
+      "en": "Guide paused. Breathe normally. Restart begins with a fresh in-breath, never halfway through a hold.",
+      "pa": "ਗਾਈਡ ਨੂੰ ਵਿਰਾਮ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਵੇਲੇ ਨਵਾਂ ਸਾਹ ਅੰਦਰ ਲੈਣ ਤੋਂ ਸ਼ੁਰੂ ਹੋਵੇਗਾ, ਸਾਹ ਰੋਕਣ ਦੇ ਵਿਚਕਾਰੋਂ ਨਹੀਂ।"
+    },
+    "manualPausedStatus": {
+      "en": "Instructions paused. Breathe normally. Restart returns to the first instruction.",
+      "pa": "ਹਦਾਇਤਾਂ ਨੂੰ ਵਿਰਾਮ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਤੇ ਪਹਿਲੀ ਹਦਾਇਤ ਆਵੇਗੀ।"
+    },
+    "patternChanged": {
+      "en": "Pattern changed. The guide is stopped; begin again when comfortable.",
+      "pa": "ਤਰੀਕਾ ਬਦਲਿਆ ਗਿਆ ਹੈ। ਗਾਈਡ ਬੰਦ ਹੈ; ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "paceChanged": {
+      "en": "Pace changed. The guide is stopped; begin again when comfortable.",
+      "pa": "ਲੈਅ ਬਦਲ ਗਈ ਹੈ। ਗਾਈਡ ਬੰਦ ਹੈ; ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "unavailable": {
+      "en": "Choose one of the available patterns and paces before beginning.",
+      "pa": "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਉਪਲਬਧ ਤਰੀਕਿਆਂ ਅਤੇ ਲੈਆਂ ਵਿੱਚੋਂ ਚੁਣੋ।"
+    },
+    "interruption": {
+      "en": "The guide stopped after an interruption. Breathe naturally, then begin again if you choose.",
+      "pa": "ਰੁਕਾਵਟ ਤੋਂ ਬਾਅਦ ਗਾਈਡ ਬੰਦ ਹੋ ਗਈ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ, ਫਿਰ ਚਾਹੋ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "hidden": {
+      "en": "Stopped when this page was hidden. Begin again only if you choose.",
+      "pa": "ਇਹ ਸਫ਼ਾ ਲੁਕਣ ਵੇਲੇ ਗਾਈਡ ਬੰਦ ਹੋ ਗਈ। ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "left": {
+      "en": "Stopped when you left this page. Begin again only if you choose.",
+      "pa": "ਇਹ ਸਫ਼ਾ ਛੱਡਣ ਵੇਲੇ ਗਾਈਡ ਬੰਦ ਹੋ ਗਈ। ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "returned": {
+      "en": "Ready. Begin again only if you choose.",
+      "pa": "ਤਿਆਰ। ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "offscreen": {
+      "en": "The guide stopped when it moved off screen. Breathe normally; begin again if you choose.",
+      "pa": "ਗਾਈਡ ਸਕਰੀਨ ਤੋਂ ਬਾਹਰ ਹੋਣ ਤੇ ਬੰਦ ਹੋ ਗਈ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ; ਚਾਹੋ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "selectedStatus": {
+      "en": "Ready. Begin this pattern only while it feels comfortable.",
+      "pa": "ਤਿਆਰ। ਇਹ ਤਰੀਕਾ ਕੇਵਲ ਓਨਾ ਚਿਰ ਵਰਤੋ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ।"
+    },
+    "runningStatus": {
+      "en": "Follow only while comfortable. Stop or pause whenever you choose.",
+      "pa": "ਕੇਵਲ ਆਰਾਮ ਨਾਲ ਹੋਣ ਤੱਕ ਪਾਲਣਾ ਕਰੋ। ਜਦੋਂ ਚਾਹੋ ਗਾਈਡ ਨੂੰ ਬੰਦ ਕਰੋ ਜਾਂ ਵਿਰਾਮ ਦਿਓ।"
+    },
+    "manualRunningStatus": {
+      "en": "Read first, then practise at your own pace. Do not hold your breath while waiting to tap.",
+      "pa": "ਪਹਿਲਾਂ ਪੜ੍ਹੋ, ਫਿਰ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਅਭਿਆਸ ਕਰੋ। ਅਗਲੀ ਹਦਾਇਤ ਤੇ ਟੈਪ ਕਰਨ ਦੀ ਉਡੀਕ ਵਿੱਚ ਸਾਹ ਨਾ ਰੋਕੋ।"
+    },
+    "languageChanged": {
+      "en": "Language changed. The guide is stopped; begin again when comfortable.",
+      "pa": "ਭਾਸ਼ਾ ਬਦਲ ਗਈ ਹੈ। ਗਾਈਡ ਬੰਦ ਹੈ; ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "noHoldsSelected": {
+      "en": "Switched to even breathing: 4 seconds in, 4 out, with no holds. Breathe normally; begin again only if you choose.",
+      "pa": "ਬਰਾਬਰ ਲੈਅ ਵਾਲਾ ਸਾਹ ਚੁਣਿਆ ਗਿਆ ਹੈ: ੪ ਸਕਿੰਟ ਅੰਦਰ, ੪ ਬਾਹਰ, ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ; ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "shorterNote": {
+      "en": "Shorter phases are a comfort adaptation, not the exact timing tested in the comparison study. Stop if this still feels strained.",
+      "pa": "ਛੋਟੇ ਪੜਾਅ ਆਰਾਮ ਲਈ ਰੂਪਾਂਤਰ ਹਨ; ਇਹ ਤੁਲਨਾ ਵਾਲੇ ਅਧਿਐਨ ਵਿੱਚ ਵਰਤੇ ਗਏ ਉਹੀ ਸਮੇਂ ਨਹੀਂ ਹਨ। ਜੇ ਫਿਰ ਵੀ ਜ਼ੋਰ ਲੱਗੇ ਤਾਂ ਬੰਦ ਕਰੋ।"
+    },
+    "includesHolds": {
+      "en": "Includes holds",
+      "pa": "ਸਾਹ ਰੋਕਣ ਦੇ ਪੜਾਅ ਹਨ"
+    },
+    "noHolds": {
+      "en": "No holds",
+      "pa": "ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "phaseSeconds": {
+      "en": "{seconds} seconds {label}",
+      "pa": "{label} · {seconds} ਸਕਿੰਟ"
+    },
+    "phaseAccessible": {
+      "en": "{label}, {seconds} seconds",
+      "pa": "{label}, {seconds} ਸਕਿੰਟ"
+    },
+    "shortSeconds": {
+      "en": "{seconds}s",
+      "pa": "{seconds} ਸਕਿੰਟ"
+    },
+    "manualPace": {
+      "en": "Your own pace · No countdown · No holds",
+      "pa": "ਆਪਣੀ ਲੈਅ · ਉਲਟੀ ਗਿਣਤੀ ਨਹੀਂ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "manualReady": {
+      "en": "Read, then practise",
+      "pa": "ਪਹਿਲਾਂ ਪੜ੍ਹੋ, ਫਿਰ ਅਭਿਆਸ ਕਰੋ"
+    },
+    "manualDetail": {
+      "en": "Breathe normally while reading",
+      "pa": "ਪੜ੍ਹਦੇ ਸਮੇਂ ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ"
+    },
+    "sourceLink": {
+      "en": "Read this practice’s evidence",
+      "pa": "ਇਸ ਅਭਿਆਸ ਦੀ ਖੋਜ ਪੜ੍ਹੋ"
+    },
+    "standardPace": {
+      "en": "Standard pattern",
+      "pa": "ਮਿਆਰੀ ਤਰੀਕਾ"
+    },
+    "shorterPace": {
+      "en": "Shorter phases",
+      "pa": "ਛੋਟੇ ਪੜਾਅ"
+    },
+    "patternSeconds": {
+      "en": "Pattern in seconds",
+      "pa": "ਸਕਿੰਟਾਂ ਵਿੱਚ ਤਰੀਕਾ"
+    },
+    "manualSequence": {
+      "en": "All three instructions, at your own pace",
+      "pa": "ਆਪਣੀ ਲੈਅ ਲਈ ਤਿੰਨੇ ਪੜਾਅ"
+    },
+    "patternsLabel": {
+      "en": "Breathing patterns",
+      "pa": "ਸਾਹ ਦੇ ਤਰੀਕੇ"
+    },
+    "manualNotice": {
+      "en": "Breathe normally while reading. Do not hold your breath while waiting to tap. These are instructions to read, not a timer.",
+      "pa": "ਪੜ੍ਹਦੇ ਸਮੇਂ ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਅਗਲੀ ਹਦਾਇਤ ਤੇ ਟੈਪ ਕਰਨ ਦੀ ਉਡੀਕ ਵਿੱਚ ਸਾਹ ਨਾ ਰੋਕੋ। ਇਹ ਪੜ੍ਹਨ ਲਈ ਹਦਾਇਤਾਂ ਹਨ, ਸਮਾਂ ਦੱਸਣ ਵਾਲਾ ਸਾਧਨ ਨਹੀਂ।"
+    },
+    "modeChanged": {
+      "en": "Guidance changed. Breathe normally, and begin again only when you choose.",
+      "pa": "ਸੇਧ ਬਦਲ ਗਈ ਹੈ। ਆਮ ਸਾਹ ਲਓ ਅਤੇ ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "selfPacedSelected": {
+      "en": "The timer has stopped. Read the three instructions and practise at your own pace; do not hold while reading.",
+      "pa": "ਸਮੇਂ ਵਾਲੀ ਸੇਧ ਰੁਕ ਗਈ ਹੈ। ਤਿੰਨਾਂ ਹਦਾਇਤਾਂ ਨੂੰ ਪੜ੍ਹੋ ਅਤੇ ਆਪਣੀ ਲੈਅ ਨਾਲ ਅਭਿਆਸ ਕਰੋ; ਪੜ੍ਹਦਿਆਂ ਸਾਹ ਨਾ ਰੋਕੋ।"
+    },
+    "sighStandardPace": {
+      "en": "4–1–8 · timings from a 2026 study",
+      "pa": "੪–੧–੮ · ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਦੇ ਸਮੇਂ"
+    },
+    "sighShorterPace": {
+      "en": "3–1–6 · shorter timing, app adaptation",
+      "pa": "੩–੧–੬ · ਛੋਟਾ ਸਮਾਂ, ਐਪ ਲਈ ਬਦਲਾਅ"
+    },
+    "sighTimingNote": {
+      "en": "The approximate 4–1–8 timing comes from a 2026 study of university language learners. That study used training and an audio guide. Our gentle visual guide is an adaptation, not a clinically tested programme.",
+      "pa": "ਲਗਭਗ ੪–੧–੮ ਦਾ ਸਮਾਂ ਭਾਸ਼ਾ ਸਿੱਖਦੇ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਹੈ। ਉੱਥੇ ਸਿਖਲਾਈ ਅਤੇ ਆਵਾਜ਼ ਵਾਲੀ ਸੇਧ ਵਰਤੀ ਗਈ ਸੀ। ਇੱਥੇ ਸਹਿਜ ਦ੍ਰਿਸ਼ ਸੇਧ ਢਾਲਿਆ ਹੋਇਆ ਰੂਪ ਹੈ; ਇਸ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+    },
+    "sighShorterNote": {
+      "en": "The 3–1–6 timing is an app adaptation. It was not tested in the 2026 study and is not known to work better. Choose your own pace whenever the counts feel uncomfortable.",
+      "pa": "੩–੧–੬ ਦਾ ਸਮਾਂ ਐਪ ਲਈ ਕੀਤਾ ਬਦਲਾਅ ਹੈ। ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਅਤੇ ਇਹ ਵਧੀਆ ਅਸਰ ਕਰਦਾ ਹੈ, ਇਸ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਗਿਣਤੀ ਅਸੁਖਾਵੀਂ ਲੱਗੇ ਤਾਂ ਆਪਣੀ ਲੈਅ ਚੁਣੋ।"
+    },
+    "sighPacedNotice": {
+      "en": "The second sip is optional. Breathe out whenever you need to; never hold or force a breath to match the screen.",
+      "pa": "ਦੂਜੀ ਵਾਰ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਲੈਣਾ ਆਪਣੀ ਮਰਜ਼ੀ ਹੈ। ਲੋੜ ਪਵੇ ਤਾਂ ਸਾਹ ਬਾਹਰ ਛੱਡ ਦਿਓ; ਸਕਰੀਨ ਨਾਲ ਚੱਲਣ ਲਈ ਸਾਹ ਨਾ ਰੋਕੋ ਅਤੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ।"
+    },
+    "returnSelfPaced": {
+      "en": "Return to your own pace",
+      "pa": "ਆਪਣੀ ਲੈਅ ਵੱਲ ਮੁੜੋ"
+    },
+    "sighPacedEvidence": {
+      "en": "A 2026 trial in 84 university language learners found less anxiety around learning sessions than learning as usual. It did not compare breathing against an equally supported break. This visual guide and its shorter timing have not been clinically tested.",
+      "pa": "ਭਾਸ਼ਾ ਸਿੱਖ ਰਹੇ ੮੪ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਵਿੱਚ, ਪੜ੍ਹਾਈ ਦੇ ਸੈਸ਼ਨਾਂ ਦੇ ਆਸ-ਪਾਸ ਸਾਹ ਦਾ ਅਭਿਆਸ ਕਰਨ ਵਾਲਿਆਂ ਨੇ ਆਮ ਪੜ੍ਹਾਈ ਵਾਲੇ ਗਰੁੱਪ ਨਾਲੋਂ ਘੱਟ ਚਿੰਤਾ ਦੱਸੀ। ਸਾਹ ਦੇ ਅਭਿਆਸ ਦੀ ਤੁਲਨਾ ਬਰਾਬਰ ਸਮੇਂ ਅਤੇ ਸਹਾਇਤਾ ਵਾਲੇ ਵਿਰਾਮ ਨਾਲ ਨਹੀਂ ਕੀਤੀ ਗਈ। ਇਸ ਦ੍ਰਿਸ਼ ਸੇਧ ਅਤੇ ਛੋਟੀ ਲੈਅ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+    },
+    "sighInCue": {
+      "en": "Ease in; a small second sip if comfortable.",
+      "pa": "ਹੌਲੀ ਅੰਦਰ; ਸਹਿਜ ਹੋਵੇ ਤਾਂ ਥੋੜ੍ਹਾ ਹੋਰ।"
+    },
+    "sighOutCue": {
+      "en": "Breathe out gently.",
+      "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ।"
+    },
+    "sighInDetail": {
+      "en": "Through your nose, without strain.",
+      "pa": "ਨੱਕ ਰਾਹੀਂ, ਬਿਨਾਂ ਜ਼ੋਰ ਲਾਏ।"
+    },
+    "sighSipDetail": {
+      "en": "Only if comfortable.",
+      "pa": "ਕੇਵਲ ਜੇ ਸਹਿਜ ਹੋਵੇ।"
+    },
+    "sighOutDetail": {
+      "en": "Gently, through your mouth or nose.",
+      "pa": "ਮੂੰਹ ਜਾਂ ਨੱਕ ਰਾਹੀਂ, ਸਹਿਜ ਨਾਲ।"
+    },
+    "phaseSecondsOne": {
+      "en": "{seconds} second {label}",
+      "pa": "{label} · {seconds} ਸਕਿੰਟ"
+    },
+    "phaseAccessibleOne": {
+      "en": "{label}, {seconds} second",
+      "pa": "{label}, {seconds} ਸਕਿੰਟ"
+    }
+  }
+}
