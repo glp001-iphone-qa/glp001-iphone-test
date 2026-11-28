@@ -3,13 +3,9 @@
   'use strict';
   const key = 'glp001.home.theme';
   const button = document.getElementById('home-theme');
-  let theme = 'amrit';
-  try {
-    const saved = localStorage.getItem(key);
-    if (saved === 'day' || saved === 'amrit') theme = saved;
-    else localStorage.setItem(key, theme);
-  } catch (_) {}
+  let theme = window.GLP_APPEARANCE.get();
   function apply() {
+    theme = window.GLP_APPEARANCE.get();
     const dark = theme === 'amrit';
     document.documentElement.dataset.theme = theme;
     document.body.dataset.theme = theme;
@@ -19,10 +15,9 @@
     document.querySelector('meta[name="theme-color"]').content = dark ? '#111a2a' : '#f7f2e7';
   }
   button.addEventListener('click', () => {
-    theme = theme === 'amrit' ? 'day' : 'amrit';
-    apply();
-    try { localStorage.setItem(key, theme); } catch (_) {}
+    window.GLP_APPEARANCE.set(window.GLP_APPEARANCE.get() === 'amrit' ? 'day' : 'amrit');
   });
+  window.addEventListener('glp:appearance', apply);
   // A link from any reader opens the tucked-away preview help directly.
   function revealDetails() {
     if (location.hash === '#preview-details') document.getElementById('preview-details').open = true;

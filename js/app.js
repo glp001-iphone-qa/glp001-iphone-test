@@ -14,12 +14,12 @@
   let quiet=false;
   function applyAppearance(){
     const a=state.appearance;
-    const theme=a.theme==='system'?(colorQuery.matches?'amrit':'day'):a.theme;
+    const theme=window.GLP_APPEARANCE.get();
     document.documentElement.dataset.environment=theme;
     document.documentElement.dataset.halo=String(a.halo);
     document.documentElement.style.colorScheme=theme==='amrit'?'dark':'light';
   }
-  colorQuery.addEventListener?.('change',()=>{if(state.appearance.theme==='system')applyAppearance();});
+  window.addEventListener('glp:appearance',applyAppearance);
   const descriptions={read:'Original Gurmukhi. A quiet space for paath.',understand:'Original Gurbani, with a simple explanation in both languages.',study:'Read, reflect, and explore the passage in its full teaching context.'};
   const bookmarkIcon='<svg viewBox="0 0 14 16" aria-hidden="true"><path d="M3 2h8v12l-4-3-4 3V2Z"/></svg>';
   function notify(message){$('toast').textContent=message;$('toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),3300);}
@@ -124,14 +124,14 @@
     open('Make room for the words','READING APPEARANCE',`
       <p>Choose what is easiest on your eyes. These are visual environments, not rules about when to read.</p>
       <fieldset class="appearance-group"><legend>Environment</legend><div class="theme-options">
-      ${[['day','Day','Warm paper and deep ink'],['amrit','Amrit Vela','Quiet indigo and warm lettering'],['system','Device setting','Follow your device’s light or dark appearance']].map(([id,title,desc])=>`<button type="button" data-appearance-theme="${id}" aria-pressed="${state.appearance.theme===id}"><strong>${title}</strong><span>${desc}</span></button>`).join('')}
+      ${[['day','Day','Warm paper and deep ink'],['amrit','Amrit Vela','Quiet indigo and warm lettering'],['system','Device setting','Follow your device’s light or dark appearance']].map(([id,title,desc])=>`<button type="button" data-appearance-theme="${id}" aria-pressed="${window.GLP_APPEARANCE.preference()===id}"><strong>${title}</strong><span>${desc}</span></button>`).join('')}
       </div></fieldset>
       <label class="setting-row"><input type="checkbox" id="halo-setting" ${state.appearance.halo?'checked':''}><span><strong>Soft letter light</strong><small>Optional static halo. No breathing, flashing or moving text.</small></span></label>
       <fieldset class="appearance-group"><legend>Quiet reading</legend><p>Hide navigation and the teaching sidebar. The reading-depth buttons and a visible exit remain available. Your current explanation stays open.</p><button class="solid-button" id="quiet-setting">${quiet?'Leave quiet reading':'Enter quiet reading'}</button></fieldset>
       <div class="review-stack"><strong>Text comes first</strong><p>Lines wrap at word boundaries when needed. The original words, vowel signs and punctuation are unchanged. Use A− / A+ or your browser’s zoom.</p><strong>Larivaar</strong><p>Planned as a separately checked reading display. This build does not remove word spaces or claim a verified larivaar transcription.</p><strong>No sound here</strong><p>Listen in your own app and follow manually. Appearance choices do not connect to or control another app’s audio.</p></div>`,'appearance');
     document.querySelectorAll('[data-appearance-theme]').forEach(button=>button.addEventListener('click',()=>{
-      state.appearance.theme=button.dataset.appearanceTheme;applyAppearance();save();
-      document.querySelectorAll('[data-appearance-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.appearanceTheme===state.appearance.theme)));
+      window.GLP_APPEARANCE.set(button.dataset.appearanceTheme);applyAppearance();
+      document.querySelectorAll('[data-appearance-theme]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.appearanceTheme===window.GLP_APPEARANCE.preference())));
     }));
     $('halo-setting').addEventListener('change',event=>{state.appearance.halo=event.target.checked;applyAppearance();save();});
     $('quiet-setting').addEventListener('click',()=>{close();requestAnimationFrame(()=>setQuiet(!quiet));});

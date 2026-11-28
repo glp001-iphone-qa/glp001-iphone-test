@@ -4,6 +4,22 @@
  */
 (()=>{
 'use strict';
+if(window.GLP_APPEARANCE?.previewShared){
+ const previewAppearance=window.GLP_APPEARANCE;
+ function connectPreviewAppearance(){
+  previewAppearance.refresh();
+  document.querySelectorAll('[data-appearance]').forEach(button=>button.addEventListener('click',()=>previewAppearance.set(button.dataset.appearance)));
+  const header=document.querySelector('.appearance-header');
+  if(header){
+   const measure=()=>document.documentElement.style.setProperty('--appearance-header-height',Math.ceil(header.getBoundingClientRect().height)+'px');
+   measure();
+   if('ResizeObserver' in window)new ResizeObserver(measure).observe(header);
+   else window.addEventListener('resize',measure);
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',connectPreviewAppearance,{once:true});else connectPreviewAppearance();
+ return;
+}
 const KEY='glp001.nitnem.appearance.v1';
 const valid=value=>value==='day'||value==='amrit';
 const media=window.matchMedia('(prefers-color-scheme: dark)');

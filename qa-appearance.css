@@ -1,0 +1,282 @@
+/* Bounded device-preview presentation. Every selector requires the explicit
+ * preview marker; source styles and the deliberately dark Simran room remain
+ * unchanged. Screen-only palettes leave the original print styles in charge. */
+@media screen {
+  html[data-preview-theme] {
+    --preview-paper: #f7f2e7;
+    --preview-surface: #fffcf6;
+    --preview-ink: #302c25;
+    --preview-muted: #655c4e;
+    --preview-line: #ded4c0;
+    --preview-gold: #806027;
+  }
+  html[data-preview-theme="amrit"] {
+    --preview-paper: #111a2a;
+    --preview-surface: #1b2639;
+    --preview-ink: #f7e8c8;
+    --preview-muted: #c1b6a3;
+    --preview-line: #39465b;
+    --preview-gold: #f0cf87;
+  }
+  html[data-preview-theme] [data-preview-appearance-toggle] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 8px 15px;
+    border: 1px solid var(--preview-line);
+    border-radius: 999px;
+    color: var(--preview-ink);
+    background: var(--preview-paper);
+    font: 500 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  html[data-preview-theme] [data-preview-appearance-toggle]:focus-visible {
+    outline: 3px solid var(--preview-gold);
+    outline-offset: 3px;
+  }
+  html[data-preview-theme] .glp-qa-banner:has([data-preview-appearance-toggle]) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 14px;
+    padding: 6px 16px;
+    background: var(--preview-paper);
+    color: var(--preview-muted);
+    border-color: var(--preview-line);
+  }
+  html[data-preview-theme] .glp-qa-banner:has([data-preview-appearance-toggle]) > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: inherit;
+  }
+  html[data-preview-theme][data-focus-guide="on"] .glp-qa-banner {
+    display: none;
+  }
+  html[data-preview-theme] .preview-appearance-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    max-width: 1168px;
+    margin: 0 auto;
+    padding: 8px 20px;
+    background: var(--preview-paper);
+  }
+  html[data-preview-theme] :is(.site-header, .room-header, .tool-header, .lesson-header, .arrival-nav, .bar):has(>[data-preview-appearance-toggle]) {
+    flex-wrap: wrap;
+  }
+
+  /* Pages that previously followed only the OS now obey the saved choice. */
+  html[data-preview-theme="amrit"]:is(
+    [data-preview-page="hukamnama"], [data-preview-page="listen"],
+    [data-preview-page="knowledge"], [data-preview-page="private"],
+    [data-preview-page="collections"], [data-preview-page="source"],
+    [data-preview-page="meditation"], [data-preview-page="breathing"],
+    [data-preview-page="practice-sources"], [data-preview-page="gurmat-breath"],
+    [data-preview-page="places"]
+  ) {
+    --page: #111a2a;
+    --bg: #111a2a;
+    --paper: #111a2a;
+    --surface: #1b2639;
+    --card: #1b2639;
+    --ink: #f4ead5;
+    --muted: #c1b6a3;
+    --line: #39465b;
+    --accent: #edcc86;
+    --accent-soft: #263348;
+    --wash: #263348;
+    --playing: #393b31;
+    --soft: #263348;
+    --gold: #edcc86;
+    --focus: #edcc86;
+    --blue: #c6d8e5;
+    --jade: #b7d1bf;
+  }
+  html[data-preview-theme="day"][data-preview-page="hukamnama"] {
+    --bg:#f7f5ee; --paper:#fffef9; --ink:#203c35; --muted:#52685f;
+    --accent:#245c4c; --accent-soft:#e9f0e9; --line:#d5ded4; --focus:#9b5b0b;
+  }
+  html[data-preview-theme="day"][data-preview-page="listen"],
+  html[data-preview-theme="day"][data-preview-page="source"] {
+    --paper:#f7f2e7; --card:#fffdf7; --ink:#183c38; --muted:#5b6c63;
+    --line:#d7d8c9; --accent:#286657; --wash:#eaf0e5; --playing:#fff1c9;
+  }
+  html[data-preview-theme="day"][data-preview-page="knowledge"] {
+    --paper:#f8f5ed; --surface:#fffdf7; --ink:#263e35; --muted:#52645a;
+    --line:#d6ddd1; --accent:#245e50;
+  }
+  html[data-preview-theme="day"][data-preview-page="private"] {
+    --paper:#f8f4ea; --ink:#27382f; --muted:#53665a; --line:#d7ddcf;
+    --accent:#315d47; --card:#fffdf6;
+  }
+  html[data-preview-theme="day"][data-preview-page="collections"] {
+    --paper:#f7f2e7; --ink:#183c38; --muted:#58675f; --line:#d5d8ca;
+    --card:#fffdf7; --accent:#286657;
+  }
+  html[data-preview-theme="day"][data-preview-page="private"] button:not([data-preview-appearance-toggle]) {
+    color:#fff;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="private"] button:not([data-preview-appearance-toggle]) {
+    color:#111a2a;
+  }
+  html[data-preview-theme][data-preview-page="hukamnama"] .preview-latest-hukamnama {
+    margin: 20px 0;
+    padding: 17px 20px;
+    border: 1px solid var(--preview-line);
+    border-left: 3px solid var(--preview-gold);
+    border-radius: 0 12px 12px 0;
+    background: var(--preview-surface);
+    color: var(--preview-ink);
+  }
+  html[data-preview-theme][data-preview-page="hukamnama"] .preview-latest-hukamnama > p {
+    margin: 0;
+    color: var(--preview-muted);
+    font-size: .875rem;
+    line-height: 1.65;
+  }
+  html[data-preview-theme][data-preview-page="hukamnama"] .preview-latest-hukamnama > p:first-child {
+    font-weight: 600;
+    color: var(--preview-ink);
+  }
+  html[data-preview-theme][data-preview-page="hukamnama"] .preview-latest-hukamnama > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 7px 0;
+    color: var(--preview-gold);
+    font-weight: 600;
+    text-underline-offset: 4px;
+  }
+
+  /* Source sheets used fixed white cards and dark editorial text. */
+  html[data-preview-theme="amrit"][data-preview-page="articles"] {
+    --paper:#111a2a; --ink:#f4ead5; --soft:#c1b6a3; --faint:#b5bdc9;
+    --rule:#39465b; --warm:#1b2639; --accent:#edcc86;
+    --notice:#2b3040; --notice-ink:#ead5ad; --notice-rule:#5b5260;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="articles"] :is(.topic-card, input[type="search"], .skip) {
+    background:#1b2639;
+    color:var(--ink);
+    border-color:var(--rule);
+  }
+  html[data-preview-theme="amrit"][data-preview-page="articles"] :is(button:hover, .topic-card:hover) {
+    background:#263348;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="articles"] .error-panel {
+    background:#302c32;
+    border-color:#927e68;
+  }
+
+  /* Meditation has several intentional surface and illustration colors. */
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] .gurmat-foundation {
+    background:#1d2b38;
+    border-color:#48584e;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] :is(.entrance-breathing, .entrance-attention, .attention-workspace) {
+    background:#1b2639;
+    border-color:#39465b;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] .entrance-simran {
+    background:#24483f;
+    border-color:#527367;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] .room-intro h1 em {
+    color:#b7d1bf;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] .primary-button {
+    background:#b7d1bf;
+    color:#15261f;
+    border-color:#b7d1bf;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="meditation"] .room-mark span:nth-child(3) {
+    background:radial-gradient(circle at 35% 35%,#91aa9e,#486d61);
+  }
+
+  /* Breathing retains a light orb with dark, high-contrast timing text. */
+  html[data-preview-theme][data-preview-page="breathing"] .pacer-copy #phase-detail {
+    color:#304d39;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .pacer-stage[data-mode="manual"] .pacer-copy :is(#phase, #phase-count, #phase-detail) {
+    color:var(--ink);
+  }
+  html[data-preview-theme="amrit"]:is([data-preview-page="breathing"], [data-preview-page="practice-sources"]) :is(.manual-notice, .research-page .gurmat-evidence) {
+    background:#22372f;
+    border-color:#506b58;
+  }
+  html[data-preview-theme="amrit"]:is([data-preview-page="breathing"], [data-preview-page="practice-sources"]) :is(.hold-notice, .research-page .hold-guidance) {
+    background:#352f27;
+    border-color:#807257;
+  }
+  html[data-preview-theme="amrit"]:is([data-preview-page="breathing"], [data-preview-page="practice-sources"]) :is(.page-intro h1 em, .practice-evidence h2 em, .choice-symbol, .research-page .punjabi-summary) {
+    color:#b7d1bf;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .practice-choice:hover {
+    background:#263348;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .practice-choice[aria-pressed="true"] {
+    background:#263a34;
+    border-color:#8da88e;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .phase-sequence li[aria-current="step"] {
+    background:#263a34;
+    color:#e3efd9;
+    border-color:#91a98a;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .controls button {
+    background:#edcc86;
+    color:#17201e;
+    border-color:#edcc86;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .controls :is(.secondary-button, #breathing-stop) {
+    background:#1b2639;
+    color:#edcc86;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] select {
+    border-color:#66788a;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23edcc86' stroke-width='1.6'/%3E%3C/svg%3E");
+  }
+  html[data-preview-theme="amrit"][data-preview-page="breathing"] .pacer-rings {
+    border-color:#87997e;
+    box-shadow:0 0 0 17px #afc4ab12,0 0 0 34px #afc4ab08;
+  }
+
+  html[data-preview-theme="amrit"][data-preview-page="gurmat-breath"] :is(.editorial-note, .full-context .scripture) {
+    background:#22302f;
+    border-color:#546455;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="gurmat-breath"] .gurbani-line {
+    color:#f0dfb6;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="gurmat-breath"] .practice-boundary {
+    background:#24483f;
+    color:#f6f3e8;
+  }
+  html[data-preview-theme="amrit"][data-preview-page="places"] :is(.places-intro .eyebrow, .places-intro em) {
+    color:#edcc86;
+  }
+
+  /* The atmospheric Gurdwara profiles keep their identity in dark mode,
+   * while an explicit Day choice gives their reading text a paper surface. */
+  html[data-preview-theme="day"][data-preview-page="arrival"] body.arrival {
+    background:#f6eee1;
+    color:#453629;
+    --arrival-ink:#453629;
+    --arrival-muted:#6c6054;
+  }
+  html[data-preview-theme="day"][data-preview-page="arrival"] :is(.place-gurmukhi, .place-story>p:not(.eyebrow):not(.source-note)) {
+    color:#594125;
+  }
+  html[data-preview-theme="day"][data-preview-page="arrival"] :is(.place-story, .sources, .arrival-footer a) {
+    border-color:#cdbd9f;
+  }
+}
+@media print {
+  [data-preview-appearance-toggle], .preview-appearance-bar { display:none!important; }
+}

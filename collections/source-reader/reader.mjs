@@ -219,12 +219,17 @@ resume.addEventListener('click', async () => {
     progressStatus.textContent = 'This saved source line is unavailable. The stored record has been kept unchanged.';
   }
 });
-$('source-theme').addEventListener('click', event => {
-  const current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  root.dataset.theme = current === 'dark' ? 'light' : 'dark';
-  event.currentTarget.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
-  event.currentTarget.textContent = root.dataset.theme === 'dark' ? 'Day appearance' : 'Night appearance';
+function syncPreviewAppearance() {
+  const dark = window.GLP_APPEARANCE.get() === 'amrit';
+  root.dataset.theme = dark ? 'dark' : 'light';
+  $('source-theme').setAttribute('aria-pressed', String(dark));
+  $('source-theme').textContent = dark ? 'Day appearance' : 'Night appearance';
+}
+$('source-theme').addEventListener('click', () => {
+  window.GLP_APPEARANCE.set(window.GLP_APPEARANCE.get() === 'amrit' ? 'day' : 'amrit');
 });
+window.addEventListener('glp:appearance', syncPreviewAppearance);
+syncPreviewAppearance();
 $('source-size').addEventListener('change', event => { root.dataset.size = event.target.value; });
 
 async function start() {

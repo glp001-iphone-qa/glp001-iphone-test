@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="amrit">
+<html data-preview-page="home" lang="en" data-theme="amrit">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -9,22 +9,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="A quiet place to read Gurbani, explore its meaning and return to your own reflections.">
-<title>A moment with Gurbani · Preview 6</title>
+<title>A moment with Gurbani · Preview 7</title>
+<script src="qa-appearance.js" integrity="sha384-7+rYoF3k3vFlb/xxW6IpBETlXsBeKvliO36uIA4nFQe2GP/IPAFSTS/8jNjTmt1k" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="css/home.css">
 <link rel="stylesheet" href="qa-home.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="qa-banner.css">
+<link rel="stylesheet" href="qa-appearance.css">
 </head>
 <body class="preview-home" data-theme="amrit">
-<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview"><a href="welcome.html#preview-details">Test preview · Details &amp; updates</a></aside>
+<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview"><a href="start.html#preview-details">Test preview · Details &amp; updates</a></aside>
 
 <a class="skip" href="#destinations">Skip to the library</a>
 <div class="page-shell">
 <header class="home-header">
- <a class="wordmark" href="welcome.html" aria-current="page">GURBANI <span>LEARNING LIBRARY</span></a>
+ <a class="wordmark" href="start.html" aria-current="page">GURBANI <span>LEARNING LIBRARY</span></a>
  <button id="home-theme" type="button" aria-label="Switch to Day appearance" aria-pressed="true">☀ Day</button>
 </header>
+<aside class="preview-update-prompt" aria-label="Library update">
+ <p>The updated library is ready. Finish any open reflection, then load the update.</p>
+ <button id="apply-update" type="button" hidden>Load the updated library</button>
+</aside>
 <main id="home-main">
 <section class="home-hero" aria-labelledby="home-title">
  <p class="opening" lang="pa">ੴ</p>
@@ -51,7 +57,23 @@
   <span class="feature-link">Open Sukhmani Sahib</span>
  </a>
  <div class="reading-links"><a href="full-japji.html">Open Japji Sahib</a><a href="index.html?view=read">Browse all readings</a></div>
- <a class="daily-link" href="hukamnama/index.html"><span class="section-kicker">SRI HARMANDIR SAHIB</span><h2>Daily Hukamnama</h2><p>Read the verified daily selection and return to your reflections.</p></a>
+ <section class="reading-collections" aria-labelledby="salok-collections-title">
+  <h2 id="salok-collections-title">The Salok collections</h2>
+  <div class="reading-collection-grid">
+   <a class="reading-collection-card" href="salok-mahalla9/index.html?bani=salok-mahalla9"><span lang="pa">ਸਲੋਕ ਮਹਲਾ ੯</span><h3>Salok Mahalla 9</h3><p>Guru Tegh Bahadur Ji</p><span class="collection-note">57 Saloks</span></a>
+   <a class="reading-collection-card" href="salok-kabir/index.html?bani=salok-kabir"><span lang="pa">ਭਗਤ ਕਬੀਰ ਜੀ</span><h3>Bhagat Kabir Ji</h3><p>Read the Salok collection</p><span class="collection-note">243 Saloks</span></a>
+   <a class="reading-collection-card" href="salok-farid/index.html?bani=salok-farid"><span lang="pa">ਸ਼ੇਖ ਫਰੀਦ ਜੀ</span><h3>Sheikh Farid Ji</h3><p>Read, understand and reflect</p><span class="collection-note">130 Saloks · Teaching drafts for 1–64</span></a>
+  </div>
+ </section>
+ <section class="reading-collections full-collections" aria-labelledby="full-collections-title">
+  <h2 id="full-collections-title">Read the wider collections</h2>
+  <div class="reading-collection-grid">
+   <a class="reading-collection-card" href="collections/sggs/index.html"><span class="section-kicker">ORIGINAL GURBANI</span><h3>Sri Guru Granth Sahib Ji</h3><p>Read the complete original text, Ang by Ang.</p></a>
+   <a class="reading-collection-card" href="collections/dasam/index.html"><span class="section-kicker">ORIGINAL TEXT</span><h3>Sri Dasam Granth</h3><p>Explore the named source edition and its sections.</p></a>
+  </div>
+ </section>
+ <a class="hukam-card" href="hukamnama/index.html?date=2026-11-27"><span class="section-kicker">LATEST VERIFIED READING</span><h2>Daily Hukamnama</h2><p>27 November 2026 · Sri Harmandir Sahib</p><span class="feature-link">Read the latest verified Hukamnama</span></a>
+ <p class="quiet-link"><a href="hukamnama/index.html">Check today in Amritsar</a></p>
 </section>
 <section class="home-rooms" id="rooms" aria-labelledby="rooms-title">
  <div class="quiet-heading"><p class="smallline">A LITTLE SPACE FOR YOURSELF</p><h2 id="rooms-title">Pause. Be here.</h2></div>
@@ -65,8 +87,6 @@
  <div class="quiet-heading"><p class="smallline">KEEP EXPLORING</p><h2 id="discover-title">Follow your curiosity.</h2></div>
  <div class="discover-list">
   <a href="listen/index.html"><span class="discover-name">Listen Along</span><span class="discover-copy">Original text beside a Gurbani recording</span></a>
-  <a href="collections/sggs/index.html"><span class="discover-name">Sri Guru Granth Sahib Ji</span><span class="discover-copy">Read the original text, Ang by Ang</span></a>
-  <a href="salok-farid/index.html?bani=salok-farid"><span class="discover-name">The Saloks of Farid Ji</span><span class="discover-copy">Read, reflect and explore the teaching drafts</span></a>
   <a href="knowledge/index.html"><span class="discover-name">Wisdom Library</span><span class="discover-copy">Begin with a question, a passage or a teaching</span></a>
  </div>
  <details class="home-details" id="all-spaces"><summary>Everything in the library</summary><p class="details-intro">The full collection is here whenever you want to explore further.</p><div class="shelf-grid"><section><h3>Reading</h3><ul><li><a href="full-japji.html">Japji Sahib</a></li><li><a href="nitnem/index.html?bani=jaap">Jaap Sahib</a></li><li><a href="nitnem/index.html?bani=savaiye">Tav-Prasad Savaiye</a></li><li><a href="nitnem/index.html?bani=chaupai">Benti Chaupai</a></li><li><a href="nitnem/index.html?bani=anand">Anand Sahib</a></li><li><a href="nitnem/index.html?bani=rehras">Rehras Sahib</a></li><li><a href="nitnem/index.html?bani=sohila">Sohila Sahib</a></li><li><a href="salok-mahalla9/index.html?bani=salok-mahalla9">Salok Mahalla 9</a></li><li><a href="salok-kabir/index.html?bani=salok-kabir">Kabir Saloks</a></li><li><a href="salok-farid/index.html?bani=salok-farid">Open the Farid reader</a></li><li><a href="salok-farid/index.html?bani=salok-farid&amp;unit=49">Try Salok 49</a></li><li><a href="salok-farid/index.html?bani=salok-farid&amp;unit=64">Try Salok 64</a></li><li><a href="collections/sggs/index.html?page=1">Open the full SGGS reader</a></li><li><a href="collections/dasam/index.html">Collection overview &amp; Nitnem links</a></li><li><a href="pauri-2-lesson.html">Pauri 2 lesson</a></li></ul></section>
@@ -81,13 +101,13 @@
  <details class="home-details" id="preview-details">
   <summary>Preview details &amp; updates</summary>
   <div class="preview-details-content">
-   <p><strong>Preview 6 · Separate test copy.</strong> Use made-up reflections while trying the preview. Source and teaching review labels remain in each reader.</p>
+   <p><strong>Preview 7 · Separate test copy.</strong> Use made-up reflections while trying the preview. Source and teaching review labels remain in each reader.</p>
    <p><strong>Listen Along:</strong> text selection works now. Embedded YouTube playback still needs the site’s API key connected. A recording link alone does not provide line timings.</p>
-   <p><strong>Daily Hukamnama:</strong> the available verified reading is <a href="hukamnama/index.html?date=2026-11-27">27 November 2026</a>. This preview does not yet publish a new reading automatically.</p>
+   <p><strong>Daily Hukamnama:</strong> the latest verified reading is 27 November 2026. This preview does not yet publish a new reading automatically.</p>
    <p><strong>Farid Ji:</strong> all 130 originals are included, with Punjabi and English teaching drafts for Saloks 1–64. The history chapter and full-corpus research search are still in preparation.</p>
    <p><strong>Your learning:</strong> notes and reading places stay in their own reader on this device. Export learning from its reader to keep a separate backup. Private reading uses your existing PIN.</p>
    <p>To update, finish and save edits in any other tabs, then check below. Use the update controls without clearing website data.</p>
-   <div class="update-actions"><button id="check-update" type="button">Check for an update</button><button id="apply-update" type="button" hidden>Load available update</button></div>
+   <div class="update-actions"><button id="check-update" type="button">Check for an update</button></div>
    <p id="offline-status" role="status" aria-live="polite">Open online to check for an update.</p>
    <p>On iPhone or iPad, open in Safari and use Share, then Add to Home Screen if you want a shortcut.</p>
   </div>
@@ -96,12 +116,12 @@
 </footer>
 </div>
 <nav class="home-dock" aria-label="Library">
- <a href="welcome.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></a>
+ <a href="start.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></a>
  <a href="index.html?view=read"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v15"/></svg><span>Read</span></a>
  <a href="index.html?view=explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a>
  <a href="index.html?view=saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Saved</span></a>
 </nav>
-<script src="qa-home.js" integrity="sha256-W7FV/1DWg/BQhVi0LsIpf4mAKI02cZRVtitMni9pmwU=" crossorigin="anonymous"></script>
-<script src="js/pwa.js" integrity="sha256-fZQFd710r8Zrhgyn9/E1k8GQx0ao5qgvPU7fAOELQ2U=" crossorigin="anonymous"></script>
+<script src="qa-home.js" integrity="sha384-WU2ldCkS/nc9OGcGJtz0W7eQJMx0On0N7Otxmz5bKwCX6EuGQEiOTNNPlVmkSTm8" crossorigin="anonymous"></script>
+<script src="js/pwa.js" integrity="sha384-UlvzbvZ5naE7J9vZtG73KahV4U9bKLnMAoRwE5pYEEI3eCMl+qEFaw9JkkERJ/Ly" crossorigin="anonymous"></script>
 </body>
 </html>

@@ -1,9 +1,9 @@
 {
-  "buildId": "qa6-086c317",
-  "preparedAtUtc": "2026-11-28T22:06:02.508882+00:00",
+  "buildId": "qa7-2a0304b",
+  "preparedAtUtc": "2026-11-28T23:37:32.110219+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
-  "integrationCheckoutHead": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
+  "sourceCommit": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
+  "integrationCheckoutHead": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
@@ -19,14 +19,21 @@
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "c9aac7334836f96d698588ba3e85c940ae03d110",
-  "cacheVersion": "iphone-qa6-086c317-20261128-220602",
+  "previousQaCommit": "511ef920cc8a31ab5c28baf171431dc11739bbb7",
+  "cacheVersion": "iphone-qa7-2a0304b-20261128-233732",
   "sourceRuntimeDigest": "009cc3214280f436319c7a4ecdb2629d920ea920d1bd8128e156325606cf3d61",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
-  "phoneGuide": "welcome.html",
+  "phoneGuide": "start.html",
   "previousGuideAlias": "preview.html",
+  "guideAliases": [
+    "welcome.html",
+    "preview.html"
+  ],
   "previewEntrance": "quiet-home",
   "newVisitorAppearance": "amrit",
+  "previewAppearanceShared": true,
+  "sharedAppearanceKey": "glp001.home.theme",
+  "presentationAdapterBaseline": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
   "fullOriginalCollectionsIncluded": true,
   "privateEncryptedCollectionIncluded": true,
   "privatePinIncluded": false,
@@ -42,9 +49,10 @@
   "dailyAvailableDates": [
     "2026-11-27"
   ],
+  "latestVerifiedHukamnama": "2026-11-27",
   "automaticDailyPublisherEnabled": false,
   "physicalIphoneAcceptance": "NOT_RECORDED",
   "physicalIpadAcceptance": "NOT_RECORDED",
   "familySiteRelease": false,
-  "previewAuthorization": "Founder requested the integrated phone/iPad preview and a return to the quiet navy-and-gold entrance, 28 November 2026."
+  "previewAuthorization": "Founder requested visible Gurbani collection entrances and supplied the shared appearance/latest verified Hukamnama review for the existing phone/iPad preview, 28 November 2026."
 }
