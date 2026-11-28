@@ -6,7 +6,7 @@ Open https://glp001-iphone-qa.github.io/glp001-iphone-test/welcome.html for the 
 
 Exact source provenance and current limitations are in `qa-build.json`. Runtime file digests, script pins, subpath references and overlay adaptations are recorded in `qa-verification.json`.
 
-Previous QA commit: `2e157645aa0ccf473d81bf252a7f7970ab9744e0`. PWA identity, storage keys and source worker behavior are preserved. Only QA labels, noindex metadata, Test PWA names, the preview entrance/appearance and regenerated cache fingerprints are adapted.
+Previous QA commit: `c9aac7334836f96d698588ba3e85c940ae03d110`. PWA identity, storage keys and source worker behavior are preserved. Only QA labels, noindex metadata, Test PWA names, the preview entrance/appearance and regenerated cache fingerprints are adapted.
 
 Rollback restores the complete predecessor runtime in a new commit with a fresh cache version and regenerated hashes. Never force-push or clear device storage.
 

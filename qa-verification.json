@@ -1,8 +1,8 @@
 {
   "packageMarker": "glp001-qa6-static-runtime-v2",
-  "preparedAtUtc": "2026-11-28T22:00:56.634007+00:00",
-  "previousQaCommit": "2e157645aa0ccf473d81bf252a7f7970ab9744e0",
-  "sourceCommit": "8d97a2c031585a189d56feb9e47ff9bca581e1fe",
+  "preparedAtUtc": "2026-11-28T22:06:02.508882+00:00",
+  "previousQaCommit": "c9aac7334836f96d698588ba3e85c940ae03d110",
+  "sourceCommit": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
   "sourceRuntimeFilesSha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "articles/app.bundle.mjs": "eedf42a8c35091dc814e4728d2f7daa7fcca9ec7db5c4aa7c92e967161c25ac1",
@@ -508,7 +508,7 @@
   "physicalDeviceTesting": "NOT_PERFORMED",
   "publishedFilesSha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "ea19a0fbd1fa3b080dc5be40dd739c5833bd64fe6060056ed7c01da13e9887b7",
+    "README.md": "0f5044e6b511ee37d90ccc4701f80a0fbfd9902778fe7e280f8d82fb11bea53a",
     "articles/app.bundle.mjs": "eedf42a8c35091dc814e4728d2f7daa7fcca9ec7db5c4aa7c92e967161c25ac1",
     "articles/app.mjs": "f0b3b240c70ed23388d24d83d06c1f770ced7856a4bab689357e06a4932174b8",
     "articles/article.html": "0649968d29d37da70339e20add7867285ce9fe7c20ae473e4a62eb288ff05257",
@@ -814,8 +814,8 @@
     "psychology/intellectual-humility.html": "fbb59db29c280ad6e2025db115e72960206a0b1c966324779adf54f5f7646dd6",
     "psychology/study.css": "cba1bfba66f02af746bf3acade8b2e734aa38f3ec636252e136a3d2f279d7fce",
     "qa-banner.css": "973a56855b160a332100e39c09d1d7a66e9645c75b7d5296469a5c8a2ea97115",
-    "qa-build.json": "c86b8712bf70441b788001af96038bd14d3c89f89333eeae23b92dab8cd8c12d",
-    "qa-home.css": "8ddcd860ab73256db59fb353b3d48fb3ecfdd486df4aae775e5077d600590134",
+    "qa-build.json": "ff7be4fad7bd6e84fe34ff1d6a68e3a3504728310770a9f141b1c368a14a31eb",
+    "qa-home.css": "5f71e5caf24c032c99bdf657a1e08275ee90d43e2f64cfa630e2f6425d029e18",
     "qa-home.js": "5bb155ff50d683f0508558b42ec2297f8980288d36719455b62b4c9e2f699b05",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
     "salok-farid/data/library.json": "f239e62d2e55fb54c060d827f3596b94ca85ccf3833fa4525315684788ac538c",
@@ -832,7 +832,7 @@
     "salok-mahalla9/learning/course.complete.json": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
     "simran.html": "7c6edab170451cfcea68546e24aaedef7e1908ab6b3fe5651e1d050c10bc3b75",
     "sukhmani.html": "7298d95cda84664e6a894e464f730392d36449cf9839ae9c04be6e16934df3ae",
-    "sw.js": "68669fe06990d4a25550cb65306e7896a55b0830ccafb865a94dcc5b352b7ac1",
+    "sw.js": "be4a23389dba4118c9a92fe35ba0565895424db101ae564187aba1a030349a51",
     "vendor/opengranth/LICENSE": "7c8ad948da650fdec6bca1dc769a1a80f8cdf527f9248e1df56aed46e75c3dc2",
     "vendor/opengranth/NOTICE": "7b2776c739ed3baa5e424597ad2b304d729dd2dfb87b657deffe3ef06e8155bf",
     "welcome.html": "e342780bf18e0160d313a184c1daef7ce0ab23ea5c238804c23b369a9610752d"
