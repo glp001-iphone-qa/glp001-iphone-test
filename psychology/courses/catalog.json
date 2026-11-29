@@ -1,0 +1,2186 @@
+{
+  "schema": "glp.mind.courses.v1",
+  "buildDate": "2026-11-29",
+  "editorialStatus": "AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING",
+  "languages": [
+    "en",
+    "pa"
+  ],
+  "moduleCount": 70,
+  "htmlPages": 152,
+  "sourceCount": 236,
+  "englishTeachingWords": 86065,
+  "punjabiTeachingCharacters": 340297,
+  "courses": [
+    {
+      "id": "aa-core-course",
+      "title": {
+        "en": "AA core study: understanding, action, and service",
+        "pa": "ਏਏ ਦਾ ਮੂਲ ਅਧਿਐਨ: ਸਮਝ, ਅਮਲ ਅਤੇ ਸੇਵਾ"
+      },
+      "moduleCount": 26,
+      "modules": [
+        {
+          "id": "aa-core-orientation",
+          "title": {
+            "en": "How to study AA deeply without confusing its roles",
+            "pa": "ਏਏ ਨੂੰ ਡੂੰਘਾਈ ਨਾਲ ਪੜ੍ਹਨਾ ਅਤੇ ਭੂਮਿਕਾਵਾਂ ਨੂੰ ਵੱਖ ਸਮਝਣਾ"
+          },
+          "summary": {
+            "en": "Build a clear reading method, distinguish experience from evidence, and decide what learning can and cannot establish.",
+            "pa": "ਪੜ੍ਹਨ ਦਾ ਸਪੱਸ਼ਟ ਢੰਗ ਬਣਾਓ, ਅਨੁਭਵ ਅਤੇ ਖੋਜੀ ਸਬੂਤ ਦਾ ਫ਼ਰਕ ਸਮਝੋ, ਅਤੇ ਜਾਣੋ ਕਿ ਸਿੱਖਣ ਨਾਲ ਕੀ ਸਾਬਤ ਹੁੰਦਾ ਹੈ ਤੇ ਕੀ ਨਹੀਂ।"
+          },
+          "englishTeachingWords": 1337,
+          "punjabiTeachingCharacters": 5523,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Preface and Forewords, pp. xi–xxiv",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Orientation to the official edition; the core reading begins after this introductory material.",
+                "pa": "ਅਧਿਕਾਰਤ ਐਡੀਸ਼ਨ ਦੀ ਜਾਣ-ਪਛਾਣ; ਮੂਲ ਪੜ੍ਹਾਈ ਇਸ ਮੁੱਢਲੀ ਸਮੱਗਰੀ ਤੋਂ ਅੱਗੇ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-doctors-opinion",
+          "title": {
+            "en": "The Doctor's Opinion: a historical model and a present-day reading",
+            "pa": "ਡਾਕਟਰ ਦੀ ਰਾਏ: ਇਤਿਹਾਸਕ ਮਾਡਲ ਅਤੇ ਅੱਜ ਦੀ ਪੜ੍ਹਾਈ"
+          },
+          "summary": {
+            "en": "Examine what a model explains, what it leaves open, and how to use it without turning a historical description into diagnosis.",
+            "pa": "ਵੇਖੋ ਕਿ ਮਾਡਲ ਕੀ ਸਮਝਾਉਂਦਾ, ਕੀ ਖੁੱਲ੍ਹਾ ਛੱਡਦਾ ਅਤੇ ਇਤਿਹਾਸਕ ਵਰਣਨ ਨੂੰ ਤਸ਼ਖੀਸ ਬਣਾਏ ਬਿਨਾਂ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1510,
+          "punjabiTeachingCharacters": 6476,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "The Doctor's Opinion, pp. xxv–xxxii",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned in full as introductory primary reading; these Roman-numbered pages are outside pages 1–164.",
+                "pa": "ਮੁੱਢਲੀ ਮੂਲ ਲਿਖਤ ਵਜੋਂ ਪੂਰੀ ਪੜ੍ਹੋ; ਰੋਮਨ ਨੰਬਰਾਂ ਵਾਲੇ ਇਹ ਸਫ਼ੇ 1–164 ਤੋਂ ਬਾਹਰ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-bills-story",
+          "title": {
+            "en": "Bill's Story: learning from testimony without copying a life",
+            "pa": "ਬਿਲ ਦੀ ਕਹਾਣੀ: ਜੀਵਨ ਦੀ ਨਕਲ ਕੀਤੇ ਬਿਨਾਂ ਅਨੁਭਵ ਤੋਂ ਸਿੱਖਣਾ"
+          },
+          "summary": {
+            "en": "Learn how identification, selective attention, hope, and changed action can be studied through a personal account.",
+            "pa": "ਸਿੱਖੋ ਕਿ ਨਿੱਜੀ ਵਰਣਨ ਰਾਹੀਂ ਸਾਂਝ ਪਛਾਣਨਾ, ਚੋਣਵਾਂ ਧਿਆਨ, ਆਸ ਅਤੇ ਬਦਲੇ ਅਮਲ ਨੂੰ ਕਿਵੇਂ ਸਮਝਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1542,
+          "punjabiTeachingCharacters": 6033,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 1, Bill's Story, pp. 1–16",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "The original narrative is assigned here; this unit teaches its principles and ways of reading testimony without retelling the story. The chapter includes descriptions of suicide and suicidal thoughts (pp. 6 and 16). You may pause or skip those passages. If you need support now, use Finding urgent help in the course navigation.",
+                "pa": "ਇੱਥੇ ਮੂਲ ਵਰਣਨ ਪੜ੍ਹਨ ਲਈ ਦਿੱਤਾ ਹੈ; ਇਕਾਈ ਕਹਾਣੀ ਮੁੜ ਸੁਣਾਏ ਬਿਨਾਂ ਇਸ ਦੇ ਅਸੂਲ ਅਤੇ ਨਿੱਜੀ ਅਨੁਭਵ ਪੜ੍ਹਨ ਦੇ ਢੰਗ ਸਿਖਾਉਂਦੀ ਹੈ। ਅਧਿਆਇ ਵਿੱਚ ਖ਼ੁਦਕੁਸ਼ੀ ਅਤੇ ਖ਼ੁਦਕੁਸ਼ੀ ਦੇ ਵਿਚਾਰਾਂ ਦੇ ਵਰਣਨ ਹਨ (ਸਫ਼ੇ 6 ਅਤੇ 16)। ਤੁਸੀਂ ਰੁਕ ਸਕਦੇ ਹੋ ਜਾਂ ਉਹ ਅੰਸ਼ ਛੱਡ ਸਕਦੇ ਹੋ। ਜੇ ਹੁਣ ਸਹਾਇਤਾ ਚਾਹੀਦੀ ਹੈ, ਕੋਰਸ ਦੇ ਨੈਵੀਗੇਸ਼ਨ ਵਿੱਚ ‘ਤੁਰੰਤ ਮਦਦ ਲੱਭੋ’ ਲਿੰਕ ਵਰਤੋ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-solution",
+          "title": {
+            "en": "There Is a Solution: connection, a program, and a change of direction",
+            "pa": "ਇੱਕ ਹੱਲ ਹੈ: ਜੁੜਾਅ, ਅਮਲ ਦਾ ਪ੍ਰੋਗਰਾਮ ਅਤੇ ਦਿਸ਼ਾ ਦੀ ਤਬਦੀਲੀ"
+          },
+          "summary": {
+            "en": "Study why shared experience and a proposed way of living are related but different, and how an invitation becomes a practical commitment.",
+            "pa": "ਸਮਝੋ ਕਿ ਸਾਂਝਾ ਅਨੁਭਵ ਅਤੇ ਜੀਵਨ ਦਾ ਪੇਸ਼ ਕੀਤਾ ਢੰਗ ਜੁੜੇ ਹੋਏ ਪਰ ਵੱਖ ਕਿਵੇਂ ਹਨ, ਅਤੇ ਸੱਦਾ ਅਮਲੀ ਵਚਨਬੱਧਤਾ ਕਿਵੇਂ ਬਣਦਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1420,
+          "punjabiTeachingCharacters": 5597,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 2, There Is a Solution, pp. 17–29",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "The entire chapter is assigned. The lesson independently examines the difference between shared experience and a workable recovery arrangement.",
+                "pa": "ਪੂਰਾ ਅਧਿਆਇ ਪੜ੍ਹਨ ਲਈ ਦਿੱਤਾ ਹੈ। ਪਾਠ ਸੁਤੰਤਰ ਤੌਰ ਤੇ ਸਾਂਝੇ ਅਨੁਭਵ ਅਤੇ ਕੰਮ ਕਰਨ ਯੋਗ ਰਿਕਵਰੀ-ਪ੍ਰਬੰਧ ਦਾ ਫ਼ਰਕ ਵੇਖਦਾ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-more-about-alcoholism",
+          "title": {
+            "en": "More About Alcoholism: examine the reasoning before the decision",
+            "pa": "ਹੋਰ ਅਲਕੋਹਲਿਜ਼ਮ ਬਾਰੇ: ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਸੋਚ ਜਾਂਚੋ"
+          },
+          "summary": {
+            "en": "Study bargaining, selective recall, and the difference between knowing a risk and responding to it, using an original decision analysis.",
+            "pa": "ਮੂਲ ਫ਼ੈਸਲਾ-ਵਿਸ਼ਲੇਸ਼ਣ ਰਾਹੀਂ ਸੌਦੇਬਾਜ਼ੀ, ਚੋਣਵੀਂ ਯਾਦ ਅਤੇ ਖ਼ਤਰਾ ਜਾਣਨ ਤੇ ਉਸ ਮੁਤਾਬਕ ਅਮਲ ਕਰਨ ਦਾ ਫ਼ਰਕ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1629,
+          "punjabiTeachingCharacters": 6154,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 3, More About Alcoholism, pp. 30–43",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Read the whole assigned chapter. The decision examples and analytical sequence here are newly written, not the chapter's stories.",
+                "pa": "ਪੂਰਾ ਨਿਰਧਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਇੱਥੇ ਫ਼ੈਸਲਿਆਂ ਦੀਆਂ ਮਿਸਾਲਾਂ ਅਤੇ ਵਿਸ਼ਲੇਸ਼ਣ-ਲੜੀ ਨਵੀਂ ਲਿਖੀ ਹੈ, ਅਧਿਆਇ ਦੀਆਂ ਕਹਾਣੀਆਂ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-agnostics",
+          "title": {
+            "en": "We Agnostics: belief, openness, and honest participation",
+            "pa": "ਵੀ ਅਗਨੌਸਟਿਕਸ: ਵਿਸ਼ਵਾਸ, ਖੁੱਲ੍ਹਾਪਣ ਅਤੇ ਇਮਾਨਦਾਰ ਭਾਗੀਦਾਰੀ"
+          },
+          "summary": {
+            "en": "Read AA's spiritual argument accurately while distinguishing understanding, willingness, belief, and freedom of conscience.",
+            "pa": "ਏਏ ਦੀ ਆਤਮਿਕ ਦਲੀਲ ਸਹੀ ਪੜ੍ਹੋ ਅਤੇ ਸਮਝ, ਤਿਆਰੀ, ਵਿਸ਼ਵਾਸ ਤੇ ਅੰਤਰ-ਆਤਮਾ ਦੀ ਆਜ਼ਾਦੀ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1566,
+          "punjabiTeachingCharacters": 6157,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 4, We Agnostics, pp. 44–57",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Read the complete assigned chapter as AA's spiritual argument. This independent lesson analyzes how to engage it without pretending agreement.",
+                "pa": "ਪੂਰਾ ਅਧਿਆਇ ਏਏ ਦੀ ਆਤਮਿਕ ਦਲੀਲ ਵਜੋਂ ਪੜ੍ਹੋ। ਇਹ ਸੁਤੰਤਰ ਪਾਠ ਸਹਿਮਤੀ ਦਾ ਨਾਟਕ ਕੀਤੇ ਬਿਨਾਂ ਉਸ ਨਾਲ ਸੰਵਾਦ ਕਰਨਾ ਸਿਖਾਉਂਦਾ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-01",
+          "title": {
+            "en": "Step One: a clear limit can make action possible",
+            "pa": "ਪਹਿਲਾ ਕਦਮ: ਸਪੱਸ਼ਟ ਹੱਦ ਅਮਲ ਸੰਭਵ ਕਰ ਸਕਦੀ ਹੈ"
+          },
+          "summary": {
+            "en": "Examine powerlessness over alcohol and unmanageability without turning them into global helplessness or a judgment of worth.",
+            "pa": "ਸ਼ਰਾਬ ਉੱਤੇ ਬੇਬਸੀ ਅਤੇ ਜੀਵਨ ਦੇ ਬੇਸੰਭਾਲਪਣ ਨੂੰ ਪੂਰੀ ਲਾਚਾਰੀ ਜਾਂ ਵਿਅਕਤੀ ਦੀ ਕੀਮਤ ਦਾ ਫ਼ੈਸਲਾ ਬਣਾਏ ਬਿਨਾਂ ਜਾਂਚੋ।"
+          },
+          "englishTeachingWords": 1187,
+          "punjabiTeachingCharacters": 4488,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapters 1–3, pp. 1–43; Step list, pp. 58–60",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Overlapping assigned reading for Step One's recognition theme; these chapters are also assigned in their own units.",
+                "pa": "ਪਹਿਲੇ ਕਦਮ ਦੀ ਪਛਾਣ ਲਈ ਦੁਹਰਾਈ ਪੜ੍ਹਾਈ; ਇਹ ਅਧਿਆਇ ਆਪਣੀਆਂ ਇਕਾਈਆਂ ਵਿੱਚ ਵੀ ਦਿੱਤੇ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-02",
+          "title": {
+            "en": "Step Two: hope that does not require pretending certainty",
+            "pa": "ਦੂਜਾ ਕਦਮ: ਨਕਲੀ ਨਿਸ਼ਚਿਤਤਾ ਬਿਨਾਂ ਆਸ"
+          },
+          "summary": {
+            "en": "Explore help beyond isolated self-reliance, the difference between hope and a guarantee, and trust that can be examined.",
+            "pa": "ਇਕੱਲੀ ਸਵੈ-ਨਿਰਭਰਤਾ ਤੋਂ ਬਾਹਰ ਸਹਾਰਾ, ਆਸ ਅਤੇ ਗਾਰੰਟੀ ਦਾ ਫ਼ਰਕ ਅਤੇ ਜਾਂਚਿਆ ਜਾ ਸਕਣ ਵਾਲਾ ਭਰੋਸਾ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1193,
+          "punjabiTeachingCharacters": 4435,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapters 2 and 4, pp. 17–29 and 44–57; Step list, pp. 58–60",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Overlapping reading for the themes of a proposed solution and belief; no additional chapter reconstruction is supplied.",
+                "pa": "ਹੱਲ ਅਤੇ ਵਿਸ਼ਵਾਸ ਲਈ ਦੁਹਰਾਈ ਪੜ੍ਹਾਈ; ਅਧਿਆਇ ਦਾ ਵਾਧੂ ਮੁੜ-ਨਿਰਮਾਣ ਨਹੀਂ ਦਿੱਤਾ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-03",
+          "title": {
+            "en": "Step Three: choose a direction and practice it",
+            "pa": "ਤੀਜਾ ਕਦਮ: ਦਿਸ਼ਾ ਚੁਣੋ ਅਤੇ ਉਸ ਤੇ ਅਮਲ ਕਰੋ"
+          },
+          "summary": {
+            "en": "Distinguish a decision from passivity, a commitment from compliance, and responsibility for action from control of outcomes.",
+            "pa": "ਫ਼ੈਸਲੇ ਨੂੰ ਨਿਸ਼ਕ੍ਰਿਯਤਾ, ਵਚਨਬੱਧਤਾ ਨੂੰ ਆਗਿਆਕਾਰੀ ਅਤੇ ਆਪਣੇ ਅਮਲ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਨਤੀਜਿਆਂ ਦੇ ਨਿਯੰਤਰਣ ਤੋਂ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1416,
+          "punjabiTeachingCharacters": 5396,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 5, How It Works, pp. 58–63",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned opening of Chapter 5, including the Step map and decision theme; Step Four continues the chapter in its own unit.",
+                "pa": "ਅਧਿਆਇ ਪੰਜ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਕਦਮਾਂ ਦਾ ਨਕਸ਼ਾ ਅਤੇ ਫ਼ੈਸਲੇ ਦਾ ਵਿਸ਼ਾ ਪੜ੍ਹੋ; ਚੌਥੇ ਕਦਮ ਦੀ ਇਕਾਈ ਅਧਿਆਇ ਅੱਗੇ ਲੈਂਦੀ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-04",
+          "title": {
+            "en": "Step Four: build an accurate inventory of patterns and conduct",
+            "pa": "ਚੌਥਾ ਕਦਮ: ਪੈਟਰਨ ਅਤੇ ਵਰਤਾਰੇ ਦੀ ਸਹੀ ਪੜਤਾਲ ਬਣਾਓ"
+          },
+          "summary": {
+            "en": "Work through resentment, fear, relationships, needs, and chosen conduct using a full fictional analysis that separates responsibility from blame.",
+            "pa": "ਪੂਰੇ ਕਲਪਿਤ ਵਿਸ਼ਲੇਸ਼ਣ ਨਾਲ ਰੰਜਿਸ਼, ਡਰ, ਰਿਸ਼ਤੇ, ਲੋੜਾਂ ਅਤੇ ਚੁਣਿਆ ਵਰਤਾਰਾ ਵੇਖੋ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਦੋਸ਼ ਤੋਂ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1739,
+          "punjabiTeachingCharacters": 6454,
+          "sectionCount": 8,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 5, How It Works, pp. 63–71",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned inventory discussion, overlapping the decision transition on page 63. The example and questions below are independently authored.",
+                "pa": "ਨਿਰਧਾਰਤ ਪੜਤਾਲ-ਚਰਚਾ; ਸਫ਼ਾ 63 ਦੇ ਫ਼ੈਸਲੇ ਵਾਲੇ ਮੋੜ ਨਾਲ ਦੁਹਰਾਈ ਹੈ। ਹੇਠਲੀ ਮਿਸਾਲ ਅਤੇ ਸਵਾਲ ਸੁਤੰਤਰ ਲਿਖੇ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-05",
+          "title": {
+            "en": "Step Five: truthful disclosure with a chosen listener",
+            "pa": "ਪੰਜਵਾਂ ਕਦਮ: ਚੁਣੇ ਸੁਣਨ ਵਾਲੇ ਨਾਲ ਸੱਚਾ ਖੁਲਾਸਾ"
+          },
+          "summary": {
+            "en": "Move from private examination to an honest, bounded conversation that names patterns without turning disclosure into exposure or punishment.",
+            "pa": "ਨਿੱਜੀ ਪੜਤਾਲ ਤੋਂ ਇਮਾਨਦਾਰ ਹੱਦਾਂ ਵਾਲੀ ਗੱਲ ਵੱਲ ਜਾਓ ਜੋ ਪੈਟਰਨ ਦੱਸੇ ਪਰ ਖੁਲਾਸੇ ਨੂੰ ਨੰਗੇਪਣ ਜਾਂ ਸਜ਼ਾ ਨਾ ਬਣਾਏ।"
+          },
+          "englishTeachingWords": 1266,
+          "punjabiTeachingCharacters": 4839,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, pp. 72–75",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned opening of Into Action on disclosure and review. The preparation method and case here are original.",
+                "pa": "ਇੰਟੂ ਐਕਸ਼ਨ ਦੀ ਖੁਲਾਸੇ ਅਤੇ ਸਮੀਖਿਆ ਵਾਲੀ ਸ਼ੁਰੂਆਤ ਪੜ੍ਹੋ। ਇੱਥੇ ਤਿਆਰੀ ਦਾ ਢੰਗ ਅਤੇ ਮਾਮਲਾ ਮੂਲ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-06",
+          "title": {
+            "en": "Step Six: become willing to relinquish a familiar pattern",
+            "pa": "ਛੇਵਾਂ ਕਦਮ: ਜਾਣੇ-ਪਛਾਣੇ ਪੈਟਰਨ ਨੂੰ ਛੱਡਣ ਲਈ ਤਿਆਰ ਹੋਣਾ"
+          },
+          "summary": {
+            "en": "Examine ambivalence, the short-term appeal of a pattern, and willingness that does not require perfection or self-rejection.",
+            "pa": "ਦੋਹਰੇ ਮਨ, ਪੈਟਰਨ ਦੇ ਤੁਰੰਤ ਖਿੱਚ ਵਾਲੇ ਲਾਭ ਅਤੇ ਪੂਰਨਤਾ ਜਾਂ ਆਪਣੇ ਆਪ ਦੀ ਰੱਦਗੀ ਬਿਨਾਂ ਤਿਆਰੀ ਨੂੰ ਜਾਂਚੋ।"
+          },
+          "englishTeachingWords": 1179,
+          "punjabiTeachingCharacters": 4220,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, pp. 75–76",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned transition after disclosure into readiness; it overlaps the neighboring Step units because the source treats these transitions closely.",
+                "pa": "ਖੁਲਾਸੇ ਤੋਂ ਤਿਆਰੀ ਵੱਲ ਮੋੜ ਪੜ੍ਹੋ; ਮੂਲ ਲਿਖਤ ਵਿੱਚ ਨੇੜੇ ਹੋਣ ਕਰਕੇ ਪਾਸਲੇ ਕਦਮਾਂ ਨਾਲ ਸਫ਼ੇ ਦੁਹਰਾਏ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-07",
+          "title": {
+            "en": "Step Seven: humility, asking, and cooperation with change",
+            "pa": "ਸੱਤਵਾਂ ਕਦਮ: ਨਿਮਰਤਾ, ਬੇਨਤੀ ਅਤੇ ਤਬਦੀਲੀ ਨਾਲ ਸਹਿਯੋਗ"
+          },
+          "summary": {
+            "en": "Explore humility as an accurate relationship to strengths, limits, and help, rather than inferiority or passive waiting.",
+            "pa": "ਨਿਮਰਤਾ ਨੂੰ ਘਟੀਆ ਹੋਣ ਜਾਂ ਬੈਠੇ ਉਡੀਕਣ ਦੀ ਥਾਂ ਤਾਕਤਾਂ, ਹੱਦਾਂ ਅਤੇ ਮਦਦ ਨਾਲ ਸਹੀ ਰਿਸ਼ਤਾ ਵਜੋਂ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1165,
+          "punjabiTeachingCharacters": 4220,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, p. 76",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned short Step Seven passage, overlapping Steps Six and Eight. The extended lesson supplies independent interpretation and cases, not an expanded reproduction.",
+                "pa": "ਛੇਵੇਂ ਅਤੇ ਅੱਠਵੇਂ ਨਾਲ ਦੁਹਰਾਉਂਦਾ ਸੱਤਵੇਂ ਕਦਮ ਦਾ ਛੋਟਾ ਹਿੱਸਾ ਪੜ੍ਹੋ। ਵਿਸਤ੍ਰਿਤ ਪਾਠ ਸੁਤੰਤਰ ਵਿਆਖਿਆ ਅਤੇ ਮਿਸਾਲਾਂ ਦਿੰਦਾ ਹੈ, ਮੂਲ ਦਾ ਫੈਲਾਇਆ ਮੁੜ-ਲੇਖਨ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-08",
+          "title": {
+            "en": "Step Eight: identify harm and become willing to repair it",
+            "pa": "ਅੱਠਵਾਂ ਕਦਮ: ਨੁਕਸਾਨ ਪਛਾਣੋ ਅਤੇ ਸੁਧਾਰ ਲਈ ਤਿਆਰ ਹੋਵੋ"
+          },
+          "summary": {
+            "en": "Prepare an accurate account of affected people and actual harms while keeping willingness, readiness, and contact separate.",
+            "pa": "ਪ੍ਰਭਾਵਿਤ ਲੋਕਾਂ ਅਤੇ ਅਸਲ ਨੁਕਸਾਨਾਂ ਦਾ ਸਹੀ ਵਰਣਨ ਤਿਆਰ ਕਰੋ ਅਤੇ ਤਿਆਰੀ, ਤੁਰੰਤ ਤਿਆਰ ਹੋਣਾ ਤੇ ਸੰਪਰਕ ਵੱਖ ਰੱਖੋ।"
+          },
+          "englishTeachingWords": 1205,
+          "punjabiTeachingCharacters": 4408,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, p. 76 and transition to p. 77",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned preparation for amends; this overlaps the following Step Nine reading. Listing is not an instruction to make immediate contact.",
+                "pa": "ਅਮੈਂਡਜ਼ ਦੀ ਤਿਆਰੀ ਪੜ੍ਹੋ; ਅਗਲੇ ਨੌਵੇਂ ਕਦਮ ਨਾਲ ਸਫ਼ੇ ਦੁਹਰਾਏ ਹਨ। ਸੂਚੀ ਬਣਾਉਣਾ ਤੁਰੰਤ ਸੰਪਰਕ ਦੀ ਹਦਾਇਤ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-09",
+          "title": {
+            "en": "Step Nine: repair harm without creating another injury",
+            "pa": "ਨੌਵਾਂ ਕਦਮ: ਨਵਾਂ ਨੁਕਸਾਨ ਬਣਾਏ ਬਿਨਾਂ ਸੁਧਾਰ ਕਰੋ"
+          },
+          "summary": {
+            "en": "Plan proportionate repair that serves the affected person, respects consent and boundaries, and does not demand forgiveness.",
+            "pa": "ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਦੇ ਹਿੱਤ ਵਾਲਾ ਅਨੁਪਾਤੀ ਸੁਧਾਰ ਬਣਾਓ ਜੋ ਸਹਿਮਤੀ ਅਤੇ ਹੱਦਾਂ ਮੰਨੇ ਅਤੇ ਮਾਫ਼ੀ ਦੀ ਮੰਗ ਨਾ ਕਰੇ।"
+          },
+          "englishTeachingWords": 1456,
+          "punjabiTeachingCharacters": 5585,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, pp. 76–84",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned amends discussion and the passage of hoped-for changes; pages overlap preparation and continuing-inventory units.",
+                "pa": "ਅਮੈਂਡਜ਼ ਅਤੇ ਉਮੀਦ ਵਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਹਿੱਸਾ ਪੜ੍ਹੋ; ਸਫ਼ੇ ਤਿਆਰੀ ਅਤੇ ਜਾਰੀ ਪੜਤਾਲ ਵਾਲੀਆਂ ਇਕਾਈਆਂ ਨਾਲ ਦੁਹਰਾਏ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-10",
+          "title": {
+            "en": "Step Ten: notice, acknowledge, and correct in daily life",
+            "pa": "ਦਸਵਾਂ ਕਦਮ: ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਵੇਖੋ, ਮੰਨੋ ਅਤੇ ਸੋਧੋ"
+          },
+          "summary": {
+            "en": "Build a bounded daily review that catches patterns early, supports prompt responsibility, and avoids turning reflection into constant self-surveillance.",
+            "pa": "ਹੱਦਾਂ ਵਾਲੀ ਰੋਜ਼ਾਨਾ ਸਮੀਖਿਆ ਬਣਾਓ ਜੋ ਪੈਟਰਨ ਪਹਿਲਾਂ ਪਛਾਣੇ, ਛੇਤੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲਿਆਵੇ ਅਤੇ ਚਿੰਤਨ ਨੂੰ ਲਗਾਤਾਰ ਆਪਣੀ ਨਿਗਰਾਨੀ ਨਾ ਬਣਾਏ।"
+          },
+          "englishTeachingWords": 1421,
+          "punjabiTeachingCharacters": 5179,
+          "sectionCount": 8,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, pp. 84–85",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned continuing-inventory passage, overlapping the end of amends and the beginning of Step Eleven.",
+                "pa": "ਜਾਰੀ ਪੜਤਾਲ ਵਾਲਾ ਹਿੱਸਾ ਪੜ੍ਹੋ; ਅਮੈਂਡਜ਼ ਦੇ ਅੰਤ ਅਤੇ ਗਿਆਰਵੇਂ ਦੀ ਸ਼ੁਰੂਆਤ ਨਾਲ ਦੁਹਰਾਈ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-11",
+          "title": {
+            "en": "Step Eleven: prayer, meditation, and a considered response",
+            "pa": "ਗਿਆਰਵਾਂ ਕਦਮ: ਪ੍ਰਾਰਥਨਾ, ਧਿਆਨ ਅਤੇ ਸੋਚਿਆ ਜਵਾਬ"
+          },
+          "summary": {
+            "en": "Study spiritual attention and daily reflection without demanding a blank mind, a supernatural certainty, or a particular emotional state.",
+            "pa": "ਖਾਲੀ ਮਨ, ਅਲੌਕਿਕ ਨਿਸ਼ਚਿਤਤਾ ਜਾਂ ਖਾਸ ਭਾਵਨਾ ਦੀ ਮੰਗ ਬਿਨਾਂ ਆਤਮਿਕ ਧਿਆਨ ਅਤੇ ਰੋਜ਼ ਦੇ ਚਿੰਤਨ ਨੂੰ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1403,
+          "punjabiTeachingCharacters": 5037,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 6, Into Action, pp. 85–88",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Assigned prayer and meditation discussion, including morning and evening reflection; the practice below is original and optional.",
+                "pa": "ਪ੍ਰਾਰਥਨਾ, ਧਿਆਨ ਅਤੇ ਸਵੇਰ-ਸ਼ਾਮ ਚਿੰਤਨ ਵਾਲਾ ਹਿੱਸਾ ਪੜ੍ਹੋ; ਹੇਠਲਾ ਅਭਿਆਸ ਮੂਲ ਅਤੇ ਚੋਣਵਾਂ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-step-12",
+          "title": {
+            "en": "Step Twelve: carrying a message and living the principles",
+            "pa": "ਬਾਰ੍ਹਵਾਂ ਕਦਮ: ਸੰਦੇਸ਼ ਸਾਂਝਾ ਕਰਨਾ ਅਤੇ ਅਸੂਲਾਂ ਅਨੁਸਾਰ ਜੀਉਣਾ"
+          },
+          "summary": {
+            "en": "Explore spiritual change, useful service and everyday conduct without making another person's recovery your responsibility.",
+            "pa": "ਆਤਮਿਕ ਬਦਲਾਅ, ਲਾਭਦਾਇਕ ਸੇਵਾ ਅਤੇ ਰੋਜ਼ਾਨਾ ਵਿਹਾਰ ਨੂੰ ਸਮਝੋ, ਪਰ ਦੂਜੇ ਵਿਅਕਤੀ ਦੀ ਰਿਕਵਰੀ ਨੂੰ ਆਪਣੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਾ ਬਣਾਓ।"
+          },
+          "englishTeachingWords": 1469,
+          "punjabiTeachingCharacters": 6100,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 7, pp. 89–103",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "Chapter 7 is assigned here for the message-and-service theme and again in the sponsorship unit for a different learning purpose. This is original teaching, not a page-by-page reconstruction.",
+                "pa": "ਸੱਤਵਾਂ ਅਧਿਆਇ ਇੱਥੇ ਸੰਦੇਸ਼ ਅਤੇ ਸੇਵਾ ਲਈ ਅਤੇ ਸਪਾਂਸਰਸ਼ਿਪ ਵਾਲੀ ਇਕਾਈ ਵਿੱਚ ਵੱਖਰੇ ਉਦੇਸ਼ ਲਈ ਦਿੱਤਾ ਹੈ। ਇਹ ਮੂਲ ਸਿੱਖਿਆ ਹੈ, ਸਫ਼ਾ-ਦਰ-ਸਫ਼ਾ ਮੁੜ ਰਚਨਾ ਨਹੀਂ।"
+              }
+            },
+            {
+              "work": "Twelve Steps and Twelve Traditions",
+              "range": "Step Twelve, pp. 106–125",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "The separate Step Twelve essay is assigned as a companion to the original teaching; the full essay was not inspected for this course.",
+                "pa": "ਬਾਰ੍ਹਵੇਂ ਕਦਮ ਦਾ ਵੱਖਰਾ ਲੇਖ ਮੂਲ ਸਿੱਖਿਆ ਦੇ ਸਾਥੀ ਵਜੋਂ ਦਿੱਤਾ ਹੈ; ਇਸ ਕੋਰਸ ਲਈ ਪੂਰਾ ਲੇਖ ਨਹੀਂ ਵੇਖਿਆ ਗਿਆ।"
+              }
+            },
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Appendix II, pp. 567–568",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "A supplementary reading outside the first 164 pages, relevant to gradual spiritual change.",
+                "pa": "ਪਹਿਲੇ 164 ਸਫ਼ਿਆਂ ਤੋਂ ਬਾਹਰ ਦੀ ਵਾਧੂ ਪੜ੍ਹਤ, ਜੋ ਹੌਲੀ ਆਤਮਿਕ ਤਬਦੀਲੀ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-working-with-others",
+          "title": {
+            "en": "Working with others: sponsorship, consent and useful support",
+            "pa": "ਹੋਰਾਂ ਨਾਲ ਕੰਮ: ਸਪਾਂਸਰਸ਼ਿਪ, ਸਹਿਮਤੀ ਅਤੇ ਲਾਭਦਾਇਕ ਸਹਾਇਤਾ"
+          },
+          "summary": {
+            "en": "Study how a continuing peer relationship can support recovery while preserving choice, honest limits and access to other kinds of care.",
+            "pa": "ਸਿੱਖੋ ਕਿ ਸਾਥੀਆਂ ਦਾ ਲਗਾਤਾਰ ਰਿਸ਼ਤਾ ਚੋਣ, ਸੱਚੀਆਂ ਹੱਦਾਂ ਅਤੇ ਹੋਰ ਸੰਭਾਲ ਤੱਕ ਪਹੁੰਚ ਕਾਇਮ ਰੱਖਦਿਆਂ ਰਿਕਵਰੀ ਨੂੰ ਕਿਵੇਂ ਸਹਾਰ ਸਕਦਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1566,
+          "punjabiTeachingCharacters": 6816,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 7, pp. 89–103",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "This assignment covers the whole chapter as a primary reading. The course teaching develops a contemporary peer-support analysis and does not reproduce the chapter's stories, sequence or historical instructions.",
+                "pa": "ਇਹ ਪੜ੍ਹਤ ਪੂਰਾ ਅਧਿਆਇ ਮੁੱਢਲੇ ਸਰੋਤ ਵਜੋਂ ਦਿੰਦੀ ਹੈ। ਕੋਰਸ ਦੀ ਸਿੱਖਿਆ ਅੱਜ ਦੇ ਸਾਥੀ ਸਹਿਯੋਗ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ; ਅਧਿਆਇ ਦੀਆਂ ਕਹਾਣੀਆਂ, ਕ੍ਰਮ ਜਾਂ ਇਤਿਹਾਸਕ ਹਦਾਇਤਾਂ ਮੁੜ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-to-wives",
+          "title": {
+            "en": "To Wives: family support, agency and safety",
+            "pa": "To Wives: ਪਰਿਵਾਰਕ ਸਾਥ, ਆਪਣਾ ਅਧਿਕਾਰ ਅਤੇ ਸੁਰੱਖਿਆ"
+          },
+          "summary": {
+            "en": "Read a historically gendered chapter through clear distinctions between care, responsibility, boundaries and safety.",
+            "pa": "ਇਤਿਹਾਸਕ ਲਿੰਗ-ਧਾਰਨਾਵਾਂ ਵਾਲੇ ਅਧਿਆਇ ਨੂੰ ਸੰਭਾਲ, ਜ਼ਿੰਮੇਵਾਰੀ, ਹੱਦਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਸਪਸ਼ਟ ਫ਼ਰਕਾਂ ਨਾਲ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1689,
+          "punjabiTeachingCharacters": 7124,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 8, pp. 104–121",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The official chapter is assigned. This independent family-learning unit examines interpretation and present-day limits; it does not reconstruct the chapter.",
+                "pa": "ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹਨ ਲਈ ਦਿੱਤਾ ਹੈ। ਇਹ ਸੁਤੰਤਰ ਪਰਿਵਾਰਕ ਪਾਠ ਵਿਆਖਿਆ ਅਤੇ ਅੱਜ ਦੀਆਂ ਹੱਦਾਂ ਨੂੰ ਸਮਝਦਾ ਹੈ; ਅਧਿਆਇ ਨੂੰ ਮੁੜ ਨਹੀਂ ਲਿਖਦਾ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-family-afterward",
+          "title": {
+            "en": "The Family Afterward: rebuilding a shared life",
+            "pa": "The Family Afterward: ਸਾਂਝਾ ਜੀਵਨ ਮੁੜ ਬਣਾਉਣਾ"
+          },
+          "summary": {
+            "en": "Understand why stopping a harmful behavior and repairing its relational consequences are different processes.",
+            "pa": "ਸਮਝੋ ਕਿ ਨੁਕਸਾਨਦਾਇਕ ਵਰਤਾਓ ਰੋਕਣਾ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਉਸ ਦੇ ਅਸਰ ਸੁਧਾਰਨਾ ਵੱਖਰੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਹਨ।"
+          },
+          "englishTeachingWords": 1515,
+          "punjabiTeachingCharacters": 6518,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 9, pp. 122–135",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Assigned primary reading with an original lesson on relational repair and family adaptation. Historical descriptions are not treated as current diagnoses.",
+                "pa": "ਮੁੱਢਲੀ ਪੜ੍ਹਤ ਨਾਲ ਰਿਸ਼ਤਿਆਂ ਦੇ ਸੁਧਾਰ ਅਤੇ ਪਰਿਵਾਰਕ ਢਲਾਅ ਬਾਰੇ ਮੌਲਿਕ ਪਾਠ। ਇਤਿਹਾਸਕ ਵਰਣਨ ਅੱਜ ਦੇ ਨਿਦਾਨ ਨਹੀਂ ਮੰਨੇ ਜਾਂਦੇ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-to-employers",
+          "title": {
+            "en": "To Employers: support, performance and responsible boundaries",
+            "pa": "To Employers: ਸਹਾਇਤਾ, ਕੰਮ ਦਾ ਨਿਭਾਉ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਹੱਦਾਂ"
+          },
+          "summary": {
+            "en": "Study workplace help without confusing a manager’s responsibilities, clinical care, peer recovery or employment law.",
+            "pa": "ਮੈਨੇਜਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ, ਕਲੀਨਿਕਲ ਸੰਭਾਲ, ਸਾਥੀਆਂ ਦੀ ਰਿਕਵਰੀ ਅਤੇ ਰੁਜ਼ਗਾਰ ਕਾਨੂੰਨ ਨੂੰ ਰਲਾਏ ਬਿਨਾਂ ਕੰਮ ਵਾਲੀ ਸਹਾਇਤਾ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1432,
+          "punjabiTeachingCharacters": 6160,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 10, pp. 136–150",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The chapter is assigned as historical recovery literature. The lesson adds independent workplace reasoning and distinguishes current professional and legal responsibilities. Reading note: this assigned chapter includes descriptions of suicide. You may pause or choose not to read it; no personal disclosure is required. If you or someone else is in immediate danger or cannot stay safe, contact local emergency services or urgent clinical help.",
+                "pa": "ਅਧਿਆਇ ਇਤਿਹਾਸਕ ਰਿਕਵਰੀ ਸਾਹਿਤ ਵਜੋਂ ਦਿੱਤਾ ਹੈ। ਪਾਠ ਕੰਮ ਵਾਲੀ ਥਾਂ ਬਾਰੇ ਸੁਤੰਤਰ ਤਰਕ ਜੋੜਦਾ ਅਤੇ ਅੱਜ ਦੀਆਂ ਪੇਸ਼ੇਵਰ ਤੇ ਕਾਨੂੰਨੀ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਪੜ੍ਹਤ ਬਾਰੇ ਨੋਟ: ਇਸ ਦਿੱਤੇ ਅਧਿਆਇ ਵਿੱਚ ਖ਼ੁਦਕੁਸ਼ੀ ਦੇ ਵਰਣਨ ਹਨ। ਤੁਸੀਂ ਰੁਕ ਸਕਦੇ ਹੋ ਜਾਂ ਇਹ ਨਾ ਪੜ੍ਹਨ ਦੀ ਚੋਣ ਕਰ ਸਕਦੇ ਹੋ; ਨਿੱਜੀ ਗੱਲ ਦੱਸਣੀ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਜੇ ਤੁਸੀਂ ਜਾਂ ਕੋਈ ਹੋਰ ਤੁਰੰਤ ਖ਼ਤਰੇ ਵਿੱਚ ਹੋਵੇ ਜਾਂ ਸੁਰੱਖਿਅਤ ਨਾ ਰਹਿ ਸਕੇ, ਤਾਂ ਸਥਾਨਕ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਜਾਂ ਤੁਰੰਤ ਕਲੀਨਿਕੀ ਮਦਦ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-vision-spiritual-experience",
+          "title": {
+            "en": "A Vision for You: community, hope and spiritual experience",
+            "pa": "A Vision for You: ਭਾਈਚਾਰਾ, ਉਮੀਦ ਅਤੇ ਅਧਿਆਤਮਿਕ ਅਨੁਭਵ"
+          },
+          "summary": {
+            "en": "Study the closing core chapter and Appendix II through belonging, sustained action and the distinction between spiritual interpretation and clinical evidence.",
+            "pa": "ਆਖ਼ਰੀ ਮੁੱਖ ਅਧਿਆਇ ਅਤੇ ਪਰਿਸ਼ਿਸ਼ਟII ਨੂੰ ਆਪਣਾਪਣ, ਲਗਾਤਾਰ ਕਰਮ ਅਤੇ ਅਧਿਆਤਮਿਕ ਵਿਆਖਿਆ ਤੇ ਕਲੀਨਿਕਲ ਸਬੂਤ ਦੇ ਫ਼ਰਕ ਰਾਹੀਂ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1536,
+          "punjabiTeachingCharacters": 6568,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Alcoholics Anonymous, Fourth Edition",
+              "range": "Chapter 11, pp. 151–164; Appendix II, pp. 567–568",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Assigned concluding chapter and spiritual-experience appendix. This original unit teaches interpretation and application without retelling founding stories.",
+                "pa": "ਅੰਤਲਾ ਅਧਿਆਇ ਅਤੇ ਅਧਿਆਤਮਿਕ ਅਨੁਭਵ ਵਾਲਾ ਪਰਿਸ਼ਿਸ਼ਟ ਪੜ੍ਹਨ ਲਈ ਦਿੱਤੇ ਹਨ। ਇਹ ਮੌਲਿਕ ਪਾਠ ਸ਼ੁਰੂਆਤੀ ਕਹਾਣੀਆਂ ਦੁਹਰਾਏ ਬਿਨਾਂ ਵਿਆਖਿਆ ਅਤੇ ਵਰਤੋਂ ਸਿਖਾਉਂਦਾ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-joe-charlie",
+          "title": {
+            "en": "Joe & Charlie: learning from a recording with care",
+            "pa": "ਜੋ ਅਤੇ ਚਾਰਲੀ: ਰਿਕਾਰਡਿੰਗ ਤੋਂ ਸਮਝ ਨਾਲ ਸਿੱਖਣਾ"
+          },
+          "summary": {
+            "en": "Use a concrete listening method that distinguishes the Big Book, speaker commentary, personal testimony and claims needing independent evidence.",
+            "pa": "ਅਜਿਹਾ ਅਮਲੀ ਸੁਣਨ ਦਾ ਤਰੀਕਾ ਵਰਤੋ ਜੋ ਬਿਗ ਬੁੱਕ, ਬੋਲਣ ਵਾਲੇ ਦੀ ਵਿਆਖਿਆ, ਨਿੱਜੀ ਅਨੁਭਵ ਅਤੇ ਵੱਖਰੇ ਸਬੂਤ ਮੰਗਦੇ ਦਾਅਵਿਆਂ ਨੂੰ ਵੱਖਰਾ ਰੱਖੇ।"
+          },
+          "englishTeachingWords": 1417,
+          "punjabiTeachingCharacters": 5882,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Joe & Charlie recording catalogs",
+              "range": "External Joe & Charlie catalogs; no audio audit",
+              "type": "catalog-metadata-and-original-listening-method",
+              "note": {
+                "en": "This unit teaches an original method for listening alongside assigned primary reading. No recording was listened to or transcribed for this course; catalog metadata cannot support track-by-track teaching claims.",
+                "pa": "ਇਹ ਇਕਾਈ ਮੁੱਢਲੀ ਪੜ੍ਹਤ ਨਾਲ ਰਿਕਾਰਡਿੰਗ ਸੁਣਨ ਦਾ ਮੂਲ ਤਰੀਕਾ ਸਿਖਾਉਂਦੀ ਹੈ। ਕੋਰਸ ਲਈ ਕੋਈ ਰਿਕਾਰਡਿੰਗ ਸੁਣੀ ਜਾਂ ਲਿਖਤੀ ਨਹੀਂ ਬਣਾਈ ਗਈ; ਕੈਟਾਲਾਗ ਦੇ ਵੇਰਵੇ ਹਰੇਕ ਟਰੈਕ ਦੀ ਸਿੱਖਿਆ ਦੇ ਦਾਅਵੇ ਨਹੀਂ ਸਹਾਰਦੇ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-traditions",
+          "title": {
+            "en": "The Twelve Traditions: protecting a shared recovery space",
+            "pa": "ਬਾਰ੍ਹਾਂ ਪਰੰਪਰਾਵਾਂ: ਸਾਂਝੀ ਰਿਕਵਰੀ ਦੀ ਥਾਂ ਦੀ ਸੰਭਾਲ"
+          },
+          "summary": {
+            "en": "Study all twelve Traditions as responses to group problems involving purpose, authority, money, membership, public identity and continuity.",
+            "pa": "ਮਕਸਦ, ਅਧਿਕਾਰ, ਪੈਸੇ, ਮੈਂਬਰਤਾ, ਜਨਤਕ ਪਛਾਣ ਅਤੇ ਲਗਾਤਾਰਤਾ ਦੇ ਗਰੁੱਪ ਮਸਲਿਆਂ ਦੇ ਜਵਾਬ ਵਜੋਂ ਸਾਰੀਆਂ ਬਾਰ੍ਹਾਂ ਪਰੰਪਰਾਵਾਂ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1416,
+          "punjabiTeachingCharacters": 6183,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Twelve Traditions",
+              "range": "Traditions One–Twelve, short and long forms",
+              "type": "assigned-primary-reading",
+              "note": {
+                "en": "All twelve are covered through concise anchors and original group examples. The official forms and essays are assigned reading, not reproduced or reconstructed here.",
+                "pa": "ਸਾਰੀਆਂ ਬਾਰ੍ਹਾਂ ਨੂੰ ਛੋਟੇ ਅਧਾਰਾਂ ਅਤੇ ਮੂਲ ਗਰੁੱਪ ਮਿਸਾਲਾਂ ਨਾਲ ਪੜ੍ਹਾਇਆ ਹੈ। ਅਧਿਕਾਰਤ ਰੂਪ ਅਤੇ ਲੇਖ ਦਿੱਤੀ ਪੜ੍ਹਤ ਹਨ; ਇੱਥੇ ਉਹਨਾਂ ਦੀ ਨਕਲ ਜਾਂ ਮੁੜ ਰਚਨਾ ਨਹੀਂ ਕੀਤੀ ਗਈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aa-core-concepts",
+          "title": {
+            "en": "The Twelve Concepts: how service shares power",
+            "pa": "ਬਾਰ੍ਹਾਂ ਧਾਰਨਾਵਾਂ: ਸੇਵਾ ਵਿੱਚ ਅਧਿਕਾਰ ਦੀ ਸਾਂਝ"
+          },
+          "summary": {
+            "en": "Study all twelve service Concepts through the practical problems they address: delegation, voice, accountability, leadership and safeguards.",
+            "pa": "ਅਧਿਕਾਰ ਸੌਂਪਣ, ਆਵਾਜ਼, ਜਵਾਬਦੇਹੀ, ਅਗਵਾਈ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਅਮਲੀ ਸਵਾਲਾਂ ਰਾਹੀਂ ਸੇਵਾ ਦੀਆਂ ਸਾਰੀਆਂ ਬਾਰ੍ਹਾਂ ਧਾਰਨਾਵਾਂ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1445,
+          "punjabiTeachingCharacters": 6289,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Twelve Concepts for World Service",
+              "range": "Concepts I–XII, including the six General Warranties",
+              "type": "official-reading-and-original-service-reasoning",
+              "note": {
+                "en": "All twelve are mapped here. Read the official short and long forms alongside the original cases; consult the full service manual for detailed governance procedures.",
+                "pa": "ਇੱਥੇ ਸਾਰੀਆਂ ਬਾਰ੍ਹਾਂ ਦਾ ਨਕਸ਼ਾ ਹੈ। ਮੌਲਿਕ ਉਦਾਹਰਨਾਂ ਨਾਲ ਅਧਿਕਾਰਤ ਛੋਟਾ ਅਤੇ ਲੰਮਾ ਰੂਪ ਪੜ੍ਹੋ; ਵਿਸਥਾਰ ਵਾਲੀ ਕਾਰਵਾਈ ਲਈ ਪੂਰੀ ਸੇਵਾ-ਪੁਸਤਕ ਵੇਖੋ।"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinical-foundations",
+      "title": {
+        "en": "Clinical psychology: foundations, methods and practice literacy",
+        "pa": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ: ਬੁਨਿਆਦਾਂ, ਢੰਗ ਅਤੇ ਪੇਸ਼ਾਵਰ ਕੰਮ ਦੀ ਸਮਝ"
+      },
+      "moduleCount": 20,
+      "modules": [
+        {
+          "id": "clinical-professions-education",
+          "title": {
+            "en": "What therapists study, and how professional competence develops",
+            "pa": "ਥੈਰਪਿਸਟ ਕੀ ਪੜ੍ਹਦੇ ਹਨ ਅਤੇ ਪੇਸ਼ਾਵਰ ਯੋਗਤਾ ਕਿਵੇਂ ਬਣਦੀ ਹੈ"
+          },
+          "summary": {
+            "en": "Separate professions, scientific education, supervised skill and permission to practise. Understand why a serious curriculum needs more than a catalogue of approaches.",
+            "pa": "ਪੇਸ਼ਿਆਂ, ਵਿਗਿਆਨਕ ਸਿੱਖਿਆ, ਨਿਗਰਾਨੀ ਵਾਲੇ ਹੁਨਰ ਅਤੇ ਕੰਮ ਕਰਨ ਦੀ ਮਨਜ਼ੂਰੀ ਵਿੱਚ ਫ਼ਰਕ ਸਮਝੋ। ਜਾਣੋ ਕਿ ਗੰਭੀਰ ਪਾਠਕ੍ਰਮ ਨੂੰ ਢੰਗਾਂ ਦੀ ਸੂਚੀ ਤੋਂ ਵੱਧ ਕੀ ਚਾਹੀਦਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1242,
+          "punjabiTeachingCharacters": 5596,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Professional training frameworks",
+              "range": "APA 2026 doctoral standards; CACREP 2024 Sections 2–4; CSWE 2022 competencies and field education",
+              "type": "standards-informed-study",
+              "note": {
+                "en": "Original educational comparison of selected requirements; no accreditation or equivalence claim.",
+                "pa": "ਚੁਣੀਆਂ ਲੋੜਾਂ ਦੀ ਮੂਲ ਸਿੱਖਿਆਤਮਕ ਤੁਲਨਾ; ਮਾਨਤਾ ਜਾਂ ਬਰਾਬਰ ਯੋਗਤਾ ਦਾ ਦਾਅਵਾ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-research-causality",
+          "title": {
+            "en": "Research and causality: how a claim earns support",
+            "pa": "ਖੋਜ ਅਤੇ ਕਾਰਨ: ਦਾਅਵੇ ਨੂੰ ਸਬੂਤ ਕਿਵੇਂ ਮਿਲਦਾ ਹੈ"
+          },
+          "summary": {
+            "en": "Learn to turn an appealing story into a research question, compare designs and distinguish change from a treatment effect.",
+            "pa": "ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਹਾਣੀ ਤੋਂ ਖੋਜ ਸਵਾਲ ਬਣਾਉਣਾ, ਢੰਗਾਂ ਦੀ ਤੁਲਨਾ ਅਤੇ ਸਿਰਫ਼ ਬਦਲਾਅ ਨੂੰ ਇਲਾਜ ਦੇ ਅਸਰ ਤੋਂ ਵੱਖ ਕਰਨਾ ਸਿੱਖੋ।"
+          },
+          "englishTeachingWords": 1133,
+          "punjabiTeachingCharacters": 4069,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Scientific reasoning",
+              "range": "Design, causal interpretation and critical appraisal",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Original research examples; none reports a real trial or treatment result.",
+                "pa": "ਖੋਜ ਦੀਆਂ ਮੂਲ ਕਾਲਪਨਿਕ ਮਿਸਾਲਾਂ; ਕੋਈ ਅਸਲ ਟਰਾਇਲ ਜਾਂ ਇਲਾਜੀ ਨਤੀਜਾ ਨਹੀਂ ਦੱਸਦੀਆਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-statistics-measurement",
+          "title": {
+            "en": "Statistics and measurement: reading numbers without being misled",
+            "pa": "ਅੰਕੜੇ ਅਤੇ ਮਾਪ: ਗਿਣਤੀਆਂ ਨੂੰ ਠੀਕ ਸਮਝਣਾ"
+          },
+          "summary": {
+            "en": "Understand variation, effect sizes, uncertainty, reliability, validity and base rates through original numerical examples.",
+            "pa": "ਮੂਲ ਗਿਣਤੀ ਵਾਲੀਆਂ ਮਿਸਾਲਾਂ ਨਾਲ ਫੈਲਾਅ, ਅਸਰ ਦਾ ਆਕਾਰ, ਅਣਸ਼ਚਿਤਤਾ, ਭਰੋਸੇਯੋਗਤਾ, ਵੈਧਤਾ ਅਤੇ ਮੁੱਢਲੀ ਦਰ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1130,
+          "punjabiTeachingCharacters": 3888,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Measurement and evidence interpretation",
+              "range": "Descriptive statistics, uncertainty, psychometrics and base-rate reasoning",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "All numerical examples are invented; they are not clinical cutoffs or app scores.",
+                "pa": "ਸਾਰੀਆਂ ਗਿਣਤੀਆਂ ਕਾਲਪਨਿਕ ਹਨ; ਇਹ ਕਲੀਨਿਕਲ ਹੱਦਾਂ ਜਾਂ ਐਪ ਸਕੋਰ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-biology-medical-care",
+          "title": {
+            "en": "Brain, body and medical care: several levels of explanation",
+            "pa": "ਦਿਮਾਗ, ਸਰੀਰ ਅਤੇ ਮੈਡੀਕਲ ਦੇਖਭਾਲ: ਵਿਆਖਿਆ ਦੇ ਕਈ ਪੱਧਰ"
+          },
+          "summary": {
+            "en": "Study neural communication, bodily context and medication literacy while resisting simple chemical or trauma-only explanations.",
+            "pa": "ਸਧਾਰਨ ਰਸਾਇਣਕ ਜਾਂ ਸਿਰਫ਼ ਟਰਾਮੇ ਵਾਲੀ ਵਿਆਖਿਆ ਤੋਂ ਬਚਦਿਆਂ ਨਰਵ ਸੰਚਾਰ, ਸਰੀਰਕ ਸੰਦਰਭ ਅਤੇ ਦਵਾਈ ਦੀ ਸਮਝ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1149,
+          "punjabiTeachingCharacters": 4461,
+          "sectionCount": 6,
+          "relatedModules": [
+            "clinical-risk-referral"
+          ],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Biological and medical foundations",
+              "range": "Neural communication; sleep and health; medication and interprofessional literacy",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "A foundation for asking informed questions, not a medical diagnostic or prescribing course.",
+                "pa": "ਜਾਣਕਾਰੀ ਵਾਲੇ ਸਵਾਲਾਂ ਦੀ ਬੁਨਿਆਦ, ਮੈਡੀਕਲ ਨਿਦਾਨ ਜਾਂ ਨੁਸਖ਼ਾ ਦੇਣ ਦਾ ਕੋਰਸ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-cognition-learning",
+          "title": {
+            "en": "Cognition and learning: how patterns are acquired and maintained",
+            "pa": "ਸੋਚ ਅਤੇ ਸਿੱਖਣਾ: ਨਮੂਨੇ ਕਿਵੇਂ ਬਣਦੇ ਅਤੇ ਜਾਰੀ ਰਹਿੰਦੇ ਹਨ"
+          },
+          "summary": {
+            "en": "Connect attention, memory, expectations and consequences without turning every habit into a disorder or every feeling into a hidden memory.",
+            "pa": "ਧਿਆਨ, ਯਾਦ, ਉਮੀਦ ਅਤੇ ਨਤੀਜਿਆਂ ਨੂੰ ਜੋੜੋ, ਹਰ ਆਦਤ ਨੂੰ ਬਿਮਾਰੀ ਜਾਂ ਹਰ ਭਾਵਨਾ ਨੂੰ ਲੁਕੀ ਯਾਦ ਬਣਾਏ ਬਿਨਾਂ।"
+          },
+          "englishTeachingWords": 1099,
+          "punjabiTeachingCharacters": 3963,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Cognitive and learning foundations",
+              "range": "Attention, memory, conditioning, consequences and interpretation",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Original educational explanations and everyday examples; no behavior-control program or memory-recovery technique.",
+                "pa": "ਮੂਲ ਸਿੱਖਿਆਤਮਕ ਵਿਆਖਿਆ ਅਤੇ ਰੋਜ਼ਾਨਾ ਮਿਸਾਲਾਂ; ਵਰਤਾਰਾ ਕੰਟਰੋਲ ਪ੍ਰੋਗਰਾਮ ਜਾਂ ਯਾਦ ਕੱਢਣ ਦੀ ਤਕਨੀਕ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-lifespan-attachment",
+          "title": {
+            "en": "Development across life and the place of attachment",
+            "pa": "ਜੀਵਨ ਭਰ ਦਾ ਵਿਕਾਸ ਅਤੇ ਅਟੈਚਮੈਂਟ ਦੀ ਥਾਂ"
+          },
+          "summary": {
+            "en": "Understand development as changing capacities in context, and attachment as one important framework rather than a fixed identity or universal cause.",
+            "pa": "ਵਿਕਾਸ ਨੂੰ ਹਾਲਾਤ ਵਿੱਚ ਬਦਲਦੀਆਂ ਸਮਰੱਥਾਵਾਂ ਅਤੇ ਅਟੈਚਮੈਂਟ ਨੂੰ ਇੱਕ ਅਹਿਮ ਢਾਂਚੇ ਵਜੋਂ ਸਮਝੋ, ਪੱਕੀ ਪਛਾਣ ਜਾਂ ਹਰ ਚੀਜ਼ ਦਾ ਕਾਰਨ ਨਹੀਂ।"
+          },
+          "englishTeachingWords": 1078,
+          "punjabiTeachingCharacters": 3831,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Lifespan and attachment",
+              "range": "Childhood, adolescence, adulthood, aging and contextual assessment",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Developmental literacy with an explicitly bounded child-attachment guideline; no attachment-style test.",
+                "pa": "ਬੱਚਿਆਂ ਦੀ ਅਟੈਚਮੈਂਟ ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ ਦੀ ਸਪਸ਼ਟ ਹੱਦ ਨਾਲ ਵਿਕਾਸ ਦੀ ਸਮਝ; ਅਟੈਚਮੈਂਟ-ਸਟਾਈਲ ਟੈਸਟ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-culture-systems",
+          "title": {
+            "en": "Culture, identity and social systems in care",
+            "pa": "ਦੇਖਭਾਲ ਵਿੱਚ ਸਭਿਆਚਾਰ, ਪਛਾਣ ਅਤੇ ਸਮਾਜਕ ਪ੍ਰਣਾਲੀਆਂ"
+          },
+          "summary": {
+            "en": "Learn to ask about meaning, power and practical conditions without stereotyping a person or reducing distress to an individual defect.",
+            "pa": "ਵਿਅਕਤੀ ਬਾਰੇ ਰੂੜੀਵਾਦੀ ਧਾਰਨਾ ਜਾਂ ਤਕਲੀਫ਼ ਨੂੰ ਨਿੱਜੀ ਖਾਮੀ ਬਣਾਏ ਬਿਨਾਂ ਅਰਥ, ਤਾਕਤ ਅਤੇ ਵਿਹਾਰਕ ਹਾਲਾਤ ਪੁੱਛਣਾ ਸਿੱਖੋ।"
+          },
+          "englishTeachingWords": 1084,
+          "punjabiTeachingCharacters": 3955,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Cultural and systems formulation",
+              "range": "Personal meaning, social determinants, access and collaborative response",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Original questions and cases; the Cultural Formulation Interview is linked, not reproduced.",
+                "pa": "ਮੂਲ ਸਵਾਲ ਅਤੇ ਕੇਸ; ਕਲਚਰਲ ਫਾਰਮੂਲੇਸ਼ਨ ਇੰਟਰਵਿਊ ਦਾ ਲਿੰਕ ਹੈ, ਨਕਲ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-psychopathology-differential",
+          "title": {
+            "en": "Psychopathology and differential reasoning: a broad map",
+            "pa": "ਮਨੋਰੋਗ ਅਤੇ ਵੱਖ ਸੰਭਾਵਨਾਵਾਂ ਦੀ ਸੋਚ: ਚੌੜਾ ਨਕਸ਼ਾ"
+          },
+          "summary": {
+            "en": "Map major condition families while learning why similar symptoms can require different questions, care and accommodations.",
+            "pa": "ਵੱਡੀਆਂ ਹਾਲਤਾਂ ਦਾ ਨਕਸ਼ਾ ਬਣਾਓ ਅਤੇ ਸਮਝੋ ਕਿ ਮਿਲਦੇ ਲੱਛਣ ਵੱਖ ਸਵਾਲ, ਦੇਖਭਾਲ ਅਤੇ ਪ੍ਰਬੰਧ ਕਿਉਂ ਮੰਗਦੇ ਹਨ।"
+          },
+          "englishTeachingWords": 1335,
+          "punjabiTeachingCharacters": 4859,
+          "sectionCount": 8,
+          "relatedModules": [
+            "clinical-risk-referral"
+          ],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Clinical condition families",
+              "range": "Broad classification and differential principles; specialist references remain necessary",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "A reasoning map, not a diagnostic manual, symptom quiz or complete treatment guide.",
+                "pa": "ਤਰਕ ਦਾ ਨਕਸ਼ਾ, ਨਿਦਾਨ ਮੈਨੂਅਲ, ਲੱਛਣ ਕਵਿਜ਼ ਜਾਂ ਪੂਰਾ ਇਲਾਜ ਗਾਈਡ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-personality-formulation",
+          "title": {
+            "en": "Personality: categories, severity, traits and formulation",
+            "pa": "ਸ਼ਖ਼ਸੀਅਤ: ਵਰਗ, ਗੰਭੀਰਤਾ, ਲੱਛਣੀ ਰੁਝਾਨ ਅਤੇ ਫਾਰਮੂਲੇਸ਼ਨ"
+          },
+          "summary": {
+            "en": "Compare DSM and ICD approaches, understand self/interpersonal functioning and turn labels into careful longitudinal questions.",
+            "pa": "DSM ਅਤੇ ICD ਢੰਗ ਮਿਲਾਓ, ਆਪਣੇ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਕੰਮਕਾਜ ਨੂੰ ਸਮਝੋ ਅਤੇ ਲੇਬਲਾਂ ਨੂੰ ਸਮੇਂ ਨਾਲ ਜੁੜੇ ਧਿਆਨਪੂਰਵਕ ਸਵਾਲਾਂ ਵਿੱਚ ਬਦਲੋ।"
+          },
+          "englishTeachingWords": 1135,
+          "punjabiTeachingCharacters": 4272,
+          "sectionCount": 6,
+          "relatedModules": [
+            "clinical-risk-referral"
+          ],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Personality diagnosis and formulation",
+              "range": "DSM-5-TR categories and alternative model; ICD-11 severity and trait qualifiers",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Original descriptions, not diagnostic criteria, scoring instructions or a personality test.",
+                "pa": "ਮੂਲ ਵਿਆਖਿਆਵਾਂ, ਨਿਦਾਨ ਮਾਪਦੰਡ, ਸਕੋਰ ਹਦਾਇਤਾਂ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤ ਟੈਸਟ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-assessment-interview",
+          "title": {
+            "en": "Assessment and interviewing: gathering information responsibly",
+            "pa": "ਮੁਲਾਂਕਣ ਅਤੇ ਇੰਟਰਵਿਊ: ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਲ ਜਾਣਕਾਰੀ ਲੈਣਾ"
+          },
+          "summary": {
+            "en": "Follow the logic of an assessment from purpose and consent through history, observation, measures, integration and feedback.",
+            "pa": "ਮਕਸਦ ਅਤੇ ਸਹਿਮਤੀ ਤੋਂ ਇਤਿਹਾਸ, ਨਿਰੀਖਣ, ਮਾਪ, ਏਕੀਕਰਨ ਅਤੇ ਵਾਪਸੀ ਗੱਲਬਾਤ ਤੱਕ ਮੁਲਾਂਕਣ ਦੀ ਸੋਚ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1103,
+          "punjabiTeachingCharacters": 3823,
+          "sectionCount": 6,
+          "relatedModules": [
+            "clinical-risk-referral"
+          ],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Assessment and interview literacy",
+              "range": "Purpose, consent, history, observation, multisource integration and feedback",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Educational reasoning with fictional material; no diagnostic interview, test items or administration instructions.",
+                "pa": "ਕਾਲਪਨਿਕ ਸਮੱਗਰੀ ਨਾਲ ਸਿੱਖਿਆਤਮਕ ਤਰਕ; ਨਿਦਾਨ ਇੰਟਰਵਿਊ, ਟੈਸਟ ਸਵਾਲ ਜਾਂ ਚਲਾਉਣ ਦੀਆਂ ਹਦਾਇਤਾਂ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-case-formulation",
+          "title": {
+            "en": "Formulation: building and revising an explanation",
+            "pa": "ਫਾਰਮੂਲੇਸ਼ਨ: ਵਿਆਖਿਆ ਬਣਾਉਣਾ ਅਤੇ ਸੁਧਾਰਨਾ"
+          },
+          "summary": {
+            "en": "Move from a list of factors to a collaborative explanation that links evidence, meaning, maintaining processes and possible change.",
+            "pa": "ਕਾਰਕਾਂ ਦੀ ਸੂਚੀ ਤੋਂ ਅੱਗੇ ਸਬੂਤ, ਅਰਥ, ਜਾਰੀ ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਸੰਭਵ ਬਦਲਾਅ ਜੋੜਦੀ ਸਾਂਝੀ ਵਿਆਖਿਆ ਬਣਾਓ।"
+          },
+          "englishTeachingWords": 1117,
+          "punjabiTeachingCharacters": 3699,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Collaborative formulation",
+              "range": "Five Ps, maintenance cycles, alternatives, strengths and review",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "A fictional reasoning exercise, not a formulation of the reader or a clinical treatment plan.",
+                "pa": "ਕਾਲਪਨਿਕ ਤਰਕ ਕਸਰਤ, ਪਾਠਕ ਦੀ ਫਾਰਮੂਲੇਸ਼ਨ ਜਾਂ ਕਲੀਨਿਕਲ ਇਲਾਜ ਯੋਜਨਾ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-relationship-rupture",
+          "title": {
+            "en": "The therapeutic relationship: collaboration, rupture and repair",
+            "pa": "ਥੈਰਪੀ ਦਾ ਰਿਸ਼ਤਾ: ਸਹਿਯੋਗ, ਤਣਾਅ ਅਤੇ ਸੁਧਾਰ"
+          },
+          "summary": {
+            "en": "Study what makes a working relationship useful, how misunderstanding appears and how accountable repair differs from persuasion.",
+            "pa": "ਕੰਮਕਾਜੀ ਰਿਸ਼ਤਾ ਲਾਭਕਾਰੀ ਕਿਵੇਂ, ਗਲਤਫ਼ਹਿਮੀ ਕਿਵੇਂ ਦਿਸਦੀ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਸੁਧਾਰ ਮਨਾਉਣ ਤੋਂ ਵੱਖ ਕਿਵੇਂ ਹੈ, ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1089,
+          "punjabiTeachingCharacters": 3680,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Therapeutic relationship and communication",
+              "range": "Alliance, listening, empathy, rupture and review",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Original fictional dialogue illustrates reasoning; it is not a script for providing therapy.",
+                "pa": "ਮੂਲ ਕਾਲਪਨਿਕ ਗੱਲਬਾਤ ਤਰਕ ਦਿਖਾਉਂਦੀ ਹੈ; ਥੈਰਪੀ ਦੇਣ ਦੀ ਸਕ੍ਰਿਪਟ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-cbt-behavioral",
+          "title": {
+            "en": "CBT and behavioral approaches: testing explanations through action",
+            "pa": "CBT ਅਤੇ ਵਰਤਾਰਾ-ਆਧਾਰਿਤ ਢੰਗ: ਕਿਰਿਆ ਨਾਲ ਵਿਆਖਿਆ ਪਰਖਣਾ"
+          },
+          "summary": {
+            "en": "Understand cognitive formulation, behavioral activation, experiments and exposure principles while keeping clinical delivery distinct from educational examples.",
+            "pa": "ਕਲੀਨਿਕਲ ਕੰਮ ਨੂੰ ਸਿੱਖਿਆ ਮਿਸਾਲਾਂ ਤੋਂ ਵੱਖ ਰੱਖਦਿਆਂ ਸੋਚ ਦੀ ਫਾਰਮੂਲੇਸ਼ਨ, ਸਰਗਰਮੀ, ਅਜ਼ਮਾਇਸ਼ ਅਤੇ ਐਕਸਪੋਜ਼ਰ ਦੇ ਅਸੂਲ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1058,
+          "punjabiTeachingCharacters": 3735,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Cognitive and behavioral treatment families",
+              "range": "Formulation, collaborative inquiry, activation, experiments, exposure principles and review",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "This explains treatment logic; it does not reproduce a manual or deliver a course of CBT.",
+                "pa": "ਇਹ ਇਲਾਜ ਦੀ ਸੋਚ ਸਮਝਾਉਂਦਾ ਹੈ; ਮੈਨੂਅਲ ਦੀ ਨਕਲ ਜਾਂ ਪੂਰਾ CBT ਇਲਾਜ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-act-dbt",
+          "title": {
+            "en": "ACT, mindfulness and DBT: acceptance linked with change",
+            "pa": "ACT, ਮਾਈਂਡਫੁਲਨੈੱਸ ਅਤੇ DBT: ਸਵੀਕਾਰਤਾ ਨਾਲ ਬਦਲਾਅ"
+          },
+          "summary": {
+            "en": "Compare psychological flexibility with DBT's structured acceptance-and-change treatment, and understand why shared words do not make the models interchangeable.",
+            "pa": "ਮਨੋਵਿਗਿਆਨਕ ਲਚਕ ਅਤੇ DBT ਦੇ ਵਿਵਸਥਿਤ ਸਵੀਕਾਰਤਾ-ਬਦਲਾਅ ਇਲਾਜ ਨੂੰ ਮਿਲਾਓ; ਸਾਂਝੇ ਸ਼ਬਦ ਮਾਡਲਾਂ ਨੂੰ ਇੱਕੋ ਨਹੀਂ ਬਣਾਉਂਦੇ।"
+          },
+          "englishTeachingWords": 1094,
+          "punjabiTeachingCharacters": 3819,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "ACT and DBT frameworks",
+              "range": "Psychological flexibility, mindfulness, dialectics, skills and treatment structure",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Models are compared without copying exercises or offering crisis coaching.",
+                "pa": "ਕਸਰਤਾਂ ਨਕਲ ਜਾਂ ਸੰਕਟ ਕੋਚਿੰਗ ਦਿੱਤੇ ਬਿਨਾਂ ਮਾਡਲਾਂ ਦੀ ਤੁਲਨਾ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-psychodynamic-relational",
+          "title": {
+            "en": "Psychodynamic, relational and humanistic approaches",
+            "pa": "ਮਨੋਗਤੀਕ, ਸੰਬੰਧਕ ਅਤੇ ਮਨੁੱਖ ਕੇਂਦਰਿਤ ਪਹੁੰਚਾਂ"
+          },
+          "summary": {
+            "en": "Compare patterns, defenses, mentalizing, schemas, interpersonal work and meaning without making a theory explain every person.",
+            "pa": "ਪੈਟਰਨਾਂ, ਬਚਾਅ, ਮਾਨਸਿਕ ਹਾਲਤਾਂ ਦੀ ਸਮਝ, ਸਕੀਮਿਆਂ, ਸੰਬੰਧਾਂ ਅਤੇ ਅਰਥ ਦੀ ਤੁਲਨਾ ਕਰੋ; ਕਿਸੇ ਇੱਕ ਸਿਧਾਂਤ ਨੂੰ ਹਰ ਵਿਅਕਤੀ ਦੀ ਵਿਆਖਿਆ ਨਾ ਬਣਾਓ।"
+          },
+          "englishTeachingWords": 1042,
+          "punjabiTeachingCharacters": 5177,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Relational and meaning-focused approaches",
+              "range": "Contemporary psychodynamic concepts and comparison with adjacent models",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Historical ideas, current clinical models and outcome evidence are kept distinct.",
+                "pa": "ਇਤਿਹਾਸਕ ਵਿਚਾਰ, ਮੌਜੂਦਾ ਕਲੀਨਿਕਲ ਮਾਡਲ ਅਤੇ ਨਤੀਜਿਆਂ ਦੇ ਸਬੂਤ ਵੱਖਰੇ ਰੱਖੇ ਗਏ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-trauma-care",
+          "title": {
+            "en": "Trauma care, treatment and stabilization",
+            "pa": "ਸਦਮੇ ਦੀ ਦੇਖਭਾਲ, ਇਲਾਜ ਅਤੇ ਸਥਿਰਤਾ"
+          },
+          "summary": {
+            "en": "Understand trauma responses, specific treatments and individualized preparation without making trauma explain all distress.",
+            "pa": "ਸਦਮੇ ਦੇ ਜਵਾਬ, ਖ਼ਾਸ ਇਲਾਜ ਅਤੇ ਵਿਅਕਤੀ ਅਨੁਸਾਰ ਤਿਆਰੀ ਸਮਝੋ; ਹਰ ਤਕਲੀਫ਼ ਨੂੰ ਸਦਮੇ ਨਾਲ ਨਾ ਸਮਝਾਓ।"
+          },
+          "englishTeachingWords": 1133,
+          "punjabiTeachingCharacters": 5215,
+          "sectionCount": 6,
+          "relatedModules": [
+            "clinical-risk-referral"
+          ],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Trauma care and evidence",
+              "range": "Assessment, treatment models, preparation and complex needs",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "This unit teaches distinctions and reasoning, not trauma processing or a treatment protocol.",
+                "pa": "ਇਹ ਇਕਾਈ ਫ਼ਰਕ ਅਤੇ ਤਰਕ ਸਿਖਾਉਂਦੀ ਹੈ, ਸਦਮੇ ਦੀ ਪ੍ਰੋਸੈਸਿੰਗ ਜਾਂ ਇਲਾਜ ਦਾ ਪ੍ਰੋਟੋਕੋਲ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-family-group",
+          "title": {
+            "en": "Family, couple and group work",
+            "pa": "ਪਰਿਵਾਰ, ਜੋੜੇ ਅਤੇ ਸਮੂਹ ਨਾਲ ਕੰਮ"
+          },
+          "summary": {
+            "en": "Study how the unit of care changes clinical reasoning, consent, safety and the use of relationships.",
+            "pa": "ਪੜ੍ਹੋ ਕਿ ਦੇਖਭਾਲ ਵਿੱਚ ਕਈ ਲੋਕ ਹੋਣ ਨਾਲ ਕਲੀਨਿਕਲ ਤਰਕ, ਸਹਿਮਤੀ, ਸੁਰੱਖਿਆ ਅਤੇ ਸੰਬੰਧਾਂ ਦੀ ਵਰਤੋਂ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ।"
+          },
+          "englishTeachingWords": 1146,
+          "punjabiTeachingCharacters": 5193,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Relational systems and treatment formats",
+              "range": "Family, couple, group and peer-support distinctions",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "The unit compares clinical purposes and responsibilities; it does not train group facilitation or conjoint treatment.",
+                "pa": "ਇਕਾਈ ਕਲੀਨਿਕਲ ਮਕਸਦ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ; ਸਮੂਹ ਚਲਾਉਣ ਜਾਂ ਇਕੱਠਾ ਇਲਾਜ ਦੇਣ ਦੀ ਸਿਖਲਾਈ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-ethics-power",
+          "title": {
+            "en": "Ethics, confidentiality and professional power",
+            "pa": "ਨੈਤਿਕਤਾ, ਗੁਪਤਤਾ ਅਤੇ ਪੇਸ਼ਾਵਰ ਤਾਕਤ"
+          },
+          "summary": {
+            "en": "Learn how ethical reasoning becomes concrete decisions about consent, privacy, competence, boundaries and accountability.",
+            "pa": "ਸਿੱਖੋ ਕਿ ਨੈਤਿਕ ਤਰਕ ਸਹਿਮਤੀ, ਨਿੱਜਤਾ, ਸਮਰੱਥਾ, ਹੱਦਾਂ ਅਤੇ ਜਵਾਬਦੇਹੀ ਦੇ ਠੋਸ ਫ਼ੈਸਲੇ ਕਿਵੇਂ ਬਣਦਾ ਹੈ।"
+          },
+          "englishTeachingWords": 1084,
+          "punjabiTeachingCharacters": 4618,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Ethical professional practice",
+              "range": "Consent, privacy, boundaries, competence and decision-making",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Codes illustrate professional obligations; local law and role-specific requirements must be checked separately.",
+                "pa": "ਕੋਡ ਪੇਸ਼ਾਵਰ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ; ਸਥਾਨਕ ਕਾਨੂੰਨ ਅਤੇ ਭੂਮਿਕਾ ਦੀਆਂ ਲੋੜਾਂ ਵੱਖਰੇ ਜਾਂਚਣੀਆਂ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-risk-referral",
+          "title": {
+            "en": "Risk, crisis response and referral",
+            "pa": "ਖ਼ਤਰਾ, ਸੰਕਟ ਦਾ ਜਵਾਬ ਅਤੇ ਰੈਫ਼ਰਲ"
+          },
+          "summary": {
+            "en": "Understand needs-based safety reasoning, urgent medical overlap and continuity of care without pretending to predict an individual's future.",
+            "pa": "ਲੋੜ ਅਧਾਰਿਤ ਸੁਰੱਖਿਆ ਤਰਕ, ਤੁਰੰਤ ਡਾਕਟਰੀ ਲੋੜ ਅਤੇ ਲਗਾਤਾਰ ਦੇਖਭਾਲ ਸਮਝੋ; ਕਿਸੇ ਵਿਅਕਤੀ ਦਾ ਭਵਿੱਖ ਪੱਕਾ ਦੱਸਣ ਦਾ ਦਾਅਵਾ ਨਾ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1573,
+          "punjabiTeachingCharacters": 7023,
+          "sectionCount": 8,
+          "relatedModules": [],
+          "teachingAnswers": 4,
+          "coverage": [
+            {
+              "work": "Clinical safety and service coordination",
+              "range": "Needs-based assessment, medical urgency, safety planning and referral",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "This is educational reasoning, not a crisis service, personal risk assessment or emergency protocol.",
+                "pa": "ਇਹ ਸਿੱਖਿਆ ਵਾਲਾ ਤਰਕ ਹੈ, ਸੰਕਟ ਸੇਵਾ, ਨਿੱਜੀ ਖ਼ਤਰਾ ਮੁਲਾਂਕਣ ਜਾਂ ਐਮਰਜੈਂਸੀ ਪ੍ਰੋਟੋਕੋਲ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "clinical-supervision-capstone",
+          "title": {
+            "en": "Supervision, outcomes and an integrative capstone",
+            "pa": "ਨਿਗਰਾਨੀ, ਨਤੀਜੇ ਅਤੇ ਇਕੱਠਾ ਅੰਤਿਮ ਅਧਿਐਨ"
+          },
+          "summary": {
+            "en": "Bring the curriculum together by revising a formulation, comparing options and reviewing progress under clear limits of competence.",
+            "pa": "ਕੇਸ ਸਮਝ ਸੋਧ ਕੇ, ਚੋਣਾਂ ਤੁਲਨਾ ਕਰਕੇ ਅਤੇ ਸਮਰੱਥਾ ਦੀਆਂ ਸਪਸ਼ਟ ਹੱਦਾਂ ਅੰਦਰ ਤਰੱਕੀ ਵੇਖ ਕੇ ਪਾਠਕ੍ਰਮ ਜੋੜੋ।"
+          },
+          "englishTeachingWords": 1232,
+          "punjabiTeachingCharacters": 5376,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Integration and professional development",
+              "range": "Supervision, feedback, outcome measurement and a staged case",
+              "type": "conceptual-and-worked-study",
+              "note": {
+                "en": "Completion demonstrates engagement with teaching, not supervised clinical competency, accredited training or a license.",
+                "pa": "ਪੂਰਾ ਕਰਨਾ ਸਿੱਖਿਆ ਨਾਲ ਜੁੜਾਅ ਦੱਸਦਾ ਹੈ, ਨਿਗਰਾਨੀ ਹੇਠ ਕਲੀਨਿਕਲ ਸਮਰੱਥਾ, ਮਾਨਤਾ ਵਾਲੀ ਸਿਖਲਾਈ ਜਾਂ ਲਾਇਸੈਂਸ ਨਹੀਂ।"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books-course",
+      "title": {
+        "en": "Books in depth · models, evidence and practice",
+        "pa": "ਕਿਤਾਬਾਂ ਦਾ ਡੂੰਘਾ ਅਧਿਐਨ · ਮਾਡਲ, ਸਬੂਤ ਅਤੇ ਅਮਲ"
+      },
+      "moduleCount": 24,
+      "modules": [
+        {
+          "id": "bk-trauma-01",
+          "title": {
+            "en": "Recognizing trauma and building an explanation",
+            "pa": "ਸਦਮੇ ਨੂੰ ਪਛਾਣਨਾ ਅਤੇ ਸਮਝ ਲਈ ਵਿਆਖਿਆ ਬਣਾਉਣਾ"
+          },
+          "summary": {
+            "en": "Separate an event, a reaction, a diagnosis and a formulation; learn why several explanations can be needed at once.",
+            "pa": "ਘਟਨਾ, ਪ੍ਰਤੀਕਿਰਿਆ, ਨਿਦਾਨ ਅਤੇ ਸਮਝ ਲਈ ਬਣਾਈ ਵਿਆਖਿਆ ਨੂੰ ਵੱਖ ਕਰੋ; ਇੱਕੋ ਵੇਲੇ ਕਈ ਵਿਆਖਿਆਵਾਂ ਦੀ ਲੋੜ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1163,
+          "punjabiTeachingCharacters": 5068,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 1–2",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher contents and an authorized opening excerpt were inspected. These original concepts support reading the assigned chapters; their narratives are not reconstructed.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਵਿਸ਼ਾ-ਸੂਚੀ ਅਤੇ ਅਧਿਕਾਰਤ ਸ਼ੁਰੂਆਤੀ ਅੰਸ਼ ਵੇਖੇ ਗਏ। ਇਹ ਮੌਲਿਕ ਸੰਕਲਪ ਨਿਰਧਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹਨ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ; ਉਨ੍ਹਾਂ ਦੀਆਂ ਕਥਾਵਾਂ ਮੁੜ ਨਹੀਂ ਬਣਾਈਆਂ ਗਈਆਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-02",
+          "title": {
+            "en": "Threat learning and what brain studies can tell us",
+            "pa": "ਖ਼ਤਰੇ ਦੀ ਸਿੱਖਿਆ ਅਤੇ ਦਿਮਾਗ਼ ਦੇ ਅਧਿਐਨ ਦੀਆਂ ਹੱਦਾਂ"
+          },
+          "summary": {
+            "en": "Follow a cue–prediction–response loop, then distinguish a plausible learning model from a brain-based claim about one person.",
+            "pa": "ਸੰਕੇਤ–ਅਨੁਮਾਨ–ਪ੍ਰਤੀਕਿਰਿਆ ਦੀ ਲੜੀ ਸਮਝੋ, ਫਿਰ ਸੰਭਵ ਸਿੱਖਣ ਮਾਡਲ ਨੂੰ ਇੱਕ ਵਿਅਕਤੀ ਦੇ ਦਿਮਾਗ਼ ਬਾਰੇ ਦਾਅਵੇ ਤੋਂ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1163,
+          "punjabiTeachingCharacters": 4930,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 3–4",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Chapter locations were verified in the publisher contents. This unit independently teaches learning and research reasoning; the full chapters were not inspected.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਸੂਚੀ ਵਿੱਚ ਅਧਿਆਇਆਂ ਦੀ ਥਾਂ ਤਸਦੀਕ ਕੀਤੀ ਗਈ। ਇਹ ਇਕਾਈ ਸੁਤੰਤਰ ਤੌਰ ਉੱਤੇ ਸਿੱਖਣ ਅਤੇ ਖੋਜ ਦਾ ਤਰਕ ਸਿਖਾਉਂਦੀ ਹੈ; ਪੂਰੇ ਅਧਿਆਇ ਨਹੀਂ ਵੇਖੇ ਗਏ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-03",
+          "title": {
+            "en": "Body signals, attention and dissociation",
+            "pa": "ਸਰੀਰ ਦੇ ਸੰਕੇਤ, ਧਿਆਨ ਅਤੇ ਡਿਸੋਸੀਏਸ਼ਨ"
+          },
+          "summary": {
+            "en": "Learn what bodily awareness and disconnection describe, how interpretation affects a response, and why sensations do not reveal a hidden history.",
+            "pa": "ਸਰੀਰਕ ਸੂਝ ਅਤੇ ਦੂਰਾਪਣ ਦਾ ਅਰਥ, ਵਿਆਖਿਆ ਦਾ ਅਸਰ ਅਤੇ ਅਹਿਸਾਸਾਂ ਤੋਂ ਲੁਕਿਆ ਇਤਿਹਾਸ ਕਿਉਂ ਨਹੀਂ ਪਤਾ ਲੱਗਦਾ—ਇਹ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1095,
+          "punjabiTeachingCharacters": 4452,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 5–6",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The chapter locations are verified; this is independent teaching from public clinical and research sources, not a reconstruction of the chapters.",
+                "pa": "ਅਧਿਆਇਆਂ ਦੀ ਥਾਂ ਤਸਦੀਕ ਹੈ; ਇਹ ਜਨਤਕ ਕਲੀਨਿਕੀ ਅਤੇ ਖੋਜ ਸਰੋਤਾਂ ਤੋਂ ਸੁਤੰਤਰ ਸਿੱਖਿਆ ਹੈ, ਅਧਿਆਇਆਂ ਦਾ ਮੁੜ ਨਿਰਮਾਣ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-04",
+          "title": {
+            "en": "Attachment, adaptation and present safety",
+            "pa": "ਅਟੈਚਮੈਂਟ, ਢਲਣ ਦੇ ਢੰਗ ਅਤੇ ਮੌਜੂਦਾ ਸੁਰੱਖਿਆ"
+          },
+          "summary": {
+            "en": "Understand relational expectations without turning attachment language into destiny, blame or a reason to ignore present harm.",
+            "pa": "ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਉਮੀਦਾਂ ਸਮਝੋ, ਅਟੈਚਮੈਂਟ ਦੀ ਬੋਲੀ ਨੂੰ ਕਿਸਮਤ, ਦੋਸ਼ ਜਾਂ ਅੱਜ ਦਾ ਨੁਕਸਾਨ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਨ ਦਾ ਕਾਰਨ ਬਣਾਏ ਬਿਨਾਂ।"
+          },
+          "englishTeachingWords": 1066,
+          "punjabiTeachingCharacters": 4339,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 7–8",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Use the verified chapter map for assigned reading. This unit teaches relational reasoning independently; no unseen childhood case narrative is recreated.",
+                "pa": "ਨਿਰਧਾਰਤ ਪੜ੍ਹਾਈ ਲਈ ਤਸਦੀਕ ਕੀਤਾ ਅਧਿਆਇ-ਨਕਸ਼ਾ ਵਰਤੋ। ਇਹ ਇਕਾਈ ਰਿਸ਼ਤਿਆਂ ਬਾਰੇ ਸੁਤੰਤਰ ਤਰਕ ਸਿਖਾਉਂਦੀ ਹੈ; ਅਣਪੜ੍ਹੀ ਬਚਪਨ ਦੀ ਕੇਸ-ਕਥਾ ਮੁੜ ਨਹੀਂ ਬਣਾਈ ਜਾਂਦੀ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-05",
+          "title": {
+            "en": "Adversity, probability and developmental diagnoses",
+            "pa": "ਔਖਿਆਈ, ਸੰਭਾਵਨਾ ਅਤੇ ਵਿਕਾਸੀ ਨਿਦਾਨ"
+          },
+          "summary": {
+            "en": "Read childhood-adversity research without turning a population association into a personal forecast; distinguish proposed and established diagnostic language.",
+            "pa": "ਬਚਪਨ ਦੀ ਔਖਿਆਈ ਦੀ ਖੋਜ ਨੂੰ ਸਮੂਹਕ ਜੋੜ ਤੋਂ ਨਿੱਜੀ ਭਵਿੱਖਬਾਣੀ ਬਣਾਏ ਬਿਨਾਂ ਪੜ੍ਹੋ; ਸੁਝਾਈ ਅਤੇ ਮੰਨੀ ਨਿਦਾਨਕ ਬੋਲੀ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1081,
+          "punjabiTeachingCharacters": 4203,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 9–10",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Verified chapter locations guide assigned reading. The unit independently appraises research and current diagnostic distinctions; it does not reproduce the book’s cases or argument sequence.",
+                "pa": "ਤਸਦੀਕ ਕੀਤੀਆਂ ਅਧਿਆਇ ਥਾਵਾਂ ਪੜ੍ਹਾਈ ਦੀ ਸੇਧ ਹਨ। ਇਕਾਈ ਖੋਜ ਅਤੇ ਮੌਜੂਦਾ ਨਿਦਾਨਕ ਫ਼ਰਕਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਕਰਦੀ ਹੈ; ਕਿਤਾਬ ਦੇ ਕੇਸ ਜਾਂ ਦਲੀਲ ਦੀ ਲੜੀ ਮੁੜ ਨਹੀਂ ਦਿੰਦੀ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-06",
+          "title": {
+            "en": "Memory, uncertainty and the choice to speak",
+            "pa": "ਯਾਦ, ਅਣਯਕੀਨੀ ਅਤੇ ਬੋਲਣ ਦੀ ਚੋਣ"
+          },
+          "summary": {
+            "en": "Separate remembering, confidence, interpretation and corroboration; learn supportive listening without turning conversation into memory recovery.",
+            "pa": "ਯਾਦ, ਯਕੀਨ, ਵਿਆਖਿਆ ਅਤੇ ਸੁਤੰਤਰ ਤਸਦੀਕ ਵੱਖ ਕਰੋ; ਗੱਲਬਾਤ ਨੂੰ ਯਾਦਾਂ ਲੱਭਣ ਦੀ ਕਾਰਵਾਈ ਬਣਾਏ ਬਿਨਾਂ ਸਹਾਇਕ ਸੁਣਨਾ ਸਿੱਖੋ।"
+          },
+          "englishTeachingWords": 1021,
+          "punjabiTeachingCharacters": 3932,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 11–12",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The publisher contents establish the assigned locations. Full chapters were not accessed. This is original education on evidence, memory claims and listening, not a reconstruction of chapter narratives.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਸੂਚੀ ਨਿਰਧਾਰਤ ਥਾਵਾਂ ਦੱਸਦੀ ਹੈ। ਪੂਰੇ ਅਧਿਆਇ ਨਹੀਂ ਮਿਲੇ। ਇਹ ਸਬੂਤ, ਯਾਦ ਦੇ ਦਾਅਵਿਆਂ ਅਤੇ ਸੁਣਨ ਬਾਰੇ ਮੌਲਿਕ ਸਿੱਖਿਆ ਹੈ, ਅਧਿਆਇਆਂ ਦੀਆਂ ਕਥਾਵਾਂ ਦਾ ਮੁੜ ਨਿਰਮਾਣ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-07",
+          "title": {
+            "en": "Agency, language and a plan that can be reviewed",
+            "pa": "ਚੋਣ, ਬੋਲੀ ਅਤੇ ਮੁੜ ਪਰਖਣਯੋਗ ਯੋਜਨਾ"
+          },
+          "summary": {
+            "en": "Turn a broad wish to recover into meaningful goals, clearer descriptions and a collaborative plan with room for feedback.",
+            "pa": "ਠੀਕ ਹੋਣ ਦੀ ਵੱਡੀ ਇੱਛਾ ਨੂੰ ਅਰਥਪੂਰਨ ਮਕਸਦਾਂ, ਸਪਸ਼ਟ ਵਰਣਨਾਂ ਅਤੇ ਫੀਡਬੈਕ ਵਾਲੀ ਸਾਂਝੀ ਯੋਜਨਾ ਵਿੱਚ ਬਦਲੋ।"
+          },
+          "englishTeachingWords": 1049,
+          "punjabiTeachingCharacters": 3865,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 13–14",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The chapter map is verified. This original unit develops recovery planning and language concepts from independent guidance; the full book chapters were not inspected.",
+                "pa": "ਅਧਿਆਇ-ਨਕਸ਼ਾ ਤਸਦੀਕ ਹੈ। ਇਹ ਮੌਲਿਕ ਇਕਾਈ ਸੁਤੰਤਰ ਸੇਧ ਤੋਂ ਰਿਕਵਰੀ ਯੋਜਨਾ ਅਤੇ ਬੋਲੀ ਦੇ ਸੰਕਲਪ ਵਿਕਸਿਤ ਕਰਦੀ ਹੈ; ਪੂਰੇ ਅਧਿਆਇ ਨਹੀਂ ਵੇਖੇ ਗਏ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-08",
+          "title": {
+            "en": "Choosing care: EMDR, yoga and levels of evidence",
+            "pa": "ਦੇਖਭਾਲ ਦੀ ਚੋਣ: EMDR, ਯੋਗ ਅਤੇ ਸਬੂਤ ਦੇ ਪੱਧਰ"
+          },
+          "summary": {
+            "en": "Compare a recommended trauma-focused psychotherapy with an adjunctive practice; learn to read outcomes, comparators and mechanism claims separately.",
+            "pa": "ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਸਦਮਾ-ਕੇਂਦਰਤ ਮਨੋਚਿਕਿਤਸਾ ਅਤੇ ਨਾਲ ਵਰਤੇ ਅਭਿਆਸ ਦੀ ਤੁਲਨਾ ਕਰੋ; ਨਤੀਜੇ, ਤੁਲਨਾਵਾਂ ਅਤੇ ਪ੍ਰਕਿਰਿਆ ਦੇ ਦਾਅਵੇ ਵੱਖ ਪੜ੍ਹੋ।"
+          },
+          "englishTeachingWords": 1054,
+          "punjabiTeachingCharacters": 4136,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 15–16",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The chapter topics are assigned reading in an authorized copy. This unit independently compares clinical guidance and selected research; the full chapters were not reviewed.",
+                "pa": "ਅਧਿਆਇਆਂ ਦੇ ਵਿਸ਼ੇ ਅਧਿਕਾਰਤ ਨਕਲ ਵਿੱਚ ਪੜ੍ਹਨ ਲਈ ਹਨ। ਇਕਾਈ ਕਲੀਨਿਕੀ ਸੇਧ ਅਤੇ ਚੁਣੀ ਖੋਜ ਦੀ ਸੁਤੰਤਰ ਤੁਲਨਾ ਕਰਦੀ ਹੈ; ਪੂਰੇ ਅਧਿਆਇ ਨਹੀਂ ਵੇਖੇ ਗਏ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-09",
+          "title": {
+            "en": "Parts language, symbolic repair and evidence",
+            "pa": "ਮਨ ਦੇ ਹਿੱਸਿਆਂ ਦੀ ਬੋਲੀ, ਪ੍ਰਤੀਕਾਤਮਕ ਸੁਧਾਰ ਅਤੇ ਸਬੂਤ"
+          },
+          "summary": {
+            "en": "Understand two experiential frameworks as models; compare their explanatory value with what treatment research can actually establish.",
+            "pa": "ਅਨੁਭਵ-ਕੇਂਦਰਤ ਦੋ ਢਾਂਚਿਆਂ ਨੂੰ ਮਾਡਲ ਵਜੋਂ ਸਮਝੋ; ਉਨ੍ਹਾਂ ਦੀ ਵਿਆਖਿਆ ਦੇ ਲਾਭ ਨੂੰ ਇਲਾਜੀ ਖੋਜ ਦੀ ਅਸਲ ਸਮਰੱਥਾ ਨਾਲ ਮਿਲਾਓ।"
+          },
+          "englishTeachingWords": 1016,
+          "punjabiTeachingCharacters": 4000,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 17–18",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The chapter locations were verified, not their full text. This is original comparative teaching using developer descriptions and inspected research; no therapy enactments or chapter reconstructions are supplied.",
+                "pa": "ਅਧਿਆਇਆਂ ਦੀ ਥਾਂ ਤਸਦੀਕ ਹੋਈ, ਪੂਰਾ ਪਾਠ ਨਹੀਂ। ਇਹ ਡਿਵੈਲਪਰ ਦੇ ਵਰਣਨ ਅਤੇ ਵੇਖੀ ਖੋਜ ਨਾਲ ਮੌਲਿਕ ਤੁਲਨਾਤਮਕ ਸਿੱਖਿਆ ਹੈ; ਥੈਰਪੀ ਦੇ ਦ੍ਰਿਸ਼ ਦਾ ਅਭਿਨੈ ਜਾਂ ਅਧਿਆਇ ਮੁੜ ਨਹੀਂ ਦਿੱਤੇ ਜਾਂਦੇ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-trauma-10",
+          "title": {
+            "en": "Feedback, rhythm and the difference between participation and treatment",
+            "pa": "ਫੀਡਬੈਕ, ਤਾਲ ਅਤੇ ਭਾਗੀਦਾਰੀ ਤੇ ਇਲਾਜ ਦਾ ਫ਼ਰਕ"
+          },
+          "summary": {
+            "en": "Learn the logic of neurofeedback and shared activity, then test claims using comparison groups, follow-up and outcomes that matter.",
+            "pa": "ਨਿਊਰੋਫੀਡਬੈਕ ਅਤੇ ਸਾਂਝੇ ਕੰਮ ਦਾ ਤਰਕ ਸਿੱਖੋ, ਫਿਰ ਤੁਲਨਾ, ਫ਼ਾਲੋਅੱਪ ਅਤੇ ਅਹਿਮ ਨਤੀਜਿਆਂ ਨਾਲ ਦਾਅਵੇ ਪਰਖੋ।"
+          },
+          "englishTeachingWords": 1035,
+          "punjabiTeachingCharacters": 3886,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Body Keeps the Score",
+              "range": "Chapter-topic anchors 19–20; epilogue as assigned further reading",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Chapter locations and the epilogue heading were verified in the publisher contents. These original research-literacy and participation lessons use independent sources; the full chapters, their clinical stories, and the epilogue text were not inspected.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਸੂਚੀ ਵਿੱਚ ਅਧਿਆਇਆਂ ਦੀਆਂ ਥਾਵਾਂ ਅਤੇ ਉਪਸੰਹਾਰ ਦਾ ਸਿਰਲੇਖ ਤਸਦੀਕ ਕੀਤਾ ਗਿਆ। ਖੋਜ-ਸਮਝ ਅਤੇ ਭਾਗੀਦਾਰੀ ਦੀਆਂ ਮੌਲਿਕ ਸਿੱਖਿਆਵਾਂ ਸੁਤੰਤਰ ਸਰੋਤ ਵਰਤਦੀਆਂ ਹਨ; ਪੂਰੇ ਅਧਿਆਇ, ਉਨ੍ਹਾਂ ਦੀਆਂ ਕਲੀਨੀਕੀ ਕਥਾਵਾਂ ਅਤੇ ਉਪਸੰਹਾਰ ਦਾ ਪਾਠ ਨਹੀਂ ਵੇਖਿਆ ਗਿਆ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-gifts",
+          "title": {
+            "en": "The Gifts of Imperfection · worth, standards and boundaries",
+            "pa": "ਦ ਗਿਫਟਸ ਆਫ਼ ਇੰਪਰਫੈਕਸ਼ਨ · ਕਦਰ, ਮਿਆਰ ਅਤੇ ਹੱਦਾਂ"
+          },
+          "summary": {
+            "en": "Study worthiness and wholeheartedness through the practical difference between caring about your work and making your worth depend on it.",
+            "pa": "ਆਪਣੇ ਕੰਮ ਦੀ ਪਰਵਾਹ ਅਤੇ ਆਪਣੀ ਕਦਰ ਨੂੰ ਉਸ ਉੱਤੇ ਨਿਰਭਰ ਕਰਨ ਦੇ ਫ਼ਰਕ ਰਾਹੀਂ ਵਰਦੀਨੈੱਸ ਅਤੇ ਪੂਰੇ ਮਨ ਨਾਲ ਜੀਣ ਦੀ ਪੜ੍ਹਾਈ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1018,
+          "punjabiTeachingCharacters": 3715,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "The Gifts of Imperfection",
+              "range": "Wholeheartedness, authenticity, worthiness; selected authorized compassion excerpt",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Author overview and selected authorized passages were inspected. This unit develops original applications; it does not reproduce all ten guideposts, chapters or worksheets.",
+                "pa": "ਲੇਖਕ ਦੀ ਝਲਕ ਅਤੇ ਚੁਣੇ ਅਧਿਕਾਰਤ ਅੰਸ਼ ਵੇਖੇ ਗਏ। ਇਕਾਈ ਮੌਲਿਕ ਵਰਤੋਂ ਵਿਕਸਿਤ ਕਰਦੀ ਹੈ; ਸਾਰੇ ਦਸ ਗਾਈਡਪੋਸਟ, ਅਧਿਆਇ ਜਾਂ ਵਰਕਸ਼ੀਟ ਨਹੀਂ ਦਿੰਦੀ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-daring",
+          "title": {
+            "en": "Daring Greatly · vulnerability with judgment",
+            "pa": "ਡੇਅਰਿੰਗ ਗ੍ਰੇਟਲੀ · ਸਮਝਦਾਰੀ ਵਾਲਾ ਖੁੱਲ੍ਹਾਪਣ"
+          },
+          "summary": {
+            "en": "Understand courage under uncertainty, the function of protective habits, and how to choose appropriate openness without surrendering privacy or safety.",
+            "pa": "ਅਣਯਕੀਨੀ ਵਿੱਚ ਹਿੰਮਤ, ਬਚਾਅ ਦੀਆਂ ਆਦਤਾਂ ਦਾ ਕੰਮ ਅਤੇ ਨਿੱਜਤਾ ਜਾਂ ਸੁਰੱਖਿਆ ਛੱਡੇ ਬਿਨਾਂ ਢੁੱਕਵਾਂ ਖੁੱਲ੍ਹਾਪਣ ਸਮਝੋ।"
+          },
+          "englishTeachingWords": 1024,
+          "punjabiTeachingCharacters": 3745,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Daring Greatly",
+              "range": "Courage, vulnerability and protective armor; selected author explanations",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Author overview and selected published interview/transcript material were inspected. Full book and audio were not reviewed; the cases and decision method here are original.",
+                "pa": "ਲੇਖਕ ਦੀ ਝਲਕ ਅਤੇ ਚੁਣੀ ਪ੍ਰਕਾਸ਼ਿਤ ਇੰਟਰਵਿਊ/ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਸਮੱਗਰੀ ਵੇਖੀ ਗਈ। ਪੂਰੀ ਕਿਤਾਬ ਨਹੀਂ ਪੜ੍ਹੀ ਗਈ ਅਤੇ ਆਡੀਓ ਨਹੀਂ ਸੁਣੀ ਗਈ; ਇੱਥੇ ਕੇਸ ਅਤੇ ਫ਼ੈਸਲੇ ਦਾ ਢੰਗ ਮੌਲਿਕ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-rising",
+          "title": {
+            "en": "Rising Strong · emotion, story and changed action",
+            "pa": "ਰਾਈਜ਼ਿੰਗ ਸਟ੍ਰਾਂਗ · ਭਾਵਨਾ, ਕਹਾਣੀ ਅਤੇ ਬਦਲਿਆ ਅਮਲ"
+          },
+          "summary": {
+            "en": "Work through Brown’s reckoning, rumble and revolution as a framework for revising an account after a setback, with evidence and repair kept central.",
+            "pa": "ਝਟਕੇ ਤੋਂ ਬਾਅਦ ਖਾਤਾ ਸੋਧਣ ਲਈ ਬ੍ਰਾਊਨ ਦੇ ਰੈਕਨਿੰਗ, ਰੰਬਲ ਅਤੇ ਰੈਵਲੂਸ਼ਨ ਨੂੰ ਸਮਝੋ, ਸਬੂਤ ਅਤੇ ਸੁਧਾਰ ਕੇਂਦਰ ਵਿੱਚ ਰੱਖ ਕੇ।"
+          },
+          "englishTeachingWords": 1078,
+          "punjabiTeachingCharacters": 3773,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Rising Strong",
+              "range": "Reckoning, rumble and revolution",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The author’s public description of the named framework was inspected. The book’s full chapters and proprietary exercises were not accessed; the branching case and study method are original.",
+                "pa": "ਨਾਮ ਵਾਲੇ ਢਾਂਚੇ ਦੀ ਲੇਖਕ ਦੀ ਜਨਤਕ ਵਿਆਖਿਆ ਵੇਖੀ ਗਈ। ਪੂਰੇ ਅਧਿਆਇ ਅਤੇ ਮਾਲਕੀ ਅਭਿਆਸ ਨਹੀਂ ਵੇਖੇ; ਸ਼ਾਖਾਵਾਂ ਵਾਲਾ ਕੇਸ ਅਤੇ ਅਧਿਐਨ ਦਾ ਢੰਗ ਮੌਲਿਕ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-belonging",
+          "title": {
+            "en": "Braving the Wilderness · belonging without self-erasure",
+            "pa": "ਬ੍ਰੇਵਿੰਗ ਦ ਵਾਇਲਡਰਨੈੱਸ · ਆਪਣੇ ਆਪ ਨੂੰ ਮਿਟਾਏ ਬਿਨਾਂ ਜੁੜਨਾ"
+          },
+          "summary": {
+            "en": "Explore belonging, integrity and shared presence while distinguishing connection from agreement, conformity or tolerance of harm.",
+            "pa": "ਜੁੜਾਵ, ਮੁੱਲਾਂ ਉੱਤੇ ਟਿਕਾਅ ਅਤੇ ਸਾਂਝੀ ਹਾਜ਼ਰੀ ਸਮਝੋ; ਜੁੜਨ ਨੂੰ ਸਹਿਮਤੀ, ਅੰਨ੍ਹੇ ਅਨੁਕੂਲਨ ਜਾਂ ਨੁਕਸਾਨ ਸਹਿਣ ਤੋਂ ਵੱਖ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1049,
+          "punjabiTeachingCharacters": 3661,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Braving the Wilderness",
+              "range": "Belonging and integrity; authorized excerpt on presence; later author explanation of the wild-heart metaphor",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The author overview and selected public passages were inspected. This unit is an original application course, not a reproduction of the book’s complete practice sequence or companion worksheet.",
+                "pa": "ਲੇਖਕ ਦੀ ਝਲਕ ਅਤੇ ਚੁਣੇ ਜਨਤਕ ਅੰਸ਼ ਵੇਖੇ ਗਏ। ਇਹ ਮੌਲਿਕ ਵਰਤੋਂ ਦਾ ਕੋਰਸ ਹੈ, ਪੂਰੀ ਅਭਿਆਸ-ਲੜੀ ਜਾਂ ਸਾਥੀ ਵਰਕਸ਼ੀਟ ਦੀ ਨਕਲ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-leading",
+          "title": {
+            "en": "Dare to Lead · values, trust and accountable leadership",
+            "pa": "ਡੇਅਰ ਟੂ ਲੀਡ · ਮੁੱਲ, ਭਰੋਸਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਅਗਵਾਈ"
+          },
+          "summary": {
+            "en": "Translate Brown’s four leadership skill sets into observable conduct, with a worked case on a missed commitment and the use of power.",
+            "pa": "ਬ੍ਰਾਊਨ ਦੇ ਅਗਵਾਈ ਦੇ ਚਾਰ ਹੁਨਰ ਦਿਖਦੇ ਅਮਲ ਵਿੱਚ ਲਿਆਓ, ਟੁੱਟੇ ਵਚਨ ਅਤੇ ਤਾਕਤ ਦੀ ਵਰਤੋਂ ਵਾਲੇ ਕੇਸ ਨਾਲ।"
+          },
+          "englishTeachingWords": 1029,
+          "punjabiTeachingCharacters": 3691,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Dare to Lead",
+              "range": "Four skill sets; public BRAVING definitions",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The author’s public hub and trust definitions were inspected. The complete book, certification curriculum, inventory items and worksheets were not reproduced or claimed as reviewed.",
+                "pa": "ਲੇਖਕ ਦਾ ਜਨਤਕ ਹੱਬ ਅਤੇ ਭਰੋਸੇ ਦੀਆਂ ਪਰਿਭਾਸ਼ਾਵਾਂ ਵੇਖੀਆਂ ਗਈਆਂ। ਪੂਰੀ ਕਿਤਾਬ, ਸਰਟੀਫਿਕੇਸ਼ਨ ਕੋਰਸ, ਇਨਵੈਂਟਰੀ ਦੇ ਆਇਟਮ ਅਤੇ ਵਰਕਸ਼ੀਟ ਨਾ ਦੁਹਰਾਏ ਨਾ ਪੜ੍ਹਨ ਦਾ ਦਾਅਵਾ ਕੀਤਾ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-brown-atlas",
+          "title": {
+            "en": "Atlas of the Heart · emotional precision without rigid labels",
+            "pa": "ਐਟਲਸ ਆਫ਼ ਦ ਹਾਰਟ · ਸਖ਼ਤ ਲੇਬਲਾਂ ਤੋਂ ਬਿਨਾਂ ਭਾਵਨਾਤਮਕ ਸਪਸ਼ਟਤਾ"
+          },
+          "summary": {
+            "en": "Use a richer vocabulary to distinguish experience, interpretation and need, while preserving ambiguity, culture and the speaker’s own meaning.",
+            "pa": "ਵੱਧ ਸ਼ਬਦਾਂ ਨਾਲ ਅਨੁਭਵ, ਵਿਆਖਿਆ ਅਤੇ ਲੋੜ ਵੱਖ ਕਰੋ, ਅਣਯਕੀਨੀ, ਸੱਭਿਆਚਾਰ ਅਤੇ ਬੋਲਣ ਵਾਲੇ ਦਾ ਅਰਥ ਰੱਖਦਿਆਂ।"
+          },
+          "englishTeachingWords": 1047,
+          "punjabiTeachingCharacters": 3543,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Atlas of the Heart",
+              "range": "Emotional language; selected public discussions of stress, overwhelm, shame and guilt",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "The author overview and selected articles/transcript passages were inspected. The complete 87-entry map and full book were not reviewed or reproduced; our distinctions and fictional applications are selective.",
+                "pa": "ਲੇਖਕ ਦੀ ਝਲਕ ਅਤੇ ਚੁਣੇ ਲੇਖ/ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਵੇਖੇ ਗਏ। ਪੂਰਾ 87-ਇੰਦਰਾਜ਼ ਨਕਸ਼ਾ ਜਾਂ ਕਿਤਾਬ ਨਾ ਪੜ੍ਹੀ ਨਾ ਦੁਹਰਾਈ; ਇੱਥੇ ਫ਼ਰਕ ਅਤੇ ਕਾਲਪਨਿਕ ਵਰਤੋਂ ਚੁਣੀ ਹੋਈ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-jung-persona-shadow",
+          "title": {
+            "en": "Persona and shadow: roles, excluded qualities, and responsibility",
+            "pa": "ਪਰਸੋਨਾ ਅਤੇ ਛਾਇਆ: ਭੂਮਿਕਾਵਾਂ, ਅਣਮੰਨੇ ਗੁਣ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ"
+          },
+          "summary": {
+            "en": "Study two Jungian ideas as interpretive tools, then test their usefulness against concrete behavior, alternative explanations, and ethical limits.",
+            "pa": "ਯੂੰਗ ਦੇ ਦੋ ਵਿਚਾਰਾਂ ਨੂੰ ਵਿਆਖਿਆ ਦੇ ਸਾਧਨ ਵਜੋਂ ਸਮਝੋ ਅਤੇ ਫਿਰ ਠੋਸ ਵਰਤਾਅ, ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਨੈਤਿਕ ਹੱਦਾਂ ਨਾਲ ਉਨ੍ਹਾਂ ਦੀ ਉਪਯੋਗਤਾ ਪਰਖੋ।"
+          },
+          "englishTeachingWords": 1069,
+          "punjabiTeachingCharacters": 4606,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Man and His Symbols; analytical psychology",
+              "range": "Persona and shadow as preparatory concepts",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Independent teaching alongside assigned reading. Publisher description and selected IAAP conceptual accounts were inspected; the complete book was not read or reconstructed.",
+                "pa": "ਨਿਰਧਾਰਤ ਪੜ੍ਹਾਈ ਦੇ ਨਾਲ ਸੁਤੰਤਰ ਸਿੱਖਿਆ। ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵੇਰਵਾ ਅਤੇ IAAP ਦੇ ਚੁਣੇ ਸੰਕਲਪਕ ਲੇਖ ਵੇਖੇ ਗਏ; ਪੂਰੀ ਕਿਤਾਬ ਨਹੀਂ ਪੜ੍ਹੀ ਗਈ ਅਤੇ ਮੁੜ ਨਹੀਂ ਬਣਾਈ ਗਈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-jung-complexes",
+          "title": {
+            "en": "Complexes and projection: emotional meaning without mind-reading",
+            "pa": "ਕੰਪਲੈਕਸ ਅਤੇ ਪ੍ਰੋਜੈਕਸ਼ਨ: ਮਨ ਪੜ੍ਹੇ ਬਿਨਾਂ ਭਾਵਨਾਤਮਕ ਅਰਥ"
+          },
+          "summary": {
+            "en": "Learn the historical complex model, distinguish observation from attribution, and compare explanations for a charged interpersonal encounter.",
+            "pa": "ਇਤਿਹਾਸਕ ਕੰਪਲੈਕਸ ਮਾਡਲ ਸਿੱਖੋ, ਦੇਖੀ ਗੱਲ ਨੂੰ ਲਗਾਏ ਅਰਥ ਤੋਂ ਵੱਖ ਕਰੋ ਅਤੇ ਤਣਾਅਪੂਰਨ ਆਪਸੀ ਮੁਲਾਕਾਤ ਦੀਆਂ ਵਿਆਖਿਆਵਾਂ ਤੁਲਨਾ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1016,
+          "punjabiTeachingCharacters": 4485,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Experimental Researches, Collected Works Volume 2; analytical psychology",
+              "range": "Historical association research and complex theory",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher overview and an IAAP conceptual history support a reading destination. The original studies were not read in full; this unit teaches original interpretive and evidential reasoning.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਸੰਖੇਪ ਅਤੇ IAAP ਦਾ ਸੰਕਲਪਕ ਇਤਿਹਾਸ ਪੜ੍ਹਾਈ ਦੀ ਥਾਂ ਦੱਸਦੇ ਹਨ। ਅਸਲ ਅਧਿਐਨ ਪੂਰੇ ਨਹੀਂ ਪੜ੍ਹੇ ਗਏ; ਇਕਾਈ ਸੁਤੰਤਰ ਵਿਆਖਿਆਤਮਕ ਅਤੇ ਸਬੂਤੀ ਤਰਕ ਸਿਖਾਉਂਦੀ ਹੈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-jung-symbols",
+          "title": {
+            "en": "Symbols, archetypes, and dreams: interpretation with limits",
+            "pa": "ਪ੍ਰਤੀਕ, ਆਰਕੀਟਾਈਪ ਅਤੇ ਸੁਪਨੇ: ਹੱਦਾਂ ਨਾਲ ਵਿਆਖਿਆ"
+          },
+          "summary": {
+            "en": "Understand symbolic meaning, distinguish an archetypal image from a proposed underlying pattern, and practice comparing interpretations without treating a dream as historical proof.",
+            "pa": "ਪ੍ਰਤੀਕਾਤਮਕ ਅਰਥ ਸਮਝੋ, ਆਰਕੀਟਾਈਪੀ ਚਿੱਤਰ ਨੂੰ ਸੁਝਾਏ ਅੰਦਰਲੇ ਪੈਟਰਨ ਤੋਂ ਵੱਖ ਕਰੋ ਅਤੇ ਸੁਪਨੇ ਨੂੰ ਇਤਿਹਾਸਕ ਸਬੂਤ ਮੰਨੇ ਬਿਨਾਂ ਵਿਆਖਿਆਵਾਂ ਤੁਲਨਾ ਕਰੋ।"
+          },
+          "englishTeachingWords": 1039,
+          "punjabiTeachingCharacters": 4379,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Man and His Symbols",
+              "range": "Symbols and interpretation as an assigned reading theme",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher scope inspected; original teaching below does not reproduce the book's cases, illustrations, or chapter sequence.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਦਾਇਰਾ ਵੇਖਿਆ ਗਿਆ; ਹੇਠਲੀ ਸੁਤੰਤਰ ਸਿੱਖਿਆ ਕਿਤਾਬ ਦੀਆਂ ਮਿਸਾਲਾਂ, ਤਸਵੀਰਾਂ ਜਾਂ ਅਧਿਆਇ-ਕ੍ਰਮ ਦੀ ਨਕਲ ਨਹੀਂ ਕਰਦੀ।"
+              }
+            },
+            {
+              "work": "The Archetypes and the Collective Unconscious, Collected Works Volume 9.1",
+              "range": "Archetypal theory and its interpretation",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher contents and selected IAAP abstracts/accounts were inspected. The full essays and the entire archetype-theory report were not read.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਵਿਸ਼ਾ-ਸੂਚੀ ਅਤੇ IAAP ਦੇ ਚੁਣੇ ਸਾਰ/ਵੇਰਵੇ ਵੇਖੇ ਗਏ। ਪੂਰੇ ਲੇਖ ਅਤੇ ਪੂਰੀ ਆਰਕੀਟਾਈਪ-ਸਿਧਾਂਤ ਰਿਪੋਰਟ ਨਹੀਂ ਪੜ੍ਹੇ ਗਏ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-jung-individuation-types",
+          "title": {
+            "en": "Individuation, psychological types, and the AA connection",
+            "pa": "ਵਿਅਕਤੀਕਰਨ, ਮਨੋਵਿਗਿਆਨਕ ਕਿਸਮਾਂ ਅਤੇ AA ਦਾ ਸੰਬੰਧ"
+          },
+          "summary": {
+            "en": "Compare Jung's ego/Self distinction, integration, attitudes and functions, then place his influence on AA within its specific historical scope.",
+            "pa": "ਯੂੰਗ ਦਾ ਈਗੋ/ਸੈਲਫ਼ ਫ਼ਰਕ, ਇਕੀਕਰਨ, ਰੁਖ ਅਤੇ ਕਾਰਜ ਤੁਲਨਾ ਕਰੋ ਅਤੇ AA ਉੱਤੇ ਉਸ ਦਾ ਪ੍ਰਭਾਵ ਉਸ ਦੇ ਖ਼ਾਸ ਇਤਿਹਾਸਕ ਦਾਇਰੇ ਵਿੱਚ ਰੱਖੋ।"
+          },
+          "englishTeachingWords": 1093,
+          "punjabiTeachingCharacters": 4684,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Two Essays in Analytical Psychology, Collected Works Volume 7",
+              "range": "Ego, unconscious, and integration as assigned reading",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher description and selected IAAP conceptual accounts inspected; full essays and their modern translation were not read.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵੇਰਵਾ ਅਤੇ IAAP ਦੇ ਚੁਣੇ ਸੰਕਲਪਕ ਲੇਖ ਵੇਖੇ; ਪੂਰੇ ਲੇਖ ਅਤੇ ਆਧੁਨਿਕ ਅਨੁਵਾਦ ਨਹੀਂ ਪੜ੍ਹੇ।"
+              }
+            },
+            {
+              "work": "Psychological Types, Collected Works Volume 6",
+              "range": "Attitudes and functions as assigned reading",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Selected IAAP abstracts and a contemporary school account were inspected. This is not a reconstruction of the full book or the 1923 Baynes edition.",
+                "pa": "IAAP ਦੇ ਚੁਣੇ ਸਾਰ ਅਤੇ ਵਿਚਾਰਧਾਰਾ ਦਾ ਸਮਕਾਲੀ ਵੇਰਵਾ ਵੇਖਿਆ। ਇਹ ਪੂਰੀ ਕਿਤਾਬ ਜਾਂ 1923 ਬੇਨਜ਼ ਸੰਸਕਰਣ ਦੀ ਮੁੜ ਬਣਤਰ ਨਹੀਂ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-therapy-cognitive-schema",
+          "title": {
+            "en": "Cognitive and schema books: from beliefs to testable formulations",
+            "pa": "ਗਿਆਨਾਤਮਕ ਅਤੇ ਸਕੀਮਾ ਕਿਤਾਬਾਂ: ਵਿਸ਼ਵਾਸਾਂ ਤੋਂ ਪਰਖਯੋਗ ਸਮਝ ਤੱਕ"
+          },
+          "summary": {
+            "en": "Compare automatic thoughts, assumptions, schemas, coping styles and modes, then use a fictional case to build a collaborative explanation that can be revised.",
+            "pa": "ਆਪਣੇ ਆਪ ਆਉਂਦੇ ਵਿਚਾਰ, ਧਾਰਣਾਵਾਂ, ਸਕੀਮਾ, ਨਜਿੱਠਣ ਦੇ ਢੰਗ ਅਤੇ ਮੋਡ ਤੁਲਨਾ ਕਰੋ; ਫਿਰ ਕਲਪਿਤ ਮਿਸਾਲ ਨਾਲ ਸੋਧਯੋਗ ਸਾਂਝੀ ਸਮਝ ਬਣਾਓ।"
+          },
+          "englishTeachingWords": 1116,
+          "punjabiTeachingCharacters": 4493,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Mind Over Mood, Second Edition; Reinventing Your Life",
+              "range": "Self-help reading alongside original conceptual teaching",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher descriptions and listed scope were inspected; these books and their questionnaires or worksheets were not read in full or reproduced.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵੇਰਵੇ ਅਤੇ ਦੱਸਿਆ ਦਾਇਰਾ ਵੇਖਿਆ; ਕਿਤਾਬਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪ੍ਰਸ਼ਨਾਵਲੀ ਜਾਂ ਵਰਕਸ਼ੀਟ ਪੂਰੇ ਨਹੀਂ ਪੜ੍ਹੇ ਜਾਂ ਮੁੜ ਛਾਪੇ।"
+              }
+            },
+            {
+              "work": "Cognitive Therapy of Personality Disorders, Third Edition; Schema Therapy: A Practitioner's Guide",
+              "range": "Professional models, formulation, and the treatment relationship",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher descriptions and contents, plus selected public model explanations, support this comparison. Full clinical manuals were not read and protocols are not reconstructed.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵੇਰਵੇ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀਆਂ ਨਾਲ ਚੁਣੇ ਜਨਤਕ ਮਾਡਲ-ਲੇਖ ਇਸ ਤੁਲਨਾ ਦਾ ਆਧਾਰ ਹਨ। ਪੂਰੇ ਕਲੀਨੀਕੀ ਮੈਨੂਅਲ ਨਹੀਂ ਪੜ੍ਹੇ ਅਤੇ ਪ੍ਰੋਟੋਕੋਲ ਮੁੜ ਨਹੀਂ ਬਣਾਏ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-therapy-dbt-relationships",
+          "title": {
+            "en": "DBT and relationship books: acceptance, change, and structured support",
+            "pa": "DBT ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਕਿਤਾਬਾਂ: ਸਵੀਕਾਰ, ਤਬਦੀਲੀ ਅਤੇ ਢਾਂਚੇਵਾਰ ਸਹਾਇਤਾ"
+          },
+          "summary": {
+            "en": "Learn DBT's central dialectic, distinguish skill learning from comprehensive treatment, and apply validation and boundaries to an ordinary fictional disagreement.",
+            "pa": "DBT ਦਾ ਕੇਂਦਰੀ ਦਵੰਦ ਸਿੱਖੋ, ਹੁਨਰ ਸਿੱਖਣ ਨੂੰ ਪੂਰੇ ਇਲਾਜ ਤੋਂ ਵੱਖ ਕਰੋ ਅਤੇ ਆਮ ਕਲਪਿਤ ਅਸਹਿਮਤੀ ਵਿੱਚ ਮਾਨਤਾ ਅਤੇ ਹੱਦਾਂ ਵਰਤੋ।"
+          },
+          "englishTeachingWords": 1105,
+          "punjabiTeachingCharacters": 4757,
+          "sectionCount": 7,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "DBT Skills Training Manual, Revised Edition; DBT Skills Training Handouts and Worksheets, Revised Edition",
+              "range": "Clinical skills teaching and separate participant materials",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Current publisher descriptions and manual contents were inspected, plus selected prefatory pages of the authorized sample. Neither full volume nor its worksheets is reproduced.",
+                "pa": "ਮੌਜੂਦਾ ਪ੍ਰਕਾਸ਼ਕ ਵੇਰਵੇ, ਮੈਨੂਅਲ ਦੀ ਵਿਸ਼ਾ-ਸੂਚੀ ਅਤੇ ਅਧਿਕਾਰਤ ਨਮੂਨੇ ਦੇ ਚੁਣੇ ਭੂਮਿਕਾ-ਸਫ਼ੇ ਵੇਖੇ ਗਏ। ਕੋਈ ਪੂਰਾ ਖੰਡ ਜਾਂ ਵਰਕਸ਼ੀਟ ਮੁੜ ਨਹੀਂ ਛਾਪੀ।"
+              }
+            },
+            {
+              "work": "Loving Someone with Borderline Personality Disorder",
+              "range": "Relationship support, validation, and help-seeking as assigned reading",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher description and contents were inspected. The full book and its five-step framework were not read or reconstructed; the examples below are original.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵੇਰਵਾ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਵੇਖੇ ਗਏ। ਪੂਰੀ ਕਿਤਾਬ ਅਤੇ ਪੰਜ-ਕਦਮੀ ਢਾਂਚਾ ਨਹੀਂ ਪੜ੍ਹਿਆ ਜਾਂ ਮੁੜ ਬਣਾਇਆ; ਹੇਠਲੀਆਂ ਮਿਸਾਲਾਂ ਆਪਣੀਆਂ ਹਨ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-therapy-mentalizing-change",
+          "title": {
+            "en": "Mentalizing and motivational interviewing: understanding before directing",
+            "pa": "ਮੈਂਟਲਾਈਜ਼ਿੰਗ ਅਤੇ ਮੋਟੀਵੇਸ਼ਨਲ ਇੰਟਰਵਿਊਇੰਗ: ਦਿਸ਼ਾ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਸਮਝਣਾ"
+          },
+          "summary": {
+            "en": "Compare two disciplined ways of working with uncertainty: understanding minds and exploring a person’s own reasons for change.",
+            "pa": "ਅਨਿਸ਼ਚਿਤਤਾ ਨਾਲ ਕੰਮ ਕਰਨ ਦੇ ਦੋ ਅਨੁਸ਼ਾਸਿਤ ਤਰੀਕੇ ਤੁਲਨਾ ਕਰੋ: ਮਨਾਂ ਨੂੰ ਸਮਝਣਾ ਅਤੇ ਵਿਅਕਤੀ ਦੇ ਆਪਣੇ ਬਦਲਾਅ ਦੇ ਕਾਰਨ ਲੱਭਣਾ।"
+          },
+          "englishTeachingWords": 1219,
+          "punjabiTeachingCharacters": 4957,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Mentalization-Based Treatment for Personality Disorders: A Practical Guide",
+              "range": "Mentalizing framework and clinician stance",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Original conceptual teaching alongside the publisher abstract and assigned book. The complete treatment manual was not inspected.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਸਾਰ ਅਤੇ ਦਿੱਤੀ ਕਿਤਾਬ ਦੇ ਨਾਲ ਮੌਲਿਕ ਧਾਰਨਾਤਮਕ ਸਿੱਖਿਆ। ਪੂਰਾ ਇਲਾਜ ਮੈਨੂਅਲ ਨਹੀਂ ਵੇਖਿਆ ਗਿਆ।"
+              }
+            },
+            {
+              "work": "Motivational Interviewing, Fourth Edition",
+              "range": "Parts I–II; engaging, focusing, evoking, planning",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher contents establish the reading route; independent teaching also uses public SAMHSA guidance. The commercial book is not reproduced.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਸੂਚੀ ਪੜ੍ਹਨ ਦਾ ਰਾਹ ਦੱਸਦੀ ਹੈ; ਸੁਤੰਤਰ ਸਿੱਖਿਆ ਜਨਤਕ SAMHSA ਮਾਰਗਦਰਸ਼ਨ ਵੀ ਵਰਤਦੀ ਹੈ। ਵਪਾਰਕ ਕਿਤਾਬ ਮੁੜ ਨਹੀਂ ਦਿੱਤੀ ਗਈ।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bk-therapy-safety-meaning-compassion",
+          "title": {
+            "en": "Safety, meaning and compassion: Herman, Frankl and Neff",
+            "pa": "ਸੁਰੱਖਿਆ, ਅਰਥ ਅਤੇ ਦਇਆ: ਹਰਮਨ, ਫ੍ਰੈਂਕਲ ਅਤੇ ਨੈੱਫ"
+          },
+          "summary": {
+            "en": "Bring three author perspectives into a careful conversation about suffering, agency and practical care, while keeping their purposes distinct.",
+            "pa": "ਦੁੱਖ, ਆਪਣੀ ਚੋਣ ਅਤੇ ਅਮਲੀ ਸੰਭਾਲ ਬਾਰੇ ਤਿੰਨ ਲੇਖਕਾਂ ਦੀਆਂ ਪਹੁੰਚਾਂ ਨੂੰ ਧਿਆਨ ਨਾਲ ਜੋੜੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਮਕਸਦ ਵੱਖ ਰੱਖੋ।"
+          },
+          "englishTeachingWords": 1245,
+          "punjabiTeachingCharacters": 4904,
+          "sectionCount": 6,
+          "relatedModules": [],
+          "teachingAnswers": 3,
+          "coverage": [
+            {
+              "work": "Trauma and Recovery",
+              "range": "Social context, safety and recovery framework",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher overview and Herman’s 1998 paper abstract inform the author lens; the complete book is assigned separately and is not reconstructed.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਜਾਣ-ਪਛਾਣ ਅਤੇ ਹਰਮਨ ਦੇ 1998 ਲੇਖ ਦਾ ਸਾਰ ਲੇਖਕ ਦੀ ਪਹੁੰਚ ਦੱਸਦੇ ਹਨ; ਪੂਰੀ ਕਿਤਾਬ ਵੱਖਰੀ ਪੜ੍ਹਤ ਹੈ ਅਤੇ ਮੁੜ ਨਹੀਂ ਲਿਖੀ ਗਈ।"
+              }
+            },
+            {
+              "work": "Man’s Search for Meaning",
+              "range": "Meaning and logotherapy as an author perspective",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Publisher description inspected; original ethical comparison, not a retelling of the memoir or a substitute for the book.",
+                "pa": "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵਰਣਨ ਵੇਖਿਆ; ਮੌਲਿਕ ਨੈਤਿਕ ਤੁਲਨਾ ਹੈ, ਯਾਦਾਂ ਦੀ ਕਥਾ ਜਾਂ ਕਿਤਾਬ ਦੀ ਥਾਂ ਨਹੀਂ।"
+              }
+            },
+            {
+              "work": "Self-Compassion; Fierce Self-Compassion",
+              "range": "Kindness, shared humanity, mindful awareness and protective action",
+              "type": "assigned-reading-and-independent-topic-teaching",
+              "note": {
+                "en": "Author definitions and book descriptions inspected; exercises here are original and do not reproduce the author’s worksheets.",
+                "pa": "ਲੇਖਕ ਦੀਆਂ ਪਰਿਭਾਸ਼ਾਵਾਂ ਅਤੇ ਕਿਤਾਬਾਂ ਦੇ ਵਰਣਨ ਵੇਖੇ; ਇੱਥੇ ਅਭਿਆਸ ਮੌਲਿਕ ਹਨ ਅਤੇ ਲੇਖਕ ਦੀਆਂ ਵਰਕਸ਼ੀਟਾਂ ਮੁੜ ਨਹੀਂ ਦਿੰਦੇ।"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    "psychology/courses/aa-core-agnostics-pa.html",
+    "psychology/courses/aa-core-agnostics.html",
+    "psychology/courses/aa-core-bills-story-pa.html",
+    "psychology/courses/aa-core-bills-story.html",
+    "psychology/courses/aa-core-concepts-pa.html",
+    "psychology/courses/aa-core-concepts.html",
+    "psychology/courses/aa-core-course-pa.html",
+    "psychology/courses/aa-core-course.html",
+    "psychology/courses/aa-core-doctors-opinion-pa.html",
+    "psychology/courses/aa-core-doctors-opinion.html",
+    "psychology/courses/aa-core-family-afterward-pa.html",
+    "psychology/courses/aa-core-family-afterward.html",
+    "psychology/courses/aa-core-joe-charlie-pa.html",
+    "psychology/courses/aa-core-joe-charlie.html",
+    "psychology/courses/aa-core-more-about-alcoholism-pa.html",
+    "psychology/courses/aa-core-more-about-alcoholism.html",
+    "psychology/courses/aa-core-orientation-pa.html",
+    "psychology/courses/aa-core-orientation.html",
+    "psychology/courses/aa-core-solution-pa.html",
+    "psychology/courses/aa-core-solution.html",
+    "psychology/courses/aa-core-step-01-pa.html",
+    "psychology/courses/aa-core-step-01.html",
+    "psychology/courses/aa-core-step-02-pa.html",
+    "psychology/courses/aa-core-step-02.html",
+    "psychology/courses/aa-core-step-03-pa.html",
+    "psychology/courses/aa-core-step-03.html",
+    "psychology/courses/aa-core-step-04-pa.html",
+    "psychology/courses/aa-core-step-04.html",
+    "psychology/courses/aa-core-step-05-pa.html",
+    "psychology/courses/aa-core-step-05.html",
+    "psychology/courses/aa-core-step-06-pa.html",
+    "psychology/courses/aa-core-step-06.html",
+    "psychology/courses/aa-core-step-07-pa.html",
+    "psychology/courses/aa-core-step-07.html",
+    "psychology/courses/aa-core-step-08-pa.html",
+    "psychology/courses/aa-core-step-08.html",
+    "psychology/courses/aa-core-step-09-pa.html",
+    "psychology/courses/aa-core-step-09.html",
+    "psychology/courses/aa-core-step-10-pa.html",
+    "psychology/courses/aa-core-step-10.html",
+    "psychology/courses/aa-core-step-11-pa.html",
+    "psychology/courses/aa-core-step-11.html",
+    "psychology/courses/aa-core-step-12-pa.html",
+    "psychology/courses/aa-core-step-12.html",
+    "psychology/courses/aa-core-to-employers-pa.html",
+    "psychology/courses/aa-core-to-employers.html",
+    "psychology/courses/aa-core-to-wives-pa.html",
+    "psychology/courses/aa-core-to-wives.html",
+    "psychology/courses/aa-core-traditions-pa.html",
+    "psychology/courses/aa-core-traditions.html",
+    "psychology/courses/aa-core-vision-spiritual-experience-pa.html",
+    "psychology/courses/aa-core-vision-spiritual-experience.html",
+    "psychology/courses/aa-core-working-with-others-pa.html",
+    "psychology/courses/aa-core-working-with-others.html",
+    "psychology/courses/bk-brown-atlas-pa.html",
+    "psychology/courses/bk-brown-atlas.html",
+    "psychology/courses/bk-brown-belonging-pa.html",
+    "psychology/courses/bk-brown-belonging.html",
+    "psychology/courses/bk-brown-daring-pa.html",
+    "psychology/courses/bk-brown-daring.html",
+    "psychology/courses/bk-brown-gifts-pa.html",
+    "psychology/courses/bk-brown-gifts.html",
+    "psychology/courses/bk-brown-leading-pa.html",
+    "psychology/courses/bk-brown-leading.html",
+    "psychology/courses/bk-brown-rising-pa.html",
+    "psychology/courses/bk-brown-rising.html",
+    "psychology/courses/bk-jung-complexes-pa.html",
+    "psychology/courses/bk-jung-complexes.html",
+    "psychology/courses/bk-jung-individuation-types-pa.html",
+    "psychology/courses/bk-jung-individuation-types.html",
+    "psychology/courses/bk-jung-persona-shadow-pa.html",
+    "psychology/courses/bk-jung-persona-shadow.html",
+    "psychology/courses/bk-jung-symbols-pa.html",
+    "psychology/courses/bk-jung-symbols.html",
+    "psychology/courses/bk-therapy-cognitive-schema-pa.html",
+    "psychology/courses/bk-therapy-cognitive-schema.html",
+    "psychology/courses/bk-therapy-dbt-relationships-pa.html",
+    "psychology/courses/bk-therapy-dbt-relationships.html",
+    "psychology/courses/bk-therapy-mentalizing-change-pa.html",
+    "psychology/courses/bk-therapy-mentalizing-change.html",
+    "psychology/courses/bk-therapy-safety-meaning-compassion-pa.html",
+    "psychology/courses/bk-therapy-safety-meaning-compassion.html",
+    "psychology/courses/bk-trauma-01-pa.html",
+    "psychology/courses/bk-trauma-01.html",
+    "psychology/courses/bk-trauma-02-pa.html",
+    "psychology/courses/bk-trauma-02.html",
+    "psychology/courses/bk-trauma-03-pa.html",
+    "psychology/courses/bk-trauma-03.html",
+    "psychology/courses/bk-trauma-04-pa.html",
+    "psychology/courses/bk-trauma-04.html",
+    "psychology/courses/bk-trauma-05-pa.html",
+    "psychology/courses/bk-trauma-05.html",
+    "psychology/courses/bk-trauma-06-pa.html",
+    "psychology/courses/bk-trauma-06.html",
+    "psychology/courses/bk-trauma-07-pa.html",
+    "psychology/courses/bk-trauma-07.html",
+    "psychology/courses/bk-trauma-08-pa.html",
+    "psychology/courses/bk-trauma-08.html",
+    "psychology/courses/bk-trauma-09-pa.html",
+    "psychology/courses/bk-trauma-09.html",
+    "psychology/courses/bk-trauma-10-pa.html",
+    "psychology/courses/bk-trauma-10.html",
+    "psychology/courses/books-course-pa.html",
+    "psychology/courses/books-course.html",
+    "psychology/courses/clinical-act-dbt-pa.html",
+    "psychology/courses/clinical-act-dbt.html",
+    "psychology/courses/clinical-assessment-interview-pa.html",
+    "psychology/courses/clinical-assessment-interview.html",
+    "psychology/courses/clinical-biology-medical-care-pa.html",
+    "psychology/courses/clinical-biology-medical-care.html",
+    "psychology/courses/clinical-case-formulation-pa.html",
+    "psychology/courses/clinical-case-formulation.html",
+    "psychology/courses/clinical-cbt-behavioral-pa.html",
+    "psychology/courses/clinical-cbt-behavioral.html",
+    "psychology/courses/clinical-cognition-learning-pa.html",
+    "psychology/courses/clinical-cognition-learning.html",
+    "psychology/courses/clinical-culture-systems-pa.html",
+    "psychology/courses/clinical-culture-systems.html",
+    "psychology/courses/clinical-ethics-power-pa.html",
+    "psychology/courses/clinical-ethics-power.html",
+    "psychology/courses/clinical-family-group-pa.html",
+    "psychology/courses/clinical-family-group.html",
+    "psychology/courses/clinical-foundations-pa.html",
+    "psychology/courses/clinical-foundations.html",
+    "psychology/courses/clinical-lifespan-attachment-pa.html",
+    "psychology/courses/clinical-lifespan-attachment.html",
+    "psychology/courses/clinical-personality-formulation-pa.html",
+    "psychology/courses/clinical-personality-formulation.html",
+    "psychology/courses/clinical-professions-education-pa.html",
+    "psychology/courses/clinical-professions-education.html",
+    "psychology/courses/clinical-psychodynamic-relational-pa.html",
+    "psychology/courses/clinical-psychodynamic-relational.html",
+    "psychology/courses/clinical-psychopathology-differential-pa.html",
+    "psychology/courses/clinical-psychopathology-differential.html",
+    "psychology/courses/clinical-relationship-rupture-pa.html",
+    "psychology/courses/clinical-relationship-rupture.html",
+    "psychology/courses/clinical-research-causality-pa.html",
+    "psychology/courses/clinical-research-causality.html",
+    "psychology/courses/clinical-risk-referral-pa.html",
+    "psychology/courses/clinical-risk-referral.html",
+    "psychology/courses/clinical-statistics-measurement-pa.html",
+    "psychology/courses/clinical-statistics-measurement.html",
+    "psychology/courses/clinical-supervision-capstone-pa.html",
+    "psychology/courses/clinical-supervision-capstone.html",
+    "psychology/courses/clinical-trauma-care-pa.html",
+    "psychology/courses/clinical-trauma-care.html",
+    "psychology/courses/coverage-pa.html",
+    "psychology/courses/coverage.html",
+    "psychology/courses/index-pa.html",
+    "psychology/courses/index.html",
+    "psychology/courses/sources-pa.html",
+    "psychology/courses/sources.html"
+  ],
+  "sourceInputSHA256": {
+    "recovery-course": "1e3db98ab2a3630417c77fbf2d286218b4529851f8df15dbf333ed61e504a17a",
+    "clinical-course": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
+    "books-course": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b"
+  }
+}

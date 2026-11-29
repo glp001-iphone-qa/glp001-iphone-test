@@ -1,9 +1,9 @@
 {
-  "buildId": "qa10-3926dbf",
-  "preparedAtUtc": "2026-11-29T14:43:36.360575+00:00",
+  "buildId": "qa11-420cd2b",
+  "preparedAtUtc": "2026-11-29T21:42:34.420416+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
-  "integrationCheckoutHead": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
+  "sourceCommit": "420cd2b0422bd996654acf150275acc5d79d7997",
+  "integrationCheckoutHead": "420cd2b0422bd996654acf150275acc5d79d7997",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
     "PR88_expanded_psychology_room": "a3d9309997f456d23f9c07df78fa72987294acbe",
@@ -29,9 +29,9 @@
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "afd924ae4399b1f11abcf0af33be1669f1f1862c",
-  "cacheVersion": "iphone-qa10-3926dbf-20261129-144336",
-  "sourceRuntimeDigest": "d8bb5e443494a61f212048e6be8b62a4503f2c2b1d7cfd2fa735b67552848764",
+  "previousQaCommit": "b0775753f665f42f099145e03b63bd74f5867ee3",
+  "cacheVersion": "iphone-qa11-420cd2b-20261129-214234",
+  "sourceRuntimeDigest": "0ee0db8a27f7d95642d35b45cb18128b946264fd44c9b6b4394aa38ccc7b83bc",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
   "phoneGuide": "start.html",
   "previousGuideAlias": "preview.html",
@@ -69,6 +69,8 @@
     "pa"
   ],
   "psychologyHtmlPages": 384,
+  "mindCourseModules": 70,
+  "mindCourseHtmlPages": 152,
   "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
   "listenAlongIncluded": true,
   "youtubeProviderKeyConfigured": false,
