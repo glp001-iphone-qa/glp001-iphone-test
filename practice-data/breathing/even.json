@@ -1,8 +1,10 @@
 {
-  "schema": "glp.breathing-practice.v1",
+  "schema": "glp.breathing-practice.v2",
   "id": "even",
   "order": 10,
+  "group": "core",
   "mode": "paced",
+  "paceChoice": "standard-and-shorter",
   "sourceIds": [
     "study-marchant",
     "study-fincham"
@@ -26,6 +28,14 @@
   "adaptation": {
     "en": "The standard timings have been studied. No single pace suits everyone.",
     "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "origin": {
+    "en": "A modern research pattern. Slow, even breathing appears in many traditions, but this exact count comes from recent studies.",
+    "pa": "ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਵਿੱਚ ਵਰਤੀ ਲੈਅ ਹੈ। ਹੌਲੀ ਅਤੇ ਬਰਾਬਰ ਸਾਹ ਕਈ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ, ਪਰ ਇਹ ਖ਼ਾਸ ਗਿਣਤੀ ਹਾਲੀਆ ਅਧਿਐਨਾਂ ਤੋਂ ਲਈ ਗਈ ਹੈ।"
+  },
+  "caution": {
+    "en": "If the count feels effortful, choose shorter phases or simply breathe naturally.",
+    "pa": "ਜੇ ਗਿਣਤੀ ਨਾਲ ਚੱਲਣਾ ਔਖਾ ਲੱਗੇ ਤਾਂ ਛੋਟੇ ਪੜਾਅ ਚੁਣੋ ਜਾਂ ਸੁਭਾਵਿਕ ਸਾਹ ਲਓ।"
   },
   "phases": [
     {

@@ -3,17 +3,19 @@
 'use strict';
 function freeze(value){if(value&&typeof value==='object'){for(const child of Object.values(value))freeze(child);Object.freeze(value);}return value;}
 return freeze({
-  "schema": "glp.breathing-catalogue.v1",
+  "schema": "glp.breathing-catalogue.v2",
   "languages": [
     "en",
     "pa"
   ],
   "practices": [
     {
-      "schema": "glp.breathing-practice.v1",
+      "schema": "glp.breathing-practice.v2",
       "id": "even",
       "order": 10,
+      "group": "core",
       "mode": "paced",
+      "paceChoice": "standard-and-shorter",
       "sourceIds": [
         "study-marchant",
         "study-fincham"
@@ -37,6 +39,14 @@ return freeze({
       "adaptation": {
         "en": "The standard timings have been studied. No single pace suits everyone.",
         "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+      },
+      "origin": {
+        "en": "A modern research pattern. Slow, even breathing appears in many traditions, but this exact count comes from recent studies.",
+        "pa": "ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਵਿੱਚ ਵਰਤੀ ਲੈਅ ਹੈ। ਹੌਲੀ ਅਤੇ ਬਰਾਬਰ ਸਾਹ ਕਈ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ, ਪਰ ਇਹ ਖ਼ਾਸ ਗਿਣਤੀ ਹਾਲੀਆ ਅਧਿਐਨਾਂ ਤੋਂ ਲਈ ਗਈ ਹੈ।"
+      },
+      "caution": {
+        "en": "If the count feels effortful, choose shorter phases or simply breathe naturally.",
+        "pa": "ਜੇ ਗਿਣਤੀ ਨਾਲ ਚੱਲਣਾ ਔਖਾ ਲੱਗੇ ਤਾਂ ਛੋਟੇ ਪੜਾਅ ਚੁਣੋ ਜਾਂ ਸੁਭਾਵਿਕ ਸਾਹ ਲਓ।"
       },
       "phases": [
         {
@@ -92,10 +102,12 @@ return freeze({
       ]
     },
     {
-      "schema": "glp.breathing-practice.v1",
+      "schema": "glp.breathing-practice.v2",
       "id": "longer-exhale",
       "order": 20,
+      "group": "core",
       "mode": "paced",
+      "paceChoice": "standard-and-shorter",
       "sourceIds": [
         "study-marchant",
         "study-fincham"
@@ -119,6 +131,14 @@ return freeze({
       "adaptation": {
         "en": "The standard timings have been studied. No single pace suits everyone.",
         "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+      },
+      "origin": {
+        "en": "A modern research pattern. A long, unhurried out-breath is familiar from many traditions; this 4–6 count comes from recent studies.",
+        "pa": "ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਵਿੱਚ ਵਰਤੀ ਲੈਅ ਹੈ। ਲੰਮਾ ਅਤੇ ਹੌਲੀ ਬਾਹਰਲਾ ਸਾਹ ਕਈ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ; ੪–੬ ਦੀ ਇਹ ਗਿਣਤੀ ਹਾਲੀਆ ਅਧਿਐਨਾਂ ਤੋਂ ਹੈ।"
+      },
+      "caution": {
+        "en": "Let the out-breath be easy, never pushed. If six seconds feels long, choose shorter phases.",
+        "pa": "ਬਾਹਰਲਾ ਸਾਹ ਸੌਖਾ ਰੱਖੋ, ਕਦੇ ਜ਼ੋਰ ਨਾਲ ਨਹੀਂ। ਜੇ ਛੇ ਸਕਿੰਟ ਲੰਮੇ ਲੱਗਣ ਤਾਂ ਛੋਟੇ ਪੜਾਅ ਚੁਣੋ।"
       },
       "phases": [
         {
@@ -174,10 +194,458 @@ return freeze({
       ]
     },
     {
-      "schema": "glp.breathing-practice.v1",
-      "id": "box",
+      "schema": "glp.breathing-practice.v2",
+      "id": "humming",
       "order": 30,
+      "group": "core",
       "mode": "paced",
+      "paceChoice": "standard-and-shorter",
+      "sourceIds": [
+        "study-weitzberg",
+        "text-hatha-yoga-pradipika"
+      ],
+      "name": {
+        "en": "Humming breath",
+        "pa": "ਗੁਣਗੁਣਾਉਂਦਾ ਸਾਹ"
+      },
+      "description": {
+        "en": "Breathe in gently through your nose, then breathe out with a soft, low hum, lips closed. No holding.",
+        "pa": "ਨੱਕ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ, ਫਿਰ ਬੁੱਲ੍ਹ ਬੰਦ ਰੱਖ ਕੇ ਹੌਲੀ, ਨੀਵੀਂ ਗੁਣਗੁਣਾਹਟ ਨਾਲ ਸਾਹ ਬਾਹਰ ਛੱਡੋ। ਸਾਹ ਨਾ ਰੋਕੋ।"
+      },
+      "evidence": {
+        "en": "Humming has mostly been studied as physiology. In a 2002 study of ten healthy men, nasal nitric oxide rose about fifteen-fold while humming, compared with quietly breathing out. That does not show that humming calms you or treats any condition.",
+        "pa": "ਗੁਣਗੁਣਾਉਣ ਦਾ ਅਧਿਐਨ ਜ਼ਿਆਦਾਤਰ ਸਰੀਰਕ ਪੱਖ ਤੋਂ ਹੋਇਆ ਹੈ। ੨੦੦੨ ਦੇ ਦਸ ਤੰਦਰੁਸਤ ਮਰਦਾਂ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਗੁਣਗੁਣਾਉਂਦਿਆਂ ਨੱਕ ਵਿੱਚ ਨਾਈਟ੍ਰਿਕ ਔਕਸਾਈਡ ਚੁੱਪ-ਚਾਪ ਸਾਹ ਛੱਡਣ ਨਾਲੋਂ ਲਗਭਗ ਪੰਦਰਾਂ ਗੁਣਾ ਵਧਿਆ। ਇਸ ਤੋਂ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਗੁਣਗੁਣਾਉਣ ਨਾਲ ਮਨ ਸ਼ਾਂਤ ਹੁੰਦਾ ਹੈ ਜਾਂ ਕਿਸੇ ਬਿਮਾਰੀ ਦਾ ਇਲਾਜ ਹੁੰਦਾ ਹੈ।"
+      },
+      "choiceNote": {
+        "en": "A soft hum on the out-breath · No holds",
+        "pa": "ਬਾਹਰਲੇ ਸਾਹ ਨਾਲ ਹੌਲੀ ਗੁਣਗੁਣਾਹਟ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+      },
+      "adaptation": {
+        "en": "A gentle adaptation without the traditional breath retention. The 4-second in-breath and 6-second hum borrow the studied longer-exhale timing; this combination has not been clinically tested.",
+        "pa": "ਇਹ ਪਰੰਪਰਾਗਤ ਤੌਰ ਉੱਤੇ ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ ਸੌਖਾ ਢਾਲਿਆ ਰੂਪ ਹੈ। ੪ ਸਕਿੰਟ ਅੰਦਰ ਅਤੇ ੬ ਸਕਿੰਟ ਗੁਣਗੁਣਾਹਟ ਦਾ ਸਮਾਂ ਖੋਜੀ ਗਈ ਲੰਮੇ ਬਾਹਰਲੇ ਸਾਹ ਵਾਲੀ ਲੈਅ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ; ਇਸ ਮੇਲ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+      },
+      "origin": {
+        "en": "From Bhramari, the “bee” breath of the Hatha Yoga Pradipika (2.68), where it is one of eight practices built around breath retention. This gentle version has no breath-holding.",
+        "pa": "ਇਹ ਹਠ ਯੋਗ ਪ੍ਰਦੀਪਿਕਾ (੨.੬੮) ਦੇ ‘ਭ੍ਰਾਮਰੀ’, ਭਾਵ ਭੌਰੇ ਵਾਲੇ ਸਾਹ, ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਉੱਥੇ ਇਹ ਸਾਹ ਰੋਕਣ ਉੱਤੇ ਆਧਾਰਿਤ ਅੱਠ ਅਭਿਆਸਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਇਸ ਸੌਖੇ ਰੂਪ ਵਿੱਚ ਸਾਹ ਨਹੀਂ ਰੋਕਣਾ।"
+      },
+      "caution": {
+        "en": "Skip it with ear pain, a sinus infection or a blocked nose. Keep the hum quiet and easy; stop if you feel light-headed.",
+        "pa": "ਕੰਨ ਦਰਦ, ਸਾਈਨਸ ਦੀ ਲਾਗ ਜਾਂ ਬੰਦ ਨੱਕ ਹੋਵੇ ਤਾਂ ਇਹ ਅਭਿਆਸ ਛੱਡ ਦਿਓ। ਗੁਣਗੁਣਾਹਟ ਹੌਲੀ ਅਤੇ ਸੌਖੀ ਰੱਖੋ; ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
+      },
+      "phases": [
+        {
+          "kind": "in",
+          "label": {
+            "en": "Breathe in",
+            "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+          },
+          "shortLabel": {
+            "en": "In",
+            "pa": "ਅੰਦਰ"
+          },
+          "detail": {
+            "en": "Gently, through your nose",
+            "pa": "ਨੱਕ ਰਾਹੀਂ, ਹੌਲੀ"
+          }
+        },
+        {
+          "kind": "out",
+          "label": {
+            "en": "Hum softly",
+            "pa": "ਹੌਲੀ ਗੁਣਗੁਣਾਓ"
+          },
+          "shortLabel": {
+            "en": "Hum",
+            "pa": "ਗੁਣਗੁਣਾਓ"
+          },
+          "detail": {
+            "en": "A quiet hum as you breathe out, lips closed, jaw soft",
+            "pa": "ਬੁੱਲ੍ਹ ਬੰਦ, ਜਬਾੜ੍ਹਾ ਢਿੱਲਾ; ਸਾਹ ਛੱਡਦਿਆਂ ਹੌਲੀ ਗੁਣਗੁਣਾਓ"
+          }
+        }
+      ],
+      "paces": [
+        {
+          "id": "standard",
+          "durationsMs": [
+            4000,
+            6000
+          ],
+          "evidenceRelationship": "tradition-adaptation",
+          "sourceId": "text-hatha-yoga-pradipika"
+        },
+        {
+          "id": "shorter",
+          "durationsMs": [
+            3000,
+            5000
+          ],
+          "evidenceRelationship": "comfort-adaptation",
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "schema": "glp.breathing-practice.v2",
+      "id": "find-your-pace",
+      "order": 40,
+      "group": "core",
+      "mode": "paced",
+      "paceChoice": "breaths-per-minute",
+      "sourceIds": [
+        "study-shaffer",
+        "study-fincham"
+      ],
+      "name": {
+        "en": "Find your pace",
+        "pa": "ਆਪਣੀ ਲੈਅ ਲੱਭੋ"
+      },
+      "description": {
+        "en": "Breathe slowly and evenly at a pace you choose, from 7 down to 4.5 breaths a minute. Start at 6, and slow down only while it stays easy.",
+        "pa": "ਆਪਣੀ ਚੁਣੀ ਲੈਅ ਵਿੱਚ ਹੌਲੀ ਅਤੇ ਬਰਾਬਰ ਸਾਹ ਲਓ, ਇੱਕ ਮਿੰਟ ਵਿੱਚ ੭ ਤੋਂ ੪.੫ ਸਾਹ ਤੱਕ। ੬ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ, ਅਤੇ ਕੇਵਲ ਓਨਾ ਹੌਲੀ ਕਰੋ ਜਿੰਨਾ ਸੌਖਾ ਰਹੇ।"
+      },
+      "evidence": {
+        "en": "In heart-rate biofeedback research, each adult’s “resonance” rate is measured with a sensor and typically falls between about 4.5 and 6.5 breaths a minute. A 2023 trial of 400 adults found slow breathing helped no more than a credible faster-paced comparison; both groups improved.",
+        "pa": "ਦਿਲ ਦੀ ਧੜਕਣ ਦੀ ਬਾਇਓਫ਼ੀਡਬੈਕ ਖੋਜ ਵਿੱਚ ਹਰ ਬਾਲਗ ਦੀ ‘ਰੈਜ਼ੋਨੈਂਸ’ ਲੈਅ ਸੈਂਸਰ ਨਾਲ ਮਾਪੀ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਇੱਕ ਮਿੰਟ ਵਿੱਚ ਲਗਭਗ ੪.੫ ਤੋਂ ੬.੫ ਸਾਹ ਹੁੰਦੀ ਹੈ। ੪੦੦ ਬਾਲਗਾਂ ਦੀ ੨੦੨੩ ਦੀ ਖੋਜ ਵਿੱਚ ਹੌਲੀ ਸਾਹ ਨਾਲ ਤੇਜ਼ ਲੈਅ ਵਾਲੀ ਭਰੋਸੇਯੋਗ ਤੁਲਨਾ ਤੋਂ ਵੱਧ ਲਾਭ ਨਹੀਂ ਮਿਲਿਆ; ਦੋਵੇਂ ਗਰੁੱਪਾਂ ਵਿੱਚ ਸੁਧਾਰ ਹੋਇਆ।"
+      },
+      "choiceNote": {
+        "en": "Choose a slow rate · No holds",
+        "pa": "ਹੌਲੀ ਲੈਅ ਆਪ ਚੁਣੋ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+      },
+      "adaptation": {
+        "en": "Resonance breathing is normally found with a heart-rate sensor and a trained coach. This guide does not measure you or find a personal rate; it only lets you choose a slow pace that feels easy.",
+        "pa": "ਰੈਜ਼ੋਨੈਂਸ ਸਾਹ ਆਮ ਤੌਰ ਉੱਤੇ ਦਿਲ ਦੀ ਧੜਕਣ ਦੇ ਸੈਂਸਰ ਅਤੇ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਸਹਾਇਕ ਨਾਲ ਲੱਭਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਸੇਧ ਤੁਹਾਨੂੰ ਨਹੀਂ ਮਾਪਦੀ ਅਤੇ ਤੁਹਾਡੀ ਨਿੱਜੀ ਲੈਅ ਨਹੀਂ ਲੱਭਦੀ; ਇਹ ਸਿਰਫ਼ ਸੌਖੀ ਲੱਗਣ ਵਾਲੀ ਹੌਲੀ ਲੈਅ ਚੁਣਨ ਦਿੰਦੀ ਹੈ।"
+      },
+      "origin": {
+        "en": "From heart-rate-variability biofeedback research, developed since the late 1990s. It is a modern research method, not a traditional practice.",
+        "pa": "ਇਹ ੧੯੯੦ ਦੇ ਦਹਾਕੇ ਦੇ ਅਖ਼ੀਰ ਤੋਂ ਵਿਕਸਿਤ ਹੋਈ ਦਿਲ ਦੀ ਧੜਕਣ ਦੀ ਬਾਇਓਫ਼ੀਡਬੈਕ ਖੋਜ ਤੋਂ ਹੈ। ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਦਾ ਤਰੀਕਾ ਹੈ, ਕੋਈ ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਨਹੀਂ।"
+      },
+      "caution": {
+        "en": "Slower is not better. If you feel short of breath or light-headed, stop the guide and return to your normal breathing. Try another pace only after you feel comfortable.",
+        "pa": "ਵੱਧ ਹੌਲੀ ਹੋਣਾ ਵੱਧ ਚੰਗਾ ਨਹੀਂ। ਸਾਹ ਚੜ੍ਹੇ ਜਾਂ ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਗਾਈਡ ਰੋਕ ਕੇ ਆਪਣੇ ਸੁਭਾਵਿਕ ਸਾਹ ਵੱਲ ਮੁੜੋ। ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਹੋਰ ਲੈਅ ਅਜ਼ਮਾਓ।"
+      },
+      "phases": [
+        {
+          "kind": "in",
+          "label": {
+            "en": "Breathe in",
+            "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+          },
+          "shortLabel": {
+            "en": "In",
+            "pa": "ਅੰਦਰ"
+          },
+          "detail": {
+            "en": "Slowly, without filling up completely",
+            "pa": "ਹੌਲੀ, ਪੂਰਾ ਭਰੇ ਬਿਨਾਂ"
+          }
+        },
+        {
+          "kind": "out",
+          "label": {
+            "en": "Breathe out",
+            "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+          },
+          "shortLabel": {
+            "en": "Out",
+            "pa": "ਬਾਹਰ"
+          },
+          "detail": {
+            "en": "Let it go, without emptying completely",
+            "pa": "ਸਾਹ ਨੂੰ ਜਾਣ ਦਿਓ, ਪੂਰਾ ਖਾਲੀ ਕੀਤੇ ਬਿਨਾਂ"
+          }
+        }
+      ],
+      "paces": [
+        {
+          "id": "bpm-7",
+          "durationsMs": [
+            4286,
+            4286
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        },
+        {
+          "id": "bpm-6-5",
+          "durationsMs": [
+            4615,
+            4615
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        },
+        {
+          "id": "bpm-6",
+          "durationsMs": [
+            5000,
+            5000
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        },
+        {
+          "id": "bpm-5-5",
+          "durationsMs": [
+            5455,
+            5455
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        },
+        {
+          "id": "bpm-5",
+          "durationsMs": [
+            6000,
+            6000
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        },
+        {
+          "id": "bpm-4-5",
+          "durationsMs": [
+            6667,
+            6667
+          ],
+          "evidenceRelationship": "comfort-choice",
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "schema": "glp.breathing-practice.v2",
+      "id": "cyclic-sigh",
+      "order": 50,
+      "group": "core",
+      "mode": "manual",
+      "paceChoice": "standard-and-shorter",
+      "sourceIds": [
+        "study-balban",
+        "study-wang"
+      ],
+      "name": {
+        "en": "Cyclic sighing",
+        "pa": "ਦੋ ਵਾਰ ਅੰਦਰ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ"
+      },
+      "description": {
+        "en": "A gentle inhale, an optional small second sip of air, then a slow exhale. Read all three steps before practising at your own pace.",
+        "pa": "ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ, ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ। ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਅਭਿਆਸ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨੇ ਪੜਾਅ ਪੜ੍ਹੋ।"
+      },
+      "evidence": {
+        "en": "In one small 2023 trial, cyclic sighing improved positive mood more than that study’s mindfulness comparison. This does not establish it as the best method or promise a benefit.",
+        "pa": "੨੦੨੩ ਦੇ ਇੱਕ ਛੋਟੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਚੰਗੇ ਮਨੋਭਾਵਾਂ ਵਿੱਚ ਵਾਧਾ ਉਸ ਅਧਿਐਨ ਦੇ ਧਿਆਨ ਵਾਲੇ ਤੁਲਨਾ-ਗਰੁੱਪ ਤੋਂ ਵੱਧ ਸੀ। ਇਸ ਨਾਲ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+      },
+      "choiceNote": {
+        "en": "Your own pace first · Optional visual pace",
+        "pa": "ਪਹਿਲਾਂ ਆਪਣੀ ਲੈਅ · ਚਾਹੋ ਤਾਂ ਦ੍ਰਿਸ਼ ਲੈਅ ਚੁਣੋ"
+      },
+      "adaptation": {
+        "en": "A gentle, self-paced introduction. The 2023 study used repeated practice for five minutes; it did not prescribe seconds for each phase. This introduction avoids maximal breaths and fixed timing, so it is an adaptation. The optional visual pace draws its timing from a different 2026 study. This guide has not been clinically tested.",
+        "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਸੌਖਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ੨੦੨੩ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇਸ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਚਾਹੋ ਤਾਂ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਲੈਅ ਦਾ ਸਮਾਂ ੨੦੨੬ ਦੇ ਇੱਕ ਵੱਖਰੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
+      },
+      "origin": {
+        "en": "Sighs happen naturally, often without our noticing. Repeating them slowly as an exercise was studied by a Stanford team in 2023.",
+        "pa": "ਹਉਕਾ ਆਪਣੇ ਆਪ ਆਉਂਦਾ ਹੈ, ਅਕਸਰ ਸਾਨੂੰ ਪਤਾ ਵੀ ਨਹੀਂ ਲੱਗਦਾ। ਇਸ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਅਭਿਆਸ ਵਜੋਂ ਦੁਹਰਾਉਣ ਦਾ ਅਧਿਐਨ ੨੦੨੩ ਵਿੱਚ ਸਟੈਨਫ਼ੋਰਡ ਦੀ ਇੱਕ ਟੀਮ ਨੇ ਕੀਤਾ।"
+      },
+      "caution": {
+        "en": "Keep both in-breaths gentle; this is not a maximal breath. Stop if you feel light-headed.",
+        "pa": "ਦੋਵੇਂ ਵਾਰ ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ; ਪੂਰਾ ਜ਼ੋਰ ਲਾ ਕੇ ਸਾਹ ਨਹੀਂ ਭਰਨਾ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
+      },
+      "phases": [
+        {
+          "kind": "in",
+          "label": {
+            "en": "A gentle inhale",
+            "pa": "ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ"
+          },
+          "shortLabel": {
+            "en": "Inhale",
+            "pa": "ਅੰਦਰ ਲਓ"
+          },
+          "detail": {
+            "en": "Breathe in gently through your nose, only as far as comfortable.",
+            "pa": "ਨੱਕ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ, ਕੇਵਲ ਓਨਾ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ।"
+          }
+        },
+        {
+          "kind": "top-up",
+          "label": {
+            "en": "A small second sip",
+            "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ"
+          },
+          "shortLabel": {
+            "en": "Small second sip",
+            "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਅੰਦਰ"
+          },
+          "detail": {
+            "en": "If comfortable, add a small second sip of air without breathing out between the two.",
+            "pa": "ਜੇ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਵਿਚਕਾਰ ਸਾਹ ਬਾਹਰ ਛੱਡੇ ਬਿਨਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ।"
+          }
+        },
+        {
+          "kind": "out",
+          "label": {
+            "en": "A slow exhale",
+            "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+          },
+          "shortLabel": {
+            "en": "Exhale",
+            "pa": "ਬਾਹਰ ਛੱਡੋ"
+          },
+          "detail": {
+            "en": "Let the air out slowly through your mouth. Repeat only while comfortable; never force the breath. Nose-only breathing is also an option.",
+            "pa": "ਮੂੰਹ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ। ਕੇਵਲ ਆਰਾਮ ਨਾਲ ਹੋਣ ਤੱਕ ਹੀ ਦੁਹਰਾਓ; ਸਾਹ ਨਾਲ ਜ਼ੋਰ ਨਾ ਕਰੋ। ਚਾਹੋ ਤਾਂ ਸਾਹ ਨੱਕ ਰਾਹੀਂ ਵੀ ਬਾਹਰ ਛੱਡ ਸਕਦੇ ਹੋ।"
+          }
+        }
+      ],
+      "paces": [
+        {
+          "id": "standard",
+          "durationsMs": [
+            4000,
+            1000,
+            8000
+          ],
+          "evidenceRelationship": "study-timing-adaptation",
+          "sourceId": "study-wang"
+        },
+        {
+          "id": "shorter",
+          "durationsMs": [
+            3000,
+            1000,
+            6000
+          ],
+          "evidenceRelationship": "comfort-adaptation",
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "schema": "glp.breathing-practice.v2",
+      "id": "belly-breathing",
+      "order": 60,
+      "group": "core",
+      "mode": "lesson",
+      "paceChoice": "none",
+      "sourceIds": [
+        "study-hopper"
+      ],
+      "name": {
+        "en": "Belly breathing lesson",
+        "pa": "ਪੇਟ ਨਾਲ ਸਾਹ ਲੈਣ ਦਾ ਪਾਠ"
+      },
+      "description": {
+        "en": "A short lesson in low, easy breathing, with one hand on your chest and one on your belly. Read each step at your own pace.",
+        "pa": "ਨੀਵੇਂ ਅਤੇ ਸੌਖੇ ਸਾਹ ਦਾ ਛੋਟਾ ਪਾਠ, ਇੱਕ ਹੱਥ ਛਾਤੀ ਉੱਤੇ ਅਤੇ ਇੱਕ ਪੇਟ ਉੱਤੇ ਰੱਖ ਕੇ। ਹਰ ਪੜਾਅ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਪੜ੍ਹੋ।"
+      },
+      "evidence": {
+        "en": "A 2019 systematic review found only three studies of belly (diaphragmatic) breathing on its own for stress, one of them a randomised trial. The evidence is too thin to promise a benefit.",
+        "pa": "੨੦੧੯ ਦੀ ਇੱਕ ਯੋਜਨਾਬੱਧ ਸਮੀਖਿਆ ਵਿੱਚ ਤਣਾਅ ਲਈ ਕੇਵਲ ਪੇਟ (ਡਾਇਆਫ਼੍ਰਾਮ) ਨਾਲ ਸਾਹ ਦੇ ਸਿਰਫ਼ ਤਿੰਨ ਅਧਿਐਨ ਮਿਲੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬੇਤਰਤੀਬ ਪਰਖ ਸੀ। ਇੰਨੇ ਥੋੜ੍ਹੇ ਸਬੂਤ ਨਾਲ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+      },
+      "choiceNote": {
+        "en": "Learn the technique · No timer",
+        "pa": "ਤਰੀਕਾ ਸਿੱਖੋ · ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ"
+      },
+      "adaptation": {
+        "en": "A reading lesson, not a timed exercise. When it feels familiar, you can use the same low breathing with any rhythm here.",
+        "pa": "ਇਹ ਪੜ੍ਹਨ ਵਾਲਾ ਪਾਠ ਹੈ, ਸਮਾਂਬੱਧ ਅਭਿਆਸ ਨਹੀਂ। ਜਦੋਂ ਇਹ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਲੱਗੇ, ਇਹੀ ਨੀਵਾਂ ਸਾਹ ਇੱਥੇ ਕਿਸੇ ਵੀ ਲੈਅ ਨਾਲ ਵਰਤ ਸਕਦੇ ਹੋ।"
+      },
+      "origin": {
+        "en": "Taught widely in breathing therapy, singing and relaxation training. It is a modern teaching method rather than a single tradition.",
+        "pa": "ਇਹ ਸਾਹ ਦੀ ਥੈਰੇਪੀ, ਗਾਇਕੀ ਅਤੇ ਆਰਾਮ ਦੀ ਸਿਖਲਾਈ ਵਿੱਚ ਵਿਆਪਕ ਤੌਰ ਉੱਤੇ ਸਿਖਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਕਿਸੇ ਇੱਕ ਪਰੰਪਰਾ ਦੀ ਥਾਂ ਆਧੁਨਿਕ ਸਿਖਾਉਣ ਦਾ ਤਰੀਕਾ ਹੈ।"
+      },
+      "caution": {
+        "en": "Small, easy breaths are enough. If you feel light-headed, return to normal breathing. With a lung condition, follow the breathing advice of your own care team.",
+        "pa": "ਛੋਟੇ ਅਤੇ ਸੌਖੇ ਸਾਹ ਕਾਫ਼ੀ ਹਨ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਆਮ ਸਾਹ ਵੱਲ ਮੁੜੋ। ਫੇਫੜਿਆਂ ਦੀ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਆਪਣੀ ਡਾਕਟਰੀ ਟੀਮ ਦੀ ਸਾਹ ਬਾਰੇ ਸਲਾਹ ਮੰਨੋ।"
+      },
+      "phases": [
+        {
+          "kind": "step",
+          "label": {
+            "en": "Get comfortable",
+            "pa": "ਆਰਾਮ ਨਾਲ ਟਿਕੋ"
+          },
+          "shortLabel": {
+            "en": "Settle",
+            "pa": "ਟਿਕੋ"
+          },
+          "detail": {
+            "en": "Sit or lie down. Let your shoulders drop and your jaw soften.",
+            "pa": "ਬੈਠ ਜਾਓ ਜਾਂ ਲੇਟ ਜਾਓ। ਮੋਢੇ ਢਿੱਲੇ ਛੱਡੋ ਅਤੇ ਜਬਾੜ੍ਹਾ ਨਰਮ ਰੱਖੋ।"
+          }
+        },
+        {
+          "kind": "step",
+          "label": {
+            "en": "Place your hands",
+            "pa": "ਹੱਥ ਰੱਖੋ"
+          },
+          "shortLabel": {
+            "en": "Hands",
+            "pa": "ਹੱਥ"
+          },
+          "detail": {
+            "en": "Rest one hand on your upper chest and the other just below your ribs.",
+            "pa": "ਇੱਕ ਹੱਥ ਛਾਤੀ ਦੇ ਉੱਪਰਲੇ ਹਿੱਸੇ ਉੱਤੇ ਅਤੇ ਦੂਜਾ ਪਸਲੀਆਂ ਦੇ ਬਿਲਕੁਲ ਹੇਠਾਂ ਰੱਖੋ।"
+          }
+        },
+        {
+          "kind": "step",
+          "label": {
+            "en": "Breathe in low",
+            "pa": "ਨੀਵਾਂ ਸਾਹ ਅੰਦਰ ਲਓ"
+          },
+          "shortLabel": {
+            "en": "In",
+            "pa": "ਅੰਦਰ"
+          },
+          "detail": {
+            "en": "Breathe in through your nose. Let the lower hand rise as your belly moves out; the upper hand stays fairly still.",
+            "pa": "ਨੱਕ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ। ਪੇਟ ਬਾਹਰ ਆਉਣ ਨਾਲ ਹੇਠਲਾ ਹੱਥ ਉੱਠੇ; ਉੱਪਰਲਾ ਹੱਥ ਲਗਭਗ ਟਿਕਿਆ ਰਹੇ।"
+          }
+        },
+        {
+          "kind": "step",
+          "label": {
+            "en": "Breathe out slowly",
+            "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+          },
+          "shortLabel": {
+            "en": "Out",
+            "pa": "ਬਾਹਰ"
+          },
+          "detail": {
+            "en": "Let your belly fall back on its own. There is no need to push the air out.",
+            "pa": "ਪੇਟ ਨੂੰ ਆਪਣੇ ਆਪ ਵਾਪਸ ਜਾਣ ਦਿਓ। ਹਵਾ ਜ਼ੋਰ ਨਾਲ ਬਾਹਰ ਕੱਢਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+          }
+        },
+        {
+          "kind": "step",
+          "label": {
+            "en": "Repeat gently",
+            "pa": "ਹੌਲੀ-ਹੌਲੀ ਦੁਹਰਾਓ"
+          },
+          "shortLabel": {
+            "en": "Repeat",
+            "pa": "ਦੁਹਰਾਓ"
+          },
+          "detail": {
+            "en": "Try a few easy breaths like this. When it feels familiar, try it with Even breathing.",
+            "pa": "ਇਸ ਤਰ੍ਹਾਂ ਕੁਝ ਸੌਖੇ ਸਾਹ ਲਓ। ਜਦੋਂ ਇਹ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਲੱਗੇ, ਇਸ ਨੂੰ ਬਰਾਬਰ ਲੈਅ ਵਾਲੇ ਸਾਹ ਨਾਲ ਅਜ਼ਮਾਓ।"
+          }
+        }
+      ],
+      "paces": []
+    },
+    {
+      "schema": "glp.breathing-practice.v2",
+      "id": "box",
+      "order": 70,
+      "group": "more",
+      "mode": "paced",
+      "paceChoice": "standard-and-shorter",
       "sourceIds": [
         "study-mcallister",
         "study-marchant"
@@ -201,6 +669,14 @@ return freeze({
       "adaptation": {
         "en": "The standard timings have been studied. No single pace suits everyone.",
         "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+      },
+      "origin": {
+        "en": "Popular in modern stress-management and performance training. The four equal counts are a modern convention, not a traditional practice.",
+        "pa": "ਇਹ ਆਧੁਨਿਕ ਤਣਾਅ-ਪ੍ਰਬੰਧ ਅਤੇ ਕਾਰਗੁਜ਼ਾਰੀ ਦੀ ਸਿਖਲਾਈ ਵਿੱਚ ਪ੍ਰਚਲਿਤ ਹੈ। ਚਾਰ ਬਰਾਬਰ ਗਿਣਤੀਆਂ ਆਧੁਨਿਕ ਰੀਤ ਹਨ, ਕੋਈ ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਨਹੀਂ।"
+      },
+      "caution": {
+        "en": "Never strain during a hold. Breathe whenever you need to; the screen can wait.",
+        "pa": "ਸਾਹ ਰੋਕਣ ਵੇਲੇ ਕਦੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਜਦੋਂ ਲੋੜ ਹੋਵੇ ਸਾਹ ਲਓ; ਸਕਰੀਨ ਉਡੀਕ ਕਰ ਸਕਦੀ ਹੈ।"
       },
       "phases": [
         {
@@ -290,78 +766,103 @@ return freeze({
       ]
     },
     {
-      "schema": "glp.breathing-practice.v1",
-      "id": "cyclic-sigh",
-      "order": 40,
-      "mode": "manual",
+      "schema": "glp.breathing-practice.v2",
+      "id": "alternate-nostril",
+      "order": 80,
+      "group": "more",
+      "mode": "paced",
+      "paceChoice": "standard-and-shorter",
       "sourceIds": [
-        "study-balban",
-        "study-wang"
+        "study-nam",
+        "text-hatha-yoga-pradipika"
       ],
       "name": {
-        "en": "Cyclic sighing",
-        "pa": "ਦੋ ਵਾਰ ਅੰਦਰ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ"
+        "en": "Alternate-nostril breathing",
+        "pa": "ਨਾਸਾਂ ਬਦਲ ਕੇ ਸਾਹ"
       },
       "description": {
-        "en": "A gentle inhale, an optional small second sip of air, then a slow exhale. Read all three steps before practising at your own pace.",
-        "pa": "ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ, ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ ਛੱਡੋ। ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਅਭਿਆਸ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨੇ ਪੜਾਅ ਪੜ੍ਹੋ।"
+        "en": "Breathe in through one nostril and out through the other, switching sides each round. Use your thumb and ring finger to close each side. No holding.",
+        "pa": "ਇੱਕ ਨਾਸ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ ਅਤੇ ਦੂਜੀ ਰਾਹੀਂ ਬਾਹਰ ਛੱਡੋ, ਹਰ ਗੇੜ ਵਿੱਚ ਪਾਸਾ ਬਦਲੋ। ਅੰਗੂਠੇ ਅਤੇ ਚੌਥੀ ਉਂਗਲ ਨਾਲ ਨਾਸ ਬੰਦ ਕਰੋ। ਸਾਹ ਨਾ ਰੋਕੋ।"
       },
       "evidence": {
-        "en": "In one small 2023 trial, cyclic sighing improved positive mood more than that study’s mindfulness comparison. This does not establish it as the best method or promise a benefit.",
-        "pa": "੨੦੨੩ ਦੇ ਇੱਕ ਛੋਟੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਚੰਗੇ ਮਨੋਭਾਵਾਂ ਵਿੱਚ ਵਾਧਾ ਉਸ ਅਧਿਐਨ ਦੇ ਧਿਆਨ ਵਾਲੇ ਤੁਲਨਾ-ਗਰੁੱਪ ਤੋਂ ਵੱਧ ਸੀ। ਇਸ ਨਾਲ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+        "en": "A 2024 review of six small trials (525 people) found lower blood pressure after alternate-nostril practice than in comparison groups, but the trials differed widely and the evidence is limited. It is not a treatment for high blood pressure.",
+        "pa": "੨੦੨੪ ਦੀ ਇੱਕ ਸਮੀਖਿਆ ਵਿੱਚ ਛੇ ਛੋਟੇ ਅਧਿਐਨਾਂ (੫੨੫ ਲੋਕ) ਵਿੱਚ ਨਾਸਾਂ ਬਦਲ ਕੇ ਸਾਹ ਦੇ ਅਭਿਆਸ ਮਗਰੋਂ ਤੁਲਨਾ ਵਾਲੇ ਗਰੁੱਪਾਂ ਨਾਲੋਂ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਘੱਟ ਮਿਲਿਆ, ਪਰ ਅਧਿਐਨ ਇੱਕ-ਦੂਜੇ ਤੋਂ ਬਹੁਤ ਵੱਖਰੇ ਸਨ ਅਤੇ ਸਬੂਤ ਸੀਮਤ ਹਨ। ਇਹ ਹਾਈ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਦਾ ਇਲਾਜ ਨਹੀਂ।"
       },
       "choiceNote": {
-        "en": "Your own pace first · Optional visual pace",
-        "pa": "ਪਹਿਲਾਂ ਆਪਣੀ ਲੈਅ · ਚਾਹੋ ਤਾਂ ਦ੍ਰਿਸ਼ ਲੈਅ ਚੁਣੋ"
+        "en": "Switch sides each breath · No holds",
+        "pa": "ਹਰ ਸਾਹ ਨਾਲ ਪਾਸਾ ਬਦਲੋ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
       },
       "adaptation": {
-        "en": "A gentle, self-paced introduction. The 2023 study used repeated practice for five minutes; it did not prescribe seconds for each phase. This introduction avoids maximal breaths and fixed timing, so it is an adaptation. The optional visual pace draws its timing from a different 2026 study. This guide has not been clinically tested.",
-        "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਸੌਖਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ੨੦੨੩ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇਸ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਚਾਹੋ ਤਾਂ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਲੈਅ ਦਾ ਸਮਾਂ ੨੦੨੬ ਦੇ ਇੱਕ ਵੱਖਰੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
+        "en": "A gentle adaptation. The traditional practice includes breath retention, which is left out here, and the equal phases are this app’s choice. It has not been clinically tested in this form.",
+        "pa": "ਇਹ ਸੌਖਾ ਢਾਲਿਆ ਰੂਪ ਹੈ। ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਵਿੱਚ ਸਾਹ ਰੋਕਣਾ ਸ਼ਾਮਲ ਹੈ, ਜੋ ਇੱਥੇ ਛੱਡ ਦਿੱਤਾ ਗਿਆ ਹੈ; ਬਰਾਬਰ ਪੜਾਅ ਇਸ ਐਪ ਦੀ ਚੋਣ ਹਨ। ਇਸ ਰੂਪ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+      },
+      "origin": {
+        "en": "From Nadi Shodhana, the channel-cleansing breath described in the Hatha Yoga Pradipika (2.7–2.10): in through the left, out through the right, in through the right, out through the left.",
+        "pa": "ਇਹ ਹਠ ਯੋਗ ਪ੍ਰਦੀਪਿਕਾ (੨.੭–੨.੧੦) ਵਿੱਚ ਦੱਸੇ ‘ਨਾੜੀ ਸ਼ੋਧਨ’ ਸਾਹ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ: ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ, ਸੱਜੀ ਰਾਹੀਂ ਬਾਹਰ, ਸੱਜੀ ਰਾਹੀਂ ਅੰਦਰ, ਖੱਬੀ ਰਾਹੀਂ ਬਾਹਰ।"
+      },
+      "caution": {
+        "en": "Skip it with a blocked nose; breathe through both nostrils if one side feels stuffy. Press gently, and never hold your breath to match the screen.",
+        "pa": "ਨੱਕ ਬੰਦ ਹੋਵੇ ਤਾਂ ਇਹ ਅਭਿਆਸ ਛੱਡ ਦਿਓ; ਇੱਕ ਪਾਸਾ ਬੰਦ ਲੱਗੇ ਤਾਂ ਦੋਵੇਂ ਨਾਸਾਂ ਰਾਹੀਂ ਸਾਹ ਲਓ। ਹੌਲੀ ਦਬਾਓ ਅਤੇ ਸਕਰੀਨ ਨਾਲ ਮੇਲਣ ਲਈ ਕਦੇ ਸਾਹ ਨਾ ਰੋਕੋ।"
       },
       "phases": [
         {
           "kind": "in",
           "label": {
-            "en": "A gentle inhale",
-            "pa": "ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ"
+            "en": "Left in",
+            "pa": "ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ"
           },
           "shortLabel": {
-            "en": "Inhale",
-            "pa": "ਅੰਦਰ ਲਓ"
+            "en": "Left in",
+            "pa": "ਖੱਬੀ ਅੰਦਰ"
           },
           "detail": {
-            "en": "Breathe in gently through your nose, only as far as comfortable.",
-            "pa": "ਨੱਕ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ, ਕੇਵਲ ਓਨਾ ਜਿੰਨਾ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ।"
-          }
-        },
-        {
-          "kind": "top-up",
-          "label": {
-            "en": "A small second sip",
-            "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ"
-          },
-          "shortLabel": {
-            "en": "Small second sip",
-            "pa": "ਥੋੜ੍ਹਾ ਹੋਰ ਅੰਦਰ"
-          },
-          "detail": {
-            "en": "If comfortable, add a small second sip of air without breathing out between the two.",
-            "pa": "ਜੇ ਆਰਾਮ ਨਾਲ ਹੋ ਸਕੇ ਤਾਂ ਵਿਚਕਾਰ ਸਾਹ ਬਾਹਰ ਛੱਡੇ ਬਿਨਾਂ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਅੰਦਰ ਲਓ।"
+            "en": "Close the right nostril with your thumb; breathe in through the left",
+            "pa": "ਅੰਗੂਠੇ ਨਾਲ ਸੱਜੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਖੱਬੀ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ"
           }
         },
         {
           "kind": "out",
           "label": {
-            "en": "A slow exhale",
-            "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+            "en": "Right out",
+            "pa": "ਸੱਜੀ ਨਾਸ ਰਾਹੀਂ ਬਾਹਰ"
           },
           "shortLabel": {
-            "en": "Exhale",
-            "pa": "ਬਾਹਰ ਛੱਡੋ"
+            "en": "Right out",
+            "pa": "ਸੱਜੀ ਬਾਹਰ"
           },
           "detail": {
-            "en": "Let the air out slowly through your mouth. Repeat only while comfortable; never force the breath. Nose-only breathing is also an option.",
-            "pa": "ਮੂੰਹ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ। ਕੇਵਲ ਆਰਾਮ ਨਾਲ ਹੋਣ ਤੱਕ ਹੀ ਦੁਹਰਾਓ; ਸਾਹ ਨਾਲ ਜ਼ੋਰ ਨਾ ਕਰੋ। ਚਾਹੋ ਤਾਂ ਸਾਹ ਨੱਕ ਰਾਹੀਂ ਵੀ ਬਾਹਰ ਛੱਡ ਸਕਦੇ ਹੋ।"
+            "en": "Close the left nostril; breathe out through the right",
+            "pa": "ਖੱਬੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਸੱਜੀ ਰਾਹੀਂ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+          }
+        },
+        {
+          "kind": "in",
+          "label": {
+            "en": "Right in",
+            "pa": "ਸੱਜੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ"
+          },
+          "shortLabel": {
+            "en": "Right in",
+            "pa": "ਸੱਜੀ ਅੰਦਰ"
+          },
+          "detail": {
+            "en": "Keep the left closed; breathe in through the right",
+            "pa": "ਖੱਬੀ ਬੰਦ ਰੱਖੋ; ਸੱਜੀ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ"
+          }
+        },
+        {
+          "kind": "out",
+          "label": {
+            "en": "Left out",
+            "pa": "ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਬਾਹਰ"
+          },
+          "shortLabel": {
+            "en": "Left out",
+            "pa": "ਖੱਬੀ ਬਾਹਰ"
+          },
+          "detail": {
+            "en": "Close the right nostril; breathe out through the left",
+            "pa": "ਸੱਜੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਖੱਬੀ ਰਾਹੀਂ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
           }
         }
       ],
@@ -370,18 +871,20 @@ return freeze({
           "id": "standard",
           "durationsMs": [
             4000,
-            1000,
-            8000
+            4000,
+            4000,
+            4000
           ],
-          "evidenceRelationship": "study-timing-adaptation",
-          "sourceId": "study-wang"
+          "evidenceRelationship": "tradition-adaptation",
+          "sourceId": "text-hatha-yoga-pradipika"
         },
         {
           "id": "shorter",
           "durationsMs": [
             3000,
-            1000,
-            6000
+            3000,
+            3000,
+            3000
           ],
           "evidenceRelationship": "comfort-adaptation",
           "sourceId": null
@@ -443,8 +946,8 @@ return freeze({
       "pa": "ਪਹਿਲਾ ਪੜਾਅ ਫਿਰ ਪੜ੍ਹੋ"
     },
     "readyStatus": {
-      "en": "Ready. The guide is silent and saves nothing.",
-      "pa": "ਤਿਆਰ। ਗਾਈਡ ਚੁੱਪ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਦੀ ਨਹੀਂ।"
+      "en": "Ready. The guide is silent unless you turn on soft tones, and it saves nothing.",
+      "pa": "ਤਿਆਰ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਹੌਲੀ ਸੁਰ ਚਾਲੂ ਨਾ ਕਰੋ, ਗਾਈਡ ਚੁੱਪ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਦੀ ਨਹੀਂ।"
     },
     "stoppedStatus": {
       "en": "Stopped. Return to your normal breathing whenever you choose.",
@@ -637,14 +1140,170 @@ return freeze({
     "phaseAccessibleOne": {
       "en": "{label}, {seconds} second",
       "pa": "{label}, {seconds} ਸਕਿੰਟ"
+    },
+    "bpmPace": {
+      "en": "{bpm} breaths a minute",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ {bpm} ਸਾਹ"
+    },
+    "bpmChoiceSummary": {
+      "en": "From 7 to 4.5 breaths a minute · No holds",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ ੭ ਤੋਂ ੪.੫ ਸਾਹ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "alternateSummary": {
+      "en": "{seconds} seconds each side · No holds",
+      "pa": "ਹਰ ਪਾਸੇ {seconds} ਸਕਿੰਟ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "shorterComfortNote": {
+      "en": "Shorter phases are a comfort choice. Stop if this still feels strained.",
+      "pa": "ਛੋਟੇ ਪੜਾਅ ਸਹੂਲਤ ਲਈ ਚੋਣ ਹਨ। ਜੇ ਫਿਰ ਵੀ ਔਖਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
+    },
+    "phaseLengthLabel": {
+      "en": "Length of each phase",
+      "pa": "ਹਰ ਪੜਾਅ ਦਾ ਸਮਾਂ"
+    },
+    "bpmLabel": {
+      "en": "Breaths a minute",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ ਸਾਹ"
+    },
+    "coreGroup": {
+      "en": "Start here",
+      "pa": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "moreGroup": {
+      "en": "More practices",
+      "pa": "ਹੋਰ ਅਭਿਆਸ"
+    },
+    "lessonPace": {
+      "en": "A short lesson · Your own pace · No timer",
+      "pa": "ਛੋਟਾ ਪਾਠ · ਆਪਣੀ ਲੈਅ · ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ"
+    },
+    "lessonNotice": {
+      "en": "Read each step at your own pace. There is no timer; breathe normally while reading.",
+      "pa": "ਹਰ ਪੜਾਅ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਪੜ੍ਹੋ। ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ; ਪੜ੍ਹਦਿਆਂ ਆਮ ਸਾਹ ਲਓ।"
+    },
+    "lessonSequence": {
+      "en": "All steps, at your own pace",
+      "pa": "ਸਾਰੇ ਪੜਾਅ, ਆਪਣੀ ਲੈਅ ਵਿੱਚ"
+    },
+    "lessonRunningStatus": {
+      "en": "Read each step, then try it gently. There is no timer.",
+      "pa": "ਹਰ ਪੜਾਅ ਪੜ੍ਹੋ, ਫਿਰ ਹੌਲੀ ਅਜ਼ਮਾਓ। ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ।"
+    },
+    "lessonPausedStatus": {
+      "en": "Lesson paused. Restart returns to the first step.",
+      "pa": "ਪਾਠ ਰੁਕਿਆ ਹੈ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਪਹਿਲਾ ਪੜਾਅ ਆਵੇਗਾ।"
+    },
+    "beginLesson": {
+      "en": "Begin the lesson",
+      "pa": "ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "restartLesson": {
+      "en": "Restart the lesson",
+      "pa": "ਪਾਠ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "nextStep": {
+      "en": "Next step",
+      "pa": "ਅਗਲਾ ਪੜਾਅ"
+    },
+    "firstStep": {
+      "en": "Read the first step again",
+      "pa": "ਪਹਿਲਾ ਪੜਾਅ ਮੁੜ ਪੜ੍ਹੋ"
+    },
+    "stepOf": {
+      "en": "Step {step} of {total}",
+      "pa": "{total} ਵਿੱਚੋਂ ਪੜਾਅ {step}"
+    },
+    "lengthOpen": {
+      "en": "Until I stop",
+      "pa": "ਜਦੋਂ ਤੱਕ ਮੈਂ ਨਾ ਰੋਕਾਂ"
+    },
+    "lengthMinutes": {
+      "en": "{minutes} min",
+      "pa": "{minutes} ਮਿੰਟ"
+    },
+    "remainingMinutes": {
+      "en": "About {minutes} min left",
+      "pa": "ਲਗਭਗ {minutes} ਮਿੰਟ ਬਾਕੀ"
+    },
+    "remainingUnderMinute": {
+      "en": "Less than a minute left",
+      "pa": "ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ ਬਾਕੀ"
+    },
+    "finishingBreath": {
+      "en": "Finishing this round",
+      "pa": "ਇਹ ਗੇੜ ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ"
+    },
+    "closingPhase": {
+      "en": "Breathe normally",
+      "pa": "ਆਮ ਵਾਂਗ ਸਾਹ ਲਓ"
+    },
+    "closingDetail": {
+      "en": "Let your breath find its own rhythm",
+      "pa": "ਸਾਹ ਨੂੰ ਆਪਣੀ ਲੈਅ ਲੱਭਣ ਦਿਓ"
+    },
+    "closingStatus": {
+      "en": "The session is ending. Breathe normally for a few moments.",
+      "pa": "ਸੈਸ਼ਨ ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ। ਕੁਝ ਪਲ ਆਮ ਵਾਂਗ ਸਾਹ ਲਓ।"
+    },
+    "completeStatus": {
+      "en": "Session complete. Breathe however feels natural. Nothing was saved.",
+      "pa": "ਸੈਸ਼ਨ ਪੂਰਾ ਹੋਇਆ। ਜਿਵੇਂ ਸੁਭਾਵਿਕ ਲੱਗੇ ਸਾਹ ਲਓ। ਕੁਝ ਵੀ ਸੰਭਾਲਿਆ ਨਹੀਂ ਗਿਆ।"
+    },
+    "wakeUnsupported": {
+      "en": "This browser cannot keep the screen awake. If the screen dims, the guide stops safely.",
+      "pa": "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਸਕਰੀਨ ਨੂੰ ਜਾਗਦਾ ਨਹੀਂ ਰੱਖ ਸਕਦਾ। ਸਕਰੀਨ ਮੱਧਮ ਹੋਵੇ ਤਾਂ ਸੇਧ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਰੁਕ ਜਾਂਦੀ ਹੈ।"
+    },
+    "wakeFailed": {
+      "en": "The screen could not be kept awake this time. If it dims, the guide stops safely.",
+      "pa": "ਇਸ ਵਾਰ ਸਕਰੀਨ ਜਾਗਦੀ ਨਹੀਂ ਰੱਖੀ ਜਾ ਸਕੀ। ਮੱਧਮ ਹੋਵੇ ਤਾਂ ਸੇਧ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਰੁਕ ਜਾਂਦੀ ਹੈ।"
+    },
+    "tonesUnsupported": {
+      "en": "This browser cannot play the tones. The guide continues silently.",
+      "pa": "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਸੁਰ ਨਹੀਂ ਵਜਾ ਸਕਦਾ। ਸੇਧ ਚੁੱਪ-ਚਾਪ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ।"
+    },
+    "feelingBeforeTitle": {
+      "en": "Before you begin: how settled do you feel right now?",
+      "pa": "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ: ਇਸ ਵੇਲੇ ਤੁਸੀਂ ਕਿੰਨਾ ਟਿਕਾਅ ਮਹਿਸੂਸ ਕਰਦੇ ਹੋ?"
+    },
+    "feelingAfterTitle": {
+      "en": "And now, how settled do you feel?",
+      "pa": "ਹੁਣ ਤੁਸੀਂ ਕਿੰਨਾ ਟਿਕਾਅ ਮਹਿਸੂਸ ਕਰਦੇ ਹੋ?"
+    },
+    "feelingScaleLabel": {
+      "en": "0 means not at all settled; 10 means very settled",
+      "pa": "੦ ਦਾ ਅਰਥ ਬਿਲਕੁਲ ਨਹੀਂ; ੧੦ ਦਾ ਅਰਥ ਬਹੁਤ ਟਿਕਾਅ"
+    },
+    "feelingValue": {
+      "en": "{value} out of 10",
+      "pa": "੧੦ ਵਿੱਚੋਂ {value}"
+    },
+    "feelingBefore": {
+      "en": "Before {value}",
+      "pa": "ਪਹਿਲਾਂ {value}"
+    },
+    "feelingAfter": {
+      "en": "After {value}",
+      "pa": "ਮਗਰੋਂ {value}"
+    },
+    "feelingNotSaved": {
+      "en": "Shown here only. Nothing is saved, and there is no right answer.",
+      "pa": "ਇਹ ਸਿਰਫ਼ ਇੱਥੇ ਦਿਸਦਾ ਹੈ। ਕੁਝ ਵੀ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾਂਦਾ, ਅਤੇ ਕੋਈ ਸਹੀ ਜਵਾਬ ਨਹੀਂ।"
+    },
+    "feelingSkip": {
+      "en": "Skip",
+      "pa": "ਛੱਡੋ"
     }
   },
   "sourceSha256": {
-    "box.json": "3d98eee9dc98bca8c49b28d272b96e568d23e07fe4528840abc0e7dcd4b39617",
-    "cyclic-sigh.json": "31c59703f0c0078f72dac87ef3cb9afadc485650b740ca247a96f94166be832c",
-    "even.json": "342be4f330a205654f7a7467f42c85c61e94abd72dacb3628b4167971be86e46",
-    "interface.json": "18cd3c37ddb67307a18a64af36e470d743829cabeb67fe1cc4ba26955974949c",
-    "longer-exhale.json": "0c6d49d69e79088415e739d32b35d1b6d8937e16179230240225b7bd395b9395"
+    "alternate-nostril.json": "933bb39de015b30dadd56b8cdb34c40f86f2f9f2227361c37ce28b0de5f7aef8",
+    "belly-breathing.json": "e383ecfb213eeb11193e734454f9ff98c1b61f1e080886314982f711ba469cb6",
+    "box.json": "8c529245b6d9b5b27dd1cf6110c023016a2044b092dc2cbf10bfc249a540a68e",
+    "cyclic-sigh.json": "0877bdaa9b7192f78db8ca4e4c1454383da91a378e96d115d07fd48e1035747b",
+    "even.json": "ae4c8a3f0e260e6f5f37e858a807ba8e1af1e6600730e166d6902c8db5fc3bac",
+    "find-your-pace.json": "9f8e6bdcc90a7a42df1b907c515bead0b5c5500c6f062b3cd1a6e95c5cf52ed8",
+    "humming.json": "b140c4cc07bf1245b132ceca037f5d9950623727667df20bcf56ee6396bf312a",
+    "interface.json": "c7ac555b097004657d725922c84be6bebea1c4a970f0c6d953ecbea792ff1858",
+    "longer-exhale.json": "c6964d700a8cb8513dd51c477f9fd6d515687a78ac67c4ac38f31b9a0073f4d3"
   }
 });
 });

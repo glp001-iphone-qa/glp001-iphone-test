@@ -54,3 +54,39 @@ html[data-focus-guide=on] .tool-header,html[data-focus-guide=on] .page-intro,htm
  .pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-rings{width:188px;height:188px}
  .pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-orb{width:184px;height:184px}
 }
+/* Completion: grouped choices, origin and caution notes, session length, a gentle ending and an optional check-in. */
+.choice-group-label{font-size:.75rem;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 15px -4px}
+.pattern-caution{max-width:440px;margin:10px auto 0;font-size:.875rem;line-height:1.55;color:#5b4a26;background:#f7f1e2;border:1px solid #ddcfa9;border-radius:10px;padding:8px 13px;text-align:left}
+.pattern-caution:empty{display:none}
+.session-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 16px;font-size:.875rem}
+.session-row select{width:auto;min-width:150px;max-width:200px}
+.session-remaining{font-size:.875rem;color:var(--muted);margin:0 0 14px;font-variant-numeric:tabular-nums}
+.pacer-stage[data-state=closing] .pacer-orb{transition:transform 3s ease}
+.pacer-stage[data-state=closing] #phase-count{display:none}
+.feeling-panel{margin:16px auto 6px;max-width:470px;padding:14px 15px 8px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.feeling-title{font:20px/1.35 Georgia,serif;margin:0 0 12px;color:var(--ink)}
+.feeling-title:focus{outline:none}
+.feeling-scale{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:5px}
+.feeling-value{min-height:44px;min-width:0;padding:0;border:1px solid #a7b9ad;border-radius:9px;background:var(--surface);color:var(--ink);font-size:1rem;font-variant-numeric:tabular-nums}
+.feeling-value:hover{background:#e2eadd}
+.feeling-panel .small-copy{margin:9px 0 2px}
+.feeling-result{max-width:470px;margin:14px auto 6px;font-size:.9375rem;line-height:1.6;padding:10px 14px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;text-align:left}
+.device-note{font-size:.8125rem;color:var(--muted);max-width:470px;margin:-8px auto 16px}
+.pattern-origin{margin:18px 0 6px;padding-top:14px;border-top:1px solid var(--line)}
+.pattern-origin p:not(.eyebrow){margin:8px 0 0}
+.pacer-card[data-mode="manual"]>.pattern-caution{order:0}
+.pacer-card[data-mode="manual"]>.feeling-panel,.pacer-card[data-mode="manual"]>.feeling-result{order:2}
+.pacer-card[data-mode="manual"]>.device-note{order:3}
+.pacer-card[data-lesson="on"] .phase-sequence{counter-reset:lesson-step}
+.pacer-card[data-lesson="on"] .phase-sequence li strong::before{counter-increment:lesson-step;content:counter(lesson-step) ". "}
+.pacer-stage[data-pattern="alternate-nostril"] .pacer-copy #phase{font-size:27px}
+html[lang="pa"] .pacer-stage[data-pattern="alternate-nostril"] .pacer-copy #phase{font-size:21px}
+@media(max-width:850px){
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.pattern-caution{order:0}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.session-row,.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.session-remaining{order:2}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.feeling-panel,.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.feeling-result{order:2}
+}
+@media(max-width:540px){.feeling-scale{grid-template-columns:repeat(6,minmax(0,1fr))}.pattern-caution{font-size:.8125rem}.pacer-stage[data-pattern="alternate-nostril"] .pacer-copy #phase{font-size:24px}.session-row{margin-bottom:12px}}
+@media print{.session-row,.session-remaining,.feeling-panel,.device-note{display:none!important}}
+/* The circle glyph is wider than its old 27px column in common fonts; give every symbol its own centred column. */
+.practice-choice .choice-symbol{width:38px;text-align:center;font-size:30px}.practice-choice .box-symbol{font-size:36px}

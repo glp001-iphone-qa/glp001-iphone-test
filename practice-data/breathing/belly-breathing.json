@@ -1,0 +1,117 @@
+{
+  "schema": "glp.breathing-practice.v2",
+  "id": "belly-breathing",
+  "order": 60,
+  "group": "core",
+  "mode": "lesson",
+  "paceChoice": "none",
+  "sourceIds": [
+    "study-hopper"
+  ],
+  "name": {
+    "en": "Belly breathing lesson",
+    "pa": "ਪੇਟ ਨਾਲ ਸਾਹ ਲੈਣ ਦਾ ਪਾਠ"
+  },
+  "description": {
+    "en": "A short lesson in low, easy breathing, with one hand on your chest and one on your belly. Read each step at your own pace.",
+    "pa": "ਨੀਵੇਂ ਅਤੇ ਸੌਖੇ ਸਾਹ ਦਾ ਛੋਟਾ ਪਾਠ, ਇੱਕ ਹੱਥ ਛਾਤੀ ਉੱਤੇ ਅਤੇ ਇੱਕ ਪੇਟ ਉੱਤੇ ਰੱਖ ਕੇ। ਹਰ ਪੜਾਅ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਪੜ੍ਹੋ।"
+  },
+  "evidence": {
+    "en": "A 2019 systematic review found only three studies of belly (diaphragmatic) breathing on its own for stress, one of them a randomised trial. The evidence is too thin to promise a benefit.",
+    "pa": "੨੦੧੯ ਦੀ ਇੱਕ ਯੋਜਨਾਬੱਧ ਸਮੀਖਿਆ ਵਿੱਚ ਤਣਾਅ ਲਈ ਕੇਵਲ ਪੇਟ (ਡਾਇਆਫ਼੍ਰਾਮ) ਨਾਲ ਸਾਹ ਦੇ ਸਿਰਫ਼ ਤਿੰਨ ਅਧਿਐਨ ਮਿਲੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬੇਤਰਤੀਬ ਪਰਖ ਸੀ। ਇੰਨੇ ਥੋੜ੍ਹੇ ਸਬੂਤ ਨਾਲ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+  },
+  "choiceNote": {
+    "en": "Learn the technique · No timer",
+    "pa": "ਤਰੀਕਾ ਸਿੱਖੋ · ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "A reading lesson, not a timed exercise. When it feels familiar, you can use the same low breathing with any rhythm here.",
+    "pa": "ਇਹ ਪੜ੍ਹਨ ਵਾਲਾ ਪਾਠ ਹੈ, ਸਮਾਂਬੱਧ ਅਭਿਆਸ ਨਹੀਂ। ਜਦੋਂ ਇਹ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਲੱਗੇ, ਇਹੀ ਨੀਵਾਂ ਸਾਹ ਇੱਥੇ ਕਿਸੇ ਵੀ ਲੈਅ ਨਾਲ ਵਰਤ ਸਕਦੇ ਹੋ।"
+  },
+  "origin": {
+    "en": "Taught widely in breathing therapy, singing and relaxation training. It is a modern teaching method rather than a single tradition.",
+    "pa": "ਇਹ ਸਾਹ ਦੀ ਥੈਰੇਪੀ, ਗਾਇਕੀ ਅਤੇ ਆਰਾਮ ਦੀ ਸਿਖਲਾਈ ਵਿੱਚ ਵਿਆਪਕ ਤੌਰ ਉੱਤੇ ਸਿਖਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਕਿਸੇ ਇੱਕ ਪਰੰਪਰਾ ਦੀ ਥਾਂ ਆਧੁਨਿਕ ਸਿਖਾਉਣ ਦਾ ਤਰੀਕਾ ਹੈ।"
+  },
+  "caution": {
+    "en": "Small, easy breaths are enough. If you feel light-headed, return to normal breathing. With a lung condition, follow the breathing advice of your own care team.",
+    "pa": "ਛੋਟੇ ਅਤੇ ਸੌਖੇ ਸਾਹ ਕਾਫ਼ੀ ਹਨ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਆਮ ਸਾਹ ਵੱਲ ਮੁੜੋ। ਫੇਫੜਿਆਂ ਦੀ ਬਿਮਾਰੀ ਹੋਵੇ ਤਾਂ ਆਪਣੀ ਡਾਕਟਰੀ ਟੀਮ ਦੀ ਸਾਹ ਬਾਰੇ ਸਲਾਹ ਮੰਨੋ।"
+  },
+  "phases": [
+    {
+      "kind": "step",
+      "label": {
+        "en": "Get comfortable",
+        "pa": "ਆਰਾਮ ਨਾਲ ਟਿਕੋ"
+      },
+      "shortLabel": {
+        "en": "Settle",
+        "pa": "ਟਿਕੋ"
+      },
+      "detail": {
+        "en": "Sit or lie down. Let your shoulders drop and your jaw soften.",
+        "pa": "ਬੈਠ ਜਾਓ ਜਾਂ ਲੇਟ ਜਾਓ। ਮੋਢੇ ਢਿੱਲੇ ਛੱਡੋ ਅਤੇ ਜਬਾੜ੍ਹਾ ਨਰਮ ਰੱਖੋ।"
+      }
+    },
+    {
+      "kind": "step",
+      "label": {
+        "en": "Place your hands",
+        "pa": "ਹੱਥ ਰੱਖੋ"
+      },
+      "shortLabel": {
+        "en": "Hands",
+        "pa": "ਹੱਥ"
+      },
+      "detail": {
+        "en": "Rest one hand on your upper chest and the other just below your ribs.",
+        "pa": "ਇੱਕ ਹੱਥ ਛਾਤੀ ਦੇ ਉੱਪਰਲੇ ਹਿੱਸੇ ਉੱਤੇ ਅਤੇ ਦੂਜਾ ਪਸਲੀਆਂ ਦੇ ਬਿਲਕੁਲ ਹੇਠਾਂ ਰੱਖੋ।"
+      }
+    },
+    {
+      "kind": "step",
+      "label": {
+        "en": "Breathe in low",
+        "pa": "ਨੀਵਾਂ ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "Breathe in through your nose. Let the lower hand rise as your belly moves out; the upper hand stays fairly still.",
+        "pa": "ਨੱਕ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ। ਪੇਟ ਬਾਹਰ ਆਉਣ ਨਾਲ ਹੇਠਲਾ ਹੱਥ ਉੱਠੇ; ਉੱਪਰਲਾ ਹੱਥ ਲਗਭਗ ਟਿਕਿਆ ਰਹੇ।"
+      }
+    },
+    {
+      "kind": "step",
+      "label": {
+        "en": "Breathe out slowly",
+        "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Out",
+        "pa": "ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Let your belly fall back on its own. There is no need to push the air out.",
+        "pa": "ਪੇਟ ਨੂੰ ਆਪਣੇ ਆਪ ਵਾਪਸ ਜਾਣ ਦਿਓ। ਹਵਾ ਜ਼ੋਰ ਨਾਲ ਬਾਹਰ ਕੱਢਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+      }
+    },
+    {
+      "kind": "step",
+      "label": {
+        "en": "Repeat gently",
+        "pa": "ਹੌਲੀ-ਹੌਲੀ ਦੁਹਰਾਓ"
+      },
+      "shortLabel": {
+        "en": "Repeat",
+        "pa": "ਦੁਹਰਾਓ"
+      },
+      "detail": {
+        "en": "Try a few easy breaths like this. When it feels familiar, try it with Even breathing.",
+        "pa": "ਇਸ ਤਰ੍ਹਾਂ ਕੁਝ ਸੌਖੇ ਸਾਹ ਲਓ। ਜਦੋਂ ਇਹ ਜਾਣਿਆ-ਪਛਾਣਿਆ ਲੱਗੇ, ਇਸ ਨੂੰ ਬਰਾਬਰ ਲੈਅ ਵਾਲੇ ਸਾਹ ਨਾਲ ਅਜ਼ਮਾਓ।"
+      }
+    }
+  ],
+  "paces": []
+}

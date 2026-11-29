@@ -1,5 +1,5 @@
 {
-  "schema": "glp.breathing-interface.v1",
+  "schema": "glp.breathing-interface.v2",
   "languages": [
     "en",
     "pa"
@@ -58,8 +58,8 @@
       "pa": "ਪਹਿਲਾ ਪੜਾਅ ਫਿਰ ਪੜ੍ਹੋ"
     },
     "readyStatus": {
-      "en": "Ready. The guide is silent and saves nothing.",
-      "pa": "ਤਿਆਰ। ਗਾਈਡ ਚੁੱਪ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਦੀ ਨਹੀਂ।"
+      "en": "Ready. The guide is silent unless you turn on soft tones, and it saves nothing.",
+      "pa": "ਤਿਆਰ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਹੌਲੀ ਸੁਰ ਚਾਲੂ ਨਾ ਕਰੋ, ਗਾਈਡ ਚੁੱਪ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਦੀ ਨਹੀਂ।"
     },
     "stoppedStatus": {
       "en": "Stopped. Return to your normal breathing whenever you choose.",
@@ -252,6 +252,158 @@
     "phaseAccessibleOne": {
       "en": "{label}, {seconds} second",
       "pa": "{label}, {seconds} ਸਕਿੰਟ"
+    },
+    "bpmPace": {
+      "en": "{bpm} breaths a minute",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ {bpm} ਸਾਹ"
+    },
+    "bpmChoiceSummary": {
+      "en": "From 7 to 4.5 breaths a minute · No holds",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ ੭ ਤੋਂ ੪.੫ ਸਾਹ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "alternateSummary": {
+      "en": "{seconds} seconds each side · No holds",
+      "pa": "ਹਰ ਪਾਸੇ {seconds} ਸਕਿੰਟ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+    },
+    "shorterComfortNote": {
+      "en": "Shorter phases are a comfort choice. Stop if this still feels strained.",
+      "pa": "ਛੋਟੇ ਪੜਾਅ ਸਹੂਲਤ ਲਈ ਚੋਣ ਹਨ। ਜੇ ਫਿਰ ਵੀ ਔਖਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
+    },
+    "phaseLengthLabel": {
+      "en": "Length of each phase",
+      "pa": "ਹਰ ਪੜਾਅ ਦਾ ਸਮਾਂ"
+    },
+    "bpmLabel": {
+      "en": "Breaths a minute",
+      "pa": "ਇੱਕ ਮਿੰਟ ਵਿੱਚ ਸਾਹ"
+    },
+    "coreGroup": {
+      "en": "Start here",
+      "pa": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "moreGroup": {
+      "en": "More practices",
+      "pa": "ਹੋਰ ਅਭਿਆਸ"
+    },
+    "lessonPace": {
+      "en": "A short lesson · Your own pace · No timer",
+      "pa": "ਛੋਟਾ ਪਾਠ · ਆਪਣੀ ਲੈਅ · ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ"
+    },
+    "lessonNotice": {
+      "en": "Read each step at your own pace. There is no timer; breathe normally while reading.",
+      "pa": "ਹਰ ਪੜਾਅ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਪੜ੍ਹੋ। ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ; ਪੜ੍ਹਦਿਆਂ ਆਮ ਸਾਹ ਲਓ।"
+    },
+    "lessonSequence": {
+      "en": "All steps, at your own pace",
+      "pa": "ਸਾਰੇ ਪੜਾਅ, ਆਪਣੀ ਲੈਅ ਵਿੱਚ"
+    },
+    "lessonRunningStatus": {
+      "en": "Read each step, then try it gently. There is no timer.",
+      "pa": "ਹਰ ਪੜਾਅ ਪੜ੍ਹੋ, ਫਿਰ ਹੌਲੀ ਅਜ਼ਮਾਓ। ਕੋਈ ਟਾਈਮਰ ਨਹੀਂ।"
+    },
+    "lessonPausedStatus": {
+      "en": "Lesson paused. Restart returns to the first step.",
+      "pa": "ਪਾਠ ਰੁਕਿਆ ਹੈ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਪਹਿਲਾ ਪੜਾਅ ਆਵੇਗਾ।"
+    },
+    "beginLesson": {
+      "en": "Begin the lesson",
+      "pa": "ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "restartLesson": {
+      "en": "Restart the lesson",
+      "pa": "ਪਾਠ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "nextStep": {
+      "en": "Next step",
+      "pa": "ਅਗਲਾ ਪੜਾਅ"
+    },
+    "firstStep": {
+      "en": "Read the first step again",
+      "pa": "ਪਹਿਲਾ ਪੜਾਅ ਮੁੜ ਪੜ੍ਹੋ"
+    },
+    "stepOf": {
+      "en": "Step {step} of {total}",
+      "pa": "{total} ਵਿੱਚੋਂ ਪੜਾਅ {step}"
+    },
+    "lengthOpen": {
+      "en": "Until I stop",
+      "pa": "ਜਦੋਂ ਤੱਕ ਮੈਂ ਨਾ ਰੋਕਾਂ"
+    },
+    "lengthMinutes": {
+      "en": "{minutes} min",
+      "pa": "{minutes} ਮਿੰਟ"
+    },
+    "remainingMinutes": {
+      "en": "About {minutes} min left",
+      "pa": "ਲਗਭਗ {minutes} ਮਿੰਟ ਬਾਕੀ"
+    },
+    "remainingUnderMinute": {
+      "en": "Less than a minute left",
+      "pa": "ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ ਬਾਕੀ"
+    },
+    "finishingBreath": {
+      "en": "Finishing this round",
+      "pa": "ਇਹ ਗੇੜ ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ"
+    },
+    "closingPhase": {
+      "en": "Breathe normally",
+      "pa": "ਆਮ ਵਾਂਗ ਸਾਹ ਲਓ"
+    },
+    "closingDetail": {
+      "en": "Let your breath find its own rhythm",
+      "pa": "ਸਾਹ ਨੂੰ ਆਪਣੀ ਲੈਅ ਲੱਭਣ ਦਿਓ"
+    },
+    "closingStatus": {
+      "en": "The session is ending. Breathe normally for a few moments.",
+      "pa": "ਸੈਸ਼ਨ ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ। ਕੁਝ ਪਲ ਆਮ ਵਾਂਗ ਸਾਹ ਲਓ।"
+    },
+    "completeStatus": {
+      "en": "Session complete. Breathe however feels natural. Nothing was saved.",
+      "pa": "ਸੈਸ਼ਨ ਪੂਰਾ ਹੋਇਆ। ਜਿਵੇਂ ਸੁਭਾਵਿਕ ਲੱਗੇ ਸਾਹ ਲਓ। ਕੁਝ ਵੀ ਸੰਭਾਲਿਆ ਨਹੀਂ ਗਿਆ।"
+    },
+    "wakeUnsupported": {
+      "en": "This browser cannot keep the screen awake. If the screen dims, the guide stops safely.",
+      "pa": "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਸਕਰੀਨ ਨੂੰ ਜਾਗਦਾ ਨਹੀਂ ਰੱਖ ਸਕਦਾ। ਸਕਰੀਨ ਮੱਧਮ ਹੋਵੇ ਤਾਂ ਸੇਧ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਰੁਕ ਜਾਂਦੀ ਹੈ।"
+    },
+    "wakeFailed": {
+      "en": "The screen could not be kept awake this time. If it dims, the guide stops safely.",
+      "pa": "ਇਸ ਵਾਰ ਸਕਰੀਨ ਜਾਗਦੀ ਨਹੀਂ ਰੱਖੀ ਜਾ ਸਕੀ। ਮੱਧਮ ਹੋਵੇ ਤਾਂ ਸੇਧ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਰੁਕ ਜਾਂਦੀ ਹੈ।"
+    },
+    "tonesUnsupported": {
+      "en": "This browser cannot play the tones. The guide continues silently.",
+      "pa": "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਸੁਰ ਨਹੀਂ ਵਜਾ ਸਕਦਾ। ਸੇਧ ਚੁੱਪ-ਚਾਪ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ।"
+    },
+    "feelingBeforeTitle": {
+      "en": "Before you begin: how settled do you feel right now?",
+      "pa": "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ: ਇਸ ਵੇਲੇ ਤੁਸੀਂ ਕਿੰਨਾ ਟਿਕਾਅ ਮਹਿਸੂਸ ਕਰਦੇ ਹੋ?"
+    },
+    "feelingAfterTitle": {
+      "en": "And now, how settled do you feel?",
+      "pa": "ਹੁਣ ਤੁਸੀਂ ਕਿੰਨਾ ਟਿਕਾਅ ਮਹਿਸੂਸ ਕਰਦੇ ਹੋ?"
+    },
+    "feelingScaleLabel": {
+      "en": "0 means not at all settled; 10 means very settled",
+      "pa": "੦ ਦਾ ਅਰਥ ਬਿਲਕੁਲ ਨਹੀਂ; ੧੦ ਦਾ ਅਰਥ ਬਹੁਤ ਟਿਕਾਅ"
+    },
+    "feelingValue": {
+      "en": "{value} out of 10",
+      "pa": "੧੦ ਵਿੱਚੋਂ {value}"
+    },
+    "feelingBefore": {
+      "en": "Before {value}",
+      "pa": "ਪਹਿਲਾਂ {value}"
+    },
+    "feelingAfter": {
+      "en": "After {value}",
+      "pa": "ਮਗਰੋਂ {value}"
+    },
+    "feelingNotSaved": {
+      "en": "Shown here only. Nothing is saved, and there is no right answer.",
+      "pa": "ਇਹ ਸਿਰਫ਼ ਇੱਥੇ ਦਿਸਦਾ ਹੈ। ਕੁਝ ਵੀ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾਂਦਾ, ਅਤੇ ਕੋਈ ਸਹੀ ਜਵਾਬ ਨਹੀਂ।"
+    },
+    "feelingSkip": {
+      "en": "Skip",
+      "pa": "ਛੱਡੋ"
     }
   }
 }

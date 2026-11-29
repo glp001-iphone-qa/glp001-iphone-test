@@ -1,0 +1,128 @@
+{
+  "schema": "glp.breathing-practice.v2",
+  "id": "find-your-pace",
+  "order": 40,
+  "group": "core",
+  "mode": "paced",
+  "paceChoice": "breaths-per-minute",
+  "sourceIds": [
+    "study-shaffer",
+    "study-fincham"
+  ],
+  "name": {
+    "en": "Find your pace",
+    "pa": "ਆਪਣੀ ਲੈਅ ਲੱਭੋ"
+  },
+  "description": {
+    "en": "Breathe slowly and evenly at a pace you choose, from 7 down to 4.5 breaths a minute. Start at 6, and slow down only while it stays easy.",
+    "pa": "ਆਪਣੀ ਚੁਣੀ ਲੈਅ ਵਿੱਚ ਹੌਲੀ ਅਤੇ ਬਰਾਬਰ ਸਾਹ ਲਓ, ਇੱਕ ਮਿੰਟ ਵਿੱਚ ੭ ਤੋਂ ੪.੫ ਸਾਹ ਤੱਕ। ੬ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ, ਅਤੇ ਕੇਵਲ ਓਨਾ ਹੌਲੀ ਕਰੋ ਜਿੰਨਾ ਸੌਖਾ ਰਹੇ।"
+  },
+  "evidence": {
+    "en": "In heart-rate biofeedback research, each adult’s “resonance” rate is measured with a sensor and typically falls between about 4.5 and 6.5 breaths a minute. A 2023 trial of 400 adults found slow breathing helped no more than a credible faster-paced comparison; both groups improved.",
+    "pa": "ਦਿਲ ਦੀ ਧੜਕਣ ਦੀ ਬਾਇਓਫ਼ੀਡਬੈਕ ਖੋਜ ਵਿੱਚ ਹਰ ਬਾਲਗ ਦੀ ‘ਰੈਜ਼ੋਨੈਂਸ’ ਲੈਅ ਸੈਂਸਰ ਨਾਲ ਮਾਪੀ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਇੱਕ ਮਿੰਟ ਵਿੱਚ ਲਗਭਗ ੪.੫ ਤੋਂ ੬.੫ ਸਾਹ ਹੁੰਦੀ ਹੈ। ੪੦੦ ਬਾਲਗਾਂ ਦੀ ੨੦੨੩ ਦੀ ਖੋਜ ਵਿੱਚ ਹੌਲੀ ਸਾਹ ਨਾਲ ਤੇਜ਼ ਲੈਅ ਵਾਲੀ ਭਰੋਸੇਯੋਗ ਤੁਲਨਾ ਤੋਂ ਵੱਧ ਲਾਭ ਨਹੀਂ ਮਿਲਿਆ; ਦੋਵੇਂ ਗਰੁੱਪਾਂ ਵਿੱਚ ਸੁਧਾਰ ਹੋਇਆ।"
+  },
+  "choiceNote": {
+    "en": "Choose a slow rate · No holds",
+    "pa": "ਹੌਲੀ ਲੈਅ ਆਪ ਚੁਣੋ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "Resonance breathing is normally found with a heart-rate sensor and a trained coach. This guide does not measure you or find a personal rate; it only lets you choose a slow pace that feels easy.",
+    "pa": "ਰੈਜ਼ੋਨੈਂਸ ਸਾਹ ਆਮ ਤੌਰ ਉੱਤੇ ਦਿਲ ਦੀ ਧੜਕਣ ਦੇ ਸੈਂਸਰ ਅਤੇ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਸਹਾਇਕ ਨਾਲ ਲੱਭਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਸੇਧ ਤੁਹਾਨੂੰ ਨਹੀਂ ਮਾਪਦੀ ਅਤੇ ਤੁਹਾਡੀ ਨਿੱਜੀ ਲੈਅ ਨਹੀਂ ਲੱਭਦੀ; ਇਹ ਸਿਰਫ਼ ਸੌਖੀ ਲੱਗਣ ਵਾਲੀ ਹੌਲੀ ਲੈਅ ਚੁਣਨ ਦਿੰਦੀ ਹੈ।"
+  },
+  "origin": {
+    "en": "From heart-rate-variability biofeedback research, developed since the late 1990s. It is a modern research method, not a traditional practice.",
+    "pa": "ਇਹ ੧੯੯੦ ਦੇ ਦਹਾਕੇ ਦੇ ਅਖ਼ੀਰ ਤੋਂ ਵਿਕਸਿਤ ਹੋਈ ਦਿਲ ਦੀ ਧੜਕਣ ਦੀ ਬਾਇਓਫ਼ੀਡਬੈਕ ਖੋਜ ਤੋਂ ਹੈ। ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਦਾ ਤਰੀਕਾ ਹੈ, ਕੋਈ ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਨਹੀਂ।"
+  },
+  "caution": {
+    "en": "Slower is not better. If you feel short of breath or light-headed, stop the guide and return to your normal breathing. Try another pace only after you feel comfortable.",
+    "pa": "ਵੱਧ ਹੌਲੀ ਹੋਣਾ ਵੱਧ ਚੰਗਾ ਨਹੀਂ। ਸਾਹ ਚੜ੍ਹੇ ਜਾਂ ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਗਾਈਡ ਰੋਕ ਕੇ ਆਪਣੇ ਸੁਭਾਵਿਕ ਸਾਹ ਵੱਲ ਮੁੜੋ। ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਹੋਰ ਲੈਅ ਅਜ਼ਮਾਓ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Breathe in",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "Slowly, without filling up completely",
+        "pa": "ਹੌਲੀ, ਪੂਰਾ ਭਰੇ ਬਿਨਾਂ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Breathe out",
+        "pa": "ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      },
+      "shortLabel": {
+        "en": "Out",
+        "pa": "ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Let it go, without emptying completely",
+        "pa": "ਸਾਹ ਨੂੰ ਜਾਣ ਦਿਓ, ਪੂਰਾ ਖਾਲੀ ਕੀਤੇ ਬਿਨਾਂ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "bpm-7",
+      "durationsMs": [
+        4286,
+        4286
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    },
+    {
+      "id": "bpm-6-5",
+      "durationsMs": [
+        4615,
+        4615
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    },
+    {
+      "id": "bpm-6",
+      "durationsMs": [
+        5000,
+        5000
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    },
+    {
+      "id": "bpm-5-5",
+      "durationsMs": [
+        5455,
+        5455
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    },
+    {
+      "id": "bpm-5",
+      "durationsMs": [
+        6000,
+        6000
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    },
+    {
+      "id": "bpm-4-5",
+      "durationsMs": [
+        6667,
+        6667
+      ],
+      "evidenceRelationship": "comfort-choice",
+      "sourceId": null
+    }
+  ]
+}

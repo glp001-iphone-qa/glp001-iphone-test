@@ -1,0 +1,126 @@
+{
+  "schema": "glp.breathing-practice.v2",
+  "id": "alternate-nostril",
+  "order": 80,
+  "group": "more",
+  "mode": "paced",
+  "paceChoice": "standard-and-shorter",
+  "sourceIds": [
+    "study-nam",
+    "text-hatha-yoga-pradipika"
+  ],
+  "name": {
+    "en": "Alternate-nostril breathing",
+    "pa": "ਨਾਸਾਂ ਬਦਲ ਕੇ ਸਾਹ"
+  },
+  "description": {
+    "en": "Breathe in through one nostril and out through the other, switching sides each round. Use your thumb and ring finger to close each side. No holding.",
+    "pa": "ਇੱਕ ਨਾਸ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ ਅਤੇ ਦੂਜੀ ਰਾਹੀਂ ਬਾਹਰ ਛੱਡੋ, ਹਰ ਗੇੜ ਵਿੱਚ ਪਾਸਾ ਬਦਲੋ। ਅੰਗੂਠੇ ਅਤੇ ਚੌਥੀ ਉਂਗਲ ਨਾਲ ਨਾਸ ਬੰਦ ਕਰੋ। ਸਾਹ ਨਾ ਰੋਕੋ।"
+  },
+  "evidence": {
+    "en": "A 2024 review of six small trials (525 people) found lower blood pressure after alternate-nostril practice than in comparison groups, but the trials differed widely and the evidence is limited. It is not a treatment for high blood pressure.",
+    "pa": "੨੦੨੪ ਦੀ ਇੱਕ ਸਮੀਖਿਆ ਵਿੱਚ ਛੇ ਛੋਟੇ ਅਧਿਐਨਾਂ (੫੨੫ ਲੋਕ) ਵਿੱਚ ਨਾਸਾਂ ਬਦਲ ਕੇ ਸਾਹ ਦੇ ਅਭਿਆਸ ਮਗਰੋਂ ਤੁਲਨਾ ਵਾਲੇ ਗਰੁੱਪਾਂ ਨਾਲੋਂ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਘੱਟ ਮਿਲਿਆ, ਪਰ ਅਧਿਐਨ ਇੱਕ-ਦੂਜੇ ਤੋਂ ਬਹੁਤ ਵੱਖਰੇ ਸਨ ਅਤੇ ਸਬੂਤ ਸੀਮਤ ਹਨ। ਇਹ ਹਾਈ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਦਾ ਇਲਾਜ ਨਹੀਂ।"
+  },
+  "choiceNote": {
+    "en": "Switch sides each breath · No holds",
+    "pa": "ਹਰ ਸਾਹ ਨਾਲ ਪਾਸਾ ਬਦਲੋ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "A gentle adaptation. The traditional practice includes breath retention, which is left out here, and the equal phases are this app’s choice. It has not been clinically tested in this form.",
+    "pa": "ਇਹ ਸੌਖਾ ਢਾਲਿਆ ਰੂਪ ਹੈ। ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਵਿੱਚ ਸਾਹ ਰੋਕਣਾ ਸ਼ਾਮਲ ਹੈ, ਜੋ ਇੱਥੇ ਛੱਡ ਦਿੱਤਾ ਗਿਆ ਹੈ; ਬਰਾਬਰ ਪੜਾਅ ਇਸ ਐਪ ਦੀ ਚੋਣ ਹਨ। ਇਸ ਰੂਪ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+  },
+  "origin": {
+    "en": "From Nadi Shodhana, the channel-cleansing breath described in the Hatha Yoga Pradipika (2.7–2.10): in through the left, out through the right, in through the right, out through the left.",
+    "pa": "ਇਹ ਹਠ ਯੋਗ ਪ੍ਰਦੀਪਿਕਾ (੨.੭–੨.੧੦) ਵਿੱਚ ਦੱਸੇ ‘ਨਾੜੀ ਸ਼ੋਧਨ’ ਸਾਹ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ: ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ, ਸੱਜੀ ਰਾਹੀਂ ਬਾਹਰ, ਸੱਜੀ ਰਾਹੀਂ ਅੰਦਰ, ਖੱਬੀ ਰਾਹੀਂ ਬਾਹਰ।"
+  },
+  "caution": {
+    "en": "Skip it with a blocked nose; breathe through both nostrils if one side feels stuffy. Press gently, and never hold your breath to match the screen.",
+    "pa": "ਨੱਕ ਬੰਦ ਹੋਵੇ ਤਾਂ ਇਹ ਅਭਿਆਸ ਛੱਡ ਦਿਓ; ਇੱਕ ਪਾਸਾ ਬੰਦ ਲੱਗੇ ਤਾਂ ਦੋਵੇਂ ਨਾਸਾਂ ਰਾਹੀਂ ਸਾਹ ਲਓ। ਹੌਲੀ ਦਬਾਓ ਅਤੇ ਸਕਰੀਨ ਨਾਲ ਮੇਲਣ ਲਈ ਕਦੇ ਸਾਹ ਨਾ ਰੋਕੋ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Left in",
+        "pa": "ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ"
+      },
+      "shortLabel": {
+        "en": "Left in",
+        "pa": "ਖੱਬੀ ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "Close the right nostril with your thumb; breathe in through the left",
+        "pa": "ਅੰਗੂਠੇ ਨਾਲ ਸੱਜੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਖੱਬੀ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Right out",
+        "pa": "ਸੱਜੀ ਨਾਸ ਰਾਹੀਂ ਬਾਹਰ"
+      },
+      "shortLabel": {
+        "en": "Right out",
+        "pa": "ਸੱਜੀ ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Close the left nostril; breathe out through the right",
+        "pa": "ਖੱਬੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਸੱਜੀ ਰਾਹੀਂ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      }
+    },
+    {
+      "kind": "in",
+      "label": {
+        "en": "Right in",
+        "pa": "ਸੱਜੀ ਨਾਸ ਰਾਹੀਂ ਅੰਦਰ"
+      },
+      "shortLabel": {
+        "en": "Right in",
+        "pa": "ਸੱਜੀ ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "Keep the left closed; breathe in through the right",
+        "pa": "ਖੱਬੀ ਬੰਦ ਰੱਖੋ; ਸੱਜੀ ਰਾਹੀਂ ਸਾਹ ਅੰਦਰ ਲਓ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Left out",
+        "pa": "ਖੱਬੀ ਨਾਸ ਰਾਹੀਂ ਬਾਹਰ"
+      },
+      "shortLabel": {
+        "en": "Left out",
+        "pa": "ਖੱਬੀ ਬਾਹਰ"
+      },
+      "detail": {
+        "en": "Close the right nostril; breathe out through the left",
+        "pa": "ਸੱਜੀ ਨਾਸ ਬੰਦ ਕਰੋ; ਖੱਬੀ ਰਾਹੀਂ ਸਾਹ ਬਾਹਰ ਛੱਡੋ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "evidenceRelationship": "tradition-adaptation",
+      "sourceId": "text-hatha-yoga-pradipika"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

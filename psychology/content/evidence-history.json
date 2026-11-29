@@ -1,0 +1,1051 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "evidence-history",
+  "sources": [
+    {
+      "id": "eh-tbks-publisher",
+      "title": "The Body Keeps the Score — publisher description and authorized preview",
+      "url": "https://www.penguinrandomhouse.com/books/313183/the-body-keeps-the-score-by-bessel-van-der-kolk-md/",
+      "kind": "author-perspective",
+      "checked": "2026-11-29",
+      "note": "Publisher scope, opening excerpt and table of contents inspected. This does not represent access to every chapter or establish treatment efficacy."
+    },
+    {
+      "id": "eh-scheeringa-2025",
+      "title": "Evaluating evidence behind popular trauma narratives: neurobiological and treatment claims in The Body Keeps the Score",
+      "url": "https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75",
+      "kind": "research",
+      "checked": "2026-11-29",
+      "note": "Against the Stream commentary, published online 3 November 2025. Inspected article type, arguments and reference 1: the 122-claim analysis is attributed to the author's 2024 book, not a new systematic review in this article."
+    },
+    {
+      "id": "eh-va-ptsd-therapy",
+      "title": "Overview of Psychotherapy for PTSD — National Center for PTSD",
+      "url": "https://www.ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-29",
+      "note": "Inspected the 2023 VA/DoD recommendation for CPT, EMDR and PE and the distinction between recommended treatments and insufficient evidence for other approaches."
+    },
+    {
+      "id": "eh-grossman-2026",
+      "title": "Why the Polyvagal Theory Is Untenable: An international expert evaluation of the polyvagal theory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41768017/",
+      "kind": "research",
+      "checked": "2026-11-29",
+      "note": "February 2026 expert critical evaluation, DOI 10.36131/cnfioritieditore20260110. Abstract, author list and scope inspected: 39 authors in total; criticism addresses specified physiological and evolutionary premises, not an efficacy trial."
+    },
+    {
+      "id": "eh-porges-2026",
+      "title": "When a Critique Becomes Untenable: A Scholarly Response to Grossman et al.'s Evaluation of Polyvagal Theory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12937496/",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "February 2026 response, DOI 10.36131/cnfioritieditore20260111. Abstract and discussion scope inspected. Porges disputes the critique's representation of the theory; this record does not endorse that response as a resolution."
+    },
+    {
+      "id": "eh-apa-roadmap-jan",
+      "title": "APA Releases Roadmap for the Future of DSM",
+      "url": "https://www.psychiatry.org/news-room/news-releases/apa-releases-roadmap-for-future-of-dsm",
+      "kind": "professional-guidance",
+      "checked": "2026-11-29",
+      "note": "APA announcement of 28 January 2026 inspected. It describes a proposed development roadmap and associated papers, not an immediate replacement of DSM-5-TR."
+    },
+    {
+      "id": "eh-apa-roadmap-nov",
+      "title": "A Conceptual Roadmap for the Future Diagnostic and Scientific Manual: Vision, Progress to Date, and What Comes Next",
+      "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.20260256",
+      "kind": "professional-guidance",
+      "checked": "2026-11-29",
+      "note": "18 November 2026 primary roadmap. Publisher-indexed scope and statements on implementation and absence of a fixed timetable inspected; full publisher fetch was unavailable. No claim of reviewing every proposed diagnostic change."
+    },
+    {
+      "id": "eh-apa-future-faq",
+      "title": "Future DSM Navigator — Frequently Asked Questions",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/future-dsm-navigator/frequently-asked-questions",
+      "kind": "professional-guidance",
+      "checked": "2026-11-29",
+      "note": "APA's current FAQ inspected on 29 November 2026: proposed title Diagnostic and Scientific Manual; publication date not determined; scope includes context, transdiagnostic symptoms and rigorously validated biomarkers."
+    },
+    {
+      "id": "eh-who-cddr",
+      "title": "Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders",
+      "url": "https://www.who.int/publications/i/item/9789240077263",
+      "kind": "clinical-reference",
+      "checked": "2026-11-29",
+      "note": "WHO 2024 manual: personality disorder severity and the boundary with personality difficulty inspected at printed page 568 using WHO-authored PDF. Original educational paraphrase only; no reproduction or translation of diagnostic criteria."
+    },
+    {
+      "id": "eh-freud-museum",
+      "title": "What is Psychoanalysis? — The Ego, the Id and the Superego",
+      "url": "https://www.freud.org.uk/schools/resources/what-is-psychoanalysis-part-4-the-ego-the-id-and-the-superego/",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "Freud Museum's educational transcript inspected for its account of Freud's model and conflict. It represents a psychoanalytic interpretation, not independent clinical efficacy evidence."
+    },
+    {
+      "id": "eh-freud-manuscript",
+      "title": "Exploded Manuscript: The Ego and the Id — Sigmund Freud: Conflict & Culture",
+      "url": "https://www.loc.gov/exhibits/freud/ex/73a.html",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "Library of Congress manuscript-exhibition record inspected through its indexed description for the 1923 model's historical context. Full page fetch returned a rate-limit response."
+    },
+    {
+      "id": "eh-freud-1927",
+      "title": "The ego and the id — Sigmund Freud, translated by Joan Riviere, 1927",
+      "url": "https://www.gutenberg.org/ebooks/79682",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "Project Gutenberg catalog identifies the 1927 Hogarth Press translation and U.S. public-domain status. Catalog metadata inspected; full-text fetch was unavailable during this check. No claim that this companion summarizes the complete book."
+    },
+    {
+      "id": "eh-james-1902",
+      "title": "The varieties of religious experience — William James, Longmans, Green, 1902",
+      "url": "https://archive.org/details/varietiesofrelig00jameuoft",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "University of Toronto/Fisher copy. Title page, preface, contents and selected lecture passages inspected; complete OCR imported separately for the historical reader. Book views remain historical author perspectives."
+    },
+    {
+      "id": "eh-rogers-1957",
+      "title": "The necessary and sufficient conditions of therapeutic personality change",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "Rogers's 1957 article, DOI 10.1037/h0045357. Bibliographic record and original article scan inspected for the six proposed conditions and explicit hypothesis framing; not a summary of all his books."
+    },
+    {
+      "id": "eh-empathy-2018",
+      "title": "Therapist empathy and client outcome: An updated meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30335453/",
+      "kind": "systematic-review",
+      "checked": "2026-11-29",
+      "note": "2018 abstract inspected: 82 independent samples, 6,138 clients and a positive empathy–outcome association, with heterogeneity. Association does not establish that empathy alone causes every improvement."
+    },
+    {
+      "id": "eh-bowlby-1958",
+      "title": "The nature of the child's tie to his mother",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-29",
+      "note": "Bowlby's 1958 article: original opening argument and caregiver clarification inspected in the published-paper scan. Historical theory is distinguished from later attachment measurement and clinical diagnosis."
+    },
+    {
+      "id": "eh-ainsworth-1979",
+      "title": "Infant–Mother Attachment — Mary D. Salter Ainsworth",
+      "url": "https://local.psy.miami.edu/faculty/dmessinger/c_c/rsrcs/rdgs/attach/ainsworth.1979.amer_psych.pdf",
+      "kind": "research",
+      "checked": "2026-11-29",
+      "note": "Original 1979 American Psychologist paper inspected for secure-base behavior, the Strange Situation and relationship-specific observation. This is not an adult attachment-style quiz or a diagnostic protocol for readers."
+    },
+    {
+      "id": "eh-nice-attachment",
+      "title": "Children's attachment — Recommendations, NICE NG26",
+      "url": "https://www.nice.org.uk/guidance/ng26/chapter/recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-29",
+      "note": "NICE recommendations inspected through indexed primary text, including the distinction between attachment difficulties and diagnosed attachment disorders. Guideline population is children in care, adopted from care or at high risk of entering care."
+    },
+    {
+      "id": "eh-nimh-psychotherapy",
+      "title": "Psychotherapies — National Institute of Mental Health",
+      "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+      "kind": "clinical-education",
+      "checked": "2026-11-29",
+      "note": "Professional treatment overview previously inspected; used for individualized treatment choice, clinician fit and collaborative discussion, not as proof of a historical school's entire theory."
+    },
+    {
+      "id": "eh-aa-spiritual-experience",
+      "title": "Alcoholics Anonymous — Appendix II: Spiritual Experience",
+      "url": "https://www.aa.org/sites/default/files/2021-11/en_bigbook_appendiceii.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-29",
+      "note": "Official AA appendix inspected for its reference to William James and gradual change. Historical/recovery teaching is kept distinct from clinical efficacy evidence; no appendix text is reproduced."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tbks-reading-evidence",
+      "section": "books",
+      "title": {
+        "en": "Reading The Body Keeps the Score critically",
+        "pa": "ਦ ਬਾਡੀ ਕੀਪਸ ਦ ਸਕੋਰ ਨੂੰ ਪਰਖ ਕੇ ਪੜ੍ਹਨਾ"
+      },
+      "summary": {
+        "en": "Separate a useful story, a proposed explanation and evidence for treatment.",
+        "pa": "ਲਾਭਦਾਇਕ ਕਹਾਣੀ, ਸੁਝਾਈ ਵਿਆਖਿਆ ਅਤੇ ਇਲਾਜ ਦੇ ਸਬੂਤ ਨੂੰ ਵੱਖ ਕਰਨਾ।"
+      },
+      "tags": [
+        "tbks",
+        "evidence",
+        "critical-reading",
+        "trauma"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A book can give someone language for suffering and still contain claims that need checking. Read The Body Keeps the Score with three questions: what happened to the person in this account, how does the author explain it, and what evidence supports the proposed help? Respect for a person's experience does not require accepting every explanation attached to it. These questions also apply to the book's critics."
+        ],
+        "pa": [
+          "ਕਿਤਾਬ ਕਿਸੇ ਨੂੰ ਆਪਣੇ ਦੁੱਖ ਲਈ ਸ਼ਬਦ ਦੇ ਸਕਦੀ ਹੈ ਅਤੇ ਫਿਰ ਵੀ ਉਸ ਦੇ ਕੁਝ ਦਾਅਵੇ ਪਰਖਣ ਦੀ ਲੋੜ ਹੋ ਸਕਦੀ ਹੈ। ਦ ਬਾਡੀ ਕੀਪਸ ਦ ਸਕੋਰ ਪੜ੍ਹਦਿਆਂ ਤਿੰਨ ਸਵਾਲ ਰੱਖੋ: ਇਸ ਮਿਸਾਲ ਦੇ ਵਿਅਕਤੀ ਨਾਲ ਕੀ ਵਾਪਰਿਆ, ਲੇਖਕ ਉਸ ਨੂੰ ਕਿਵੇਂ ਸਮਝਾਉਂਦਾ ਹੈ ਅਤੇ ਸੁਝਾਈ ਮਦਦ ਲਈ ਕੀ ਸਬੂਤ ਹਨ? ਕਿਸੇ ਦੇ ਤਜਰਬੇ ਦਾ ਆਦਰ ਕਰਨ ਲਈ ਉਸ ਨਾਲ ਜੋੜੀ ਹਰ ਵਿਆਖਿਆ ਮੰਨਣੀ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਇਹ ਸਵਾਲ ਆਲੋਚਕਾਂ ਉੱਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What the 2025 criticism actually is",
+            "body": [
+              "Michael Scheeringa's November 2025 journal commentary challenges selected brain and treatment claims. Its reference to 122 examined claims points to his 2024 book; the commentary is not itself a new systematic review. Naming its format helps a reader assess what it can establish. A critical argument can identify questions without settling every question about trauma or the book."
+            ]
+          },
+          {
+            "heading": "Check a treatment separately",
+            "body": [
+              "The VA/DoD guideline supports specific trauma-focused therapies for PTSD, including Cognitive Processing Therapy, Prolonged Exposure and EMDR. A recommendation concerns a defined intervention and condition. It does not validate every explanation of that intervention, and insufficient evidence for another approach is different from evidence that it never helps anyone. Personal preference, suitability and access also belong in a professional treatment discussion."
+            ]
+          },
+          {
+            "heading": "Keep the unit of the claim small",
+            "body": [
+              "Compare 'this person felt steadier after a class' with 'this class treats PTSD' and 'this class repairs a particular brain pathway.' The first reports an experience; the next two require different evidence. Turning one into the others adds assumptions. The same care prevents an argument against one mechanism from becoming a denial of someone's distress."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਾਲ ੨੦੨੫ ਦੀ ਆਲੋਚਨਾ ਅਸਲ ਵਿੱਚ ਕੀ ਹੈ",
+            "body": [
+              "ਮਾਈਕਲ ਸ਼ੀਰਿੰਗਾ ਦੀ ਨਵੰਬਰ ੨੦੨੫ ਦੀ ਜਰਨਲ ਟਿੱਪਣੀ ਦਿਮਾਗ ਅਤੇ ਇਲਾਜ ਬਾਰੇ ਚੁਣੇ ਦਾਅਵਿਆਂ ਉੱਤੇ ਸਵਾਲ ਕਰਦੀ ਹੈ। ਉਸ ਵਿੱਚ ੧੨੨ ਦਾਅਵੇ ਪਰਖਣ ਦਾ ਹਵਾਲਾ ਉਸ ਦੀ ੨੦੨੪ ਦੀ ਕਿਤਾਬ ਵੱਲ ਹੈ; ਟਿੱਪਣੀ ਆਪਣੇ ਆਪ ਨਵੀਂ ਵਿਵਸਥਿਤ ਸਮੀਖਿਆ ਨਹੀਂ। ਲਿਖਤ ਦੀ ਕਿਸਮ ਜਾਣਨ ਨਾਲ ਸਮਝ ਆਉਂਦੀ ਹੈ ਕਿ ਉਹ ਕੀ ਸਾਬਤ ਕਰ ਸਕਦੀ ਹੈ। ਆਲੋਚਨਾ ਮਹੱਤਵਪੂਰਨ ਸਵਾਲ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ, ਪਰ ਸਦਮੇ ਜਾਂ ਕਿਤਾਬ ਦਾ ਹਰ ਸਵਾਲ ਨਹੀਂ ਨਿਪਟਾਉਂਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਇਲਾਜ ਨੂੰ ਵੱਖ ਪਰਖੋ",
+            "body": [
+              "ਪੀਟੀਐੱਸਡੀ ਲਈ ਵੀਏ/ਰੱਖਿਆ ਵਿਭਾਗ ਦੀ ਮਾਰਗਦਰਸ਼ਿਕਾ ਕੁਝ ਖ਼ਾਸ ਸਦਮਾ-ਕੇਂਦਰਿਤ ਥੈਰਪੀਆਂ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦੀ ਹੈ: ਕੌਗਨਿਟਿਵ ਪ੍ਰੋਸੈਸਿੰਗ ਥੈਰਪੀ, ਪ੍ਰੋਲੌਂਗਡ ਐਕਸਪੋਜ਼ਰ ਅਤੇ ਈਐੱਮਡੀਆਰ। ਸਿਫ਼ਾਰਸ਼ ਕਿਸੇ ਨਿਸ਼ਚਿਤ ਇਲਾਜ ਅਤੇ ਹਾਲਤ ਲਈ ਹੈ। ਇਹ ਉਸ ਇਲਾਜ ਦੀ ਹਰ ਵਿਆਖਿਆ ਨੂੰ ਸਹੀ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਕਿਸੇ ਹੋਰ ਢੰਗ ਲਈ ਘੱਟ ਸਬੂਤ ਹੋਣਾ ਅਤੇ ਉਸ ਤੋਂ ਕਦੇ ਕਿਸੇ ਨੂੰ ਲਾਭ ਨਾ ਹੋਣਾ ਵੱਖ ਗੱਲਾਂ ਹਨ। ਪੇਸ਼ਾਵਰ ਗੱਲਬਾਤ ਵਿੱਚ ਪਸੰਦ, ਢੁਕਵਾਂਪਣ ਅਤੇ ਪਹੁੰਚ ਵੀ ਆਉਂਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਦਾਅਵਾ ਛੋਟਾ ਅਤੇ ਸਪਸ਼ਟ ਰੱਖੋ",
+            "body": [
+              "ਇਨ੍ਹਾਂ ਗੱਲਾਂ ਦਾ ਫ਼ਰਕ ਵੇਖੋ: ਕਿਸੇ ਨੇ ਕਲਾਸ ਤੋਂ ਬਾਅਦ ਵਧੇਰੇ ਟਿਕਾਅ ਮਹਿਸੂਸ ਕੀਤਾ; ਕਲਾਸ ਪੀਟੀਐੱਸਡੀ ਦਾ ਇਲਾਜ ਕਰਦੀ ਹੈ; ਕਲਾਸ ਦਿਮਾਗ ਦਾ ਖ਼ਾਸ ਰਸਤਾ ਠੀਕ ਕਰਦੀ ਹੈ। ਪਹਿਲੀ ਗੱਲ ਤਜਰਬਾ ਦੱਸਦੀ ਹੈ; ਅਗਲੀਆਂ ਲਈ ਵੱਖ ਸਬੂਤ ਚਾਹੀਦੇ ਹਨ। ਇੱਕ ਤੋਂ ਦੂਜੀ ਮੰਨ ਲੈਣਾ ਹੋਰ ਧਾਰਣਾਵਾਂ ਜੋੜਦਾ ਹੈ। ਇਸੇ ਤਰ੍ਹਾਂ ਇੱਕ ਪ੍ਰਕਿਰਿਆ ਦੀ ਆਲੋਚਨਾ ਕਿਸੇ ਦਾ ਦੁੱਖ ਨਕਾਰਨਾ ਨਹੀਂ ਬਣਨੀ ਚਾਹੀਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare sources without counting supporters",
+            "body": [
+              "Choose one claim, then record which source is a publisher's description, an author's interpretation, a critical commentary or a clinical guideline. Ask whether each source answers the same question. Ten enthusiastic endorsements and one trial cannot simply be added together. A useful comparison explains methods, participants, outcomes and uncertainty rather than declaring a winning personality."
+            ]
+          },
+          {
+            "heading": "Read the companion pathway honestly",
+            "body": [
+              "The twenty room companions follow the book's chapter topics using inspected public material and independent sources. They are original educational lessons, not substitutes for unavailable chapters. Use a lawful copy for the author's complete argument. Keep a note of what you have read directly and what you know through a description; that distinction makes later revision easier."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਮਰਥਕ ਗਿਣਨ ਦੀ ਥਾਂ ਸਰੋਤ ਮਿਲਾ ਕੇ ਵੇਖੋ",
+            "body": [
+              "ਇੱਕ ਦਾਅਵਾ ਚੁਣ ਕੇ ਲਿਖੋ ਕਿ ਕਿਹੜਾ ਸਰੋਤ ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵੇਰਵਾ, ਲੇਖਕ ਦੀ ਵਿਆਖਿਆ, ਆਲੋਚਨਾਤਮਕ ਟਿੱਪਣੀ ਜਾਂ ਕਲੀਨੀਕੀ ਮਾਰਗਦਰਸ਼ਿਕਾ ਹੈ। ਕੀ ਸਾਰੇ ਇੱਕੋ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿੰਦੇ ਹਨ? ਦਸ ਉਤਸ਼ਾਹੀ ਸਿਫ਼ਾਰਸ਼ਾਂ ਅਤੇ ਇੱਕ ਟ੍ਰਾਇਲ ਨੂੰ ਸਿੱਧਾ ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਚੰਗੀ ਤੁਲਨਾ ਤਰੀਕਾ, ਭਾਗੀਦਾਰ, ਨਤੀਜੇ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ ਸਮਝਾਉਂਦੀ ਹੈ, ਕਿਸੇ ਸ਼ਖ਼ਸੀਅਤ ਨੂੰ ਜੇਤੂ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਥੀ ਪਾਠਾਂ ਦੀ ਹੱਦ ਜਾਣ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਕਮਰੇ ਦੇ ਵੀਹ ਸਾਥੀ ਪਾਠ ਜਾਂਚੀ ਜਨਤਕ ਸਮੱਗਰੀ ਅਤੇ ਸੁਤੰਤਰ ਸਰੋਤਾਂ ਨਾਲ ਅਧਿਆਇਆਂ ਦੇ ਵਿਸ਼ੇ ਪੜ੍ਹਾਉਂਦੇ ਹਨ। ਇਹ ਮੂਲ ਸਿੱਖਿਆ ਪਾਠ ਹਨ, ਨਾ ਮਿਲੇ ਪੂਰੇ ਅਧਿਆਇਆਂ ਦੇ ਬਦਲ ਨਹੀਂ। ਲੇਖਕ ਦੀ ਪੂਰੀ ਦਲੀਲ ਲਈ ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਮਿਲੀ ਕਾਪੀ ਵਰਤੋ। ਕਿਹੜੀ ਗੱਲ ਸਿੱਧੀ ਪੜ੍ਹੀ ਹੈ ਅਤੇ ਕਿਹੜੀ ਵੇਰਵੇ ਰਾਹੀਂ ਜਾਣੀ ਹੈ, ਇਹ ਨੋਟ ਰੱਖਣ ਨਾਲ ਬਾਅਦ ਵਿੱਚ ਆਪਣੀ ਰਾਏ ਸੁਧਾਰਨੀ ਸੌਖੀ ਹੁੰਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Sana enjoys a movement class. A friend concludes that the class released a hidden childhood memory. Sana can value the comfort while saying that no memory was recovered and no mechanism was measured. If persistent symptoms need attention, she can discuss them with a clinician without surrendering what she found enjoyable.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਸਨਾ ਨੂੰ ਹਿਲਜੁਲ ਦੀ ਕਲਾਸ ਚੰਗੀ ਲੱਗਦੀ ਹੈ। ਦੋਸਤ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਸ ਨੇ ਬਚਪਨ ਦੀ ਲੁਕੀ ਯਾਦ ਕੱਢ ਦਿੱਤੀ। ਸਨਾ ਆਰਾਮ ਦੀ ਕਦਰ ਕਰ ਸਕਦੀ ਹੈ ਅਤੇ ਨਾਲ ਕਹਿ ਸਕਦੀ ਹੈ ਕਿ ਨਾ ਕੋਈ ਯਾਦ ਮਿਲੀ, ਨਾ ਕੋਈ ਪ੍ਰਕਿਰਿਆ ਮਾਪੀ ਗਈ। ਲਗਾਤਾਰ ਲੱਛਣ ਹੋਣ ਤਾਂ ਉਹ ਚੰਗੀ ਲੱਗੀ ਕਿਰਿਆ ਨੂੰ ਛੱਡੇ ਬਿਨਾਂ ਕਲੀਨੀਸ਼ਨ ਨਾਲ ਗੱਲ ਕਰ ਸਕਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: take a fictional wellness claim and write three lines: the observed experience, the proposed explanation, and the missing evidence. No personal trauma history is needed."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਸਿਹਤ ਬਾਰੇ ਬਣਾਇਆ ਦਾਅਵਾ ਲਓ ਅਤੇ ਤਿੰਨ ਗੱਲਾਂ ਲਿਖੋ: ਵੇਖਿਆ ਤਜਰਬਾ, ਸੁਝਾਈ ਵਿਆਖਿਆ ਅਤੇ ਲੋੜੀਂਦੇ ਸਬੂਤ। ਆਪਣਾ ਸਦਮੇ ਵਾਲਾ ਅਤੀਤ ਲਿਖਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This is critical-reading education, not a verdict on every claim in the book or a treatment plan. Neither bodily sensations nor a persuasive narrative verify an unremembered event. The original exercise has not been validated as therapy.",
+        "pa": "ਇਹ ਪਰਖ ਕੇ ਪੜ੍ਹਨ ਦੀ ਸਿੱਖਿਆ ਹੈ, ਕਿਤਾਬ ਦੇ ਹਰ ਦਾਅਵੇ ਦਾ ਫ਼ੈਸਲਾ ਜਾਂ ਇਲਾਜ ਯੋਜਨਾ ਨਹੀਂ। ਸਰੀਰਕ ਅਹਿਸਾਸ ਜਾਂ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਹਾਣੀ ਭੁੱਲੀ ਘਟਨਾ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੇ। ਇਹ ਮੂਲ ਅਭਿਆਸ ਥੈਰਪੀ ਵਜੋਂ ਪਰਖਿਆ ਨਹੀਂ ਗਿਆ।"
+      },
+      "sources": [
+        "eh-tbks-publisher",
+        "eh-scheeringa-2025",
+        "eh-va-ptsd-therapy"
+      ],
+      "related": [
+        "book-body-keeps-score",
+        "tbks-03",
+        "tbks-05",
+        "polyvagal-evidence",
+        "trauma-treatment"
+      ]
+    },
+    {
+      "id": "polyvagal-evidence",
+      "section": "trauma",
+      "title": {
+        "en": "Polyvagal theory: model, measures and debate",
+        "pa": "ਪੌਲੀਵੇਗਲ ਸਿਧਾਂਤ: ਮਾਡਲ, ਮਾਪ ਅਤੇ ਬਹਿਸ"
+      },
+      "summary": {
+        "en": "Learn what is disputed without confusing a calming experience with proof of its mechanism.",
+        "pa": "ਸ਼ਾਂਤੀ ਦੇ ਤਜਰਬੇ ਨੂੰ ਉਸ ਦੀ ਪ੍ਰਕਿਰਿਆ ਦੇ ਸਬੂਤ ਨਾਲ ਮਿਲਾਏ ਬਿਨਾਂ ਬਹਿਸ ਸਮਝੋ।"
+      },
+      "tags": [
+        "polyvagal",
+        "nervous-system",
+        "evidence",
+        "2026"
+      ],
+      "kind": "research",
+      "simple": {
+        "en": [
+          "Polyvagal theory offers a proposed account linking autonomic regulation, defensive responses and social connection. Its explanatory language has become influential, but a memorable model is not automatically a measurement. Feeling connected, restless or numb does not tell you which specific neural pathway is active. This page explains a current scientific disagreement without asking you to identify a nervous-system 'type'."
+        ],
+        "pa": [
+          "ਪੌਲੀਵੇਗਲ ਸਿਧਾਂਤ ਸਰੀਰ ਦੀ ਆਪਣੇ ਆਪ ਹੋਣ ਵਾਲੀ ਨਿਯਮਨ ਕਿਰਿਆ, ਬਚਾਅ ਦੀਆਂ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਅਤੇ ਸਮਾਜਕ ਜੁੜਾਅ ਦਾ ਰਿਸ਼ਤਾ ਸਮਝਾਉਣ ਵਾਲਾ ਸੁਝਾਇਆ ਮਾਡਲ ਹੈ। ਇਸ ਦੀ ਭਾਸ਼ਾ ਲੋਕਪ੍ਰਿਯ ਹੈ, ਪਰ ਯਾਦ ਰਹਿਣ ਵਾਲਾ ਮਾਡਲ ਆਪਣੇ ਆਪ ਮਾਪ ਨਹੀਂ ਬਣਦਾ। ਜੁੜਾਅ, ਬੇਚੈਨੀ ਜਾਂ ਸੁੰਨਪਣ ਮਹਿਸੂਸ ਕਰਨ ਨਾਲ ਖ਼ਾਸ ਨਸਾਂ ਦਾ ਰਸਤਾ ਨਹੀਂ ਪਤਾ ਲੱਗਦਾ। ਇਹ ਪਾਠ ਵਿਗਿਆਨਕ ਅਸਹਿਮਤੀ ਸਮਝਾਉਂਦਾ ਹੈ; ਤੁਹਾਨੂੰ ਤੰਤਰਿਕ ਪ੍ਰਣਾਲੀ ਦੀ ਕੋਈ ਕਿਸਮ ਚੁਣਨ ਲਈ ਨਹੀਂ ਕਹਿੰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What the 2026 critique challenges",
+            "body": [
+              "Paul Grossman and 38 coauthors question core physiological and evolutionary premises, including interpretations of vagal pathways and respiratory sinus arrhythmia: variation in heart timing associated with breathing. Their article is an expert critical evaluation, not a treatment trial. The relevant issue is whether particular measurements and comparative evidence justify particular biological conclusions, rather than how many people recognize themselves in a diagram."
+            ]
+          },
+          {
+            "heading": "What Porges argues in reply",
+            "body": [
+              "Stephen Porges responds that the critique misrepresents the theory and mixes different levels of explanation. He defends a systems-level, pathway-specific account and disputes how its claims are being tested. This is the author's scholarly response, not independent confirmation that every objection is resolved. Read the disagreement as a question about specified predictions, definitions and measurements."
+            ]
+          },
+          {
+            "heading": "Experience, effect and mechanism",
+            "body": [
+              "A person may feel more comfortable during a friendly conversation. That observation does not by itself show why it helped, how reliably it would help others or whether it treats a disorder. These are separate questions. A helpful activity can have an inaccurate explanation attached to it; an attractive explanation can also accompany an activity with little demonstrated benefit."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਾਲ ੨੦੨੬ ਦੀ ਆਲੋਚਨਾ ਕਿਹੜੇ ਦਾਅਵੇ ਪਰਖਦੀ ਹੈ",
+            "body": [
+              "ਪੌਲ ਗਰੌਸਮੈਨ ਅਤੇ ੩੮ ਸਹਿ-ਲੇਖਕ ਮੁੱਖ ਸਰੀਰਕ ਅਤੇ ਵਿਕਾਸਕ ਧਾਰਣਾਵਾਂ ਉੱਤੇ ਸਵਾਲ ਕਰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚ ਵੇਗਸ ਨਸ ਦੇ ਰਸਤਿਆਂ ਅਤੇ ਸਾਹ ਨਾਲ ਜੁੜਦੇ ਦਿਲ ਦੀ ਧੜਕਣ ਦੇ ਸਮੇਂ ਦੇ ਫ਼ਰਕ ਦੀਆਂ ਵਿਆਖਿਆਵਾਂ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਮਾਹਿਰਾਂ ਦਾ ਆਲੋਚਨਾਤਮਕ ਮੁਲਾਂਕਣ ਹੈ, ਇਲਾਜ ਦਾ ਟ੍ਰਾਇਲ ਨਹੀਂ। ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਖ਼ਾਸ ਮਾਪ ਅਤੇ ਤੁਲਨਾਤਮਕ ਸਬੂਤ ਖ਼ਾਸ ਜੀਵ-ਵਿਗਿਆਨਕ ਨਤੀਜੇ ਨੂੰ ਜਾਇਜ਼ ਕਰਦੇ ਹਨ ਜਾਂ ਨਹੀਂ; ਇਹ ਨਹੀਂ ਕਿ ਕਿੰਨੇ ਲੋਕ ਚਿੱਤਰ ਵਿੱਚ ਆਪਣੇ ਆਪ ਨੂੰ ਪਛਾਣਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਪੋਰਜਸ ਜਵਾਬ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ",
+            "body": [
+              "ਸਟੀਫ਼ਨ ਪੋਰਜਸ ਕਹਿੰਦੇ ਹਨ ਕਿ ਆਲੋਚਨਾ ਸਿਧਾਂਤ ਨੂੰ ਗ਼ਲਤ ਰੂਪ ਵਿੱਚ ਦਿਖਾਉਂਦੀ ਅਤੇ ਵਿਆਖਿਆ ਦੇ ਵੱਖ ਪੱਧਰ ਮਿਲਾਉਂਦੀ ਹੈ। ਉਹ ਪੂਰੀ ਪ੍ਰਣਾਲੀ ਅਤੇ ਖ਼ਾਸ ਨਸਾਂ ਦੇ ਰਸਤਿਆਂ ਵਾਲੇ ਮਾਡਲ ਦਾ ਬਚਾਅ ਕਰਦੇ ਅਤੇ ਉਸ ਨੂੰ ਪਰਖਣ ਦੇ ਢੰਗ ਉੱਤੇ ਸਵਾਲ ਕਰਦੇ ਹਨ। ਇਹ ਲੇਖਕ ਦਾ ਵਿਦਵਤਾਪੂਰਨ ਜਵਾਬ ਹੈ, ਹਰ ਇਤਰਾਜ਼ ਮੁੱਕ ਜਾਣ ਦੀ ਸੁਤੰਤਰ ਪੁਸ਼ਟੀ ਨਹੀਂ। ਬਹਿਸ ਨੂੰ ਖ਼ਾਸ ਭਵਿੱਖਬਾਣੀਆਂ, ਪਰਿਭਾਸ਼ਾਵਾਂ ਅਤੇ ਮਾਪਾਂ ਬਾਰੇ ਸਵਾਲ ਵਜੋਂ ਪੜ੍ਹੋ।"
+            ]
+          },
+          {
+            "heading": "ਤਜਰਬਾ, ਅਸਰ ਅਤੇ ਪ੍ਰਕਿਰਿਆ",
+            "body": [
+              "ਦੋਸਤਾਨਾ ਗੱਲਬਾਤ ਵਿੱਚ ਕੋਈ ਵਧੇਰੇ ਆਰਾਮ ਮਹਿਸੂਸ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਇਕੱਲੀ ਗੱਲ ਨਹੀਂ ਦੱਸਦੀ ਕਿ ਕਿਉਂ ਲਾਭ ਹੋਇਆ, ਹੋਰਾਂ ਲਈ ਕਿੰਨੀ ਭਰੋਸੇਯੋਗ ਮਦਦ ਹੋਵੇਗੀ ਜਾਂ ਕੋਈ ਰੋਗ ਠੀਕ ਹੁੰਦਾ ਹੈ। ਇਹ ਵੱਖ ਸਵਾਲ ਹਨ। ਲਾਭਦਾਇਕ ਕਿਰਿਆ ਨਾਲ ਗ਼ਲਤ ਵਿਆਖਿਆ ਜੁੜ ਸਕਦੀ ਹੈ; ਦਿਲਚਸਪ ਵਿਆਖਿਆ ਵਾਲੀ ਕਿਰਿਆ ਲਈ ਘੱਟ ਸਬੂਤ ਵੀ ਹੋ ਸਕਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Ask for a testable statement",
+            "body": [
+              "Consider the invented claim that a soft voice always produces safety. What does 'safety' mean here: a person's report, observed behavior or a physiological measure? What would count against 'always'? Context, consent and the relationship might alter the response. Making those details visible turns a broad slogan into a question that research could actually examine."
+            ]
+          },
+          {
+            "heading": "Keep care decisions grounded",
+            "body": [
+              "The 2023 VA/DoD PTSD guidance evaluates particular therapies; it does not make accepting polyvagal theory a prerequisite for care. Discuss persistent difficulties using observable experiences and treatment goals. You need not choose a side in this debate before asking for help. Equally, a therapist should be able to explain an intervention's evidence without treating a theory's vocabulary as a diagnosis."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਰਖਣਯੋਗ ਗੱਲ ਮੰਗੋ",
+            "body": [
+              "ਬਣਾਇਆ ਦਾਅਵਾ ਲਓ ਕਿ ਨਰਮ ਆਵਾਜ਼ ਹਮੇਸ਼ਾ ਸੁਰੱਖਿਆ ਪੈਦਾ ਕਰਦੀ ਹੈ। ਇੱਥੇ ਸੁਰੱਖਿਆ ਦਾ ਕੀ ਅਰਥ ਹੈ: ਵਿਅਕਤੀ ਦਾ ਅਹਿਸਾਸ, ਦਿੱਸਦਾ ਵਿਹਾਰ ਜਾਂ ਸਰੀਰਕ ਮਾਪ? ਕਿਹੜੀ ਗੱਲ ਹਮੇਸ਼ਾ ਵਾਲੇ ਦਾਅਵੇ ਦੇ ਖ਼ਿਲਾਫ਼ ਹੋਵੇਗੀ? ਹਾਲਾਤ, ਰਜ਼ਾਮੰਦੀ ਅਤੇ ਰਿਸ਼ਤਾ ਜਵਾਬ ਬਦਲ ਸਕਦੇ ਹਨ। ਇਹ ਵੇਰਵੇ ਸਪਸ਼ਟ ਕਰਨ ਨਾਲ ਨਾਅਰੇ ਦੀ ਥਾਂ ਖੋਜ ਯੋਗ ਸਵਾਲ ਬਣਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਦੇਖਭਾਲ ਦੇ ਫ਼ੈਸਲੇ ਠੋਸ ਰੱਖੋ",
+            "body": [
+              "ਸਾਲ ੨੦੨੩ ਦੀ ਵੀਏ/ਰੱਖਿਆ ਵਿਭਾਗ ਦੀ ਪੀਟੀਐੱਸਡੀ ਮਾਰਗਦਰਸ਼ਿਕਾ ਖ਼ਾਸ ਥੈਰਪੀਆਂ ਪਰਖਦੀ ਹੈ; ਪੌਲੀਵੇਗਲ ਸਿਧਾਂਤ ਮੰਨਣਾ ਇਲਾਜ ਦੀ ਸ਼ਰਤ ਨਹੀਂ। ਲਗਾਤਾਰ ਔਖਿਆਈ ਬਾਰੇ ਵੇਖਣਯੋਗ ਤਜਰਬੇ ਅਤੇ ਇਲਾਜ ਦੇ ਮਕਸਦ ਨਾਲ ਗੱਲ ਕਰੋ। ਮਦਦ ਮੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਬਹਿਸ ਦਾ ਪੱਖ ਚੁਣਨਾ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਥੈਰਪਿਸਟ ਨੂੰ ਵੀ ਸਿਧਾਂਤ ਦੇ ਸ਼ਬਦਾਂ ਨੂੰ ਨਿਦਾਨ ਬਣਾਏ ਬਿਨਾਂ ਇਲਾਜ ਦੇ ਸਬੂਤ ਸਮਝਾਉਣੇ ਚਾਹੀਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Arun is quiet after a difficult meeting. A colleague calls this a dorsal-vagal shutdown. Arun says he is concentrating on a deadline. Asking whether he wants company or space is more useful than assigning a hidden physiological state. If he later describes numbness or distress, that experience can be explored without assuming its mechanism.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਔਖੀ ਮੀਟਿੰਗ ਤੋਂ ਬਾਅਦ ਅਰੁਣ ਚੁੱਪ ਹੈ। ਸਹਿਕਰਮੀ ਇਸ ਨੂੰ ਡੋਰਸਲ ਵੇਗਲ ਸ਼ਟਡਾਊਨ ਕਹਿੰਦਾ ਹੈ। ਅਰੁਣ ਦੱਸਦਾ ਹੈ ਕਿ ਉਹ ਕੰਮ ਦੀ ਮਿਆਦ ਬਾਰੇ ਸੋਚ ਰਿਹਾ ਹੈ। ਲੁਕੀ ਸਰੀਰਕ ਅਵਸਥਾ ਲਗਾਉਣ ਦੀ ਥਾਂ ਪੁੱਛਣਾ ਚੰਗਾ ਹੈ ਕਿ ਸਾਥ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਇਕਾਂਤ। ਜੇ ਬਾਅਦ ਵਿੱਚ ਉਹ ਸੁੰਨਪਣ ਜਾਂ ਦੁੱਖ ਦੱਸੇ, ਤਾਂ ਪ੍ਰਕਿਰਿਆ ਪਹਿਲਾਂ ਮੰਨੇ ਬਿਨਾਂ ਤਜਰਬੇ ਨੂੰ ਸਮਝਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: rewrite a fictional nervous-system label as an observation, an open question and an offer of choice. No breathing changes, body scanning or personal disclosure are required."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਬਣਾਇਆ ਤੰਤਰਿਕ ਲੇਬਲ ਤਿੰਨ ਗੱਲਾਂ ਵਿੱਚ ਬਦਲੋ: ਵੇਖੀ ਗੱਲ, ਖੁੱਲ੍ਹਾ ਸਵਾਲ ਅਤੇ ਚੋਣ ਦੀ ਪੇਸ਼ਕਸ਼। ਸਾਹ ਬਦਲਣਾ, ਸਰੀਰ ਅੰਦਰ ਧਿਆਨ ਲਾਉਣਾ ਜਾਂ ਨਿੱਜੀ ਗੱਲ ਦੱਸਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "The theory's core premises are disputed. Neither this lesson nor a consumer heart-rate measure identifies a person's exact autonomic state. The debate does not establish that all body-oriented practices work or fail. This is an original reading exercise, not a regulation treatment.",
+        "pa": "ਸਿਧਾਂਤ ਦੀਆਂ ਮੁੱਖ ਧਾਰਣਾਵਾਂ ਵਿਵਾਦਿਤ ਹਨ। ਇਹ ਪਾਠ ਜਾਂ ਆਮ ਦਿਲ ਦੀ ਧੜਕਣ ਮਾਪਣ ਵਾਲਾ ਜੰਤਰ ਕਿਸੇ ਦੀ ਸਹੀ ਆਟੋਨੋਮਿਕ ਅਵਸਥਾ ਨਹੀਂ ਦੱਸਦਾ। ਬਹਿਸ ਸਾਰੀਆਂ ਸਰੀਰ-ਕੇਂਦਰਿਤ ਕਿਰਿਆਵਾਂ ਦੀ ਸਫਲਤਾ ਜਾਂ ਅਸਫਲਤਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। ਇਹ ਪੜ੍ਹਨ ਦਾ ਮੂਲ ਅਭਿਆਸ ਹੈ, ਨਿਯਮਨ ਦਾ ਇਲਾਜ ਨਹੀਂ।"
+      },
+      "sources": [
+        "eh-grossman-2026",
+        "eh-porges-2026",
+        "eh-va-ptsd-therapy"
+      ],
+      "related": [
+        "tbks-05",
+        "tbks-reading-evidence",
+        "body-and-memory",
+        "safety-grounding"
+      ]
+    },
+    {
+      "id": "diagnosis-now-next",
+      "section": "mind",
+      "title": {
+        "en": "Diagnosis today and proposals for tomorrow",
+        "pa": "ਅੱਜ ਦਾ ਨਿਦਾਨ ਅਤੇ ਭਵਿੱਖ ਲਈ ਸੁਝਾਅ"
+      },
+      "summary": {
+        "en": "Keep current DSM and ICD practice distinct from the future DSM roadmap.",
+        "pa": "ਮੌਜੂਦਾ ਡੀਐੱਸਐੱਮ ਅਤੇ ਆਈਸੀਡੀ ਦੀ ਵਰਤੋਂ ਨੂੰ ਭਵਿੱਖ ਦੇ ਸੁਝਾਵਾਂ ਤੋਂ ਵੱਖ ਰੱਖੋ।"
+      },
+      "tags": [
+        "diagnosis",
+        "DSM",
+        "ICD-11",
+        "dimensions",
+        "2026"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Diagnostic systems provide shared descriptions so professionals can communicate, investigate problems and plan care. They are revised as knowledge and practice change. A proposed revision is not automatically a rule already in force. When reading a headline about a new DSM, ask which document it describes, its date and whether the change has actually been adopted. A person's needs do not wait for a new edition."
+        ],
+        "pa": [
+          "ਨਿਦਾਨ ਦੀਆਂ ਪ੍ਰਣਾਲੀਆਂ ਸਾਂਝੇ ਵੇਰਵੇ ਦਿੰਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਪੇਸ਼ਾਵਰ ਆਪਸ ਵਿੱਚ ਗੱਲ ਕਰ ਸਕਣ, ਸਮੱਸਿਆਵਾਂ ਪਰਖ ਸਕਣ ਅਤੇ ਦੇਖਭਾਲ ਦੀ ਯੋਜਨਾ ਬਣਾ ਸਕਣ। ਗਿਆਨ ਅਤੇ ਅਮਲ ਬਦਲਣ ਨਾਲ ਇਹ ਵੀ ਸੋਧੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਸੁਝਾਈ ਸੋਧ ਆਪਣੇ ਆਪ ਲਾਗੂ ਨਿਯਮ ਨਹੀਂ ਬਣਦੀ। ਨਵੇਂ ਡੀਐੱਸਐੱਮ ਦੀ ਖ਼ਬਰ ਪੜ੍ਹਦਿਆਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਦਸਤਾਵੇਜ਼ ਹੈ, ਕਦੋਂ ਦਾ ਹੈ ਅਤੇ ਬਦਲਾਅ ਅਪਣਾਇਆ ਗਿਆ ਹੈ ਜਾਂ ਨਹੀਂ। ਕਿਸੇ ਦੀ ਲੋੜ ਨਵੇਂ ਸੰਸਕਰਣ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦੀ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What the 2026 roadmap means",
+            "body": [
+              "APA announced a future-development roadmap in January 2026. A November conceptual paper describes priorities and processes rather than a fixed endpoint or timetable. These are development documents, not an immediate replacement for the current diagnostic categories. A proposal can be important before it becomes operational, but those are different statuses that should remain visible."
+            ]
+          },
+          {
+            "heading": "What is proposed",
+            "body": [
+              "APA's current FAQ names the future publication the Diagnostic and Scientific Manual; its publication date is not determined. Proposed development includes context, functioning, symptoms that cut across diagnoses and rigorously validated biomarkers. 'Biomarker' means a biological indicator under study or validation; mentioning it in a roadmap does not create an available blood test or brain scan for every mental disorder."
+            ]
+          },
+          {
+            "heading": "An existing dimensional example",
+            "body": [
+              "ICD-11 personality disorder is organized by severity with optional trait descriptions. Mild, moderate and severe describe the disorder; personality difficulty sits below its diagnostic threshold. This is an existing classification approach, not proof that every DSM category has disappeared. The room's personality lessons explain the models separately, using original education rather than reproducing diagnostic criteria."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਾਲ ੨੦੨੬ ਦੇ ਰੋਡਮੈਪ ਦਾ ਅਰਥ",
+            "body": [
+              "ਏਪੀਏ ਨੇ ਜਨਵਰੀ ੨੦੨੬ ਵਿੱਚ ਭਵਿੱਖ ਦੇ ਵਿਕਾਸ ਦਾ ਰੋਡਮੈਪ ਦੱਸਿਆ। ਨਵੰਬਰ ਦਾ ਧਾਰਣਾਤਮਕ ਲੇਖ ਤਰਜੀਹਾਂ ਅਤੇ ਪ੍ਰਕਿਰਿਆਵਾਂ ਬਿਆਨ ਕਰਦਾ ਹੈ, ਨਿਸ਼ਚਿਤ ਅੰਤ ਜਾਂ ਸਮਾਂ-ਸਾਰਣੀ ਨਹੀਂ। ਇਹ ਵਿਕਾਸ ਦੇ ਦਸਤਾਵੇਜ਼ ਹਨ, ਮੌਜੂਦਾ ਨਿਦਾਨ ਸ਼੍ਰੇਣੀਆਂ ਦਾ ਤੁਰੰਤ ਬਦਲ ਨਹੀਂ। ਕੋਈ ਸੁਝਾਅ ਲਾਗੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਮਹੱਤਵਪੂਰਨ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਦੋਹਾਂ ਦਰਜਿਆਂ ਦਾ ਫ਼ਰਕ ਸਪਸ਼ਟ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਕੀ ਸੁਝਾਇਆ ਜਾ ਰਿਹਾ ਹੈ",
+            "body": [
+              "ਏਪੀਏ ਦੇ ਮੌਜੂਦਾ ਸਵਾਲ-ਜਵਾਬ ਭਵਿੱਖ ਦੀ ਕਿਤਾਬ ਦਾ ਨਾਂ ਡਾਇਗਨੌਸਟਿਕ ਐਂਡ ਸਾਇੰਟਿਫਿਕ ਮੈਨੁਅਲ ਦੱਸਦੇ ਹਨ; ਛਪਣ ਦੀ ਮਿਤੀ ਨਿਸ਼ਚਿਤ ਨਹੀਂ। ਸੁਝਾਏ ਵਿਕਾਸ ਵਿੱਚ ਹਾਲਾਤ, ਕੰਮਕਾਜ, ਕਈ ਨਿਦਾਨਾਂ ਵਿੱਚ ਮਿਲਦੇ ਲੱਛਣ ਅਤੇ ਸਖ਼ਤੀ ਨਾਲ ਪਰਖੇ ਜੀਵ-ਵਿਗਿਆਨਕ ਸੰਕੇਤ ਸ਼ਾਮਲ ਹਨ। ਬਾਇਓਮਾਰਕਰ ਅਧਿਐਨ ਜਾਂ ਪੁਸ਼ਟੀ ਹੇਠ ਸਰੀਰਕ ਸੰਕੇਤ ਹੈ; ਰੋਡਮੈਪ ਵਿੱਚ ਇਸ ਦਾ ਜ਼ਿਕਰ ਹਰ ਮਾਨਸਿਕ ਰੋਗ ਲਈ ਤਿਆਰ ਖ਼ੂਨ ਟੈਸਟ ਜਾਂ ਦਿਮਾਗੀ ਸਕੈਨ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਪੱਧਰਾਂ ਵਾਲੀ ਮੌਜੂਦਾ ਮਿਸਾਲ",
+            "body": [
+              "ਆਈਸੀਡੀ-੧੧ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਗੰਭੀਰਤਾ ਅਤੇ ਲੋੜ ਅਨੁਸਾਰ ਲੱਛਣ-ਪੱਖਾਂ ਨਾਲ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਹਲਕਾ, ਦਰਮਿਆਨਾ ਅਤੇ ਗੰਭੀਰ ਵਿਕਾਰ ਦੇ ਪੱਧਰ ਹਨ; ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਔਖਿਆਈ ਉਸ ਦੇ ਨਿਦਾਨ ਵਾਲੀ ਹੱਦ ਤੋਂ ਹੇਠਾਂ ਹੈ। ਇਹ ਮੌਜੂਦਾ ਵਰਗੀਕਰਨ ਹੈ, ਸਾਰੇ ਡੀਐੱਸਐੱਮ ਨਿਦਾਨ ਮਿਟ ਜਾਣ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਕਮਰੇ ਦੇ ਪਾਠ ਮਾਪਦੰਡ ਨਕਲ ਕਰਨ ਦੀ ਥਾਂ ਮੂਲ ਸਿੱਖਿਆ ਨਾਲ ਦੋਵੇਂ ਮਾਡਲ ਵੱਖ ਸਮਝਾਉਂਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Categories and dimensions answer different questions",
+            "body": [
+              "In an everyday analogy, a library may decide which books belong in a collection and also describe each book's length and difficulty. Membership and degrees are different kinds of information. Likewise, a diagnostic category and a severity description need not compete. The analogy explains the distinction; it does not imply that clinical boundaries are as simple as shelving books."
+            ]
+          },
+          {
+            "heading": "Read an update in four parts",
+            "body": [
+              "Record what is current, what is proposed, what evidence would be needed and what remains undecided. Then ask what changes for the person seeking care now. A news story may concern research structure rather than a new treatment. Bring questions about assessment and treatment to a professional instead of reclassifying yourself or someone else from a headline."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸ਼੍ਰੇਣੀ ਅਤੇ ਪੱਧਰ ਵੱਖ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਹਨ",
+            "body": [
+              "ਰੋਜ਼ਾਨਾ ਮਿਸਾਲ ਵਿੱਚ ਲਾਇਬ੍ਰੇਰੀ ਫ਼ੈਸਲਾ ਕਰ ਸਕਦੀ ਹੈ ਕਿ ਕਿਹੜੀ ਕਿਤਾਬ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਹੈ ਅਤੇ ਨਾਲ ਉਸ ਦੀ ਲੰਬਾਈ ਤੇ ਔਖਿਆਈ ਵੀ ਦੱਸ ਸਕਦੀ ਹੈ। ਸ਼ਾਮਲ ਹੋਣਾ ਅਤੇ ਕਿਸੇ ਗੁਣ ਦਾ ਪੱਧਰ ਵੱਖ ਜਾਣਕਾਰੀ ਹਨ। ਇਸੇ ਤਰ੍ਹਾਂ ਨਿਦਾਨ ਦੀ ਸ਼੍ਰੇਣੀ ਅਤੇ ਗੰਭੀਰਤਾ ਦਾ ਵੇਰਵਾ ਵਿਰੋਧੀ ਹੋਣੇ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਇਹ ਮਿਸਾਲ ਫ਼ਰਕ ਸਮਝਾਉਂਦੀ ਹੈ; ਕਲੀਨੀਕੀ ਹੱਦਾਂ ਕਿਤਾਬਾਂ ਰੱਖਣ ਜਿੰਨੀਆਂ ਸੌਖੀਆਂ ਨਹੀਂ ਬਣ ਜਾਂਦੀਆਂ।"
+            ]
+          },
+          {
+            "heading": "ਅਪਡੇਟ ਨੂੰ ਚਾਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਪੜ੍ਹੋ",
+            "body": [
+              "ਲਿਖੋ ਕਿ ਅੱਜ ਕੀ ਲਾਗੂ ਹੈ, ਕੀ ਸੁਝਾਅ ਹੈ, ਕਿਹੜੇ ਸਬੂਤ ਚਾਹੀਦੇ ਹਨ ਅਤੇ ਕੀ ਅਜੇ ਤੈਅ ਨਹੀਂ। ਫਿਰ ਪੁੱਛੋ ਕਿ ਅੱਜ ਮਦਦ ਲੈਣ ਵਾਲੇ ਲਈ ਕੀ ਬਦਲਦਾ ਹੈ। ਖ਼ਬਰ ਨਵੇਂ ਇਲਾਜ ਦੀ ਥਾਂ ਖੋਜ ਦੇ ਢਾਂਚੇ ਬਾਰੇ ਹੋ ਸਕਦੀ ਹੈ। ਸਿਰਲੇਖ ਤੋਂ ਆਪਣੇ ਜਾਂ ਹੋਰ ਦੇ ਨਿਦਾਨ ਬਦਲਣ ਦੀ ਥਾਂ ਮੁਲਾਂਕਣ ਅਤੇ ਇਲਾਜ ਬਾਰੇ ਸਵਾਲ ਪੇਸ਼ਾਵਰ ਕੋਲ ਲਿਜਾਓ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Meera reads that the DSM will change its name and assumes her existing care is obsolete. At her appointment she asks which criteria and guidance her clinician currently uses and whether anything relevant to her plan has changed. The answer can be specific without treating a future publication as already implemented.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਮੀਰਾ ਡੀਐੱਸਐੱਮ ਦਾ ਨਾਂ ਬਦਲਣ ਦੀ ਖ਼ਬਰ ਪੜ੍ਹ ਕੇ ਆਪਣੀ ਦੇਖਭਾਲ ਪੁਰਾਣੀ ਸਮਝ ਲੈਂਦੀ ਹੈ। ਮੁਲਾਕਾਤ ਵਿੱਚ ਉਹ ਪੁੱਛਦੀ ਹੈ ਕਿ ਕਲੀਨੀਸ਼ਨ ਅੱਜ ਕਿਹੜੇ ਮਾਪਦੰਡ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਵਰਤਦਾ ਹੈ ਅਤੇ ਉਸ ਦੀ ਯੋਜਨਾ ਲਈ ਕੋਈ ਬਦਲਾਅ ਹੈ ਜਾਂ ਨਹੀਂ। ਭਵਿੱਖ ਦੀ ਕਿਤਾਬ ਨੂੰ ਲਾਗੂ ਮੰਨੇ ਬਿਨਾਂ ਖ਼ਾਸ ਜਵਾਬ ਮਿਲ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: sort three invented statements into current practice, proposed change and unanswered question. Add a date to each. This is a reading exercise, not a diagnostic checklist."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਤਿੰਨ ਬਣਾਈਆਂ ਗੱਲਾਂ ਨੂੰ ਮੌਜੂਦਾ ਅਮਲ, ਸੁਝਾਇਆ ਬਦਲਾਅ ਅਤੇ ਅਣਜਵਾਬ ਸਵਾਲ ਵਿੱਚ ਵੰਡੋ। ਹਰ ਇੱਕ ਨਾਲ ਮਿਤੀ ਲਿਖੋ। ਇਹ ਪੜ੍ਹਨ ਦਾ ਅਭਿਆਸ ਹੈ, ਨਿਦਾਨ ਦੀ ਸੂਚੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "Status checked 29 November 2026. Future proposals can change. This page does not reproduce DSM or ICD criteria, provide an official translation, predict a release date or assess anyone. Local clinical and coding requirements may differ.",
+        "pa": "ਹਾਲਤ ੨੯ ਨਵੰਬਰ ੨੦੨੬ ਨੂੰ ਜਾਂਚੀ ਗਈ। ਭਵਿੱਖ ਦੇ ਸੁਝਾਅ ਬਦਲ ਸਕਦੇ ਹਨ। ਇਹ ਪਾਠ ਡੀਐੱਸਐੱਮ ਜਾਂ ਆਈਸੀਡੀ ਦੇ ਮਾਪਦੰਡ, ਅਧਿਕਾਰਤ ਅਨੁਵਾਦ, ਛਪਣ ਦੀ ਭਵਿੱਖਬਾਣੀ ਜਾਂ ਕਿਸੇ ਦਾ ਮੁਲਾਂਕਣ ਨਹੀਂ ਦਿੰਦਾ। ਸਥਾਨਕ ਕਲੀਨੀਕੀ ਅਤੇ ਕੋਡਿੰਗ ਲੋੜਾਂ ਵੱਖ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
+      },
+      "sources": [
+        "eh-apa-roadmap-jan",
+        "eh-apa-roadmap-nov",
+        "eh-apa-future-faq",
+        "eh-who-cddr"
+      ],
+      "related": [
+        "clinical-psychology",
+        "assessment-and-diagnosis",
+        "personality-foundations"
+      ]
+    },
+    {
+      "id": "history-freud",
+      "section": "books",
+      "title": {
+        "en": "Freud: conflict, ego and the limits of a model",
+        "pa": "ਫ਼ਰਾਇਡ: ਅੰਦਰੂਨੀ ਟਕਰਾਅ, ਈਗੋ ਅਤੇ ਮਾਡਲ ਦੀਆਂ ਹੱਦਾਂ"
+      },
+      "summary": {
+        "en": "A historical lens for competing wishes and demands, used without turning it into a diagnosis.",
+        "pa": "ਇੱਛਾਵਾਂ ਅਤੇ ਮੰਗਾਂ ਦੇ ਟਕਰਾਅ ਨੂੰ ਸਮਝਣ ਦਾ ਇਤਿਹਾਸਕ ਨਜ਼ਰੀਆ, ਨਿਦਾਨ ਬਣਾਏ ਬਿਨਾਂ।"
+      },
+      "tags": [
+        "Freud",
+        "ego",
+        "history",
+        "defenses"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Freud invites a reader to notice that wanting, judging and choosing may pull in different directions. That is a useful question to explore, not a complete explanation of every difficulty. Read his model as a historical proposal with a particular vocabulary. It can help organize a reflection while leaving room for learning, relationships, physical health, social conditions and other explanations."
+        ],
+        "pa": [
+          "ਫ਼ਰਾਇਡ ਧਿਆਨ ਦਿਵਾਉਂਦੇ ਹਨ ਕਿ ਚਾਹਤ, ਆਪਣੇ ਆਪ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਚੋਣ ਵੱਖ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਖਿੱਚ ਸਕਦੇ ਹਨ। ਇਹ ਸੋਚਣਯੋਗ ਸਵਾਲ ਹੈ, ਹਰ ਔਖਿਆਈ ਦੀ ਪੂਰੀ ਵਿਆਖਿਆ ਨਹੀਂ। ਉਸ ਦੇ ਮਾਡਲ ਨੂੰ ਖ਼ਾਸ ਸ਼ਬਦਾਵਲੀ ਵਾਲੇ ਇਤਿਹਾਸਕ ਸੁਝਾਅ ਵਜੋਂ ਪੜ੍ਹੋ। ਇਹ ਚਿੰਤਨ ਨੂੰ ਢਾਂਚਾ ਦੇ ਸਕਦਾ ਹੈ, ਨਾਲ ਸਿੱਖਣ, ਰਿਸ਼ਤਿਆਂ, ਸਰੀਰਕ ਸਿਹਤ, ਸਮਾਜਕ ਹਾਲਾਤ ਅਤੇ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਲਈ ਥਾਂ ਰਹਿੰਦੀ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Three terms in the historical model",
+            "body": [
+              "In the model developed in 1923, the id concerns drives and immediate satisfaction; the superego concerns internalized standards and demands; the ego negotiates with these pressures and external reality. The Freud Museum also stresses that parts of ego functioning can be unconscious. These are theoretical agencies, not three little people inside the head or three identified brain regions."
+            ]
+          },
+          {
+            "heading": "A conflict can be explored without being solved by a label",
+            "body": [
+              "Imagine wanting to leave a tiring task, believing that stopping would make you worthless, and needing to finish one essential part. Naming desire, harsh judgment and practical responsibility may clarify the conflict. It does not tell you whether exhaustion reflects poor sleep, illness, an unreasonable workload or something else. Useful reflection opens a question instead of making the explanation circular."
+            ]
+          },
+          {
+            "heading": "Read the edition you actually have",
+            "body": [
+              "The library links the 1927 Joan Riviere translation of The Ego and the Id. That translation is a distinct edition, not interchangeable with later revised translations or new introductions. Historical language also carries the assumptions of its period. Record an author's claim and your question about it separately, especially where a confident explanation exceeds the evidence shown."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਤਿਹਾਸਕ ਮਾਡਲ ਦੇ ਤਿੰਨ ਸ਼ਬਦ",
+            "body": [
+              "ਸਾਲ ੧੯੨੩ ਦੇ ਮਾਡਲ ਵਿੱਚ ਇਡ ਚਾਲਕ ਇੱਛਾਵਾਂ ਅਤੇ ਤੁਰੰਤ ਸੰਤੁਸ਼ਟੀ ਨਾਲ, ਸੁਪਰਈਗੋ ਅੰਦਰ ਵਸੇ ਮਿਆਰਾਂ ਅਤੇ ਮੰਗਾਂ ਨਾਲ ਜੁੜਦਾ ਹੈ; ਈਗੋ ਇਨ੍ਹਾਂ ਦਬਾਵਾਂ ਅਤੇ ਬਾਹਰੀ ਹਕੀਕਤ ਨਾਲ ਸਮਝੌਤਾ ਲੱਭਦਾ ਹੈ। ਫ਼ਰਾਇਡ ਮਿਊਜ਼ੀਅਮ ਦੱਸਦਾ ਹੈ ਕਿ ਈਗੋ ਦੇ ਕੁਝ ਕੰਮ ਵੀ ਅਚੇਤ ਹੋ ਸਕਦੇ ਹਨ। ਇਹ ਸਿਧਾਂਤਕ ਧਾਰਣਾਵਾਂ ਹਨ, ਸਿਰ ਅੰਦਰ ਤਿੰਨ ਛੋਟੇ ਵਿਅਕਤੀ ਜਾਂ ਪਛਾਣੇ ਤਿੰਨ ਦਿਮਾਗੀ ਹਿੱਸੇ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਬਲ ਤੋਂ ਬਿਨਾਂ ਟਕਰਾਅ ਸਮਝਣਾ",
+            "body": [
+              "ਮੰਨੋ ਥਕਾਉਣ ਵਾਲਾ ਕੰਮ ਛੱਡਣ ਦੀ ਇੱਛਾ ਹੈ, ਰੁਕਣ ਨਾਲ ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਕਾਰ ਮੰਨਣ ਦਾ ਡਰ ਹੈ ਅਤੇ ਇੱਕ ਜ਼ਰੂਰੀ ਹਿੱਸਾ ਮੁਕਾਉਣਾ ਵੀ ਹੈ। ਚਾਹਤ, ਸਖ਼ਤ ਸਵੈ-ਫ਼ੈਸਲਾ ਅਤੇ ਅਮਲੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵੱਖ ਕਰਨ ਨਾਲ ਟਕਰਾਅ ਸਪਸ਼ਟ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਥਕਾਵਟ ਦਾ ਕਾਰਨ ਘੱਟ ਨੀਂਦ, ਬਿਮਾਰੀ, ਬੇਹੱਦ ਕੰਮ ਜਾਂ ਹੋਰ ਕੁਝ ਹੈ। ਚੰਗਾ ਚਿੰਤਨ ਸਵਾਲ ਖੋਲ੍ਹਦਾ ਹੈ, ਆਪਣੀ ਵਿਆਖਿਆ ਨੂੰ ਆਪ ਹੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਉਹੀ ਸੰਸਕਰਣ ਪੜ੍ਹੋ ਜੋ ਅਸਲ ਵਿੱਚ ਮਿਲਿਆ ਹੈ",
+            "body": [
+              "ਲਾਇਬ੍ਰੇਰੀ ਦ ਈਗੋ ਐਂਡ ਦ ਇਡ ਦੇ ਜੋਆਨ ਰਿਵੀਅਰ ਵੱਲੋਂ ਕੀਤੇ ੧੯੨੭ ਦੇ ਅਨੁਵਾਦ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਇਹ ਖ਼ਾਸ ਸੰਸਕਰਣ ਹੈ, ਬਾਅਦ ਦੇ ਸੋਧੇ ਅਨੁਵਾਦਾਂ ਜਾਂ ਨਵੀਆਂ ਭੂਮਿਕਾਵਾਂ ਦੇ ਬਰਾਬਰ ਨਹੀਂ। ਇਤਿਹਾਸਕ ਭਾਸ਼ਾ ਨਾਲ ਆਪਣੇ ਸਮੇਂ ਦੀਆਂ ਧਾਰਣਾਵਾਂ ਵੀ ਆਉਂਦੀਆਂ ਹਨ। ਲੇਖਕ ਦਾ ਦਾਅਵਾ ਅਤੇ ਉਸ ਬਾਰੇ ਆਪਣਾ ਸਵਾਲ ਵੱਖ ਲਿਖੋ, ਖ਼ਾਸ ਕਰ ਜਿੱਥੇ ਪੱਕੀ ਵਿਆਖਿਆ ਦਿੱਤੇ ਸਬੂਤ ਤੋਂ ਅੱਗੇ ਜਾਂਦੀ ਹੋਵੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare a model with an observation",
+            "body": [
+              "Suppose someone insists that criticism never bothers them but repeatedly avoids feedback. You have an observation and several possible explanations, not proof of a hidden motive. Ask what would help distinguish those explanations. The room's defenses lesson offers vocabulary for possible protective responses; it should not become a method for declaring another person's account false."
+            ]
+          },
+          {
+            "heading": "Keep treatment evidence separate",
+            "body": [
+              "A historical theory and the effectiveness of a particular modern therapy are different questions. NIMH describes psychotherapy as varied and chosen in relation to a person's needs. Evidence for one contemporary approach cannot confirm all of Freud's ideas. Conversely, disagreeing with an old theory does not establish that every therapy influenced by it is ineffective."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਾਡਲ ਨੂੰ ਵੇਖੀ ਗੱਲ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖੋ",
+            "body": [
+              "ਮੰਨੋ ਕੋਈ ਕਹਿੰਦਾ ਹੈ ਕਿ ਆਲੋਚਨਾ ਉਸ ਨੂੰ ਕਦੇ ਨਹੀਂ ਚੁਭਦੀ, ਪਰ ਵਾਰ-ਵਾਰ ਸੁਝਾਅ ਸੁਣਨ ਤੋਂ ਹਟਦਾ ਹੈ। ਤੁਹਾਡੇ ਕੋਲ ਵੇਖੀ ਗੱਲ ਅਤੇ ਕਈ ਸੰਭਵ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਲੁਕੇ ਮਨਸੂਬੇ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਪੁੱਛੋ ਕਿ ਇਨ੍ਹਾਂ ਵਿਆਖਿਆਵਾਂ ਵਿੱਚ ਫ਼ਰਕ ਕਰਨ ਲਈ ਕੀ ਜਾਣਨਾ ਚਾਹੀਦਾ ਹੈ। ਬਚਾਅ ਵਾਲੇ ਪਾਠ ਦੀ ਸ਼ਬਦਾਵਲੀ ਸੰਭਵ ਸੁਰੱਖਿਅਤ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਲਈ ਹੈ; ਹੋਰ ਦੇ ਬਿਆਨ ਨੂੰ ਝੂਠਾ ਕਰਾਰ ਦੇਣ ਲਈ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਇਲਾਜ ਦੇ ਸਬੂਤ ਵੱਖ ਰੱਖੋ",
+            "body": [
+              "ਇਤਿਹਾਸਕ ਸਿਧਾਂਤ ਅਤੇ ਕਿਸੇ ਖ਼ਾਸ ਆਧੁਨਿਕ ਥੈਰਪੀ ਦਾ ਅਸਰ ਵੱਖ ਸਵਾਲ ਹਨ। ਐੱਨਆਈਐੱਮਐੱਚ ਮੁਤਾਬਕ ਮਨੋਥੈਰਪੀਆਂ ਵੱਖ ਹਨ ਅਤੇ ਵਿਅਕਤੀ ਦੀਆਂ ਲੋੜਾਂ ਨਾਲ ਚੁਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇੱਕ ਆਧੁਨਿਕ ਢੰਗ ਦੇ ਸਬੂਤ ਫ਼ਰਾਇਡ ਦੀ ਹਰ ਗੱਲ ਸਹੀ ਨਹੀਂ ਕਰਦੇ। ਇਸੇ ਤਰ੍ਹਾਂ ਪੁਰਾਣੇ ਸਿਧਾਂਤ ਨਾਲ ਅਸਹਿਮਤੀ ਉਸ ਤੋਂ ਪ੍ਰਭਾਵਿਤ ਹਰ ਇਲਾਜ ਨੂੰ ਬੇਅਸਰ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Karim wants a break but calls himself lazy whenever he rests. Instead of deciding that his ego is weak, he names the competing pressures and chooses a short pause followed by one manageable task. If tiredness persists, he considers practical and health-related explanations rather than interpreting everything through one theory.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਕਰੀਮ ਆਰਾਮ ਚਾਹੁੰਦਾ ਹੈ, ਪਰ ਰੁਕਣ ਵੇਲੇ ਆਪਣੇ ਆਪ ਨੂੰ ਆਲਸੀ ਕਹਿੰਦਾ ਹੈ। ਈਗੋ ਕਮਜ਼ੋਰ ਮੰਨਣ ਦੀ ਥਾਂ ਉਹ ਟਕਰਾਉਂਦੇ ਦਬਾਅ ਪਛਾਣਦਾ ਹੈ ਅਤੇ ਛੋਟੇ ਆਰਾਮ ਤੋਂ ਬਾਅਦ ਸੰਭਵ ਕੰਮ ਚੁਣਦਾ ਹੈ। ਥਕਾਵਟ ਰਹੇ ਤਾਂ ਹਰ ਗੱਲ ਇੱਕ ਸਿਧਾਂਤ ਨਾਲ ਸਮਝਾਉਣ ਦੀ ਥਾਂ ਅਮਲੀ ਅਤੇ ਸਿਹਤ ਦੇ ਕਾਰਨ ਵੀ ਵੇਖਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: for a fictional dilemma, write 'I want,' 'I believe I must,' and 'the situation requires.' Add one realistic choice. This is an original reflection, not psychoanalysis or a test of ego strength."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਬਣਾਈ ਔਖੀ ਚੋਣ ਲਈ ਲਿਖੋ: ਮੈਂ ਚਾਹੁੰਦਾ ਹਾਂ, ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਲਾਜ਼ਮੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ, ਅਤੇ ਹਾਲਾਤ ਮੰਗਦੇ ਹਨ। ਇੱਕ ਹਕੀਕਤੀ ਚੋਣ ਜੋੜੋ। ਇਹ ਮੂਲ ਚਿੰਤਨ ਹੈ, ਮਨੋਵਿਸ਼ਲੇਸ਼ਣ ਜਾਂ ਈਗੋ ਦੀ ਤਾਕਤ ਦਾ ਟੈਸਟ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "Selected historical concepts only; the entire 1927 book was not inspected for this lesson. The model does not verify recovered memories, diagnose illness or establish a religious equivalence. Rights and availability vary by edition and country.",
+        "pa": "ਇੱਥੇ ਚੁਣੀਆਂ ਇਤਿਹਾਸਕ ਧਾਰਣਾਵਾਂ ਹਨ; ਇਸ ਪਾਠ ਲਈ ੧੯੨੭ ਦੀ ਪੂਰੀ ਕਿਤਾਬ ਨਹੀਂ ਪੜ੍ਹੀ ਗਈ। ਮਾਡਲ ਮੁੜ ਮਿਲੀਆਂ ਯਾਦਾਂ ਦੀ ਪੁਸ਼ਟੀ, ਰੋਗ ਦਾ ਨਿਦਾਨ ਜਾਂ ਧਾਰਮਿਕ ਸਮਾਨਤਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਹੱਕ ਅਤੇ ਉਪਲਬਧਤਾ ਸੰਸਕਰਣ ਤੇ ਦੇਸ਼ ਅਨੁਸਾਰ ਵੱਖ ਹਨ।"
+      },
+      "sources": [
+        "eh-freud-museum",
+        "eh-freud-manuscript",
+        "eh-freud-1927",
+        "eh-nimh-psychotherapy"
+      ],
+      "related": [
+        "ego-defenses",
+        "assessment-and-diagnosis",
+        "author-carl-jung"
+      ]
+    },
+    {
+      "id": "history-william-james",
+      "section": "books",
+      "title": {
+        "en": "William James: experience, meaning and change",
+        "pa": "ਵਿਲੀਅਮ ਜੇਮਜ਼: ਤਜਰਬਾ, ਅਰਥ ਅਤੇ ਬਦਲਾਅ"
+      },
+      "summary": {
+        "en": "Read a historical study of religious experience while distinguishing testimony, interpretation and evidence.",
+        "pa": "ਬਿਆਨ, ਵਿਆਖਿਆ ਅਤੇ ਸਬੂਤ ਦਾ ਫ਼ਰਕ ਰੱਖ ਕੇ ਧਾਰਮਿਕ ਤਜਰਬੇ ਦਾ ਇਤਿਹਾਸਕ ਅਧਿਐਨ ਪੜ੍ਹੋ।"
+      },
+      "tags": [
+        "William-James",
+        "religious-experience",
+        "history",
+        "AA"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "In The Varieties of Religious Experience, William James asks what religious experience is like for the person living it and what difference it makes in a life. His 1902 lectures combine personal accounts, psychological interpretation and philosophical argument. They can sharpen attention to meaning and change without functioning as a modern treatment manual or proving the truth of a religious tradition."
+        ],
+        "pa": [
+          "ਦ ਵੈਰਾਇਟੀਜ਼ ਆਫ਼ ਰਿਲੀਜਸ ਐਕਸਪੀਰੀਅਂਸ ਵਿੱਚ ਵਿਲੀਅਮ ਜੇਮਜ਼ ਪੁੱਛਦੇ ਹਨ ਕਿ ਧਾਰਮਿਕ ਤਜਰਬਾ ਜੀਣ ਵਾਲੇ ਨੂੰ ਕਿਵੇਂ ਲੱਗਦਾ ਹੈ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਪਾਉਂਦਾ ਹੈ। ਸਾਲ ੧੯੦੨ ਦੇ ਲੈਕਚਰ ਨਿੱਜੀ ਬਿਆਨ, ਮਨੋਵਿਗਿਆਨਕ ਵਿਆਖਿਆ ਅਤੇ ਦਾਰਸ਼ਨਿਕ ਦਲੀਲ ਮਿਲਾਉਂਦੇ ਹਨ। ਇਹ ਅਰਥ ਅਤੇ ਬਦਲਾਅ ਵੱਲ ਧਿਆਨ ਵਧਾ ਸਕਦੇ ਹਨ, ਪਰ ਆਧੁਨਿਕ ਇਲਾਜ ਪੁਸਤਕ ਜਾਂ ਕਿਸੇ ਧਾਰਮਿਕ ਪਰੰਪਰਾ ਦੀ ਸੱਚਾਈ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Origins and consequences are different questions",
+            "body": [
+              "James resists dismissing an experience solely because of an account of its bodily or psychological origin. He also asks readers to examine its consequences. A powerful feeling and a beneficial way of living are not identical. For today's reader, this suggests two separate inquiries: how an experience arose and whether the actions that followed became more responsible, compassionate or workable."
+            ]
+          },
+          {
+            "heading": "Sudden and gradual change",
+            "body": [
+              "The lectures discuss conversion and a divided self: changes in what feels central to a person's life may be dramatic or gradual. James draws on selected accounts rather than a representative clinical sample. AA's Spiritual Experience appendix explicitly refers to James when recognizing gradual change. That is a documented connection between a historical author and recovery literature, not evidence that all recovery requires one kind of spiritual event."
+            ]
+          },
+          {
+            "heading": "Mystical experience as a description",
+            "body": [
+              "James describes experiences that seem difficult to express, carry a sense of insight, last for a limited time and feel less deliberately controlled. These are features in his account of mysticism, not a diagnostic checklist. A person's conviction that an experience was meaningful does not automatically make its interpretation binding on someone else. Read both the description and the philosophical argument rather than treating one as proof of the other."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ ਵੱਖ ਸਵਾਲ ਹਨ",
+            "body": [
+              "ਜੇਮਜ਼ ਕਿਸੇ ਤਜਰਬੇ ਨੂੰ ਸਿਰਫ਼ ਉਸ ਦੇ ਸਰੀਰਕ ਜਾਂ ਮਨੋਵਿਗਿਆਨਕ ਕਾਰਨ ਦੀ ਵਿਆਖਿਆ ਕਰਕੇ ਰੱਦ ਕਰਨ ਉੱਤੇ ਸਵਾਲ ਕਰਦੇ ਹਨ। ਉਹ ਉਸ ਦੇ ਨਤੀਜੇ ਵੀ ਵੇਖਣ ਲਈ ਕਹਿੰਦੇ ਹਨ। ਤੀਬਰ ਅਹਿਸਾਸ ਅਤੇ ਲਾਭਦਾਇਕ ਜੀਵਨ-ਢੰਗ ਇੱਕੋ ਗੱਲ ਨਹੀਂ। ਅੱਜ ਦੇ ਪਾਠਕ ਲਈ ਦੋ ਸਵਾਲ ਵੱਖ ਹਨ: ਤਜਰਬਾ ਕਿਵੇਂ ਬਣਿਆ ਅਤੇ ਬਾਅਦ ਦੇ ਕੰਮ ਵਧੇਰੇ ਜ਼ਿੰਮੇਵਾਰ, ਦਇਆਲੂ ਜਾਂ ਜੀਣਯੋਗ ਹੋਏ ਜਾਂ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਅਚਾਨਕ ਅਤੇ ਹੌਲੀ ਤਬਦੀਲੀ",
+            "body": [
+              "ਲੈਕਚਰ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਬਦਲਣ ਅਤੇ ਵੰਡੇ ਆਪ ਬਾਰੇ ਗੱਲ ਕਰਦੇ ਹਨ: ਕਿਸੇ ਲਈ ਕੇਂਦਰੀ ਮਹੱਤਵ ਵਾਲੀ ਗੱਲ ਅਚਾਨਕ ਜਾਂ ਹੌਲੀ ਬਦਲ ਸਕਦੀ ਹੈ। ਜੇਮਜ਼ ਚੁਣੇ ਬਿਆਨਾਂ ਉੱਤੇ ਟਿਕਦੇ ਹਨ, ਨੁਮਾਇੰਦਗੀ ਕਰਨ ਵਾਲੇ ਕਲੀਨੀਕੀ ਨਮੂਨੇ ਉੱਤੇ ਨਹੀਂ। ਏਏ ਦਾ ਸਪਿਰਿਚੁਅਲ ਐਕਸਪੀਰੀਅਂਸ ਪਰਿਸ਼ਿਸ਼ਟ ਹੌਲੀ ਤਬਦੀਲੀ ਮੰਨਦਿਆਂ ਜੇਮਜ਼ ਦਾ ਸਪਸ਼ਟ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ। ਇਹ ਇਤਿਹਾਸਕ ਲੇਖਕ ਅਤੇ ਰਿਕਵਰੀ ਲਿਖਤ ਦਾ ਦਰਜ ਰਿਸ਼ਤਾ ਹੈ, ਹਰ ਰਿਕਵਰੀ ਲਈ ਇੱਕੋ ਆਤਮਿਕ ਘਟਨਾ ਲਾਜ਼ਮੀ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਰਹੱਸਮਈ ਤਜਰਬੇ ਦਾ ਵੇਰਵਾ",
+            "body": [
+              "ਜੇਮਜ਼ ਅਜਿਹੇ ਤਜਰਬੇ ਦੱਸਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਸ਼ਬਦ ਦੇਣੇ ਔਖੇ ਲੱਗਣ, ਸੂਝ ਮਿਲਣ ਦਾ ਅਹਿਸਾਸ ਹੋਵੇ, ਸਮਾਂ ਸੀਮਿਤ ਹੋਵੇ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਦਾ ਕਾਬੂ ਘੱਟ ਮਹਿਸੂਸ ਹੋਵੇ। ਇਹ ਉਸ ਦੇ ਰਹੱਸਵਾਦ ਦੇ ਵੇਰਵੇ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ, ਨਿਦਾਨ ਦੀ ਸੂਚੀ ਨਹੀਂ। ਕਿਸੇ ਨੂੰ ਤਜਰਬਾ ਅਰਥਪੂਰਨ ਲੱਗਣ ਨਾਲ ਉਸ ਦੀ ਵਿਆਖਿਆ ਹੋਰ ਲਈ ਲਾਜ਼ਮੀ ਸੱਚ ਨਹੀਂ ਬਣਦੀ। ਵੇਰਵਾ ਅਤੇ ਦਾਰਸ਼ਨਿਕ ਦਲੀਲ ਦੋਵੇਂ ਪੜ੍ਹੋ; ਇੱਕ ਨੂੰ ਦੂਜੇ ਦਾ ਸਬੂਤ ਨਾ ਬਣਾਓ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read with historical distance",
+            "body": [
+              "The original uses period terms and generalizations about religion, gender, culture and mental distress that require critical distance. Distinguish a quoted person's testimony from James's interpretation and from your own conclusion. Neither an old classification nor a moving story should be used to diagnose a living person. The reader preserves the historical English text; the companion provides a contemporary orientation."
+            ]
+          },
+          {
+            "heading": "Meaning does not establish a universal remedy",
+            "body": [
+              "Imagine two people who describe similarly meaningful experiences but make different choices afterward. What would you need to know before concluding that either experience caused lasting change? Consider actions over time and alternative explanations. Religious meaning deserves careful listening, while claims about health outcomes need their own evidence and appropriate clinical assessment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਤਿਹਾਸਕ ਫ਼ਰਕ ਸਮਝ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਮੂਲ ਲਿਖਤ ਧਰਮ, ਲਿੰਗ, ਸਭਿਆਚਾਰ ਅਤੇ ਮਾਨਸਿਕ ਦੁੱਖ ਬਾਰੇ ਆਪਣੇ ਸਮੇਂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਵਿਆਪਕ ਧਾਰਣਾਵਾਂ ਵਰਤਦੀ ਹੈ; ਇਨ੍ਹਾਂ ਨੂੰ ਪਰਖ ਕੇ ਪੜ੍ਹੋ। ਹਵਾਲੇ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਬਿਆਨ, ਜੇਮਜ਼ ਦੀ ਵਿਆਖਿਆ ਅਤੇ ਆਪਣਾ ਨਤੀਜਾ ਵੱਖ ਰੱਖੋ। ਪੁਰਾਣਾ ਵਰਗੀਕਰਨ ਜਾਂ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਹਾਣੀ ਜੀਊਂਦੇ ਵਿਅਕਤੀ ਦਾ ਨਿਦਾਨ ਕਰਨ ਲਈ ਨਹੀਂ। ਰੀਡਰ ਇਤਿਹਾਸਕ ਅੰਗਰੇਜ਼ੀ ਲਿਖਤ ਰੱਖਦਾ ਹੈ; ਸਾਥੀ ਪਾਠ ਅੱਜ ਦੇ ਪਾਠਕ ਨੂੰ ਜਾਣ-ਪਛਾਣ ਦਿੰਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਅਰਥ ਸਭ ਲਈ ਇੱਕ ਇਲਾਜ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ",
+            "body": [
+              "ਦੋ ਵਿਅਕਤੀ ਇੱਕੋ ਜਿਹੇ ਅਰਥਪੂਰਨ ਤਜਰਬੇ ਦੱਸਦੇ ਹਨ, ਪਰ ਬਾਅਦ ਵਿੱਚ ਵੱਖ ਚੋਣਾਂ ਕਰਦੇ ਹਨ। ਤਜਰਬੇ ਨੇ ਟਿਕਾਊ ਬਦਲਾਅ ਕੀਤਾ ਮੰਨਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਜਾਣਨਾ ਚਾਹੀਦਾ ਹੈ? ਸਮੇਂ ਨਾਲ ਕੰਮ ਅਤੇ ਹੋਰ ਸੰਭਵ ਵਿਆਖਿਆਵਾਂ ਵੇਖੋ। ਧਾਰਮਿਕ ਅਰਥ ਨੂੰ ਧਿਆਨ ਨਾਲ ਸੁਣਨਾ ਚਾਹੀਦਾ ਹੈ; ਸਿਹਤ ਦੇ ਨਤੀਜਿਆਂ ਦੇ ਦਾਅਵਿਆਂ ਲਈ ਆਪਣੇ ਸਬੂਤ ਅਤੇ ਢੁਕਵਾਂ ਕਲੀਨੀਕੀ ਮੁਲਾਂਕਣ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Leena feels renewed after a quiet community gathering. Over the following month she keeps one promise and asks for help with a difficult responsibility. She can describe the gathering's meaning and the actions that followed without claiming that everyone must have the same experience or that her health needs have disappeared.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਸ਼ਾਂਤ ਸਾਂਝੇ ਇਕੱਠ ਤੋਂ ਬਾਅਦ ਲੀਨਾ ਨਵਾਂ ਉਤਸ਼ਾਹ ਮਹਿਸੂਸ ਕਰਦੀ ਹੈ। ਅਗਲੇ ਮਹੀਨੇ ਉਹ ਇੱਕ ਵਾਅਦਾ ਨਿਭਾਉਂਦੀ ਅਤੇ ਔਖੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲਈ ਮਦਦ ਮੰਗਦੀ ਹੈ। ਉਹ ਇਕੱਠ ਦਾ ਅਰਥ ਅਤੇ ਬਾਅਦ ਦੇ ਕੰਮ ਦੱਸ ਸਕਦੀ ਹੈ, ਬਿਨਾਂ ਇਹ ਕਹੇ ਕਿ ਸਭ ਨੂੰ ਉਹੀ ਤਜਰਬਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਉਸ ਦੀਆਂ ਸਿਹਤ ਲੋੜਾਂ ਮੁੱਕ ਗਈਆਂ ਹਨ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: for a fictional meaningful experience, separate the person's description, their interpretation and one observable later action. Do not induce unusual states or use substances to reproduce a historical account."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਬਣਾਏ ਅਰਥਪੂਰਨ ਤਜਰਬੇ ਵਿੱਚ ਵਿਅਕਤੀ ਦਾ ਵੇਰਵਾ, ਉਸ ਦੀ ਵਿਆਖਿਆ ਅਤੇ ਬਾਅਦ ਦਾ ਇੱਕ ਦਿੱਸਦਾ ਕੰਮ ਵੱਖ ਕਰੋ। ਇਤਿਹਾਸਕ ਬਿਆਨ ਦੁਹਰਾਉਣ ਲਈ ਅਸਧਾਰਨ ਅਵਸਥਾ ਜਾਂ ਨਸ਼ੇ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Historical psychology and philosophy, not current diagnostic or treatment guidance. Selected passages informed this companion; availability of the complete source is not a claim of exhaustive scholarly review. No equivalence between James, AA and any religious tradition is asserted.",
+        "pa": "ਇਹ ਇਤਿਹਾਸਕ ਮਨੋਵਿਗਿਆਨ ਅਤੇ ਦਰਸ਼ਨ ਹੈ, ਮੌਜੂਦਾ ਨਿਦਾਨ ਜਾਂ ਇਲਾਜ ਮਾਰਗਦਰਸ਼ਨ ਨਹੀਂ। ਸਾਥੀ ਪਾਠ ਚੁਣੇ ਅੰਸ਼ਾਂ ਤੋਂ ਬਣਿਆ ਹੈ; ਪੂਰਾ ਸਰੋਤ ਮਿਲਣਾ ਪੂਰੀ ਵਿਦਵਤਾਪੂਰਨ ਸਮੀਖਿਆ ਦਾ ਦਾਅਵਾ ਨਹੀਂ। ਜੇਮਜ਼, ਏਏ ਅਤੇ ਕਿਸੇ ਧਾਰਮਿਕ ਪਰੰਪਰਾ ਨੂੰ ਇੱਕੋ ਨਹੀਂ ਕਿਹਾ ਗਿਆ।"
+      },
+      "sources": [
+        "eh-james-1902",
+        "eh-aa-spiritual-experience"
+      ],
+      "related": [
+        "aa-overview",
+        "aa-12",
+        "theme-meaning-service",
+        "history-freud"
+      ]
+    },
+    {
+      "id": "history-carl-rogers",
+      "section": "books",
+      "title": {
+        "en": "Carl Rogers: understanding within a helping relationship",
+        "pa": "ਕਾਰਲ ਰੌਜਰਜ਼: ਮਦਦਗਾਰ ਰਿਸ਼ਤੇ ਵਿੱਚ ਸਮਝ"
+      },
+      "summary": {
+        "en": "Explore empathy, acceptance and honesty without mistaking kindness for a complete treatment.",
+        "pa": "ਹਮਦਰਦੀ, ਸਵੀਕਾਰਤਾ ਅਤੇ ਸਚਾਈ ਸਮਝੋ, ਦਿਆਲਤਾ ਨੂੰ ਪੂਰਾ ਇਲਾਜ ਮੰਨੇ ਬਿਨਾਂ।"
+      },
+      "tags": [
+        "Carl-Rogers",
+        "empathy",
+        "person-centred",
+        "therapy"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Rogers gives the helping relationship a central place in psychological change. A person is more than a problem to be corrected, and listening should make room for their own experience. This perspective asks how a conversation is being conducted, not only which technique is being used. It also invites a distinction between trying to understand someone and assuming that you already understand them."
+        ],
+        "pa": [
+          "ਰੌਜਰਜ਼ ਮਨੋਵਿਗਿਆਨਕ ਬਦਲਾਅ ਵਿੱਚ ਮਦਦਗਾਰ ਰਿਸ਼ਤੇ ਨੂੰ ਕੇਂਦਰੀ ਥਾਂ ਦਿੰਦੇ ਹਨ। ਵਿਅਕਤੀ ਸਿਰਫ਼ ਠੀਕ ਕਰਨ ਵਾਲੀ ਸਮੱਸਿਆ ਨਹੀਂ; ਸੁਣਨ ਵਿੱਚ ਉਸ ਦੇ ਆਪਣੇ ਤਜਰਬੇ ਲਈ ਥਾਂ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ। ਇਹ ਨਜ਼ਰੀਆ ਸਿਰਫ਼ ਤਕਨੀਕ ਨਹੀਂ, ਗੱਲਬਾਤ ਦੇ ਢੰਗ ਬਾਰੇ ਵੀ ਪੁੱਛਦਾ ਹੈ। ਇਹ ਕਿਸੇ ਨੂੰ ਸਮਝਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਅਤੇ ਪਹਿਲਾਂ ਹੀ ਸਮਝ ਲੈਣ ਦੀ ਧਾਰਣਾ ਦਾ ਫ਼ਰਕ ਵੀ ਖੋਲ੍ਹਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Three attitudes within a larger proposal",
+            "body": [
+              "Rogers's 1957 paper proposes six conditions for change, including a real relationship and the client's perception of the therapist's understanding. Three central therapist attitudes are congruence, or genuineness; unconditional positive regard, or valuing the person; and empathy, or understanding the person's perspective. Rogers presents the proposal as testable theory, not an unquestionable law."
+            ]
+          },
+          {
+            "heading": "Acceptance and accountability can coexist",
+            "body": [
+              "Imagine hearing that someone missed an agreed responsibility. Understanding disappointment or fear does not require denying the missed promise. An accepting response might acknowledge the person while asking what repair is possible. Similarly, being genuine does not require sharing every private reaction. In an ordinary supportive conversation, ask whether your response helps the other person express themselves or moves attention back to you."
+            ]
+          },
+          {
+            "heading": "What later research adds",
+            "body": [
+              "A 2018 meta-analysis of 82 samples found a positive association between therapist empathy and client outcomes, with substantial variation across studies. That supports taking empathy seriously. An association does not show that empathy alone produced all improvement or that every treatment problem can be solved by warmth. Historical theory, relationship research and decisions about a particular therapy remain related but distinct."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੱਡੇ ਸੁਝਾਅ ਵਿੱਚ ਤਿੰਨ ਰਵੱਈਏ",
+            "body": [
+              "ਰੌਜਰਜ਼ ਦਾ ੧੯੫੭ ਦਾ ਲੇਖ ਬਦਲਾਅ ਲਈ ਛੇ ਸ਼ਰਤਾਂ ਸੁਝਾਉਂਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਅਸਲ ਰਿਸ਼ਤਾ ਅਤੇ ਵਿਅਕਤੀ ਨੂੰ ਥੈਰਪਿਸਟ ਦੀ ਸਮਝ ਮਹਿਸੂਸ ਹੋਣਾ ਵੀ ਹੈ। ਥੈਰਪਿਸਟ ਦੇ ਤਿੰਨ ਕੇਂਦਰੀ ਰਵੱਈਏ ਹਨ: ਕੌਂਗਰੂਐਂਸ, ਭਾਵ ਸਚਾਈ; ਅਨਕੰਡੀਸ਼ਨਲ ਪੌਜ਼ਿਟਿਵ ਰਿਗਾਰਡ, ਭਾਵ ਵਿਅਕਤੀ ਦੀ ਕਦਰ; ਅਤੇ ਐਂਪਥੀ, ਭਾਵ ਉਸ ਦੇ ਨਜ਼ਰੀਏ ਨੂੰ ਸਮਝਣਾ। ਰੌਜਰਜ਼ ਇਸ ਨੂੰ ਪਰਖਣਯੋਗ ਸਿਧਾਂਤ ਕਹਿੰਦੇ ਹਨ, ਅਟੱਲ ਕਾਨੂੰਨ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਸਵੀਕਾਰਤਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ",
+            "body": [
+              "ਮੰਨੋ ਕਿਸੇ ਨੇ ਤੈਅ ਜ਼ਿੰਮੇਵਾਰੀ ਨਹੀਂ ਨਿਭਾਈ। ਉਸ ਦੀ ਨਿਰਾਸ਼ਾ ਜਾਂ ਡਰ ਸਮਝਣ ਲਈ ਟੁੱਟਿਆ ਵਾਅਦਾ ਨਕਾਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਸਵੀਕਾਰ ਕਰਨ ਵਾਲਾ ਜਵਾਬ ਵਿਅਕਤੀ ਦੀ ਕਦਰ ਕਰਦਿਆਂ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਕੀ ਸੁਧਾਰ ਹੋ ਸਕਦਾ ਹੈ। ਇਸੇ ਤਰ੍ਹਾਂ ਸੱਚਾ ਹੋਣ ਲਈ ਆਪਣੀ ਹਰ ਨਿੱਜੀ ਪ੍ਰਤੀਕਿਰਿਆ ਦੱਸਣੀ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਆਮ ਸਹਾਰਾ ਦਿੰਦਿਆਂ ਪੁੱਛੋ ਕਿ ਤੁਹਾਡਾ ਜਵਾਬ ਹੋਰ ਨੂੰ ਗੱਲ ਦੱਸਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ ਜਾਂ ਧਿਆਨ ਮੁੜ ਆਪਣੇ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਬਾਅਦ ਦੀ ਖੋਜ ਕੀ ਜੋੜਦੀ ਹੈ",
+            "body": [
+              "ਸਾਲ ੨੦੧੮ ਦੀ ੮੨ ਨਮੂਨਿਆਂ ਵਾਲੀ ਮੈਟਾ-ਵਿਸ਼ਲੇਸ਼ਣ ਵਿੱਚ ਥੈਰਪਿਸਟ ਦੀ ਹਮਦਰਦੀ ਅਤੇ ਵਿਅਕਤੀ ਦੇ ਨਤੀਜਿਆਂ ਵਿਚਕਾਰ ਸਕਾਰਾਤਮਕ ਸੰਬੰਧ ਮਿਲਿਆ, ਪਰ ਅਧਿਐਨਾਂ ਵਿੱਚ ਕਾਫ਼ੀ ਫ਼ਰਕ ਸੀ। ਇਸ ਨਾਲ ਹਮਦਰਦੀ ਨੂੰ ਗੰਭੀਰਤਾ ਨਾਲ ਲੈਣ ਦਾ ਆਧਾਰ ਮਿਲਦਾ ਹੈ। ਸੰਬੰਧ ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਸਾਰਾ ਸੁਧਾਰ ਇਕੱਲੀ ਹਮਦਰਦੀ ਨੇ ਕੀਤਾ ਜਾਂ ਹਰ ਇਲਾਜ ਸਮੱਸਿਆ ਗਰਮਜੋਸ਼ੀ ਨਾਲ ਹੱਲ ਹੁੰਦੀ ਹੈ। ਇਤਿਹਾਸਕ ਸਿਧਾਂਤ, ਰਿਸ਼ਤੇ ਦੀ ਖੋਜ ਅਤੇ ਖ਼ਾਸ ਥੈਰਪੀ ਦੀ ਚੋਣ ਜੁੜੇ ਹੋਏ ਪਰ ਵੱਖ ਮਸਲੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Check an understanding instead of declaring it",
+            "body": [
+              "Compare 'You are afraid of rejection' with 'I wonder whether not being included felt painful; have I understood?' The second makes correction possible. A person may reply that the main problem was unfair scheduling, not rejection. An accurate response is built through listening and revision. An elegant psychological explanation is less useful when it overrides the person's answer."
+            ]
+          },
+          {
+            "heading": "Notice both relationship and purpose",
+            "body": [
+              "NIMH's psychotherapy overview encourages attention to treatment fit and discussion with the professional. A reader can ask what the work is intended to help, how progress will be considered and whether concerns can be discussed openly. Feeling heard matters, but a treatment relationship also has a purpose, responsibilities and limits. A friend offering company is not thereby providing psychotherapy."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਮਝ ਦਾ ਐਲਾਨ ਕਰਨ ਦੀ ਥਾਂ ਪੁਸ਼ਟੀ ਕਰੋ",
+            "body": [
+              "ਤੁਲਨਾ ਕਰੋ: ਤੁਹਾਨੂੰ ਰੱਦ ਹੋਣ ਦਾ ਡਰ ਹੈ; ਅਤੇ ਸ਼ਾਇਦ ਸ਼ਾਮਲ ਨਾ ਹੋਣ ਨਾਲ ਦੁੱਖ ਲੱਗਿਆ, ਕੀ ਮੈਂ ਠੀਕ ਸਮਝਿਆ? ਦੂਜਾ ਜਵਾਬ ਸੁਧਾਰ ਲਈ ਥਾਂ ਛੱਡਦਾ ਹੈ। ਵਿਅਕਤੀ ਕਹਿ ਸਕਦਾ ਹੈ ਕਿ ਮੁੱਖ ਸਮੱਸਿਆ ਰੱਦ ਹੋਣਾ ਨਹੀਂ, ਅਨਿਆਇਕ ਸਮਾਂ-ਸਾਰਣੀ ਸੀ। ਢੁਕਵਾਂ ਜਵਾਬ ਸੁਣਨ ਅਤੇ ਸੋਧਣ ਨਾਲ ਬਣਦਾ ਹੈ। ਸੋਹਣੀ ਮਨੋਵਿਗਿਆਨਕ ਵਿਆਖਿਆ ਘੱਟ ਲਾਭਦਾਇਕ ਹੈ ਜੇ ਉਹ ਵਿਅਕਤੀ ਦਾ ਜਵਾਬ ਹੀ ਮਿਟਾ ਦੇਵੇ।"
+            ]
+          },
+          {
+            "heading": "ਰਿਸ਼ਤਾ ਅਤੇ ਮਕਸਦ ਦੋਵੇਂ ਵੇਖੋ",
+            "body": [
+              "ਐੱਨਆਈਐੱਮਐੱਚ ਦੀ ਮਨੋਥੈਰਪੀ ਜਾਣਕਾਰੀ ਇਲਾਜ ਦੇ ਢੁਕਵੇਂਪਣ ਅਤੇ ਪੇਸ਼ਾਵਰ ਨਾਲ ਗੱਲਬਾਤ ਵੱਲ ਧਿਆਨ ਦਿੰਦੀ ਹੈ। ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਕੰਮ ਕਿਹੜੀ ਔਖਿਆਈ ਲਈ ਹੈ, ਤਰੱਕੀ ਕਿਵੇਂ ਵੇਖੀ ਜਾਵੇਗੀ ਅਤੇ ਚਿੰਤਾਵਾਂ ਖੁੱਲ੍ਹ ਕੇ ਦੱਸ ਸਕਦੇ ਹਾਂ ਜਾਂ ਨਹੀਂ। ਸੁਣਿਆ ਜਾਣਾ ਮਾਇਨੇ ਰੱਖਦਾ ਹੈ, ਨਾਲ ਇਲਾਜ ਦੇ ਰਿਸ਼ਤੇ ਦਾ ਮਕਸਦ, ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਅਤੇ ਹੱਦਾਂ ਵੀ ਹਨ। ਸਾਥ ਦੇਣ ਵਾਲਾ ਦੋਸਤ ਇਸ ਨਾਲ ਮਨੋਥੈਰਪੀ ਨਹੀਂ ਕਰ ਰਿਹਾ ਹੁੰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Priya says she felt foolish after asking for help. Her friend initially assumes she fears judgment, then asks what happened. Priya explains that the instructions were contradictory. The friend revises her understanding and helps write a practical question. Empathy worked as curiosity, not as a claim to know Priya's hidden motive.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਪ੍ਰਿਆ ਕਹਿੰਦੀ ਹੈ ਕਿ ਮਦਦ ਮੰਗ ਕੇ ਮੂਰਖ ਜਿਹਾ ਮਹਿਸੂਸ ਹੋਇਆ। ਦੋਸਤ ਪਹਿਲਾਂ ਸੋਚਦੀ ਹੈ ਕਿ ਲੋਕਾਂ ਦੇ ਫ਼ੈਸਲੇ ਦਾ ਡਰ ਹੈ, ਫਿਰ ਪੁੱਛਦੀ ਹੈ ਕਿ ਕੀ ਹੋਇਆ। ਪ੍ਰਿਆ ਦੱਸਦੀ ਹੈ ਕਿ ਹਦਾਇਤਾਂ ਆਪਸ ਵਿੱਚ ਟਕਰਾਉਂਦੀਆਂ ਸਨ। ਦੋਸਤ ਸਮਝ ਸੋਧ ਕੇ ਅਮਲੀ ਸਵਾਲ ਲਿਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ। ਹਮਦਰਦੀ ਜਿਗਿਆਸਾ ਵਜੋਂ ਕੰਮ ਆਈ, ਲੁਕੇ ਮਨਸੂਬੇ ਜਾਣਨ ਦੇ ਦਾਅਵੇ ਵਜੋਂ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: write a fictional two-line listening response: reflect one stated concern, then invite correction. Add a respectful boundary if needed. This original exercise does not train or qualify someone to provide therapy."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਬਣਾਈ ਗੱਲਬਾਤ ਵਿੱਚ ਦੋ ਲਾਈਨਾਂ ਲਿਖੋ: ਦੱਸੀ ਚਿੰਤਾ ਨੂੰ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਕਹੋ, ਫਿਰ ਸੁਧਾਰ ਦਾ ਸੱਦਾ ਦਿਓ। ਲੋੜ ਹੋਵੇ ਤਾਂ ਆਦਰਭਰੀ ਹੱਦ ਜੋੜੋ। ਇਹ ਮੂਲ ਅਭਿਆਸ ਕਿਸੇ ਨੂੰ ਥੈਰਪੀ ਦੀ ਸਿਖਲਾਈ ਜਾਂ ਯੋਗਤਾ ਨਹੀਂ ਦਿੰਦਾ।"
+        ]
+      },
+      "limits": {
+        "en": "This is a selective historical guide, not a summary of Rogers's complete books. His proposed conditions and later empathy research are different kinds of evidence. Acceptance does not require enduring harm, and no relationship style guarantees recovery.",
+        "pa": "ਇਹ ਚੁਣਿਆ ਇਤਿਹਾਸਕ ਪਾਠ ਹੈ, ਰੌਜਰਜ਼ ਦੀਆਂ ਪੂਰੀਆਂ ਕਿਤਾਬਾਂ ਦਾ ਸਾਰ ਨਹੀਂ। ਉਸ ਦੀਆਂ ਸੁਝਾਈਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਬਾਅਦ ਦੀ ਹਮਦਰਦੀ ਖੋਜ ਵੱਖ ਕਿਸਮਾਂ ਦੇ ਸਬੂਤ ਹਨ। ਸਵੀਕਾਰਤਾ ਲਈ ਨੁਕਸਾਨ ਸਹਿਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ ਅਤੇ ਰਿਸ਼ਤੇ ਦਾ ਕੋਈ ਢੰਗ ਰਿਕਵਰੀ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।"
+      },
+      "sources": [
+        "eh-rogers-1957",
+        "eh-empathy-2018",
+        "eh-nimh-psychotherapy"
+      ],
+      "related": [
+        "therapy-approaches",
+        "theme-boundaries-repair",
+        "book-motivational-interviewing"
+      ]
+    },
+    {
+      "id": "history-attachment",
+      "section": "books",
+      "title": {
+        "en": "Bowlby and Ainsworth: attachment in context",
+        "pa": "ਬੌਲਬੀ ਅਤੇ ਐਨਜ਼ਵਰਥ: ਹਾਲਾਤ ਵਿੱਚ ਲਗਾਵ ਸਮਝਣਾ"
+      },
+      "summary": {
+        "en": "Understand secure-base behavior and early attachment research without turning people into fixed styles.",
+        "pa": "ਲੋਕਾਂ ਨੂੰ ਪੱਕੀਆਂ ਕਿਸਮਾਂ ਬਣਾਏ ਬਿਨਾਂ ਸੁਰੱਖਿਅਤ ਆਧਾਰ ਅਤੇ ਮੁੱਢਲੀ ਲਗਾਵ ਖੋਜ ਸਮਝੋ।"
+      },
+      "tags": [
+        "attachment",
+        "Bowlby",
+        "Ainsworth",
+        "relationships",
+        "history"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Attachment theory asks how a child seeks closeness and protection from a familiar caregiver, especially when unsettled, and how that relationship supports exploration. It offers a way to study relationships, not a permanent identity for a person. Keep separate the historical theory, the observation method, later research and clinical diagnoses. A label taken from a short internet quiz cannot stand in for these different kinds of knowledge."
+        ],
+        "pa": [
+          "ਲਗਾਵ ਦਾ ਸਿਧਾਂਤ ਪੁੱਛਦਾ ਹੈ ਕਿ ਬੱਚਾ, ਖ਼ਾਸ ਕਰ ਬੇਚੈਨੀ ਵੇਲੇ, ਜਾਣੇ-ਪਛਾਣੇ ਦੇਖਭਾਲ ਕਰਨ ਵਾਲੇ ਕੋਲ ਨੇੜਤਾ ਅਤੇ ਰੱਖਿਆ ਕਿਵੇਂ ਲੱਭਦਾ ਹੈ ਅਤੇ ਉਹ ਰਿਸ਼ਤਾ ਖੋਜਣ ਲਈ ਹੌਸਲਾ ਕਿਵੇਂ ਦਿੰਦਾ ਹੈ। ਇਹ ਰਿਸ਼ਤਿਆਂ ਦੇ ਅਧਿਐਨ ਦਾ ਢੰਗ ਹੈ, ਵਿਅਕਤੀ ਦੀ ਸਦਾ ਲਈ ਪਛਾਣ ਨਹੀਂ। ਇਤਿਹਾਸਕ ਸਿਧਾਂਤ, ਨਿਰੀਖਣ ਦਾ ਤਰੀਕਾ, ਬਾਅਦ ਦੀ ਖੋਜ ਅਤੇ ਕਲੀਨੀਕੀ ਨਿਦਾਨ ਵੱਖ ਰੱਖੋ। ਛੋਟੇ ਇੰਟਰਨੈੱਟ ਕਵਿਜ਼ ਦਾ ਲੇਬਲ ਇਨ੍ਹਾਂ ਵੱਖ ਗਿਆਨਾਂ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Bowlby's question",
+            "body": [
+              "In his 1958 paper, Bowlby questioned explanations that reduced a child's bond to the provision of food. He proposed an account of attachment behavior with its own protective function. His term 'mother-figure' referred to the person caring for the child, not necessarily the biological mother. This historical proposal helped frame later questions; it is not a rule that one caregiver explains everything about a child's future."
+            ]
+          },
+          {
+            "heading": "Ainsworth's observation",
+            "body": [
+              "Ainsworth studied how infants use a caregiver as a secure base for exploration and how they respond to separation and reunion in a structured setting. Her 1979 account describes secure, avoidant and resistant patterns in the Strange Situation. These are patterns within a specified observation and relationship, not moral grades or direct descriptions of an adult romantic partner."
+            ]
+          },
+          {
+            "heading": "A difficulty is not automatically a disorder",
+            "body": [
+              "NICE distinguishes attachment difficulties from diagnosed attachment disorders and requires appropriate assessment. Its guidance concerns particular child-care populations, not a universal relationship quiz. A child who needs reassurance, or an adult who dislikes a delayed reply, cannot be diagnosed from that observation alone. The task is to understand needs and context before assigning an explanation."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬੌਲਬੀ ਦਾ ਸਵਾਲ",
+            "body": [
+              "ਆਪਣੇ ੧੯੫੮ ਦੇ ਲੇਖ ਵਿੱਚ ਬੌਲਬੀ ਨੇ ਉਹ ਵਿਆਖਿਆਵਾਂ ਪਰਖੀਆਂ ਜੋ ਬੱਚੇ ਦੇ ਰਿਸ਼ਤੇ ਨੂੰ ਸਿਰਫ਼ ਭੋਜਨ ਮਿਲਣ ਨਾਲ ਸਮਝਾਉਂਦੀਆਂ ਸਨ। ਉਸ ਨੇ ਲਗਾਵ ਦੇ ਵਿਹਾਰ ਦਾ ਆਪਣਾ ਰੱਖਿਆ ਵਾਲਾ ਕੰਮ ਸੁਝਾਇਆ। ਮਦਰ-ਫਿਗਰ ਤੋਂ ਭਾਵ ਦੇਖਭਾਲ ਕਰਨ ਵਾਲਾ ਵਿਅਕਤੀ ਸੀ, ਸਿਰਫ਼ ਜਨਮ ਦੇਣ ਵਾਲੀ ਮਾਂ ਨਹੀਂ। ਇਸ ਇਤਿਹਾਸਕ ਸੁਝਾਅ ਨੇ ਬਾਅਦ ਦੇ ਸਵਾਲਾਂ ਨੂੰ ਰੂਪ ਦਿੱਤਾ; ਇਹ ਨਹੀਂ ਕਿ ਇੱਕ ਦੇਖਭਾਲ ਕਰਨ ਵਾਲਾ ਬੱਚੇ ਦਾ ਸਾਰਾ ਭਵਿੱਖ ਸਮਝਾ ਦਿੰਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਐਨਜ਼ਵਰਥ ਦਾ ਨਿਰੀਖਣ",
+            "body": [
+              "ਐਨਜ਼ਵਰਥ ਨੇ ਵੇਖਿਆ ਕਿ ਨਿੱਕੇ ਬੱਚੇ ਖੋਜਣ ਲਈ ਦੇਖਭਾਲ ਕਰਨ ਵਾਲੇ ਨੂੰ ਸੁਰੱਖਿਅਤ ਆਧਾਰ ਕਿਵੇਂ ਬਣਾਉਂਦੇ ਅਤੇ ਨਿਸ਼ਚਿਤ ਹਾਲਾਤ ਵਿੱਚ ਵਿਛੋੜੇ ਤੇ ਮੁੜ ਮਿਲਣ ਨੂੰ ਕਿਵੇਂ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਉਸ ਦੇ ੧੯੭੯ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਸਟ੍ਰੇਂਜ ਸਿਚੁਏਸ਼ਨ ਦੇ ਸੁਰੱਖਿਅਤ, ਟਾਲਣ ਵਾਲੇ ਅਤੇ ਵਿਰੋਧੀ ਢੰਗ ਹਨ। ਇਹ ਖ਼ਾਸ ਨਿਰੀਖਣ ਅਤੇ ਰਿਸ਼ਤੇ ਦੇ ਢੰਗ ਹਨ, ਨੈਤਿਕ ਦਰਜੇ ਜਾਂ ਵੱਡੇ ਵਿਅਕਤੀ ਦੇ ਪ੍ਰੇਮ-ਸਾਥੀ ਦੇ ਸਿੱਧੇ ਵੇਰਵੇ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਔਖਿਆਈ ਆਪਣੇ ਆਪ ਵਿਕਾਰ ਨਹੀਂ",
+            "body": [
+              "ਨਾਈਸ ਲਗਾਵ ਦੀਆਂ ਔਖਿਆਈਆਂ ਅਤੇ ਨਿਦਾਨ ਕੀਤੇ ਵਿਕਾਰਾਂ ਦਾ ਫ਼ਰਕ ਕਰਦਾ ਅਤੇ ਢੁਕਵਾਂ ਮੁਲਾਂਕਣ ਮੰਗਦਾ ਹੈ। ਇਹ ਮਾਰਗਦਰਸ਼ਨ ਖ਼ਾਸ ਬੱਚਿਆਂ ਦੀ ਦੇਖਭਾਲ ਵਾਲੇ ਸਮੂਹਾਂ ਲਈ ਹੈ, ਸਭ ਦੇ ਰਿਸ਼ਤਿਆਂ ਦਾ ਕਵਿਜ਼ ਨਹੀਂ। ਭਰੋਸਾ ਚਾਹੁੰਦੇ ਬੱਚੇ ਜਾਂ ਦੇਰ ਨਾਲ ਜਵਾਬ ਆਉਣ ਤੋਂ ਖਿਝਦੇ ਵੱਡੇ ਦਾ ਇਕੱਲੀ ਗੱਲ ਤੋਂ ਨਿਦਾਨ ਨਹੀਂ ਹੁੰਦਾ। ਪਹਿਲਾਂ ਲੋੜਾਂ ਅਤੇ ਹਾਲਾਤ ਸਮਝੋ, ਫਿਰ ਵਿਆਖਿਆ ਬਾਰੇ ਸੋਚੋ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish a pattern from a destiny",
+            "body": [
+              "Imagine someone who seeks help readily with one trusted person but becomes guarded in another relationship. A single global label would hide that difference. Ask about the situation, the relationship, the available support and what happened over time. A historical framework can organize questions; it cannot supply missing observations or prove a fixed life story."
+            ]
+          },
+          {
+            "heading": "Read family history without assigning blame",
+            "body": [
+              "Research can explore how caregiving and circumstances relate to later outcomes, but an individual story needs more than one cause. Illness, resources, separation, culture and changing relationships may matter. For an ordinary conversation, name a present need and a possible response. Avoid reconstructing a childhood or blaming a parent from one adult behavior."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਢੰਗ ਅਤੇ ਕਿਸਮਤ ਦਾ ਫ਼ਰਕ",
+            "body": [
+              "ਮੰਨੋ ਕੋਈ ਇੱਕ ਭਰੋਸੇਯੋਗ ਵਿਅਕਤੀ ਤੋਂ ਆਸਾਨੀ ਨਾਲ ਮਦਦ ਮੰਗਦਾ ਹੈ, ਪਰ ਹੋਰ ਰਿਸ਼ਤੇ ਵਿੱਚ ਸਾਵਧਾਨ ਰਹਿੰਦਾ ਹੈ। ਇੱਕੋ ਵਿਆਪਕ ਲੇਬਲ ਇਹ ਫ਼ਰਕ ਲੁਕਾ ਦੇਵੇਗਾ। ਹਾਲਾਤ, ਰਿਸ਼ਤੇ, ਮਿਲਦੇ ਸਹਾਰੇ ਅਤੇ ਸਮੇਂ ਨਾਲ ਵਾਪਰੀ ਗੱਲ ਬਾਰੇ ਪੁੱਛੋ। ਇਤਿਹਾਸਕ ਢਾਂਚਾ ਸਵਾਲ ਸਜਾ ਸਕਦਾ ਹੈ; ਗ਼ਾਇਬ ਨਿਰੀਖਣ ਭਰ ਨਹੀਂ ਸਕਦਾ ਜਾਂ ਪੱਕੀ ਜੀਵਨ ਕਹਾਣੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਪਰਿਵਾਰਕ ਇਤਿਹਾਸ ਬਿਨਾਂ ਦੋਸ਼ ਲਗਾਏ ਪੜ੍ਹੋ",
+            "body": [
+              "ਖੋਜ ਦੇਖਭਾਲ ਅਤੇ ਹਾਲਾਤ ਦਾ ਬਾਅਦ ਦੇ ਨਤੀਜਿਆਂ ਨਾਲ ਰਿਸ਼ਤਾ ਪਰਖ ਸਕਦੀ ਹੈ, ਪਰ ਇਕੱਲੇ ਮਨੁੱਖ ਦੀ ਕਹਾਣੀ ਇੱਕ ਕਾਰਨ ਤੋਂ ਵੱਡੀ ਹੁੰਦੀ ਹੈ। ਬਿਮਾਰੀ, ਸਰੋਤ, ਵਿਛੋੜਾ, ਸਭਿਆਚਾਰ ਅਤੇ ਬਦਲਦੇ ਰਿਸ਼ਤੇ ਮਹੱਤਵ ਰੱਖ ਸਕਦੇ ਹਨ। ਆਮ ਗੱਲਬਾਤ ਵਿੱਚ ਅੱਜ ਦੀ ਲੋੜ ਅਤੇ ਸੰਭਵ ਜਵਾਬ ਦੱਸੋ। ਇੱਕ ਵੱਡੇ ਦੇ ਵਿਹਾਰ ਤੋਂ ਬਚਪਨ ਦੀ ਕਹਾਣੀ ਬਣਾਉਣ ਜਾਂ ਮਾਪੇ ਨੂੰ ਦੋਸ਼ ਦੇਣ ਤੋਂ ਬਚੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Nisha becomes worried when a friend cancels. Instead of announcing an anxious attachment style, she asks whether another meeting is possible and explains that advance notice helps. The friend gives a practical reason for cancelling. Their next step concerns communication and reliability, not a diagnosis of either person's childhood.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਦੋਸਤ ਮੁਲਾਕਾਤ ਰੱਦ ਕਰੇ ਤਾਂ ਨਿਸ਼ਾ ਚਿੰਤਿਤ ਹੁੰਦੀ ਹੈ। ਚਿੰਤਾਜਨਕ ਲਗਾਵ-ਕਿਸਮ ਦਾ ਐਲਾਨ ਕਰਨ ਦੀ ਥਾਂ ਉਹ ਹੋਰ ਸਮਾਂ ਪੁੱਛਦੀ ਅਤੇ ਦੱਸਦੀ ਹੈ ਕਿ ਪਹਿਲਾਂ ਸੂਚਨਾ ਮਿਲਣੀ ਮਦਦ ਕਰਦੀ ਹੈ। ਦੋਸਤ ਰੱਦ ਕਰਨ ਦਾ ਅਮਲੀ ਕਾਰਨ ਦੱਸਦਾ ਹੈ। ਅਗਲਾ ਕਦਮ ਗੱਲਬਾਤ ਅਤੇ ਭਰੋਸੇਯੋਗਤਾ ਬਾਰੇ ਹੈ, ਕਿਸੇ ਦੇ ਬਚਪਨ ਦੇ ਨਿਦਾਨ ਬਾਰੇ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Optional: for a fictional relationship moment, write the observable event, the person's stated need and one respectful request. Leave childhood causes undecided. Do not recreate separation tests with children."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਬਣਾਏ ਰਿਸ਼ਤੇ ਦੇ ਪਲ ਲਈ ਦਿੱਸਦੀ ਘਟਨਾ, ਵਿਅਕਤੀ ਦੀ ਦੱਸੀ ਲੋੜ ਅਤੇ ਇੱਕ ਆਦਰਭਰੀ ਬੇਨਤੀ ਲਿਖੋ। ਬਚਪਨ ਦੇ ਕਾਰਨ ਤੈਅ ਨਾ ਕਰੋ। ਬੱਚਿਆਂ ਨਾਲ ਵਿਛੋੜੇ ਦੇ ਟੈਸਟ ਨਾ ਦੁਹਰਾਓ।"
+        ]
+      },
+      "limits": {
+        "en": "A selective historical guide, not an attachment assessment or a complete account of later research. Infant observations, adult attachment measures and attachment disorders are not interchangeable. This original reflection does not classify a reader, partner or child.",
+        "pa": "ਇਹ ਚੁਣਿਆ ਇਤਿਹਾਸਕ ਪਾਠ ਹੈ, ਲਗਾਵ ਦਾ ਮੁਲਾਂਕਣ ਜਾਂ ਬਾਅਦ ਦੀ ਸਾਰੀ ਖੋਜ ਦਾ ਵੇਰਵਾ ਨਹੀਂ। ਬੱਚਿਆਂ ਦੇ ਨਿਰੀਖਣ, ਵੱਡਿਆਂ ਦੇ ਲਗਾਵ ਦੇ ਮਾਪ ਅਤੇ ਲਗਾਵ ਵਿਕਾਰ ਇੱਕੋ ਨਹੀਂ। ਇਹ ਮੂਲ ਚਿੰਤਨ ਪਾਠਕ, ਸਾਥੀ ਜਾਂ ਬੱਚੇ ਨੂੰ ਸ਼੍ਰੇਣੀ ਨਹੀਂ ਦਿੰਦਾ।"
+      },
+      "sources": [
+        "eh-bowlby-1958",
+        "eh-ainsworth-1979",
+        "eh-nice-attachment"
+      ],
+      "related": [
+        "theme-attachment",
+        "trauma-relationships",
+        "personality-foundations",
+        "theme-boundaries-repair"
+      ]
+    }
+  ]
+}

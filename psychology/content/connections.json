@@ -1,0 +1,1158 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "connections",
+  "sources": [
+    {
+      "id": "cx-shabados-sggs",
+      "title": "Guru Granth Sahib — Shabad OS original-text edition, database 5.0.0-next.0",
+      "url": "https://registry.npmjs.org/@shabados%2fdatabase/5.0.0-next.0",
+      "kind": "scripture-original",
+      "checked": "2026-11-28",
+      "note": "The repository's source ledger, pinned SGGS manifest and six complete original-text units were inspected. Raw manifest/chunk digests and the complete-unit JSON digests were checked. The link identifies the publisher's package release; the stored original rows and full-context reader links supply the passages. Provider punctuation and source-reported authorship/Ang locators are retained. This is named digital-edition verification, not independent printed collation or approval of the new editorial comparisons. No modern translation or commentary is copied."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "connection-ego-defenses",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Ego and defenses: what am I protecting?",
+        "pa": "ਈਗੋ ਅਤੇ ਬਚਾਅ ਦੇ ਢੰਗ: ਮੈਂ ਕਿਸ ਦੀ ਰੱਖਿਆ ਕਰ ਰਿਹਾ ਜਾਂ ਰਹੀ ਹਾਂ?"
+      },
+      "summary": {
+        "en": "Compare a psychological model, AA's continuing inventory, Jung's shadow and a Gurbani passage on haumai while keeping their meanings distinct.",
+        "pa": "ਮਨੋਵਿਗਿਆਨਕ ਮਾਡਲ, AA ਦੀ ਜਾਰੀ ਸਵੈ-ਪੜਤਾਲ, ਯੁੰਗ ਦੇ ਸ਼ੈਡੋ ਅਤੇ ਹਉਮੈ ਬਾਰੇ ਗੁਰਬਾਣੀ ਦੇ ਪਾਠ ਦੀ ਤੁਲਨਾ ਕਰੋ, ਪਰ ਉਨ੍ਹਾਂ ਦੇ ਅਰਥ ਵੱਖਰੇ ਰੱਖੋ।"
+      },
+      "tags": [
+        "connections",
+        "ego",
+        "defenses",
+        "haumai",
+        "Jung",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "A correction can feel like a threat to the person we want to be. We may explain too quickly, dismiss the speaker or shift blame. Start with the observable response and its consequences. A word such as defense can open a question; it cannot reveal another person's hidden motive.",
+          "These four perspectives offer different questions: how the response works, what conduct needs review, what we have difficulty acknowledging, and how life is oriented toward the Guru's Shabad. This comparison is an original learning exercise."
+        ],
+        "pa": [
+          "ਕੋਈ ਸੋਧ ਉਸ ਪਛਾਣ ਲਈ ਖ਼ਤਰਾ ਲੱਗ ਸਕਦੀ ਹੈ ਜੋ ਅਸੀਂ ਆਪਣੇ ਬਾਰੇ ਬਣਾਈ ਹੋਈ ਹੈ। ਅਸੀਂ ਛੇਤੀ ਸਫ਼ਾਈ ਦੇ ਸਕਦੇ ਹਾਂ, ਗੱਲ ਕਰਨ ਵਾਲੇ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦੇ ਹਾਂ ਜਾਂ ਦੋਸ਼ ਹੋਰ ਪਾਸੇ ਪਾ ਸਕਦੇ ਹਾਂ। ਪਹਿਲਾਂ ਦਿੱਸਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਅਤੇ ਉਸ ਦੇ ਨਤੀਜੇ ਵੇਖੋ। ਬਚਾਅ-ਢੰਗ ਵਰਗਾ ਸ਼ਬਦ ਸਵਾਲ ਖੋਲ੍ਹ ਸਕਦਾ ਹੈ; ਇਹ ਕਿਸੇ ਹੋਰ ਦੇ ਲੁਕੇ ਮਨੋਰਥ ਨੂੰ ਪੜ੍ਹ ਨਹੀਂ ਸਕਦਾ।",
+          "ਇਨ੍ਹਾਂ ਚਾਰ ਪਹੁੰਚਾਂ ਦੇ ਸਵਾਲ ਵੱਖ ਹਨ: ਪ੍ਰਤੀਕਿਰਿਆ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਕਿਹੜੇ ਆਚਰਨ ਦੀ ਪੜਤਾਲ ਚਾਹੀਦੀ ਹੈ, ਅਸੀਂ ਕਿਹੜੀ ਗੱਲ ਮੰਨਣ ਤੋਂ ਹਿਚਕਦੇ ਹਾਂ, ਅਤੇ ਜੀਵਨ ਨੂੰ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਤੋਂ ਕਿਹੜੀ ਦਿਸ਼ਾ ਮਿਲਦੀ ਹੈ। ਇਹ ਤੁਲਨਾ ਸਿੱਖਣ ਲਈ ਲਿਖਿਆ ਮੌਲਿਕ ਅਭਿਆਸ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Clinical psychology · a theoretical model",
+            "body": [
+              "In psychodynamic language, ego concerns functions that negotiate demands and reality. Defense mechanisms describe ways of managing difficult feelings or conflicts, sometimes outside awareness. The model is broader than arrogance. An explanation may protect someone from embarrassment, but a single conversation cannot establish an unconscious mechanism or a personality disorder."
+            ]
+          },
+          {
+            "heading": "AA · continuing personal inventory",
+            "body": [
+              "Step Ten gives ongoing review a place in recovery: notice conduct, acknowledge an error and consider the next responsible action. In this comparison, the useful question is specific: what did I say or do? Inventory does not grant access to someone else's motives, and it need not become a verdict that everything about me is defective."
+            ]
+          },
+          {
+            "heading": "Author perspective · Jung's shadow",
+            "body": [
+              "Jung's shadow concerns qualities a person finds difficult to recognise as their own. It can suggest examining a gap between a preferred self-image and actual conduct. Here it remains an interpretive lens. Calling a colleague's complaint projection would close inquiry before checking whether the complaint is accurate."
+            ]
+          },
+          {
+            "heading": "Gurbani · haumai in the complete Salok",
+            "body": [
+              "Guru Angad's Salok on Ang 466 places haumai within questions of action, bondage, Hukam, grace and practising the Guru's Shabad. Keep the closing lines beside the often-isolated disease-and-remedy image. The passage's spiritual horizon is larger than a reaction to criticism; its language is not a clinical classification of a reader."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਇੱਕ ਸਿਧਾਂਤਕ ਮਾਡਲ",
+            "body": [
+              "ਮਨੋਗਤੀ ਦੀ ਭਾਸ਼ਾ ਵਿੱਚ ਈਗੋ ਉਨ੍ਹਾਂ ਸਮਰੱਥਾਵਾਂ ਨਾਲ ਸੰਬੰਧਤ ਹੈ ਜੋ ਮੰਗਾਂ ਅਤੇ ਹਕੀਕਤ ਵਿਚਕਾਰ ਤਾਲਮੇਲ ਕਰਦੀਆਂ ਹਨ। ਬਚਾਅ-ਢੰਗ ਔਖੀਆਂ ਭਾਵਨਾਵਾਂ ਜਾਂ ਟਕਰਾਵਾਂ ਨੂੰ ਸੰਭਾਲਣ ਦੇ ਤਰੀਕੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਕਈ ਵਾਰ ਇਹ ਸਚੇਤ ਜਾਣਕਾਰੀ ਤੋਂ ਬਾਹਰ ਹੁੰਦੇ ਹਨ। ਇਹ ਮਾਡਲ ਸਿਰਫ਼ ਹੰਕਾਰ ਬਾਰੇ ਨਹੀਂ ਹੈ। ਸਫ਼ਾਈ ਦੇਣਾ ਸ਼ਰਮਿੰਦਗੀ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ, ਪਰ ਇੱਕ ਗੱਲਬਾਤ ਤੋਂ ਅਚੇਤ ਢੰਗ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਵਿਕਾਰ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ।"
+            ]
+          },
+          {
+            "heading": "AA · ਜਾਰੀ ਸਵੈ-ਪੜਤਾਲ",
+            "body": [
+              "ਦਸਵਾਂ ਕਦਮ ਰਿਕਵਰੀ ਵਿੱਚ ਨਿਰੰਤਰ ਪੜਤਾਲ ਲਈ ਥਾਂ ਰੱਖਦਾ ਹੈ: ਆਚਰਨ ਵੇਖਣਾ, ਗ਼ਲਤੀ ਮੰਨਣੀ ਅਤੇ ਅਗਲਾ ਜ਼ਿੰਮੇਵਾਰ ਕੰਮ ਸੋਚਣਾ। ਇਸ ਤੁਲਨਾ ਵਿੱਚ ਲਾਭਦਾਇਕ ਸਵਾਲ ਖ਼ਾਸ ਹੈ: ਮੈਂ ਕੀ ਕਿਹਾ ਜਾਂ ਕੀਤਾ? ਸਵੈ-ਪੜਤਾਲ ਕਿਸੇ ਹੋਰ ਦੇ ਮਨੋਰਥ ਜਾਣਨ ਦਾ ਹੱਕ ਨਹੀਂ ਦਿੰਦੀ। ਇਸ ਨੂੰ ਇਹ ਫ਼ੈਸਲਾ ਬਣਾਉਣ ਦੀ ਵੀ ਲੋੜ ਨਹੀਂ ਕਿ ਮੇਰੇ ਅੰਦਰ ਸਭ ਕੁਝ ਹੀ ਖ਼ਰਾਬ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕ ਦੀ ਪਹੁੰਚ · ਯੁੰਗ ਦਾ ਸ਼ੈਡੋ",
+            "body": [
+              "ਯੁੰਗ ਦਾ ਸ਼ੈਡੋ ਉਨ੍ਹਾਂ ਗੁਣਾਂ ਨਾਲ ਜੁੜਿਆ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਆਪਣਾ ਮੰਨਣਾ ਮਨੁੱਖ ਲਈ ਔਖਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਰਾਹੀਂ ਪਸੰਦੀਦਾ ਸਵੈ-ਚਿੱਤਰ ਅਤੇ ਅਸਲ ਆਚਰਨ ਵਿਚਕਾਰ ਫ਼ਰਕ ਵੇਖਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਇੱਥੇ ਇਹ ਵਿਆਖਿਆ ਦੀ ਇੱਕ ਨਜ਼ਰ ਹੀ ਹੈ। ਸਾਥੀ ਦੀ ਸ਼ਿਕਾਇਤ ਨੂੰ ਪ੍ਰੋਜੈਕਸ਼ਨ ਆਖ ਦੇਣਾ, ਉਸ ਸ਼ਿਕਾਇਤ ਦੀ ਸੱਚਾਈ ਜਾਂਚਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਪੁੱਛਗਿੱਛ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਪੂਰੇ ਸਲੋਕ ਵਿੱਚ ਹਉਮੈ",
+            "body": [
+              "ਅੰਗ ੪੬੬ ਉੱਤੇ ਗੁਰੂ ਅੰਗਦ ਸਾਹਿਬ ਦਾ ਸਲੋਕ ਹਉਮੈ ਨੂੰ ਕਰਮ, ਬੰਧਨ, ਹੁਕਮ, ਕਿਰਪਾ ਅਤੇ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਕਮਾਉਣ ਦੇ ਸਵਾਲਾਂ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਰੋਗ ਅਤੇ ਦਾਰੂ ਦੀ ਅਕਸਰ ਵੱਖਰੀ ਦਿੱਤੀ ਜਾਂਦੀ ਮਿਸਾਲ ਨਾਲ ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਵੀ ਪੜ੍ਹੋ। ਪਾਠ ਦਾ ਆਤਮਕ ਦਾਇਰਾ ਆਲੋਚਨਾ ਉੱਤੇ ਹੋਣ ਵਾਲੀ ਇੱਕ ਪ੍ਰਤੀਕਿਰਿਆ ਤੋਂ ਵੱਡਾ ਹੈ; ਇਸ ਦੀ ਬੋਲੀ ਪਾਠਕ ਦਾ ਕਲੀਨਿਕਲ ਵਰਗੀਕਰਨ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "Haumai, a psychological ego, Jung's shadow and AA's inventory are not interchangeable names for one mechanism. The first belongs to Gurbani's spiritual teaching; the second and third come from different psychological theories; inventory is a recovery practice. A responsible comparison can ask whether I am willing to learn while leaving their accounts of the self, authority and change distinct."
+            ]
+          },
+          {
+            "heading": "Read the context, then test a modest claim",
+            "body": [
+              "Open the complete Salok and identify what its ending adds to the focus lines. Then read the linked definition of defense and the Step Ten companion. For an ordinary disagreement, separate three things: the correction, the story I told myself, and my reply. If the correction was unfair, acknowledging my reply does not require accepting the accusation."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "ਹਉਮੈ, ਮਨੋਵਿਗਿਆਨਕ ਈਗੋ, ਯੁੰਗ ਦਾ ਸ਼ੈਡੋ ਅਤੇ AA ਦੀ ਸਵੈ-ਪੜਤਾਲ ਇੱਕੋ ਪ੍ਰਕਿਰਿਆ ਦੇ ਬਦਲਵੇਂ ਨਾਮ ਨਹੀਂ ਹਨ। ਪਹਿਲੀ ਗੁਰਬਾਣੀ ਦੀ ਆਤਮਕ ਸਿੱਖਿਆ ਵਿੱਚ ਆਉਂਦੀ ਹੈ; ਦੂਜੀ ਅਤੇ ਤੀਜੀ ਵੱਖਰੇ ਮਨੋਵਿਗਿਆਨਕ ਸਿਧਾਂਤਾਂ ਤੋਂ ਹਨ; ਸਵੈ-ਪੜਤਾਲ ਰਿਕਵਰੀ ਦਾ ਅਭਿਆਸ ਹੈ। ਜ਼ਿੰਮੇਵਾਰ ਤੁਲਨਾ ਇਹ ਪੁੱਛ ਸਕਦੀ ਹੈ ਕਿ ਕੀ ਮੈਂ ਸਿੱਖਣ ਲਈ ਤਿਆਰ ਹਾਂ, ਪਰ ਆਪੇ, ਅਧਿਕਾਰ ਅਤੇ ਬਦਲਾਅ ਬਾਰੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਮਝਾਂ ਨੂੰ ਵੱਖ ਰੱਖਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸੰਦਰਭ ਪੜ੍ਹੋ, ਫਿਰ ਇੱਕ ਛੋਟੀ ਗੱਲ ਪਰਖੋ",
+            "body": [
+              "ਪੂਰਾ ਸਲੋਕ ਖੋਲ੍ਹੋ ਅਤੇ ਵੇਖੋ ਕਿ ਉਸ ਦਾ ਅੰਤ ਚੁਣੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਕੀ ਜੋੜਦਾ ਹੈ। ਫਿਰ ਬਚਾਅ-ਢੰਗ ਦੀ ਜੁੜੀ ਪਰਿਭਾਸ਼ਾ ਅਤੇ ਦਸਵੇਂ ਕਦਮ ਦਾ ਸਾਥੀ ਪਾਠ ਪੜ੍ਹੋ। ਕਿਸੇ ਆਮ ਅਸਹਿਮਤੀ ਵਿੱਚ ਤਿੰਨ ਗੱਲਾਂ ਵੱਖ ਕਰੋ: ਕੀ ਸੋਧ ਦੱਸੀ ਗਈ, ਮੈਂ ਆਪਣੇ ਮਨ ਵਿੱਚ ਕੀ ਕਹਾਣੀ ਬਣਾਈ ਅਤੇ ਮੈਂ ਕੀ ਜਵਾਬ ਦਿੱਤਾ। ਜੇ ਆਲੋਚਨਾ ਨਾਜਾਇਜ਼ ਸੀ, ਆਪਣੇ ਜਵਾਬ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਲਈ ਉਸ ਦੋਸ਼ ਨੂੰ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "A colleague points out a missing page. Aman immediately blames the printer, then notices the page was never attached. Aman can correct the file and say what happened. This does not prove a diagnosis or resolve a spiritual question. It does make one discrepancy between intention and action available for honest review.",
+        "pa": "ਇੱਕ ਸਾਥੀ ਗੁੰਮ ਪੰਨੇ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ। ਅਮਨ ਤੁਰੰਤ ਪ੍ਰਿੰਟਰ ਨੂੰ ਦੋਸ਼ ਦਿੰਦਾ ਹੈ, ਫਿਰ ਵੇਖਦਾ ਹੈ ਕਿ ਪੰਨਾ ਫ਼ਾਈਲ ਨਾਲ ਜੋੜਿਆ ਹੀ ਨਹੀਂ ਸੀ। ਅਮਨ ਫ਼ਾਈਲ ਠੀਕ ਕਰ ਕੇ ਅਸਲ ਗੱਲ ਦੱਸ ਸਕਦਾ ਹੈ। ਇਸ ਨਾਲ ਕੋਈ ਨਿਦਾਨ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਨਾ ਹੀ ਆਤਮਕ ਸਵਾਲ ਹੱਲ ਹੋ ਜਾਂਦਾ ਹੈ। ਪਰ ਇਰਾਦੇ ਅਤੇ ਕਰਮ ਵਿਚਕਾਰ ਇੱਕ ਫ਼ਰਕ ਇਮਾਨਦਾਰ ਪੜਤਾਲ ਲਈ ਸਪਸ਼ਟ ਹੋ ਜਾਂਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a small present-day disagreement, or use the fictional example. Write only what someone could have observed.",
+          "Name one possible feeling without declaring an unconscious motive. What further information might change your interpretation?",
+          "Choose one response within your control: clarify, correct, apologise, set a boundary or leave the question open."
+        ],
+        "pa": [
+          "ਅੱਜਕੱਲ੍ਹ ਦੀ ਕੋਈ ਛੋਟੀ ਅਸਹਿਮਤੀ ਲਓ, ਜਾਂ ਕਲਪਿਤ ਮਿਸਾਲ ਵਰਤੋ। ਸਿਰਫ਼ ਉਹ ਲਿਖੋ ਜੋ ਕੋਈ ਵੇਖ ਜਾਂ ਸੁਣ ਸਕਦਾ ਸੀ।",
+          "ਕਿਸੇ ਅਚੇਤ ਮਨੋਰਥ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਇੱਕ ਸੰਭਾਵੀ ਭਾਵਨਾ ਦਾ ਨਾਮ ਲਓ। ਕਿਹੜੀ ਹੋਰ ਜਾਣਕਾਰੀ ਤੁਹਾਡੀ ਸਮਝ ਬਦਲ ਸਕਦੀ ਹੈ?",
+          "ਆਪਣੇ ਵੱਸ ਵਾਲਾ ਇੱਕ ਜਵਾਬ ਚੁਣੋ: ਗੱਲ ਸਪਸ਼ਟ ਕਰਨੀ, ਗ਼ਲਤੀ ਠੀਕ ਕਰਨੀ, ਮਾਫ਼ੀ ਮੰਗਣੀ, ਹੱਦ ਰੱਖਣੀ ਜਾਂ ਸਵਾਲ ਖੁੱਲ੍ਹਾ ਛੱਡਣਾ।"
+        ]
+      },
+      "limits": {
+        "en": "This comparison does not measure ego, diagnose defenses or identify another person's shadow. Haumai is not a substitute term for a mental disorder. The Gurbani discussion is an editorial reading alongside exact source text; clinical, Punjabi-language and Sikh-specialist approval of this new comparison is not recorded as complete.",
+        "pa": "ਇਹ ਤੁਲਨਾ ਈਗੋ ਨਹੀਂ ਮਾਪਦੀ, ਬਚਾਅ-ਢੰਗਾਂ ਦਾ ਨਿਦਾਨ ਨਹੀਂ ਕਰਦੀ ਅਤੇ ਕਿਸੇ ਹੋਰ ਦਾ ਸ਼ੈਡੋ ਨਹੀਂ ਪਛਾਣਦੀ। ਹਉਮੈ ਮਾਨਸਿਕ ਵਿਕਾਰ ਦਾ ਬਦਲਵਾਂ ਨਾਮ ਨਹੀਂ ਹੈ। ਗੁਰਬਾਣੀ ਦੀ ਚਰਚਾ ਹੂ-ਬ-ਹੂ ਸਰੋਤ-ਪਾਠ ਦੇ ਨਾਲ ਦਿੱਤੀ ਸੰਪਾਦਕੀ ਪੜ੍ਹਤ ਹੈ; ਇਸ ਨਵੀਂ ਤੁਲਨਾ ਦੀ ਕਲੀਨਿਕਲ, ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਸਿੱਖ ਮਾਹਿਰ ਵੱਲੋਂ ਮਨਜ਼ੂਰੀ ਪੂਰੀ ਦਰਜ ਨਹੀਂ ਹੈ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "c-apa-ego",
+        "c-apa-defenses",
+        "r-aa-10",
+        "bx-jung-shadow",
+        "bx-jung-persona"
+      ],
+      "related": [
+        "ego-defenses",
+        "theme-defensiveness",
+        "jung-persona-shadow",
+        "jung-complexes-projection",
+        "aa-10",
+        "connection-shame"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "3FU",
+            "sha256": "fb9775eaff6f51d5010342f02e757569104b666a90d27129c26b6660719922de",
+            "label": {
+              "en": "The complete Salok, including its closing lines",
+              "pa": "ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਸਮੇਤ ਪੂਰਾ ਸਲੋਕ"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "Haumai, grace and practising the Shabad",
+              "pa": "ਹਉਮੈ, ਕਿਰਪਾ ਅਤੇ ਸ਼ਬਦ ਕਮਾਉਣਾ"
+            },
+            "unitId": "3FU",
+            "lineIds": [
+              "8D52",
+              "LW9D",
+              "DKDD"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=466&unit=3FU&line=8D52",
+        "locator": {
+          "en": "Guru Angad · Asa di Var · Pauri 7, second Salok · Ang 466",
+          "pa": "ਗੁਰੂ ਅੰਗਦ ਸਾਹਿਬ · ਆਸਾ ਦੀ ਵਾਰ · ਪਉੜੀ ੭ ਦਾ ਦੂਜਾ ਸਲੋਕ · ਅੰਗ ੪੬੬"
+        }
+      }
+    },
+    {
+      "id": "connection-shame",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Shame, dignity and honest responsibility",
+        "pa": "ਸ਼ਰਮ, ਇੱਜ਼ਤ ਅਤੇ ਇਮਾਨਦਾਰ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "summary": {
+        "en": "Separate a specific wrong from a verdict about the whole person, and compare Brown, AA, clinical distinctions and Gurbani's teaching on humility.",
+        "pa": "ਕਿਸੇ ਖ਼ਾਸ ਗ਼ਲਤੀ ਨੂੰ ਪੂਰੇ ਵਿਅਕਤੀ ਬਾਰੇ ਫ਼ੈਸਲੇ ਤੋਂ ਵੱਖ ਕਰੋ ਅਤੇ ਬ੍ਰਾਊਨ, AA, ਕਲੀਨਿਕਲ ਫ਼ਰਕਾਂ ਅਤੇ ਨਿਮਰਤਾ ਬਾਰੇ ਗੁਰਬਾਣੀ ਦੀ ਸਿੱਖਿਆ ਦੀ ਤੁਲਨਾ ਕਰੋ।"
+      },
+      "tags": [
+        "connections",
+        "shame",
+        "guilt",
+        "dignity",
+        "Brown",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "There is a difference between recognising harm and concluding that one is worthless. The first can lead to a specific response; the second makes the whole self the accused. A careful comparison asks what actually happened, whose responsibility it was, and what dignity requires for everyone involved.",
+          "Humility can include listening and admitting a mistake. It need not mean humiliation, accepting another person's contempt or giving up a boundary. Keep that practical distinction alongside each source's own purpose."
+        ],
+        "pa": [
+          "ਨੁਕਸਾਨ ਪਛਾਣਨ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਕਦਰ ਮੰਨ ਲੈਣ ਵਿੱਚ ਫ਼ਰਕ ਹੈ। ਪਹਿਲੀ ਗੱਲ ਕਿਸੇ ਖ਼ਾਸ ਕਦਮ ਵੱਲ ਲੈ ਜਾ ਸਕਦੀ ਹੈ; ਦੂਜੀ ਵਿੱਚ ਪੂਰਾ ਆਪਾ ਹੀ ਦੋਸ਼ੀ ਬਣ ਜਾਂਦਾ ਹੈ। ਧਿਆਨ ਨਾਲ ਕੀਤੀ ਤੁਲਨਾ ਪੁੱਛਦੀ ਹੈ ਕਿ ਅਸਲ ਵਿੱਚ ਕੀ ਹੋਇਆ, ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਦੀ ਸੀ ਅਤੇ ਹਰ ਸੰਬੰਧਤ ਵਿਅਕਤੀ ਦੀ ਇੱਜ਼ਤ ਲਈ ਕੀ ਲੋੜੀਂਦਾ ਹੈ।",
+          "ਨਿਮਰਤਾ ਵਿੱਚ ਸੁਣਨਾ ਅਤੇ ਗ਼ਲਤੀ ਮੰਨਣਾ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਬੇਇੱਜ਼ਤੀ ਸਹਿਣਾ, ਕਿਸੇ ਹੋਰ ਦੀ ਹਿਕਾਰਤ ਨੂੰ ਸੱਚ ਮੰਨਣਾ ਜਾਂ ਆਪਣੀ ਹੱਦ ਛੱਡ ਦੇਣਾ ਨਹੀਂ ਬਣਦਾ। ਹਰ ਸਰੋਤ ਦੇ ਆਪਣੇ ਮਕਸਦ ਨਾਲ ਇਹ ਵਿਹਾਰਕ ਫ਼ਰਕ ਵੀ ਯਾਦ ਰੱਖੋ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Clinical psychology · shame and guilt",
+            "body": [
+              "A common research distinction concerns focus: shame evaluates the whole self, while guilt concerns a particular action. Actual experiences can overlap, and feeling guilty does not prove responsibility. A clinical discussion asks about circumstances, power, intention and consequences. Someone harmed by another person should not be assigned blame because they feel ashamed."
+            ]
+          },
+          {
+            "heading": "Author perspective · Brené Brown",
+            "body": [
+              "Brown's work on shame, belonging and worthiness invites attention to the fear of being unacceptable to others. The Gifts of Imperfection offers an author framework for living without making worth depend on flawless performance. Here that perspective supports an original question: can I acknowledge an error without making perfection the price of connection?"
+            ]
+          },
+          {
+            "heading": "AA · disclosure with discernment",
+            "body": [
+              "Step Five places an honest account within a recovery relationship. This does not turn public disclosure into a requirement for every reader. Choosing whom to trust, what boundaries apply and whether the setting is appropriate matters. In this comparison, openness means being truthful about a relevant action, not surrendering privacy or confessing harm done to you as your fault."
+            ]
+          },
+          {
+            "heading": "Gurbani · humility and inward conduct",
+            "body": [
+              "Guru Nanak's Salok on Ang 470 contrasts impressive appearance with the substance of conduct. Its image of the tall tree leads into sweetness and humility; the closing lines question bowing when the heart remains otherwise. Reading the whole Salok keeps inward orientation beside outward gestures. It does not supply a psychological scale of shame or personal worth."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਸ਼ਰਮ ਅਤੇ ਦੋਸ਼-ਭਾਵ",
+            "body": [
+              "ਖੋਜ ਵਿੱਚ ਇੱਕ ਆਮ ਫ਼ਰਕ ਧਿਆਨ ਦੇ ਕੇਂਦਰ ਦਾ ਹੈ: ਸ਼ਰਮ ਪੂਰੇ ਆਪੇ ਨੂੰ ਪਰਖਦੀ ਹੈ, ਜਦਕਿ ਦੋਸ਼-ਭਾਵ ਕਿਸੇ ਖ਼ਾਸ ਕਰਮ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਅਸਲ ਅਨੁਭਵ ਮਿਲੇ ਹੋਏ ਵੀ ਹੋ ਸਕਦੇ ਹਨ ਅਤੇ ਦੋਸ਼ੀ ਮਹਿਸੂਸ ਕਰਨਾ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਸਬੂਤ ਨਹੀਂ ਹੈ। ਕਲੀਨਿਕਲ ਗੱਲਬਾਤ ਹਾਲਾਤ, ਤਾਕਤ ਦੇ ਫ਼ਰਕ, ਇਰਾਦੇ ਅਤੇ ਨਤੀਜਿਆਂ ਬਾਰੇ ਪੁੱਛਦੀ ਹੈ। ਕਿਸੇ ਹੋਰ ਤੋਂ ਨੁਕਸਾਨ ਝੱਲਣ ਵਾਲੇ ਨੂੰ ਸਿਰਫ਼ ਸ਼ਰਮ ਮਹਿਸੂਸ ਹੋਣ ਕਰਕੇ ਦੋਸ਼ ਨਹੀਂ ਦਿੱਤਾ ਜਾਣਾ ਚਾਹੀਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕ ਦੀ ਪਹੁੰਚ · ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ",
+            "body": [
+              "ਸ਼ਰਮ, ਆਪਣੇਪਣ ਅਤੇ ਕਦਰ ਬਾਰੇ ਬ੍ਰਾਊਨ ਦਾ ਕੰਮ ਦੂਜਿਆਂ ਵੱਲੋਂ ਕਬੂਲ ਨਾ ਕੀਤੇ ਜਾਣ ਦੇ ਡਰ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ। The Gifts of Imperfection ਮਨੁੱਖ ਦੀ ਕਦਰ ਨੂੰ ਬੇਨੁਕਸ ਕਾਰਗੁਜ਼ਾਰੀ ਨਾਲ ਬੰਨ੍ਹੇ ਬਿਨਾਂ ਜੀਉਣ ਦੀ ਲੇਖਕ-ਪਹੁੰਚ ਦਿੰਦੀ ਹੈ। ਇੱਥੇ ਉਸ ਤੋਂ ਇੱਕ ਮੌਲਿਕ ਸਵਾਲ ਲਿਆ ਗਿਆ ਹੈ: ਕੀ ਮੈਂ ਰਿਸ਼ਤੇ ਲਈ ਸੰਪੂਰਨ ਹੋਣਾ ਸ਼ਰਤ ਬਣਾਏ ਬਿਨਾਂ ਆਪਣੀ ਗ਼ਲਤੀ ਮੰਨ ਸਕਦਾ ਜਾਂ ਸਕਦੀ ਹਾਂ?"
+            ]
+          },
+          {
+            "heading": "AA · ਸੋਚ-ਸਮਝ ਕੇ ਖੁਲਾਸਾ ਕਰਨਾ",
+            "body": [
+              "ਪੰਜਵਾਂ ਕਦਮ ਰਿਕਵਰੀ ਦੇ ਰਿਸ਼ਤੇ ਵਿੱਚ ਇਮਾਨਦਾਰ ਵੇਰਵੇ ਲਈ ਥਾਂ ਬਣਾਉਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਪਾਠਕ ਲਈ ਜਨਤਕ ਖੁਲਾਸਾ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੋ ਜਾਂਦਾ। ਕਿਸ ਉੱਤੇ ਭਰੋਸਾ ਕਰਨਾ, ਕਿਹੜੀਆਂ ਹੱਦਾਂ ਲਾਗੂ ਹਨ ਅਤੇ ਥਾਂ ਢੁਕਵੀਂ ਹੈ ਜਾਂ ਨਹੀਂ—ਇਹ ਗੱਲਾਂ ਮਹੱਤਵ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਤੁਲਨਾ ਵਿੱਚ ਖੁੱਲ੍ਹਾਪਣ ਕਿਸੇ ਸੰਬੰਧਤ ਕਰਮ ਬਾਰੇ ਸੱਚ ਬੋਲਣਾ ਹੈ; ਨਿੱਜਤਾ ਛੱਡਣਾ ਜਾਂ ਆਪਣੇ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਨੂੰ ਆਪਣੀ ਗ਼ਲਤੀ ਮੰਨਣਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਨਿਮਰਤਾ ਅਤੇ ਅੰਦਰਲਾ ਆਚਰਨ",
+            "body": [
+              "ਅੰਗ ੪੭੦ ਉੱਤੇ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਸਲੋਕ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਬਾਹਰੀ ਦਿੱਖ ਅਤੇ ਆਚਰਨ ਦੇ ਅਸਲ ਗੁਣ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦਾ ਹੈ। ਉੱਚੇ ਰੁੱਖ ਦੀ ਮਿਸਾਲ ਤੋਂ ਮਿਠਾਸ ਅਤੇ ਨਿਮਰਤਾ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ; ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਪੁੱਛਦੀਆਂ ਹਨ ਕਿ ਮਨ ਹੋਰ ਪਾਸੇ ਹੋਵੇ ਤਾਂ ਸਿਰ ਨਿਵਾਉਣ ਨਾਲ ਕੀ ਬਣਦਾ ਹੈ। ਪੂਰਾ ਸਲੋਕ ਪੜ੍ਹਨ ਨਾਲ ਬਾਹਰਲੇ ਢੰਗ ਦੇ ਨਾਲ ਅੰਦਰਲੀ ਦਿਸ਼ਾ ਵੀ ਰਹਿੰਦੀ ਹੈ। ਇਹ ਸ਼ਰਮ ਜਾਂ ਮਨੁੱਖ ਦੀ ਕਦਰ ਦਾ ਮਨੋਵਿਗਿਆਨਕ ਪੈਮਾਨਾ ਨਹੀਂ ਦਿੰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "Clinical guilt and shame describe experiences; Brown develops an author framework; AA places honesty within recovery; the Salok speaks within Gurbani's ethical and spiritual teaching. Humility is not simply the opposite of a clinical shame score. These distinctions allow a shared question about truthful conduct without treating suffering, low confidence or abuse as evidence of spiritual failure."
+            ]
+          },
+          {
+            "heading": "Read an action at its proper scale",
+            "body": [
+              "Read the Salok's opening and ending as well as its humility line. Then compare a specific action with a global self-judgment. What evidence would establish responsibility, and what evidence would limit it? Consider a statement that includes both acknowledgement and a boundary: I can correct what I did, and I do not have to accept insults in order to do so."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਦੋਸ਼-ਭਾਵ ਅਤੇ ਸ਼ਰਮ ਅਨੁਭਵਾਂ ਦਾ ਵਰਣਨ ਕਰਦੇ ਹਨ; ਬ੍ਰਾਊਨ ਲੇਖਕ ਦਾ ਵਿਚਾਰ-ਢਾਂਚਾ ਦਿੰਦੀ ਹੈ; AA ਇਮਾਨਦਾਰੀ ਨੂੰ ਰਿਕਵਰੀ ਵਿੱਚ ਰੱਖਦੀ ਹੈ; ਸਲੋਕ ਗੁਰਬਾਣੀ ਦੀ ਨੈਤਿਕ ਅਤੇ ਆਤਮਕ ਸਿੱਖਿਆ ਵਿੱਚ ਬੋਲਦਾ ਹੈ। ਨਿਮਰਤਾ ਸਿਰਫ਼ ਸ਼ਰਮ ਦੇ ਕਿਸੇ ਕਲੀਨਿਕਲ ਅੰਕ ਦਾ ਉਲਟ ਨਹੀਂ ਹੈ। ਇਹ ਫ਼ਰਕ ਦੁੱਖ, ਘੱਟ ਆਤਮ-ਵਿਸ਼ਵਾਸ ਜਾਂ ਦੁਰਵਿਹਾਰ ਨੂੰ ਆਤਮਕ ਨਾਕਾਮੀ ਮੰਨੇ ਬਿਨਾਂ ਸੱਚੇ ਆਚਰਨ ਬਾਰੇ ਸਾਂਝਾ ਸਵਾਲ ਪੁੱਛਣ ਦਿੰਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਕਰਮ ਨੂੰ ਉਸ ਦੇ ਢੁਕਵੇਂ ਪੈਮਾਨੇ ਉੱਤੇ ਵੇਖੋ",
+            "body": [
+              "ਨਿਮਰਤਾ ਵਾਲੀ ਪੰਕਤੀ ਦੇ ਨਾਲ ਸਲੋਕ ਦਾ ਆਰੰਭ ਅਤੇ ਅੰਤ ਵੀ ਪੜ੍ਹੋ। ਫਿਰ ਕਿਸੇ ਖ਼ਾਸ ਕਰਮ ਨੂੰ ਪੂਰੇ ਆਪੇ ਬਾਰੇ ਬਣਾਏ ਫ਼ੈਸਲੇ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖੋ। ਕਿਹੜਾ ਸਬੂਤ ਜ਼ਿੰਮੇਵਾਰੀ ਦੱਸੇਗਾ ਅਤੇ ਕਿਹੜਾ ਉਸ ਦੀ ਹੱਦ ਦੱਸੇਗਾ? ਐਸੀ ਗੱਲ ਸੋਚੋ ਜਿਸ ਵਿੱਚ ਮੰਨਣਾ ਅਤੇ ਹੱਦ ਦੋਵੇਂ ਹੋਣ: ਮੈਂ ਆਪਣਾ ਕੀਤਾ ਠੀਕ ਕਰ ਸਕਦਾ ਜਾਂ ਸਕਦੀ ਹਾਂ, ਅਤੇ ਇਸ ਲਈ ਗਾਲਾਂ ਸਹਿਣੀਆਂ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Meena misses a promised call. One possible response is to decide she is a terrible friend and disappear. Another is to check what happened, acknowledge the missed commitment and ask whether another time would help. If the other person responds with contempt, Meena can keep responsibility for the missed call while setting a limit on that treatment.",
+        "pa": "ਮੀਨਾ ਇੱਕ ਤੈਅ ਕੀਤਾ ਫ਼ੋਨ ਨਹੀਂ ਕਰਦੀ। ਇੱਕ ਜਵਾਬ ਇਹ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਬਹੁਤ ਮਾੜੀ ਦੋਸਤ ਮੰਨ ਕੇ ਪਿੱਛੇ ਹਟ ਜਾਵੇ। ਦੂਜਾ ਇਹ ਹੈ ਕਿ ਕੀ ਹੋਇਆ ਉਹ ਵੇਖੇ, ਵਾਅਦਾ ਪੂਰਾ ਨਾ ਹੋਣਾ ਮੰਨੇ ਅਤੇ ਪੁੱਛੇ ਕਿ ਹੋਰ ਵੇਲੇ ਗੱਲ ਕਰਨੀ ਮਦਦਗਾਰ ਹੋਵੇਗੀ ਜਾਂ ਨਹੀਂ। ਜੇ ਸਾਹਮਣੇ ਵਾਲਾ ਹਿਕਾਰਤ ਨਾਲ ਪੇਸ਼ ਆਵੇ, ਮੀਨਾ ਛੁੱਟੇ ਫ਼ੋਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਂਦਿਆਂ ਵੀ ਉਸ ਵਰਤਾਅ ਦੀ ਹੱਦ ਰੱਖ ਸਕਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use a small fictional mistake if personal reflection feels too exposing. Describe the action without an identity label.",
+          "Write what was within the person's control and what was not. Do not assign blame from the strength of a feeling.",
+          "Name one proportionate repair, one needed boundary and one source of support. Leaving a question unanswered is allowed."
+        ],
+        "pa": [
+          "ਜੇ ਨਿੱਜੀ ਵਿਚਾਰ ਬਹੁਤ ਖੁਲਾਸਾ ਕਰਨ ਵਰਗਾ ਲੱਗੇ ਤਾਂ ਛੋਟੀ ਕਲਪਿਤ ਗ਼ਲਤੀ ਵਰਤੋ। ਪਛਾਣ ਦਾ ਲੇਬਲ ਲਗਾਏ ਬਿਨਾਂ ਕਰਮ ਦੱਸੋ।",
+          "ਲਿਖੋ ਕਿ ਵਿਅਕਤੀ ਦੇ ਵੱਸ ਵਿੱਚ ਕੀ ਸੀ ਅਤੇ ਕੀ ਨਹੀਂ ਸੀ। ਭਾਵਨਾ ਦੀ ਤੀਬਰਤਾ ਤੋਂ ਦੋਸ਼ ਦਾ ਫ਼ੈਸਲਾ ਨਾ ਕਰੋ।",
+          "ਇੱਕ ਢੁਕਵਾਂ ਸੁਧਾਰ, ਇੱਕ ਲੋੜੀਂਦੀ ਹੱਦ ਅਤੇ ਸਹਿਯੋਗ ਦਾ ਇੱਕ ਸਰੋਤ ਸੋਚੋ। ਸਵਾਲ ਦਾ ਜਵਾਬ ਨਾ ਦੇਣਾ ਵੀ ਮਨਜ਼ੂਰ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "The common shame/guilt distinction is a teaching aid, not a diagnostic test. Privacy, consent and safety remain relevant to disclosure. No reader is asked to prove humility through humiliation. The new comparison is AI-assisted editorial material; the source wording and its full context remain separate from these applications.",
+        "pa": "ਸ਼ਰਮ ਅਤੇ ਦੋਸ਼-ਭਾਵ ਦਾ ਆਮ ਫ਼ਰਕ ਸਿੱਖਣ ਦੀ ਸਹਾਇਤਾ ਹੈ, ਨਿਦਾਨ ਦੀ ਜਾਂਚ ਨਹੀਂ। ਖੁਲਾਸੇ ਵਿੱਚ ਨਿੱਜਤਾ, ਸਹਿਮਤੀ ਅਤੇ ਸੁਰੱਖਿਆ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ। ਕਿਸੇ ਪਾਠਕ ਨੂੰ ਬੇਇੱਜ਼ਤੀ ਸਹਿ ਕੇ ਨਿਮਰਤਾ ਸਾਬਤ ਕਰਨ ਲਈ ਨਹੀਂ ਕਿਹਾ ਜਾਂਦਾ। ਇਹ ਨਵੀਂ ਤੁਲਨਾ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣੀ ਸੰਪਾਦਕੀ ਸਮੱਗਰੀ ਹੈ; ਸਰੋਤ ਦੇ ਸ਼ਬਦ ਅਤੇ ਪੂਰਾ ਸੰਦਰਭ ਇਨ੍ਹਾਂ ਵਰਤੋਂਆਂ ਤੋਂ ਵੱਖ ਰਹਿੰਦੇ ਹਨ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "a-apa-shame-guilt",
+        "a-brown-shame",
+        "bx-brown-gifts",
+        "r-aa-05"
+      ],
+      "related": [
+        "theme-shame-guilt",
+        "author-brene-brown",
+        "book-brown-gifts-imperfection",
+        "aa-05",
+        "theme-self-compassion",
+        "connection-responsibility-repair"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "76A",
+            "sha256": "f251b433ce66b8e571e304f01715151ba30b14459e88ed9ac13bd7a0cc208563",
+            "label": {
+              "en": "The complete Salok, from the tree image to the final question",
+              "pa": "ਰੁੱਖ ਦੀ ਮਿਸਾਲ ਤੋਂ ਅੰਤਲੇ ਸਵਾਲ ਤੱਕ ਪੂਰਾ ਸਲੋਕ"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "Humility, outward gestures and inward conduct",
+              "pa": "ਨਿਮਰਤਾ, ਬਾਹਰਲੇ ਢੰਗ ਅਤੇ ਅੰਦਰਲਾ ਆਚਰਨ"
+            },
+            "unitId": "76A",
+            "lineIds": [
+              "Z0QP",
+              "JPE4",
+              "P659",
+              "8VMU",
+              "MN82"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=470&unit=76A&line=Z0QP",
+        "locator": {
+          "en": "Guru Nanak · Asa di Var · Pauri 14, first Salok · Ang 470",
+          "pa": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ · ਆਸਾ ਦੀ ਵਾਰ · ਪਉੜੀ ੧੪ ਦਾ ਪਹਿਲਾ ਸਲੋਕ · ਅੰਗ ੪੭੦"
+        }
+      }
+    },
+    {
+      "id": "connection-fear-worry",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Fear and worry: uncertainty, support and choice",
+        "pa": "ਡਰ ਅਤੇ ਚਿੰਤਾ: ਅਨਿਸ਼ਚਿਤਤਾ, ਸਹਿਯੋਗ ਅਤੇ ਚੋਣ"
+      },
+      "summary": {
+        "en": "Compare clinical attention to anxiety, AA's fear inventory, Brown's emotional language and a Salok on impermanence without treating worry as a failure of faith.",
+        "pa": "ਚਿੰਤਾ ਬਾਰੇ ਕਲੀਨਿਕਲ ਸਮਝ, AA ਦੀ ਡਰ-ਪੜਤਾਲ, ਬ੍ਰਾਊਨ ਦੀ ਭਾਵਨਾਤਮਕ ਭਾਸ਼ਾ ਅਤੇ ਅਸਥਿਰਤਾ ਬਾਰੇ ਸਲੋਕ ਦੀ ਤੁਲਨਾ ਕਰੋ; ਚਿੰਤਾ ਨੂੰ ਵਿਸ਼ਵਾਸ ਦੀ ਨਾਕਾਮੀ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "connections",
+        "fear",
+        "worry",
+        "uncertainty",
+        "Brown",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "Uncertainty can produce a stream of predictions: something will go wrong, I will be unable to cope, or I must obtain an answer now. Begin by distinguishing the present situation from the future story. A real danger needs practical attention; an unanswered question does not become certain because it feels urgent.",
+          "The comparison asks what support and action are available while uncertainty remains. It does not require a person to eliminate fear before seeking help, making a decision or taking part in spiritual life."
+        ],
+        "pa": [
+          "ਅਨਿਸ਼ਚਿਤਤਾ ਵਿੱਚ ਅੰਦਾਜ਼ਿਆਂ ਦੀ ਲੜੀ ਚੱਲ ਸਕਦੀ ਹੈ: ਕੁਝ ਮਾੜਾ ਹੋਵੇਗਾ, ਮੈਂ ਸੰਭਾਲ ਨਹੀਂ ਸਕਾਂਗਾ ਜਾਂ ਸਕਾਂਗੀ, ਜਾਂ ਹੁਣੇ ਹੀ ਜਵਾਬ ਲੈਣਾ ਪਵੇਗਾ। ਮੌਜੂਦਾ ਹਾਲਤ ਅਤੇ ਭਵਿੱਖ ਦੀ ਕਹਾਣੀ ਨੂੰ ਵੱਖ ਕਰਨ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਅਸਲ ਖ਼ਤਰੇ ਨੂੰ ਵਿਹਾਰਕ ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ; ਬੇਜਵਾਬ ਸਵਾਲ ਸਿਰਫ਼ ਜ਼ਰੂਰੀ ਮਹਿਸੂਸ ਹੋਣ ਕਰਕੇ ਪੱਕੀ ਗੱਲ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।",
+          "ਇਹ ਤੁਲਨਾ ਪੁੱਛਦੀ ਹੈ ਕਿ ਅਨਿਸ਼ਚਿਤਤਾ ਰਹਿੰਦੇ ਹੋਏ ਕਿਹੜਾ ਸਹਿਯੋਗ ਅਤੇ ਕਿਹੜਾ ਕਦਮ ਸੰਭਵ ਹੈ। ਮਦਦ ਲੈਣ, ਫ਼ੈਸਲਾ ਕਰਨ ਜਾਂ ਆਤਮਕ ਜੀਵਨ ਵਿੱਚ ਹਿੱਸਾ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਡਰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਿਟਾਉਣਾ ਇਸ ਦੀ ਸ਼ਰਤ ਨਹੀਂ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Clinical psychology · anxiety in context",
+            "body": [
+              "Anxiety can involve bodily sensations, anticipation, difficulty concentrating and avoidance. Assessment considers how long difficulties last, their effects on life and other possible explanations. The question is more specific than whether someone worries too much. If anxiety is persistent or disruptive, professional support can help identify appropriate care rather than turning this comparison into a self-diagnosis."
+            ]
+          },
+          {
+            "heading": "AA · examining fear within recovery",
+            "body": [
+              "AA's inventory discusses fear within a programme for recovery from alcohol problems. It invites examination of the fears influencing conduct and the limits of trying to manage everything alone. That can prompt a question about appropriate support. It does not establish that anxiety disorders arise from deficient faith, or that every person should adopt AA's spiritual vocabulary."
+            ]
+          },
+          {
+            "heading": "Author perspective · Brown's emotional language",
+            "body": [
+              "Atlas of the Heart explores naming emotional experiences and connecting with other people. Used modestly, this author perspective invites a more precise description than simply saying everything is wrong. A person might distinguish uncertainty about an outcome from disappointment that has already happened. Naming is an aid to communication, not proof that an interpretation is correct or that distress will disappear."
+            ]
+          },
+          {
+            "heading": "Gurbani · the complete Salok on impermanence",
+            "body": [
+              "Guru Tegh Bahadur's Salok 51 on Ang 1429 places worry beside the world's impermanence. Its second line is essential to the first: the passage concerns the condition of a world in which no one remains permanently. Read both lines as a spiritual teaching, not as an instruction that a frightened person should be able to switch off symptoms."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਸੰਦਰਭ ਵਿੱਚ ਚਿੰਤਾ",
+            "body": [
+              "ਚਿੰਤਾ ਵਿੱਚ ਸਰੀਰਕ ਅਹਿਸਾਸ, ਅੱਗੇ ਕੀ ਹੋਵੇਗਾ ਇਸ ਦੀ ਫ਼ਿਕਰ, ਧਿਆਨ ਦੀ ਔਖ ਅਤੇ ਟਾਲਣਾ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਜਾਂਚ ਵੇਖਦੀ ਹੈ ਕਿ ਮੁਸ਼ਕਲਾਂ ਕਿੰਨੇ ਸਮੇਂ ਤੋਂ ਹਨ, ਜੀਵਨ ਉੱਤੇ ਕੀ ਅਸਰ ਹੈ ਅਤੇ ਹੋਰ ਕਿਹੜੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਸਵਾਲ ਸਿਰਫ਼ ਇਹ ਨਹੀਂ ਕਿ ਕੋਈ ਬਹੁਤ ਫ਼ਿਕਰ ਕਰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਚਿੰਤਾ ਲੰਮੀ ਚੱਲੇ ਜਾਂ ਜੀਵਨ ਵਿੱਚ ਰੁਕਾਵਟ ਬਣੇ ਤਾਂ ਪੇਸ਼ੇਵਰ ਸਹਿਯੋਗ ਢੁਕਵੀਂ ਸੰਭਾਲ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ; ਇਹ ਤੁਲਨਾ ਸਵੈ-ਨਿਦਾਨ ਨਹੀਂ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "AA · ਰਿਕਵਰੀ ਦੇ ਅੰਦਰ ਡਰ ਦੀ ਪੜਤਾਲ",
+            "body": [
+              "AA ਦੀ ਸਵੈ-ਪੜਤਾਲ ਸ਼ਰਾਬ-ਸੰਬੰਧੀ ਮੁਸ਼ਕਲਾਂ ਤੋਂ ਰਿਕਵਰੀ ਦੇ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਡਰ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇਹ ਆਚਰਨ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਵਾਲੇ ਡਰਾਂ ਅਤੇ ਸਭ ਕੁਝ ਇਕੱਲੇ ਸੰਭਾਲਣ ਦੀਆਂ ਹੱਦਾਂ ਨੂੰ ਵੇਖਣ ਲਈ ਕਹਿੰਦੀ ਹੈ। ਇਸ ਤੋਂ ਢੁਕਵੇਂ ਸਹਿਯੋਗ ਬਾਰੇ ਸਵਾਲ ਉੱਠ ਸਕਦਾ ਹੈ। ਇਸ ਨਾਲ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਚਿੰਤਾ ਦੇ ਵਿਕਾਰ ਘੱਟ ਵਿਸ਼ਵਾਸ ਕਰਕੇ ਹੁੰਦੇ ਹਨ ਜਾਂ ਹਰ ਵਿਅਕਤੀ ਨੂੰ AA ਦੀ ਆਤਮਕ ਸ਼ਬਦਾਵਲੀ ਅਪਣਾਉਣੀ ਚਾਹੀਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕ ਦੀ ਪਹੁੰਚ · ਬ੍ਰਾਊਨ ਦੀ ਭਾਵਨਾਤਮਕ ਭਾਸ਼ਾ",
+            "body": [
+              "Atlas of the Heart ਭਾਵਨਾਤਮਕ ਅਨੁਭਵਾਂ ਨੂੰ ਨਾਮ ਦੇਣ ਅਤੇ ਦੂਜਿਆਂ ਨਾਲ ਜੁੜਨ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਸੀਮਿਤ ਵਰਤੋਂ ਵਿੱਚ ਇਹ ਲੇਖਕ-ਪਹੁੰਚ ਸਿਰਫ਼ ਸਭ ਕੁਝ ਮਾੜਾ ਆਖਣ ਦੀ ਥਾਂ ਵਧੇਰੇ ਸਪਸ਼ਟ ਵੇਰਵਾ ਲੱਭਣ ਲਈ ਕਹਿੰਦੀ ਹੈ। ਮਨੁੱਖ ਆਉਣ ਵਾਲੇ ਨਤੀਜੇ ਦੀ ਅਨਿਸ਼ਚਿਤਤਾ ਅਤੇ ਪਹਿਲਾਂ ਹੋ ਚੁੱਕੀ ਨਿਰਾਸ਼ਾ ਨੂੰ ਵੱਖ ਕਰ ਸਕਦਾ ਹੈ। ਨਾਮ ਦੇਣਾ ਗੱਲਬਾਤ ਦੀ ਸਹਾਇਤਾ ਹੈ; ਇਹ ਕਿਸੇ ਸਮਝ ਦੇ ਸਹੀ ਹੋਣ ਜਾਂ ਪਰੇਸ਼ਾਨੀ ਮਿਟਣ ਦਾ ਸਬੂਤ ਨਹੀਂ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਅਸਥਿਰਤਾ ਬਾਰੇ ਪੂਰਾ ਸਲੋਕ",
+            "body": [
+              "ਅੰਗ ੧੪੨੯ ਉੱਤੇ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦੁਰ ਸਾਹਿਬ ਦਾ ਸਲੋਕ ੫੧ ਚਿੰਤਾ ਨੂੰ ਸੰਸਾਰ ਦੀ ਅਸਥਿਰਤਾ ਦੇ ਨਾਲ ਰੱਖਦਾ ਹੈ। ਪਹਿਲੀ ਪੰਕਤੀ ਲਈ ਦੂਜੀ ਪੰਕਤੀ ਜ਼ਰੂਰੀ ਹੈ: ਗੱਲ ਐਸੇ ਸੰਸਾਰ ਦੀ ਹੈ ਜਿੱਥੇ ਕੋਈ ਸਦਾ ਲਈ ਟਿਕਿਆ ਨਹੀਂ ਰਹਿੰਦਾ। ਦੋਵੇਂ ਪੰਕਤੀਆਂ ਆਤਮਕ ਸਿੱਖਿਆ ਵਜੋਂ ਪੜ੍ਹੋ, ਇਸ ਹੁਕਮ ਵਜੋਂ ਨਹੀਂ ਕਿ ਡਰੇ ਹੋਏ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣੇ ਲੱਛਣ ਤੁਰੰਤ ਬੰਦ ਕਰਨੇ ਆਉਣੇ ਚਾਹੀਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "Clinical care investigates symptoms and functioning; AA addresses a recovery way of life; Brown offers a language for experience; the Salok addresses impermanence. AA's higher-power language and Gurbani's teaching are not automatically identical. Their comparison may support reflection on limits of control, but it does not establish one cause of fear or one remedy for everyone."
+            ]
+          },
+          {
+            "heading": "Compare prediction, preparation and acceptance",
+            "body": [
+              "Choose an ordinary uncertainty rather than a frightening memory. What is known now? What is a prediction? Which preparation has a clear purpose, and when would more checking merely repeat the same question? Read the complete Salok and the existing fear lesson before deciding what, if anything, to carry into daily life. Acceptance can coexist with seeking information, protection or care."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਸੰਭਾਲ ਲੱਛਣਾਂ ਅਤੇ ਕੰਮਕਾਜ ਦੀ ਜਾਂਚ ਕਰਦੀ ਹੈ; AA ਰਿਕਵਰੀ ਦੇ ਜੀਵਨ-ਢੰਗ ਬਾਰੇ ਹੈ; ਬ੍ਰਾਊਨ ਅਨੁਭਵ ਲਈ ਭਾਸ਼ਾ ਦਿੰਦੀ ਹੈ; ਸਲੋਕ ਅਸਥਿਰਤਾ ਬਾਰੇ ਹੈ। AA ਦੀ ਉੱਚ ਤਾਕਤ ਵਾਲੀ ਭਾਸ਼ਾ ਅਤੇ ਗੁਰਬਾਣੀ ਦੀ ਸਿੱਖਿਆ ਆਪਣੇ ਆਪ ਇੱਕੋ ਨਹੀਂ ਬਣ ਜਾਂਦੀਆਂ। ਉਨ੍ਹਾਂ ਦੀ ਤੁਲਨਾ ਕਾਬੂ ਦੀਆਂ ਹੱਦਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰਵਾ ਸਕਦੀ ਹੈ, ਪਰ ਡਰ ਦਾ ਇੱਕੋ ਕਾਰਨ ਜਾਂ ਹਰ ਕਿਸੇ ਲਈ ਇੱਕੋ ਉਪਾਅ ਸਥਾਪਿਤ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਅੰਦਾਜ਼ੇ, ਤਿਆਰੀ ਅਤੇ ਸਵੀਕਾਰ ਦੀ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "ਡਰਾਉਣੀ ਯਾਦ ਦੀ ਥਾਂ ਕੋਈ ਆਮ ਅਨਿਸ਼ਚਿਤਤਾ ਚੁਣੋ। ਹੁਣ ਕੀ ਪਤਾ ਹੈ? ਕੀ ਸਿਰਫ਼ ਅੰਦਾਜ਼ਾ ਹੈ? ਕਿਹੜੀ ਤਿਆਰੀ ਦਾ ਸਪਸ਼ਟ ਮਕਸਦ ਹੈ ਅਤੇ ਹੋਰ ਜਾਂਚ ਕਦੋਂ ਉਹੀ ਸਵਾਲ ਦੁਹਰਾਉਣਾ ਬਣੇਗੀ? ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਕੁਝ ਲੈ ਜਾਣ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਪੂਰਾ ਸਲੋਕ ਅਤੇ ਡਰ ਬਾਰੇ ਮੌਜੂਦਾ ਪਾਠ ਪੜ੍ਹੋ। ਸਵੀਕਾਰ ਦੇ ਨਾਲ ਜਾਣਕਾਰੀ, ਸੁਰੱਖਿਆ ਜਾਂ ਸੰਭਾਲ ਲੈਣੀ ਵੀ ਚੱਲ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Harpreet is waiting for an interview result and keeps imagining rejection. The known fact is that no answer has arrived. Harpreet can decide when a polite follow-up would be reasonable and arrange company for the evening. Neither action guarantees the result. They show a way to respond to the present without requiring certainty first.",
+        "pa": "ਹਰਪ੍ਰੀਤ ਇੰਟਰਵਿਊ ਦੇ ਨਤੀਜੇ ਦੀ ਉਡੀਕ ਵਿੱਚ ਵਾਰ-ਵਾਰ ਰੱਦ ਹੋਣ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦਾ ਹੈ। ਪੱਕੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ ਇਹ ਹੈ ਕਿ ਹਾਲੇ ਜਵਾਬ ਨਹੀਂ ਆਇਆ। ਹਰਪ੍ਰੀਤ ਸੋਚ ਸਕਦਾ ਹੈ ਕਿ ਨਿਮਰਤਾ ਨਾਲ ਦੁਬਾਰਾ ਪੁੱਛਣ ਦਾ ਢੁਕਵਾਂ ਵੇਲਾ ਕਦੋਂ ਹੋਵੇਗਾ ਅਤੇ ਸ਼ਾਮ ਲਈ ਕਿਸੇ ਦਾ ਸਾਥ ਲੈ ਸਕਦਾ ਹੈ। ਕੋਈ ਵੀ ਕਦਮ ਨਤੀਜੇ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦਿੰਦਾ। ਇਹ ਪੱਕੇ ਜਵਾਬ ਦੀ ਉਡੀਕ ਕੀਤੇ ਬਿਨਾਂ ਮੌਜੂਦਾ ਹਾਲਤ ਨੂੰ ਜਵਾਬ ਦੇਣ ਦੇ ਤਰੀਕੇ ਹਨ।"
+      },
+      "practice": {
+        "en": [
+          "Write one ordinary uncertainty and one fact you can verify today. You may use the fictional example.",
+          "Name a practical step or a suitable person to ask for support. A step may be as small as planning when to follow up.",
+          "Decide which question can remain unanswered for now. Stop the reflection if it increases distress; no exposure exercise is required."
+        ],
+        "pa": [
+          "ਇੱਕ ਆਮ ਅਨਿਸ਼ਚਿਤਤਾ ਅਤੇ ਇੱਕ ਐਸੀ ਗੱਲ ਲਿਖੋ ਜੋ ਅੱਜ ਜਾਂਚੀ ਜਾ ਸਕਦੀ ਹੈ। ਤੁਸੀਂ ਕਲਪਿਤ ਮਿਸਾਲ ਵਰਤ ਸਕਦੇ ਹੋ।",
+          "ਇੱਕ ਵਿਹਾਰਕ ਕਦਮ ਜਾਂ ਸਹਿਯੋਗ ਲਈ ਢੁਕਵੇਂ ਵਿਅਕਤੀ ਦਾ ਨਾਮ ਸੋਚੋ। ਕਦਮ ਦੁਬਾਰਾ ਪੁੱਛਣ ਦਾ ਵੇਲਾ ਤੈਅ ਕਰਨ ਜਿੰਨਾ ਛੋਟਾ ਵੀ ਹੋ ਸਕਦਾ ਹੈ।",
+          "ਤੈਅ ਕਰੋ ਕਿ ਕਿਹੜਾ ਸਵਾਲ ਹੁਣ ਲਈ ਬੇਜਵਾਬ ਰਹਿ ਸਕਦਾ ਹੈ। ਜੇ ਵਿਚਾਰ ਨਾਲ ਪਰੇਸ਼ਾਨੀ ਵਧੇ ਤਾਂ ਰੁਕੋ; ਡਰ ਦਾ ਸਾਹਮਣਾ ਕਰਵਾਉਣ ਵਾਲੀ ਕੋਈ ਥੈਰੇਪੀ ਇੱਥੇ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not an anxiety screen, exposure programme or instruction to ignore danger. Symptoms are not evidence of weak faith. Spiritual reflection and appropriate clinical care can have different roles. The new bilingual comparison is editorial draft material, and its questions are not validated treatment tools.",
+        "pa": "ਇਹ ਚਿੰਤਾ ਦੀ ਛਾਣਬੀਣ, ਐਕਸਪੋਜ਼ਰ ਪ੍ਰੋਗਰਾਮ ਜਾਂ ਖ਼ਤਰੇ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰਨ ਦੀ ਹਦਾਇਤ ਨਹੀਂ ਹੈ। ਲੱਛਣ ਕਮਜ਼ੋਰ ਵਿਸ਼ਵਾਸ ਦਾ ਸਬੂਤ ਨਹੀਂ ਹਨ। ਆਤਮਕ ਵਿਚਾਰ ਅਤੇ ਢੁਕਵੀਂ ਕਲੀਨਿਕਲ ਸੰਭਾਲ ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ ਵੱਖ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਨਵੀਂ ਦੋਭਾਸ਼ੀ ਤੁਲਨਾ ਸੰਪਾਦਕੀ ਖਰੜਾ ਹੈ ਅਤੇ ਇਸ ਦੇ ਸਵਾਲ ਪ੍ਰਮਾਣਿਤ ਇਲਾਜ ਦੇ ਸਾਧਨ ਨਹੀਂ ਹਨ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "a-nhs-fear",
+        "a-nimh-therapy",
+        "ax-aa-inventory-text",
+        "bx-brown-atlas"
+      ],
+      "related": [
+        "theme-fear-avoidance",
+        "thoughts-learning-habits",
+        "aa-resentment-fear-inventory",
+        "book-brown-atlas-heart",
+        "theme-acceptance-help",
+        "connection-suffering-trauma"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "3GE",
+            "sha256": "f421d0c263b72519967136006ecce45d6afb8417bd6646cdf4afbf1c333859b2",
+            "label": {
+              "en": "The complete Salok 51",
+              "pa": "ਪੂਰਾ ਸਲੋਕ ੫੧"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "The complete two-line Salok",
+              "pa": "ਦੋਵੇਂ ਪੰਕਤੀਆਂ ਵਾਲਾ ਪੂਰਾ ਸਲੋਕ"
+            },
+            "unitId": "3GE",
+            "lineIds": [
+              "KYJQ",
+              "FKND"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=1429&unit=3GE&line=KYJQ",
+        "locator": {
+          "en": "Guru Tegh Bahadur · Salok Mahalla 9, Salok 51 · Ang 1429",
+          "pa": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦੁਰ ਸਾਹਿਬ · ਸਲੋਕ ਮਹਲਾ ੯, ਸਲੋਕ ੫੧ · ਅੰਗ ੧੪੨੯"
+        }
+      }
+    },
+    {
+      "id": "connection-anger",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Anger: feeling, resentment and the next action",
+        "pa": "ਗੁੱਸਾ: ਭਾਵਨਾ, ਰੰਜਿਸ਼ ਅਤੇ ਅਗਲਾ ਕਰਮ"
+      },
+      "summary": {
+        "en": "Explore anger through clinical guidance, AA, Linehan and a Shabad that asks whether teaching is reflected in one's own conduct.",
+        "pa": "ਕਲੀਨਿਕਲ ਮਾਰਗਦਰਸ਼ਨ, AA, ਲਾਈਨਹੈਨ ਅਤੇ ਆਪਣੇ ਉਪਦੇਸ਼ ਅਨੁਸਾਰ ਆਚਰਨ ਬਾਰੇ ਪੁੱਛਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਗੁੱਸੇ ਨੂੰ ਵੇਖੋ।"
+      },
+      "tags": [
+        "connections",
+        "anger",
+        "resentment",
+        "conduct",
+        "Linehan",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "Feeling anger, repeating a grievance and acting aggressively are different events. Ask what happened, what meaning you gave it and what you are about to do. A response can protect a boundary without turning another person into an enemy or denying that an injury occurred.",
+          "The comparison centres on conduct. It allows anger to be noticed while asking whether the next response serves safety, honesty and the values a person says they hold."
+        ],
+        "pa": [
+          "ਗੁੱਸਾ ਮਹਿਸੂਸ ਕਰਨਾ, ਰੰਜਿਸ਼ ਨੂੰ ਮੁੜ-ਮੁੜ ਸੋਚਣਾ ਅਤੇ ਹਮਲਾਵਰ ਕਰਮ ਕਰਨਾ ਵੱਖਰੀਆਂ ਗੱਲਾਂ ਹਨ। ਪੁੱਛੋ ਕਿ ਕੀ ਹੋਇਆ, ਤੁਸੀਂ ਉਸ ਦਾ ਕੀ ਅਰਥ ਬਣਾਇਆ ਅਤੇ ਹੁਣ ਕੀ ਕਰਨ ਲੱਗੇ ਹੋ। ਜਵਾਬ ਕਿਸੇ ਨੂੰ ਦੁਸ਼ਮਣ ਬਣਾਏ ਜਾਂ ਹੋਏ ਨੁਕਸਾਨ ਨੂੰ ਨਕਾਰੇ ਬਿਨਾਂ ਵੀ ਹੱਦ ਦੀ ਰੱਖਿਆ ਕਰ ਸਕਦਾ ਹੈ।",
+          "ਇਸ ਤੁਲਨਾ ਦਾ ਕੇਂਦਰ ਆਚਰਨ ਹੈ। ਗੁੱਸੇ ਨੂੰ ਪਛਾਣਦਿਆਂ ਇਹ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਅਗਲਾ ਜਵਾਬ ਸੁਰੱਖਿਆ, ਇਮਾਨਦਾਰੀ ਅਤੇ ਉਨ੍ਹਾਂ ਮੁੱਲਾਂ ਲਈ ਲਾਭਦਾਇਕ ਹੈ ਜਾਂ ਨਹੀਂ ਜਿਨ੍ਹਾਂ ਨੂੰ ਮਨੁੱਖ ਆਪਣਾ ਆਖਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Clinical psychology · recognise the response",
+            "body": [
+              "Anger may involve changes in the body, thoughts and behaviour. Public clinical guidance recommends noticing early signs and allowing time before reacting. That is different from declaring anger itself a diagnosis. If anger repeatedly harms relationships or feels difficult to manage, appropriate support is more useful than applying a moral label or trying to infer another person's disorder."
+            ]
+          },
+          {
+            "heading": "AA · resentment and one's own conduct",
+            "body": [
+              "Step Four examines resentments within recovery. A careful personal inventory can distinguish the harm experienced from the actions a person took afterward. Reviewing one's response does not establish equal blame, excuse abuse or require withdrawing a legitimate complaint. The aim of this comparison is a usable account of conduct, not a contest over who is the worse person."
+            ]
+          },
+          {
+            "heading": "Author perspective · Linehan's acceptance and change",
+            "body": [
+              "Linehan's DBT brings acceptance and change together. Its skills teaching includes mindfulness, emotion regulation, distress tolerance and interpersonal effectiveness. For this original reflection, both sides matter: an emotion can be acknowledged while harmful behaviour still needs change. Reading a short card is not comprehensive DBT or a substitute for trained clinical work."
+            ]
+          },
+          {
+            "heading": "Gurbani · learning must reach conduct",
+            "body": [
+              "Guru Arjan's Ramkali Shabad across Angs 887–888 addresses a learned speaker who teaches others but does not practise the teaching. The complete Rahao calls attention to anger in the mind, and the ending turns to living the Guru's Shabad. Keeping those parts together makes this a question of inward and outward conduct, rather than a promise that calm prevents bodily illness."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਪ੍ਰਤੀਕਿਰਿਆ ਪਛਾਣੋ",
+            "body": [
+              "ਗੁੱਸੇ ਵਿੱਚ ਸਰੀਰ, ਵਿਚਾਰਾਂ ਅਤੇ ਵਿਹਾਰ ਦੇ ਬਦਲਾਅ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਲੋਕਾਂ ਲਈ ਕਲੀਨਿਕਲ ਸੇਧ ਸ਼ੁਰੂਆਤੀ ਨਿਸ਼ਾਨੀਆਂ ਵੇਖਣ ਅਤੇ ਜਵਾਬ ਤੋਂ ਪਹਿਲਾਂ ਸਮਾਂ ਲੈਣ ਲਈ ਕਹਿੰਦੀ ਹੈ। ਇਹ ਗੁੱਸੇ ਨੂੰ ਆਪਣੇ ਆਪ ਨਿਦਾਨ ਆਖਣ ਤੋਂ ਵੱਖ ਹੈ। ਜੇ ਗੁੱਸਾ ਵਾਰ-ਵਾਰ ਰਿਸ਼ਤਿਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਏ ਜਾਂ ਸੰਭਾਲਣਾ ਔਖਾ ਲੱਗੇ, ਤਾਂ ਨੈਤਿਕ ਲੇਬਲ ਲਾਉਣ ਜਾਂ ਕਿਸੇ ਹੋਰ ਦਾ ਵਿਕਾਰ ਅੰਦਾਜ਼ਣ ਨਾਲੋਂ ਢੁਕਵਾਂ ਸਹਿਯੋਗ ਲਾਭਦਾਇਕ ਰਾਹ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "AA · ਰੰਜਿਸ਼ ਅਤੇ ਆਪਣਾ ਆਚਰਨ",
+            "body": [
+              "ਚੌਥਾ ਕਦਮ ਰਿਕਵਰੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਰੰਜਿਸ਼ਾਂ ਦੀ ਪੜਤਾਲ ਕਰਦਾ ਹੈ। ਧਿਆਨ ਨਾਲ ਕੀਤੀ ਸਵੈ-ਪੜਤਾਲ ਝੱਲੇ ਨੁਕਸਾਨ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਕੀਤੇ ਕਰਮਾਂ ਨੂੰ ਵੱਖ ਕਰ ਸਕਦੀ ਹੈ। ਆਪਣੇ ਜਵਾਬ ਨੂੰ ਵੇਖਣ ਨਾਲ ਬਰਾਬਰ ਦੋਸ਼ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ, ਦੁਰਵਿਹਾਰ ਜਾਇਜ਼ ਨਹੀਂ ਬਣਦਾ ਅਤੇ ਜਾਇਜ਼ ਸ਼ਿਕਾਇਤ ਵਾਪਸ ਲੈਣੀ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੁੰਦੀ। ਇਸ ਤੁਲਨਾ ਦਾ ਮਕਸਦ ਆਚਰਨ ਦਾ ਵਰਤੋਂਯੋਗ ਵੇਰਵਾ ਹੈ, ਇਹ ਮੁਕਾਬਲਾ ਨਹੀਂ ਕਿ ਕੌਣ ਵੱਧ ਮਾੜਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕ ਦੀ ਪਹੁੰਚ · ਲਾਈਨਹੈਨ ਦਾ ਸਵੀਕਾਰ ਅਤੇ ਬਦਲਾਅ",
+            "body": [
+              "ਲਾਈਨਹੈਨ ਦੀ DBT ਸਵੀਕਾਰ ਅਤੇ ਬਦਲਾਅ ਨੂੰ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ। ਇਸ ਦੀ ਹੁਨਰ-ਸਿੱਖਿਆ ਵਿੱਚ ਸਚੇਤ ਧਿਆਨ, ਭਾਵਨਾ-ਸੰਭਾਲ, ਔਖ ਸਹਿਣ ਦੀ ਸਮਰੱਥਾ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਗੱਲਬਾਤ ਆਉਂਦੇ ਹਨ। ਇਸ ਮੌਲਿਕ ਵਿਚਾਰ ਵਿੱਚ ਦੋਵੇਂ ਪਾਸੇ ਮਹੱਤਵਪੂਰਨ ਹਨ: ਭਾਵਨਾ ਮੰਨੀ ਜਾ ਸਕਦੀ ਹੈ ਅਤੇ ਨੁਕਸਾਨਦੇਹ ਵਿਹਾਰ ਫਿਰ ਵੀ ਬਦਲਣ ਦੀ ਲੋੜ ਰੱਖ ਸਕਦਾ ਹੈ। ਛੋਟਾ ਕਾਰਡ ਪੜ੍ਹਨਾ ਪੂਰੀ DBT ਜਾਂ ਸਿਖਲਾਈ ਵਾਲੇ ਕਲੀਨਿਕਲ ਕੰਮ ਦਾ ਬਦਲ ਨਹੀਂ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਸਿੱਖਿਆ ਆਚਰਨ ਤੱਕ ਪਹੁੰਚੇ",
+            "body": [
+              "ਅੰਗ ੮੮੭–੮੮੮ ਉੱਤੇ ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ ਦਾ ਰਾਮਕਲੀ ਦਾ ਸ਼ਬਦ ਐਸੇ ਪੜ੍ਹੇ ਹੋਏ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ ਜੋ ਦੂਜਿਆਂ ਨੂੰ ਸਿਖਾਉਂਦਾ ਹੈ ਪਰ ਆਪਣੀ ਕਹੀ ਗੱਲ ਆਪ ਨਹੀਂ ਕਮਾਉਂਦਾ। ਰਹਾਉ ਦਾ ਪੂਰਾ ਬੰਦ ਮਨ ਦੇ ਕ੍ਰੋਧ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ ਅਤੇ ਅੰਤ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਕਮਾਉਣ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਇਹ ਹਿੱਸੇ ਇਕੱਠੇ ਪੜ੍ਹਨ ਨਾਲ ਅੰਦਰਲੇ ਅਤੇ ਬਾਹਰਲੇ ਆਚਰਨ ਦਾ ਸਵਾਲ ਬਣਦਾ ਹੈ; ਸ਼ਾਂਤ ਰਹਿਣ ਨਾਲ ਸਰੀਰਕ ਬਿਮਾਰੀ ਰੁਕਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਬਣਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "Clinical emotion language, AA's treatment of resentment and the Shabad's address to a religious teacher have different settings. DBT is a developed therapy approach, while this card is an editorial comparison. A common question about responsible action does not make krodh a diagnostic category, make every protest wrong or require reconciliation with someone unsafe."
+            ]
+          },
+          {
+            "heading": "Compare stated values with a next response",
+            "body": [
+              "Read the full Rahao and the Shabad's opening and conclusion. Consider a fictional disagreement in which someone speaks about kindness but humiliates a colleague. Which act contradicts the stated value? What would correcting that act look like? The exercise concerns a change that can be observed, not proving that the person has become spiritually or psychologically pure."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਭਾਵਨਾ ਦੀ ਭਾਸ਼ਾ, ਰੰਜਿਸ਼ ਬਾਰੇ AA ਦੀ ਪਹੁੰਚ ਅਤੇ ਧਾਰਮਿਕ ਅਧਿਆਪਕ ਨੂੰ ਸ਼ਬਦ ਦਾ ਸੰਬੋਧਨ ਵੱਖਰੇ ਸੰਦਰਭ ਰੱਖਦੇ ਹਨ। DBT ਵਿਕਸਿਤ ਕੀਤੀ ਥੈਰੇਪੀ ਹੈ, ਜਦਕਿ ਇਹ ਕਾਰਡ ਸੰਪਾਦਕੀ ਤੁਲਨਾ ਹੈ। ਜ਼ਿੰਮੇਵਾਰ ਕਰਮ ਬਾਰੇ ਸਾਂਝਾ ਸਵਾਲ ਕ੍ਰੋਧ ਨੂੰ ਨਿਦਾਨ ਦੀ ਸ਼੍ਰੇਣੀ ਨਹੀਂ ਬਣਾਉਂਦਾ, ਹਰ ਵਿਰੋਧ ਨੂੰ ਗ਼ਲਤ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਅਸੁਰੱਖਿਅਤ ਵਿਅਕਤੀ ਨਾਲ ਸੁਲ੍ਹਾ ਲਾਜ਼ਮੀ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਕਹੇ ਮੁੱਲਾਂ ਨੂੰ ਅਗਲੇ ਜਵਾਬ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖੋ",
+            "body": [
+              "ਰਹਾਉ ਦਾ ਪੂਰਾ ਬੰਦ ਅਤੇ ਸ਼ਬਦ ਦਾ ਆਰੰਭ ਤੇ ਅੰਤ ਪੜ੍ਹੋ। ਕਲਪਿਤ ਅਸਹਿਮਤੀ ਸੋਚੋ ਜਿਸ ਵਿੱਚ ਕੋਈ ਦਇਆ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ ਪਰ ਸਾਥੀ ਨੂੰ ਬੇਇੱਜ਼ਤ ਕਰਦਾ ਹੈ। ਕਿਹੜਾ ਕਰਮ ਕਹੇ ਹੋਏ ਮੁੱਲ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ? ਉਸ ਕਰਮ ਨੂੰ ਠੀਕ ਕਰਨਾ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ? ਅਭਿਆਸ ਐਸੇ ਬਦਲਾਅ ਬਾਰੇ ਹੈ ਜੋ ਵੇਖਿਆ ਜਾ ਸਕੇ; ਇਹ ਸਾਬਤ ਕਰਨ ਬਾਰੇ ਨਹੀਂ ਕਿ ਵਿਅਕਤੀ ਆਤਮਕ ਜਾਂ ਮਨੋਵਿਗਿਆਨਕ ਤੌਰ ਉੱਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸ਼ੁੱਧ ਹੋ ਗਿਆ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "A coworker receives credit for Jas's work. Jas feels anger and wants to send a public accusation. Jas can first check the record, decide what correction is needed and raise the issue through a suitable channel. This need not deny the unfairness. It separates pursuing an accurate record from using humiliation as the method.",
+        "pa": "ਜਸ ਦੇ ਕੰਮ ਦਾ ਸਿਹਰਾ ਕਿਸੇ ਸਾਥੀ ਨੂੰ ਮਿਲ ਜਾਂਦਾ ਹੈ। ਜਸ ਨੂੰ ਗੁੱਸਾ ਆਉਂਦਾ ਹੈ ਅਤੇ ਸਭ ਦੇ ਸਾਹਮਣੇ ਦੋਸ਼ ਭੇਜਣ ਦਾ ਮਨ ਕਰਦਾ ਹੈ। ਜਸ ਪਹਿਲਾਂ ਰਿਕਾਰਡ ਵੇਖ ਸਕਦਾ ਹੈ, ਲੋੜੀਂਦੀ ਸੋਧ ਤੈਅ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਢੁਕਵੇਂ ਰਾਹ ਨਾਲ ਗੱਲ ਉਠਾ ਸਕਦਾ ਹੈ। ਇਸ ਲਈ ਨਾਇਨਸਾਫ਼ੀ ਨੂੰ ਨਕਾਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਇਹ ਸਹੀ ਰਿਕਾਰਡ ਮੰਗਣ ਅਤੇ ਬੇਇੱਜ਼ਤੀ ਨੂੰ ਤਰੀਕਾ ਬਣਾਉਣ ਵਿਚਕਾਰ ਫ਼ਰਕ ਰੱਖਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use the fictional situation or a manageable everyday example. Separate the event, feeling, urge and proposed action.",
+          "Write a boundary or request that describes conduct rather than attacking a person's identity.",
+          "If a pause is safe, decide what information or support would help before acting. No contact or forgiveness is required by this prompt."
+        ],
+        "pa": [
+          "ਕਲਪਿਤ ਹਾਲਤ ਜਾਂ ਰੋਜ਼ਾਨਾ ਦੀ ਸੰਭਾਲੀ ਜਾ ਸਕਣ ਵਾਲੀ ਮਿਸਾਲ ਵਰਤੋ। ਘਟਨਾ, ਭਾਵਨਾ, ਮਨ ਦੀ ਖਿੱਚ ਅਤੇ ਸੋਚਿਆ ਕਰਮ ਵੱਖ ਕਰੋ।",
+          "ਐਸੀ ਹੱਦ ਜਾਂ ਬੇਨਤੀ ਲਿਖੋ ਜੋ ਆਚਰਨ ਬਾਰੇ ਹੋਵੇ, ਵਿਅਕਤੀ ਦੀ ਪਛਾਣ ਉੱਤੇ ਹਮਲਾ ਨਾ ਹੋਵੇ।",
+          "ਜੇ ਰੁਕਣਾ ਸੁਰੱਖਿਅਤ ਹੈ ਤਾਂ ਸੋਚੋ ਕਿ ਕਰਮ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਜਾਂ ਸਹਿਯੋਗ ਮਦਦ ਕਰੇਗਾ। ਇਸ ਸਵਾਲ ਕਰਕੇ ਸੰਪਰਕ ਕਰਨਾ ਜਾਂ ਮਾਫ਼ ਕਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "A legitimate grievance can coexist with a response that needs changing. This card does not excuse aggression, diagnose anger or prescribe a full DBT skill. Safety may require distance or outside help. The Gurbani comparison remains a labelled editorial reading, with its complete source context available.",
+        "pa": "ਜਾਇਜ਼ ਸ਼ਿਕਾਇਤ ਦੇ ਨਾਲ ਐਸਾ ਜਵਾਬ ਵੀ ਹੋ ਸਕਦਾ ਹੈ ਜਿਸ ਨੂੰ ਬਦਲਣ ਦੀ ਲੋੜ ਹੋਵੇ। ਇਹ ਕਾਰਡ ਹਮਲਾਵਰਤਾ ਨੂੰ ਜਾਇਜ਼ ਨਹੀਂ ਕਰਦਾ, ਗੁੱਸੇ ਦਾ ਨਿਦਾਨ ਨਹੀਂ ਕਰਦਾ ਅਤੇ DBT ਦਾ ਪੂਰਾ ਹੁਨਰ ਨਹੀਂ ਸਿਖਾਉਂਦਾ। ਸੁਰੱਖਿਆ ਲਈ ਦੂਰੀ ਜਾਂ ਬਾਹਰਲੀ ਮਦਦ ਲੋੜੀਂਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਗੁਰਬਾਣੀ ਨਾਲ ਤੁਲਨਾ ਸਪਸ਼ਟ ਲੇਬਲ ਵਾਲੀ ਸੰਪਾਦਕੀ ਪੜ੍ਹਤ ਹੈ ਅਤੇ ਇਸ ਦਾ ਪੂਰਾ ਸਰੋਤ-ਸੰਦਰਭ ਉਪਲਬਧ ਹੈ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "a-nhs-anger",
+        "r-aa-04",
+        "a-dbt-uw",
+        "a-linehan-book"
+      ],
+      "related": [
+        "theme-anger-resentment",
+        "emotions-regulation",
+        "aa-04",
+        "author-marsha-linehan",
+        "book-dbt-skills-training",
+        "connection-responsibility-repair"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "E3W",
+            "sha256": "88e3085d9ca0cc1ea985c250ac8bcc02fa775799be4cd3cb13140bc8630f4d6a",
+            "label": {
+              "en": "The complete Shabad, with its opening, Rahao and conclusion",
+              "pa": "ਆਰੰਭ, ਰਹਾਉ ਅਤੇ ਅੰਤ ਸਮੇਤ ਪੂਰਾ ਸ਼ਬਦ"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "The complete Rahao stanza",
+              "pa": "ਰਹਾਉ ਦਾ ਪੂਰਾ ਬੰਦ"
+            },
+            "unitId": "E3W",
+            "lineIds": [
+              "71KN",
+              "PAJR"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=887&unit=E3W&line=PAJR",
+        "locator": {
+          "en": "Guru Arjan · Ramkali · complete Shabad across Angs 887–888",
+          "pa": "ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ · ਰਾਮਕਲੀ · ਅੰਗ ੮੮੭–੮੮੮ ਉੱਤੇ ਪੂਰਾ ਸ਼ਬਦ"
+        }
+      }
+    },
+    {
+      "id": "connection-suffering-trauma",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Suffering and trauma: companionship and choice",
+        "pa": "ਦੁੱਖ ਅਤੇ ਸਦਮਾ: ਸਾਥ ਅਤੇ ਚੋਣ"
+      },
+      "summary": {
+        "en": "Compare shared human suffering, clinical care for trauma, AA's fellowship and the perspectives of van der Kolk and Herman.",
+        "pa": "ਸਾਂਝੇ ਮਨੁੱਖੀ ਦੁੱਖ, ਸਦਮੇ ਨੂੰ ਸਮਝਦੀ ਕਲੀਨਿਕਲ ਸੰਭਾਲ, AA ਦੇ ਸਾਥ ਅਤੇ ਵੈਨ ਡਰ ਕੋਲਕ ਤੇ ਹਰਮਨ ਦੀਆਂ ਪਹੁੰਚਾਂ ਦੀ ਧਿਆਨ ਨਾਲ ਤੁਲਨਾ ਕਰੋ।"
+      },
+      "tags": [
+        "connections",
+        "suffering",
+        "trauma",
+        "PTSD",
+        "Herman",
+        "The Body Keeps the Score",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "A person in pain does not first have to explain its purpose, find a lesson or tell the whole story. Begin with what would make the present more manageable: safety, practical help, trustworthy company or appropriate care. Different sources can support reflection without supplying a single explanation for why suffering happened.",
+          "Shared human vulnerability can make room for companionship. It should not flatten differences between a disappointment, a traumatic event and a diagnosed condition, or require someone to compare the seriousness of their experience with another person's."
+        ],
+        "pa": [
+          "ਦੁੱਖੀ ਵਿਅਕਤੀ ਨੂੰ ਪਹਿਲਾਂ ਉਸ ਦੁੱਖ ਦਾ ਮਕਸਦ ਦੱਸਣਾ, ਸਬਕ ਲੱਭਣਾ ਜਾਂ ਪੂਰੀ ਕਹਾਣੀ ਸੁਣਾਉਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਪਹਿਲਾਂ ਵੇਖੋ ਕਿ ਮੌਜੂਦਾ ਹਾਲਤ ਨੂੰ ਕੀ ਸੰਭਾਲਣਯੋਗ ਬਣਾਏਗਾ: ਸੁਰੱਖਿਆ, ਵਿਹਾਰਕ ਮਦਦ, ਭਰੋਸੇਯੋਗ ਸਾਥ ਜਾਂ ਢੁਕਵੀਂ ਸੰਭਾਲ। ਵੱਖਰੇ ਸਰੋਤ ਇਹ ਹੋਇਆ ਕਿਉਂ ਦਾ ਇੱਕੋ ਜਵਾਬ ਦਿੱਤੇ ਬਿਨਾਂ ਵੀ ਵਿਚਾਰ ਵਿੱਚ ਸਾਥ ਦੇ ਸਕਦੇ ਹਨ।",
+          "ਮਨੁੱਖੀ ਨਾਜ਼ੁਕੀ ਦੀ ਸਾਂਝ ਸਾਥ ਲਈ ਥਾਂ ਬਣਾ ਸਕਦੀ ਹੈ। ਇਸ ਨਾਲ ਨਿਰਾਸ਼ਾ, ਸਦਮਾਤਮਕ ਘਟਨਾ ਅਤੇ ਨਿਦਾਨ ਕੀਤੀ ਹਾਲਤ ਦਾ ਫ਼ਰਕ ਮਿਟਣਾ ਨਹੀਂ ਚਾਹੀਦਾ। ਕਿਸੇ ਨੂੰ ਆਪਣੇ ਅਨੁਭਵ ਦੀ ਗੰਭੀਰਤਾ ਦੂਜੇ ਦੇ ਅਨੁਭਵ ਨਾਲ ਤੋਲਣ ਲਈ ਵੀ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਣਾ ਚਾਹੀਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Gurbani · shared suffering in its full context",
+            "body": [
+              "Guru Nanak's Salok across Angs 953–954 moves through familiar figures, social positions and experiences of loss before speaking of the suffering of the world. Its conclusion turns toward Naam. In this editorial comparison, the passage makes room for recognising that one is not alone in suffering. It does not establish that everyone has PTSD or that enduring harm is spiritually required."
+            ]
+          },
+          {
+            "heading": "Clinical psychology · trauma and appropriate care",
+            "body": [
+              "Experiencing trauma and developing PTSD are different. Responses vary, and persistent difficulties deserve assessment in their context. NIMH describes professional treatment and support; the VA identifies trauma-focused therapies including CPT, prolonged exposure and EMDR among recommended options for PTSD. Naming those options is an orientation to care, not an instruction to conduct them through this card."
+            ]
+          },
+          {
+            "heading": "AA · fellowship in its particular role",
+            "body": [
+              "AA provides mutual support for people seeking recovery from alcohol problems. Where that is relevant, companionship and shared experience can be part of a person's support network. Trauma is not assumed to be the cause of their alcohol problems. Fellowship and a sponsor also do not replace assessment or treatment for PTSD or other health needs."
+            ]
+          },
+          {
+            "heading": "Author perspectives · van der Kolk and Herman",
+            "body": [
+              "The Body Keeps the Score draws attention to trauma's embodied and relational effects. Herman's work places recovery in an interpersonal and social setting, with attention to safety and reconnection. These author perspectives encourage taking a person's experience seriously. They do not authorise a reader to search for hidden memories, assign a cause from a bodily sensation or prescribe another person's recovery timetable."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਪੂਰੇ ਸੰਦਰਭ ਵਿੱਚ ਸਾਂਝਾ ਦੁੱਖ",
+            "body": [
+              "ਅੰਗ ੯੫੩–੯੫੪ ਉੱਤੇ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਸਲੋਕ ਸੰਸਾਰ ਦੇ ਦੁੱਖ ਦੀ ਗੱਲ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜਾਣੀਆਂ ਹਸਤੀਆਂ, ਸਮਾਜਕ ਥਾਵਾਂ ਅਤੇ ਵਿਛੋੜੇ ਦੇ ਅਨੁਭਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ। ਇਸ ਦਾ ਅੰਤ ਨਾਮ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਇਸ ਸੰਪਾਦਕੀ ਤੁਲਨਾ ਵਿੱਚ ਪਾਠ ਇਹ ਪਛਾਣਨ ਲਈ ਥਾਂ ਦਿੰਦਾ ਹੈ ਕਿ ਦੁੱਖ ਵਿੱਚ ਮਨੁੱਖ ਇਕੱਲਾ ਨਹੀਂ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਕਿਸੇ ਨੂੰ PTSD ਹੋਣਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਨੁਕਸਾਨ ਸਹਿੰਦੇ ਰਹਿਣਾ ਆਤਮਕ ਸ਼ਰਤ ਨਹੀਂ ਬਣਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਸਦਮਾ ਅਤੇ ਢੁਕਵੀਂ ਸੰਭਾਲ",
+            "body": [
+              "ਸਦਮਾ ਝੱਲਣਾ ਅਤੇ PTSD ਵਿਕਸਿਤ ਹੋਣਾ ਵੱਖ ਹਨ। ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਵੱਖਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਜਾਰੀ ਮੁਸ਼ਕਲਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਜਾਂਚ ਦੀ ਲੋੜ ਹੋ ਸਕਦੀ ਹੈ। NIMH ਪੇਸ਼ੇਵਰ ਇਲਾਜ ਅਤੇ ਸਹਿਯੋਗ ਬਾਰੇ ਦੱਸਦਾ ਹੈ; VA PTSD ਲਈ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀਆਂ ਪਹੁੰਚਾਂ ਵਿੱਚ CPT, ਪ੍ਰੋਲਾਂਗਡ ਐਕਸਪੋਜ਼ਰ ਅਤੇ EMDR ਵਰਗੀਆਂ ਸਦਮਾ-ਕੇਂਦਰਿਤ ਥੈਰੇਪੀਆਂ ਗਿਣਾਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਨਾਮਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ ਸੰਭਾਲ ਦਾ ਰਾਹ ਸਮਝਣ ਲਈ ਹੈ, ਇਸ ਕਾਰਡ ਰਾਹੀਂ ਥੈਰੇਪੀ ਕਰਵਾਉਣ ਲਈ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "AA · ਸਾਥ ਦੀ ਆਪਣੀ ਖ਼ਾਸ ਭੂਮਿਕਾ",
+            "body": [
+              "AA ਸ਼ਰਾਬ-ਸੰਬੰਧੀ ਮੁਸ਼ਕਲਾਂ ਤੋਂ ਰਿਕਵਰੀ ਚਾਹੁਣ ਵਾਲਿਆਂ ਲਈ ਆਪਸੀ ਸਹਿਯੋਗ ਦਿੰਦੀ ਹੈ। ਜਿੱਥੇ ਇਹ ਸੰਬੰਧਤ ਹੋਵੇ, ਸਾਥ ਅਤੇ ਸਾਂਝੇ ਅਨੁਭਵ ਵਿਅਕਤੀ ਦੇ ਸਹਿਯੋਗੀ ਜਾਲ ਦਾ ਹਿੱਸਾ ਬਣ ਸਕਦੇ ਹਨ। ਇਹ ਪਹਿਲਾਂ ਤੋਂ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ ਕਿ ਸ਼ਰਾਬ ਦੀ ਮੁਸ਼ਕਲ ਦਾ ਕਾਰਨ ਸਦਮਾ ਹੀ ਹੈ। ਸੰਗਤ ਜਾਂ ਸਪਾਂਸਰ PTSD ਜਾਂ ਹੋਰ ਸਿਹਤ-ਲੋੜਾਂ ਦੀ ਜਾਂਚ ਅਤੇ ਇਲਾਜ ਦੀ ਥਾਂ ਵੀ ਨਹੀਂ ਲੈਂਦੇ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕਾਂ ਦੀਆਂ ਪਹੁੰਚਾਂ · ਵੈਨ ਡਰ ਕੋਲਕ ਅਤੇ ਹਰਮਨ",
+            "body": [
+              "The Body Keeps the Score ਸਦਮੇ ਦੇ ਸਰੀਰਕ ਅਨੁਭਵਾਂ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਅਸਰ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦੀ ਹੈ। ਹਰਮਨ ਦਾ ਕੰਮ ਰਿਕਵਰੀ ਨੂੰ ਆਪਸੀ ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਸਮਾਜਕ ਹਾਲਾਤ ਵਿੱਚ ਰੱਖਦਾ ਹੈ ਅਤੇ ਸੁਰੱਖਿਆ ਤੇ ਮੁੜ ਜੁੜਨ ਵੱਲ ਧਿਆਨ ਦਿੰਦਾ ਹੈ। ਇਹ ਲੇਖਕ-ਪਹੁੰਚਾਂ ਮਨੁੱਖ ਦੇ ਅਨੁਭਵ ਨੂੰ ਗੰਭੀਰਤਾ ਨਾਲ ਲੈਣ ਲਈ ਕਹਿੰਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਤੋਂ ਲੁਕੀਆਂ ਯਾਦਾਂ ਖੋਜਣ, ਸਰੀਰਕ ਅਹਿਸਾਸ ਤੋਂ ਕਾਰਨ ਤੈਅ ਕਰਨ ਜਾਂ ਦੂਜੇ ਦੀ ਰਿਕਵਰੀ ਲਈ ਸਮਾਂ ਬੰਨ੍ਹਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਮਿਲਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "Dukh in this passage is not a clinical synonym for PTSD. The Salok's turn toward Naam is not a treatment comparison or a promise that symptoms will vanish. AA speaks from alcohol recovery; the books offer authored accounts; clinical guidance addresses conditions and care. A person may find meaning in more than one source without being required to call trauma beneficial or to explain illness through spiritual failure."
+            ]
+          },
+          {
+            "heading": "Read for companionship and choice",
+            "body": [
+              "Read the complete Salok, including its beginning on Ang 953 and its final lines on Ang 954. Then ask what a respectful companion would do in the present. Which need can be met without asking for a detailed history? What choice belongs to the person receiving support? The reading can remain a study of the text; personal disclosure is not the price of participation."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "ਇਸ ਪਾਠ ਵਿੱਚ ਦੁੱਖ PTSD ਦਾ ਕਲੀਨਿਕਲ ਬਦਲਵਾਂ ਸ਼ਬਦ ਨਹੀਂ ਹੈ। ਸਲੋਕ ਦਾ ਨਾਮ ਵੱਲ ਮੁੜਨਾ ਇਲਾਜਾਂ ਦੀ ਤੁਲਨਾ ਜਾਂ ਲੱਛਣ ਮਿਟ ਜਾਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਹੈ। AA ਸ਼ਰਾਬ ਤੋਂ ਰਿਕਵਰੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਬੋਲਦੀ ਹੈ; ਕਿਤਾਬਾਂ ਲੇਖਕਾਂ ਦੀਆਂ ਸਮਝਾਂ ਦਿੰਦੀਆਂ ਹਨ; ਕਲੀਨਿਕਲ ਸੇਧ ਹਾਲਤਾਂ ਅਤੇ ਸੰਭਾਲ ਬਾਰੇ ਹੈ। ਮਨੁੱਖ ਇੱਕ ਤੋਂ ਵੱਧ ਸਰੋਤਾਂ ਵਿੱਚ ਅਰਥ ਲੱਭ ਸਕਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਸਦਮਾ ਲਾਭਦਾਇਕ ਆਖਣ ਜਾਂ ਬਿਮਾਰੀ ਨੂੰ ਆਤਮਕ ਨਾਕਾਮੀ ਨਾਲ ਸਮਝਾਉਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਥ ਅਤੇ ਚੋਣ ਲਈ ਪੜ੍ਹੋ",
+            "body": [
+              "ਅੰਗ ੯੫੩ ਉੱਤੇ ਆਰੰਭ ਅਤੇ ਅੰਗ ੯੫੪ ਦੀਆਂ ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਸਮੇਤ ਪੂਰਾ ਸਲੋਕ ਪੜ੍ਹੋ। ਫਿਰ ਪੁੱਛੋ ਕਿ ਆਦਰ ਕਰਨ ਵਾਲਾ ਸਾਥੀ ਇਸ ਵੇਲੇ ਕੀ ਕਰੇਗਾ। ਵਿਸਥਾਰ ਨਾਲ ਪਿਛਲੀ ਕਹਾਣੀ ਮੰਗੇ ਬਿਨਾਂ ਕਿਹੜੀ ਲੋੜ ਪੂਰੀ ਹੋ ਸਕਦੀ ਹੈ? ਕਿਹੜੀ ਚੋਣ ਸਹਿਯੋਗ ਲੈਣ ਵਾਲੇ ਦੀ ਆਪਣੀ ਹੈ? ਪੜ੍ਹਨਾ ਸਿਰਫ਼ ਪਾਠ ਦਾ ਅਧਿਐਨ ਵੀ ਰਹਿ ਸਕਦਾ ਹੈ; ਹਿੱਸਾ ਲੈਣ ਦੀ ਕੀਮਤ ਨਿੱਜੀ ਖੁਲਾਸਾ ਨਹੀਂ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "After a frightening event, Ravi is having difficulty sleeping. A friend offers company and practical help and supports Ravi in seeking appropriate assessment. Ravi may read the Salok for spiritual companionship without describing the event. An AA meeting would be relevant only if alcohol recovery is part of Ravi's needs; it is not automatically the response to every form of suffering.",
+        "pa": "ਇੱਕ ਡਰਾਉਣੀ ਘਟਨਾ ਤੋਂ ਬਾਅਦ ਰਵੀ ਨੂੰ ਸੌਣ ਵਿੱਚ ਔਖ ਹੋ ਰਹੀ ਹੈ। ਦੋਸਤ ਸਾਥ ਅਤੇ ਵਿਹਾਰਕ ਮਦਦ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ ਅਤੇ ਢੁਕਵੀਂ ਜਾਂਚ ਲੈਣ ਵਿੱਚ ਰਵੀ ਦਾ ਸਹਿਯੋਗ ਕਰਦਾ ਹੈ। ਰਵੀ ਘਟਨਾ ਸੁਣਾਏ ਬਿਨਾਂ ਵੀ ਆਤਮਕ ਸਾਥ ਲਈ ਸਲੋਕ ਪੜ੍ਹ ਸਕਦਾ ਹੈ। AA ਦੀ ਮੀਟਿੰਗ ਤਾਂ ਹੀ ਸੰਬੰਧਤ ਹੋਵੇਗੀ ਜੇ ਸ਼ਰਾਬ ਤੋਂ ਰਿਕਵਰੀ ਰਵੀ ਦੀਆਂ ਲੋੜਾਂ ਵਿੱਚ ਹੋਵੇ; ਇਹ ਹਰ ਕਿਸਮ ਦੇ ਦੁੱਖ ਦਾ ਆਪਣੇ ਆਪ ਜਵਾਬ ਨਹੀਂ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use the fictional example, or name only a present need. You do not need to describe a traumatic event.",
+          "Offer a choice in words: would company, practical help, professional support or some space be useful? Accept a refusal.",
+          "Choose one modest support that respects consent and safety. You may keep this as a reading exercise and write nothing personal."
+        ],
+        "pa": [
+          "ਕਲਪਿਤ ਮਿਸਾਲ ਵਰਤੋ ਜਾਂ ਸਿਰਫ਼ ਮੌਜੂਦਾ ਲੋੜ ਦਾ ਨਾਮ ਲਓ। ਸਦਮਾਤਮਕ ਘਟਨਾ ਦਾ ਵੇਰਵਾ ਦੇਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।",
+          "ਸ਼ਬਦਾਂ ਵਿੱਚ ਚੋਣ ਦਿਓ: ਕੀ ਸਾਥ, ਵਿਹਾਰਕ ਮਦਦ, ਪੇਸ਼ੇਵਰ ਸਹਿਯੋਗ ਜਾਂ ਕੁਝ ਆਪਣੀ ਥਾਂ ਲਾਭਦਾਇਕ ਹੋਵੇਗੀ? ਇਨਕਾਰ ਕਬੂਲ ਕਰੋ।",
+          "ਸਹਿਮਤੀ ਅਤੇ ਸੁਰੱਖਿਆ ਦਾ ਆਦਰ ਕਰਦਾ ਇੱਕ ਛੋਟਾ ਸਹਿਯੋਗ ਚੁਣੋ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਦਾ ਅਭਿਆਸ ਰੱਖ ਸਕਦੇ ਹੋ ਅਤੇ ਕੁਝ ਵੀ ਨਿੱਜੀ ਨਾ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "No trauma recall, exposure, breathwork or memory-recovery exercise is conducted here. A spiritual reading does not establish a diagnosis, justify ongoing harm or replace appropriate care. The source is preserved in its named digital edition; the new interpretation and bilingual comparisons remain open to qualified review.",
+        "pa": "ਇੱਥੇ ਸਦਮਾ ਯਾਦ ਕਰਵਾਉਣ, ਐਕਸਪੋਜ਼ਰ, ਸਾਹ-ਅਭਿਆਸ ਜਾਂ ਯਾਦਾਂ ਮੁੜ ਲੱਭਣ ਦਾ ਅਭਿਆਸ ਨਹੀਂ ਕਰਵਾਇਆ ਜਾਂਦਾ। ਆਤਮਕ ਪੜ੍ਹਤ ਨਿਦਾਨ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ, ਜਾਰੀ ਨੁਕਸਾਨ ਨੂੰ ਜਾਇਜ਼ ਨਹੀਂ ਬਣਾਉਂਦੀ ਅਤੇ ਢੁਕਵੀਂ ਸੰਭਾਲ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ। ਸਰੋਤ ਆਪਣੇ ਨਾਮਿਤ ਡਿਜਿਟਲ ਸੰਸਕਰਣ ਵਿੱਚ ਸੰਭਾਲਿਆ ਹੈ; ਨਵੀਂ ਵਿਆਖਿਆ ਅਤੇ ਦੋਭਾਸ਼ੀ ਤੁਲਨਾਵਾਂ ਯੋਗ ਸਮੀਖਿਆ ਲਈ ਖੁੱਲ੍ਹੀਆਂ ਹਨ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "r-nimh-ptsd",
+        "r-va-therapy",
+        "r-aa-about",
+        "r-niaaa-support",
+        "bx-tbks-excerpt",
+        "a-herman-paper",
+        "a-herman-book"
+      ],
+      "related": [
+        "understanding-trauma",
+        "body-and-memory",
+        "trauma-treatment",
+        "book-body-keeps-score",
+        "author-judith-herman",
+        "clinical-recovery-care",
+        "connection-fear-worry"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "0RV",
+            "sha256": "1acb2f62ecde8a7c2459c552ea74e3c07b2974b2c7404ad507ef019dc71ed5b0",
+            "label": {
+              "en": "The complete Salok, including its Ang 953 beginning",
+              "pa": "ਅੰਗ ੯੫੩ ਦੇ ਆਰੰਭ ਸਮੇਤ ਪੂਰਾ ਸਲੋਕ"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "Shared suffering and the Salok's conclusion",
+              "pa": "ਸਾਂਝਾ ਦੁੱਖ ਅਤੇ ਸਲੋਕ ਦਾ ਅੰਤ"
+            },
+            "unitId": "0RV",
+            "lineIds": [
+              "1U76",
+              "7L89",
+              "FC2E"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=954&unit=0RV&line=1U76",
+        "locator": {
+          "en": "Guru Nanak · Ramkali · complete Salok across Angs 953–954",
+          "pa": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ · ਰਾਮਕਲੀ · ਅੰਗ ੯੫੩–੯੫੪ ਉੱਤੇ ਪੂਰਾ ਸਲੋਕ"
+        }
+      }
+    },
+    {
+      "id": "connection-responsibility-repair",
+      "section": "themes",
+      "kind": "original-reflection",
+      "title": {
+        "en": "Responsibility and repair: truth made practical",
+        "pa": "ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਸੁਧਾਰ: ਸੱਚ ਨੂੰ ਅਮਲ ਵਿੱਚ ਲਿਆਉਣਾ"
+      },
+      "summary": {
+        "en": "Compare AA's preparation for amends, clinical relationship guidance, Brown's revisiting of stories and Gurbani's attention to truthful conduct.",
+        "pa": "ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਲਈ AA ਦੀ ਤਿਆਰੀ, ਰਿਸ਼ਤਿਆਂ ਬਾਰੇ ਕਲੀਨਿਕਲ ਸੇਧ, ਕਹਾਣੀਆਂ ਮੁੜ ਵੇਖਣ ਦੀ ਬ੍ਰਾਊਨ ਦੀ ਪਹੁੰਚ ਅਤੇ ਸੱਚੇ ਆਚਰਨ ਵੱਲ ਗੁਰਬਾਣੀ ਦੇ ਧਿਆਨ ਦੀ ਤੁਲਨਾ ਕਰੋ।"
+      },
+      "tags": [
+        "connections",
+        "responsibility",
+        "repair",
+        "amends",
+        "boundaries",
+        "Brown",
+        "AA",
+        "Gurbani"
+      ],
+      "simple": {
+        "en": [
+          "Responsibility becomes clearer when it concerns a specific action, its effect and what can change. Repair may include correcting a record, returning something, changing conduct or making a proportionate apology. It is not complete merely because the person responsible feels relieved.",
+          "The person affected has choices too. A useful comparison keeps truth, practical action, consent and boundaries together, while allowing that trust may not return and a conversation may not be welcome."
+        ],
+        "pa": [
+          "ਜ਼ਿੰਮੇਵਾਰੀ ਵਧੇਰੇ ਸਪਸ਼ਟ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਗੱਲ ਕਿਸੇ ਖ਼ਾਸ ਕਰਮ, ਉਸ ਦੇ ਅਸਰ ਅਤੇ ਬਦਲ ਸਕਣ ਵਾਲੀ ਗੱਲ ਦੀ ਹੋਵੇ। ਸੁਧਾਰ ਵਿੱਚ ਰਿਕਾਰਡ ਠੀਕ ਕਰਨਾ, ਚੀਜ਼ ਵਾਪਸ ਕਰਨੀ, ਆਚਰਨ ਬਦਲਣਾ ਜਾਂ ਢੁਕਵੀਂ ਮਾਫ਼ੀ ਮੰਗਣੀ ਸ਼ਾਮਲ ਹੋ ਸਕਦੀ ਹੈ। ਜ਼ਿੰਮੇਵਾਰ ਵਿਅਕਤੀ ਨੂੰ ਰਾਹਤ ਮਿਲਣ ਨਾਲ ਹੀ ਸੁਧਾਰ ਪੂਰਾ ਨਹੀਂ ਹੋ ਜਾਂਦਾ।",
+          "ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਦੀਆਂ ਵੀ ਚੋਣਾਂ ਹਨ। ਲਾਭਦਾਇਕ ਤੁਲਨਾ ਸੱਚ, ਵਿਹਾਰਕ ਕਰਮ, ਸਹਿਮਤੀ ਅਤੇ ਹੱਦਾਂ ਨੂੰ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ। ਇਹ ਥਾਂ ਵੀ ਰਹਿੰਦੀ ਹੈ ਕਿ ਭਰੋਸਾ ਮੁੜ ਨਾ ਬਣੇ ਜਾਂ ਸਾਹਮਣੇ ਵਾਲਾ ਗੱਲਬਾਤ ਨਾ ਚਾਹੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "AA · preparation, amends and avoiding injury",
+            "body": [
+              "Steps Eight and Nine distinguish preparing to address harm from deciding how to make amends. The warning against causing further injury matters to the method, timing and people involved. Contact is not automatically the right next step. Considering a suitable form of repair with informed support can be more responsible than sending an apology simply to reduce one's own discomfort."
+            ]
+          },
+          {
+            "heading": "Clinical psychology · communication and boundaries",
+            "body": [
+              "Relationship guidance gives attention to listening, clear communication and boundaries. Applied to repair, this means describing conduct and its impact without demanding a particular emotional response. An apology does not entitle someone to forgiveness, renewed intimacy or access. Persistent harmful patterns may need more support than a well-phrased conversation, and the other person's account should not be reduced to a diagnosis."
+            ]
+          },
+          {
+            "heading": "Author perspective · Brown's revisiting of stories",
+            "body": [
+              "Rising Strong invites attention to emotions and to the stories formed after a difficult experience. Its contribution here is a question before action: what am I assuming about the other person's motives or about my own innocence? Revising a story can make room for facts. It does not mean persuading the person harmed to accept a more comfortable version of events."
+            ]
+          },
+          {
+            "heading": "Gurbani · truthful conduct within Naam and Shabad",
+            "body": [
+              "Guru Nanak's complete Siree Raag Shabad on Ang 62 places truthful conduct within Naam, Shabad and orientation toward the Divine. The nearby lines speak of shared light rather than ranking people as inherently low. Keep the Rahao and wider Shabad beside the conduct line. This comparison asks whether truth is lived; it does not turn the passage into an amends procedure."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "AA · ਤਿਆਰੀ, ਭਰਪਾਈ ਅਤੇ ਹੋਰ ਨੁਕਸਾਨ ਤੋਂ ਬਚਾਅ",
+            "body": [
+              "ਅੱਠਵਾਂ ਅਤੇ ਨੌਵਾਂ ਕਦਮ ਨੁਕਸਾਨ ਬਾਰੇ ਜ਼ਿੰਮੇਵਾਰੀ ਲਈ ਤਿਆਰ ਹੋਣ ਅਤੇ ਭਰਪਾਈ ਕਿਵੇਂ ਕਰਨੀ ਹੈ, ਇਹ ਤੈਅ ਕਰਨ ਵਿੱਚ ਫ਼ਰਕ ਰੱਖਦੇ ਹਨ। ਹੋਰ ਚੋਟ ਨਾ ਪਹੁੰਚਾਉਣ ਦੀ ਗੱਲ ਤਰੀਕੇ, ਸਮੇਂ ਅਤੇ ਸੰਬੰਧਤ ਲੋਕਾਂ ਲਈ ਮਹੱਤਵਪੂਰਨ ਹੈ। ਸੰਪਰਕ ਕਰਨਾ ਆਪਣੇ ਆਪ ਅਗਲਾ ਸਹੀ ਕਦਮ ਨਹੀਂ ਬਣਦਾ। ਸਿਰਫ਼ ਆਪਣੀ ਬੇਚੈਨੀ ਘਟਾਉਣ ਲਈ ਮਾਫ਼ੀ ਭੇਜਣ ਨਾਲੋਂ ਜਾਣਕਾਰੀ ਵਾਲੇ ਸਹਿਯੋਗ ਨਾਲ ਢੁਕਵਾਂ ਸੁਧਾਰ ਸੋਚਣਾ ਵਧੇਰੇ ਜ਼ਿੰਮੇਵਾਰ ਹੋ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ · ਗੱਲਬਾਤ ਅਤੇ ਹੱਦਾਂ",
+            "body": [
+              "ਰਿਸ਼ਤਿਆਂ ਦੀ ਸੇਧ ਸੁਣਨ, ਸਪਸ਼ਟ ਗੱਲਬਾਤ ਅਤੇ ਹੱਦਾਂ ਵੱਲ ਧਿਆਨ ਦਿੰਦੀ ਹੈ। ਸੁਧਾਰ ਵਿੱਚ ਇਸ ਦੀ ਵਰਤੋਂ ਦਾ ਅਰਥ ਹੈ ਕਰਮ ਅਤੇ ਉਸ ਦਾ ਅਸਰ ਦੱਸਣਾ, ਪਰ ਸਾਹਮਣੇ ਵਾਲੇ ਤੋਂ ਖ਼ਾਸ ਭਾਵਨਾਤਮਕ ਜਵਾਬ ਨਾ ਮੰਗਣਾ। ਮਾਫ਼ੀ ਮੰਗਣ ਨਾਲ ਮਾਫ਼ੀ ਮਿਲਣ, ਮੁੜ ਨੇੜਤਾ ਬਣਨ ਜਾਂ ਸੰਪਰਕ ਦੇ ਹੱਕ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਮਿਲਦੀ। ਜਾਰੀ ਨੁਕਸਾਨਦੇਹ ਢੰਗਾਂ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕਹੀ ਗੱਲ ਤੋਂ ਵੱਧ ਸਹਿਯੋਗ ਦੀ ਲੋੜ ਹੋ ਸਕਦੀ ਹੈ; ਦੂਜੇ ਦੇ ਵੇਰਵੇ ਨੂੰ ਨਿਦਾਨ ਤੱਕ ਘਟਾਉਣਾ ਵੀ ਠੀਕ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਖਕ ਦੀ ਪਹੁੰਚ · ਬ੍ਰਾਊਨ ਨਾਲ ਕਹਾਣੀਆਂ ਮੁੜ ਵੇਖੋ",
+            "body": [
+              "Rising Strong ਔਖੇ ਅਨੁਭਵ ਤੋਂ ਬਾਅਦ ਭਾਵਨਾਵਾਂ ਅਤੇ ਬਣਾਈਆਂ ਕਹਾਣੀਆਂ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦੀ ਹੈ। ਇੱਥੇ ਇਸ ਦਾ ਯੋਗਦਾਨ ਕਰਮ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਵਾਲ ਹੈ: ਮੈਂ ਦੂਜੇ ਦੇ ਮਨੋਰਥ ਜਾਂ ਆਪਣੀ ਬੇਗੁਨਾਹੀ ਬਾਰੇ ਕੀ ਮੰਨ ਲਿਆ ਹੈ? ਕਹਾਣੀ ਮੁੜ ਵੇਖਣ ਨਾਲ ਤੱਥਾਂ ਲਈ ਥਾਂ ਬਣ ਸਕਦੀ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਨੂੰ ਐਸਾ ਵੇਰਵਾ ਮੰਨਣ ਲਈ ਮਨਾਉਣਾ ਨਹੀਂ ਜੋ ਜ਼ਿੰਮੇਵਾਰ ਵਿਅਕਤੀ ਨੂੰ ਵਧੇਰੇ ਸੌਖਾ ਲੱਗੇ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਰਬਾਣੀ · ਨਾਮ ਅਤੇ ਸ਼ਬਦ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਸੱਚਾ ਆਚਰਨ",
+            "body": [
+              "ਅੰਗ ੬੨ ਉੱਤੇ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਪੂਰਾ ਸ਼ਬਦ ਸੱਚੇ ਆਚਰਨ ਨੂੰ ਨਾਮ, ਸ਼ਬਦ ਅਤੇ ਪ੍ਰਭੂ ਵੱਲ ਦਿਸ਼ਾ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਨੇੜਲੀਆਂ ਪੰਕਤੀਆਂ ਮਨੁੱਖਾਂ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਨੀਵਾਂ ਦਰਜਾ ਦੇਣ ਦੀ ਥਾਂ ਸਾਂਝੇ ਚਾਨਣ ਦੀ ਗੱਲ ਕਰਦੀਆਂ ਹਨ। ਆਚਰਨ ਵਾਲੀ ਪੰਕਤੀ ਦੇ ਨਾਲ ਰਹਾਉ ਅਤੇ ਵੱਡਾ ਸ਼ਬਦ ਵੀ ਰੱਖੋ। ਇਹ ਤੁਲਨਾ ਪੁੱਛਦੀ ਹੈ ਕਿ ਸੱਚ ਜੀਵਨ ਵਿੱਚ ਕਮਾਇਆ ਜਾਂਦਾ ਹੈ ਜਾਂ ਨਹੀਂ; ਇਹ ਪਾਠ ਨੂੰ ਭਰਪਾਈ ਕਰਨ ਦਾ ਨੁਸਖ਼ਾ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Where they differ",
+            "body": [
+              "AA's amends belong to a recovery programme. Clinical relationship guidance concerns patterns and wellbeing. Brown offers an authored process of reflection. Gurbani's teaching concerns truthful living within its spiritual frame. Their overlap is an invitation to make responsibility concrete, not a newly validated therapy assembled from all four. None gives this app authority to order a meeting, confession, reconciliation or forgiveness."
+            ]
+          },
+          {
+            "heading": "Plan a repair without making the recipient responsible",
+            "body": [
+              "Before acting, ask whose needs the proposed contact would serve. What can be corrected without a conversation? What permission, timing or support would be needed? Read the full Shabad and the Step Nine companion, then describe one future behaviour that could be observed. Continuing a change can matter even when the other person declines an apology or further contact."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਹ ਕਿੱਥੇ ਵੱਖ ਹਨ",
+            "body": [
+              "AA ਦੀ ਭਰਪਾਈ ਰਿਕਵਰੀ ਦੇ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਆਉਂਦੀ ਹੈ। ਕਲੀਨਿਕਲ ਰਿਸ਼ਤਾ-ਸੇਧ ਵਿਹਾਰ ਦੇ ਢੰਗਾਂ ਅਤੇ ਭਲਾਈ ਬਾਰੇ ਹੈ। ਬ੍ਰਾਊਨ ਲੇਖਕ ਦੀ ਵਿਚਾਰ-ਪ੍ਰਕਿਰਿਆ ਦਿੰਦੀ ਹੈ। ਗੁਰਬਾਣੀ ਦੀ ਸਿੱਖਿਆ ਆਪਣੇ ਆਤਮਕ ਸੰਦਰਭ ਵਿੱਚ ਸੱਚੇ ਜੀਵਨ ਬਾਰੇ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਮੇਲ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਠੋਸ ਬਣਾਉਣ ਦਾ ਸੱਦਾ ਹੈ, ਚਾਰਾਂ ਨੂੰ ਜੋੜ ਕੇ ਬਣੀ ਨਵੀਂ ਪ੍ਰਮਾਣਿਤ ਥੈਰੇਪੀ ਨਹੀਂ। ਕੋਈ ਵੀ ਇਸ ਐਪ ਨੂੰ ਮੁਲਾਕਾਤ, ਕਬੂਲਨਾਮੇ, ਸੁਲ੍ਹਾ ਜਾਂ ਮਾਫ਼ੀ ਦਾ ਹੁਕਮ ਦੇਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਉੱਤੇ ਭਾਰ ਪਾਏ ਬਿਨਾਂ ਸੁਧਾਰ ਸੋਚੋ",
+            "body": [
+              "ਕਰਮ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ ਕਿ ਸੋਚਿਆ ਸੰਪਰਕ ਕਿਸ ਦੀ ਲੋੜ ਪੂਰੀ ਕਰੇਗਾ। ਗੱਲਬਾਤ ਕੀਤੇ ਬਿਨਾਂ ਕੀ ਠੀਕ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ? ਕਿਹੜੀ ਸਹਿਮਤੀ, ਸਮਾਂ ਜਾਂ ਸਹਿਯੋਗ ਲੋੜੀਂਦਾ ਹੋਵੇਗਾ? ਪੂਰਾ ਸ਼ਬਦ ਅਤੇ ਨੌਵੇਂ ਕਦਮ ਦਾ ਸਾਥੀ ਪਾਠ ਪੜ੍ਹੋ, ਫਿਰ ਭਵਿੱਖ ਦਾ ਇੱਕ ਐਸਾ ਵਿਹਾਰ ਦੱਸੋ ਜੋ ਵੇਖਿਆ ਜਾ ਸਕੇ। ਦੂਜਾ ਵਿਅਕਤੀ ਮਾਫ਼ੀ ਸੁਣਨ ਜਾਂ ਸੰਪਰਕ ਕਰਨ ਤੋਂ ਇਨਕਾਰ ਕਰੇ ਤਾਂ ਵੀ ਬਦਲਾਅ ਜਾਰੀ ਰੱਖਣਾ ਮਹੱਤਵ ਰੱਖ ਸਕਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Tara damages a borrowed tool and first pretends it was already broken. A practical repair begins with an accurate account and an offer to replace or repair it in a way the owner accepts. Tara need not add a long self-condemning speech or demand reassurance. If a conversation is unwelcome, the owner's boundary still matters while Tara considers an appropriate way to address the damage.",
+        "pa": "ਤਾਰਾ ਉਧਾਰ ਲਿਆ ਸੰਦ ਤੋੜ ਦਿੰਦੀ ਹੈ ਅਤੇ ਪਹਿਲਾਂ ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ ਉਹ ਪਹਿਲਾਂ ਹੀ ਟੁੱਟਿਆ ਸੀ। ਵਿਹਾਰਕ ਸੁਧਾਰ ਸਹੀ ਵੇਰਵੇ ਅਤੇ ਮਾਲਕ ਨੂੰ ਮਨਜ਼ੂਰ ਢੰਗ ਨਾਲ ਸੰਦ ਬਦਲਣ ਜਾਂ ਠੀਕ ਕਰਵਾਉਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਤਾਰਾ ਨੂੰ ਆਪਣੇ ਆਪ ਨੂੰ ਕੋਸਣ ਵਾਲੀ ਲੰਮੀ ਗੱਲ ਜੋੜਨ ਜਾਂ ਤਸੱਲੀ ਮੰਗਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਜੇ ਮਾਲਕ ਗੱਲਬਾਤ ਨਹੀਂ ਚਾਹੁੰਦਾ, ਨੁਕਸਾਨ ਠੀਕ ਕਰਨ ਦਾ ਢੁਕਵਾਂ ਰਾਹ ਸੋਚਦਿਆਂ ਵੀ ਉਸ ਦੀ ਹੱਦ ਮਹੱਤਵ ਰੱਖਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use a fictional or low-stakes situation. Write a short, unsent account of the action and its effect without asking for reassurance.",
+          "List one practical correction and one ongoing behaviour change. Check whether either would create a new burden or unwanted contact.",
+          "Keep the plan private unless a safe, appropriate next step is clear. No message, disclosure or direct amends is required here."
+        ],
+        "pa": [
+          "ਕਲਪਿਤ ਜਾਂ ਘੱਟ ਗੰਭੀਰ ਹਾਲਤ ਵਰਤੋ। ਤਸੱਲੀ ਮੰਗੇ ਬਿਨਾਂ ਕਰਮ ਅਤੇ ਉਸ ਦੇ ਅਸਰ ਦਾ ਛੋਟਾ ਵੇਰਵਾ ਲਿਖੋ; ਇਸ ਨੂੰ ਭੇਜਣਾ ਨਹੀਂ ਹੈ।",
+          "ਇੱਕ ਵਿਹਾਰਕ ਸੋਧ ਅਤੇ ਅੱਗੇ ਜਾਰੀ ਰੱਖਣ ਵਾਲਾ ਇੱਕ ਵਿਹਾਰਕ ਬਦਲਾਅ ਲਿਖੋ। ਵੇਖੋ ਕਿ ਉਨ੍ਹਾਂ ਨਾਲ ਨਵਾਂ ਭਾਰ ਜਾਂ ਅਣਚਾਹਿਆ ਸੰਪਰਕ ਤਾਂ ਨਹੀਂ ਬਣੇਗਾ।",
+          "ਜਦੋਂ ਤੱਕ ਸੁਰੱਖਿਅਤ ਅਤੇ ਢੁਕਵਾਂ ਅਗਲਾ ਕਦਮ ਸਪਸ਼ਟ ਨਾ ਹੋਵੇ, ਯੋਜਨਾ ਨਿੱਜੀ ਰੱਖੋ। ਇੱਥੇ ਕੋਈ ਸੁਨੇਹਾ, ਖੁਲਾਸਾ ਜਾਂ ਸਿੱਧੀ ਭਰਪਾਈ ਕਰਨੀ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "Responsibility for one's own conduct does not make someone responsible for abuse done to them. Amends must not override safety, privacy, consent or a refusal of contact. This original comparison does not replace professional advice in complex situations or present its new bilingual Gurbani discussion as an authoritative translation.",
+        "pa": "ਆਪਣੇ ਆਚਰਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਨਾਲ ਆਪਣੇ ਨਾਲ ਹੋਏ ਦੁਰਵਿਹਾਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਹੀਂ ਆ ਜਾਂਦੀ। ਭਰਪਾਈ ਦੇ ਨਾਮ ਉੱਤੇ ਸੁਰੱਖਿਆ, ਨਿੱਜਤਾ, ਸਹਿਮਤੀ ਜਾਂ ਸੰਪਰਕ ਤੋਂ ਇਨਕਾਰ ਨੂੰ ਅਣਡਿੱਠਾ ਨਹੀਂ ਕੀਤਾ ਜਾਣਾ ਚਾਹੀਦਾ। ਇਹ ਮੌਲਿਕ ਤੁਲਨਾ ਗੁੰਝਲਦਾਰ ਹਾਲਾਤ ਵਿੱਚ ਪੇਸ਼ੇਵਰ ਸਲਾਹ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ ਅਤੇ ਆਪਣੀ ਨਵੀਂ ਦੋਭਾਸ਼ੀ ਗੁਰਬਾਣੀ-ਚਰਚਾ ਨੂੰ ਅਧਿਕਾਰਤ ਅਨੁਵਾਦ ਵਜੋਂ ਪੇਸ਼ ਨਹੀਂ ਕਰਦੀ।"
+      },
+      "sources": [
+        "cx-shabados-sggs",
+        "r-aa-08",
+        "r-aa-09",
+        "a-nhs-relationships",
+        "bx-brown-rising"
+      ],
+      "related": [
+        "aa-08",
+        "aa-09",
+        "aa-amends-forgiveness-boundaries",
+        "theme-boundaries-repair",
+        "book-brown-rising-strong",
+        "connection-shame",
+        "connection-anger"
+      ],
+      "gurbani": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestPath": "collections/source-data/sggs/manifest.json",
+        "manifestBytes": 1116397,
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "contextUnits": [
+          {
+            "id": "8EC",
+            "sha256": "92860fb60782bc718315566601dc1fee2a972f504ae5045068eb6881a1949c14",
+            "label": {
+              "en": "The complete Shabad, keeping Naam, Rahao and conduct together",
+              "pa": "ਨਾਮ, ਰਹਾਉ ਅਤੇ ਆਚਰਨ ਨੂੰ ਇਕੱਠਾ ਰੱਖਦਾ ਪੂਰਾ ਸ਼ਬਦ"
+            }
+          }
+        ],
+        "focusGroups": [
+          {
+            "label": {
+              "en": "The complete Rahao stanza",
+              "pa": "ਰਹਾਉ ਦਾ ਪੂਰਾ ਬੰਦ"
+            },
+            "unitId": "8EC",
+            "lineIds": [
+              "AQF7",
+              "LPSB"
+            ]
+          },
+          {
+            "label": {
+              "en": "Truthful conduct and the following stanza on shared light",
+              "pa": "ਸੱਚਾ ਆਚਰਨ ਅਤੇ ਉਸ ਤੋਂ ਅਗਲਾ ਸਾਂਝੇ ਚਾਨਣ ਬਾਰੇ ਬੰਦ"
+            },
+            "unitId": "8EC",
+            "lineIds": [
+              "83GC",
+              "YTKU",
+              "K5B1",
+              "XKHS"
+            ]
+          }
+        ],
+        "readerHref": "../collections/sggs/index.html?page=62&unit=8EC&line=83GC",
+        "locator": {
+          "en": "Guru Nanak · Siree Raag · complete Shabad · Ang 62",
+          "pa": "ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ · ਸਿਰੀਰਾਗੁ · ਪੂਰਾ ਸ਼ਬਦ · ਅੰਗ ੬੨"
+        }
+      }
+    }
+  ]
+}

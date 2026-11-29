@@ -1,8 +1,10 @@
 {
-  "schema": "glp.breathing-practice.v1",
+  "schema": "glp.breathing-practice.v2",
   "id": "longer-exhale",
   "order": 20,
+  "group": "core",
   "mode": "paced",
+  "paceChoice": "standard-and-shorter",
   "sourceIds": [
     "study-marchant",
     "study-fincham"
@@ -26,6 +28,14 @@
   "adaptation": {
     "en": "The standard timings have been studied. No single pace suits everyone.",
     "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "origin": {
+    "en": "A modern research pattern. A long, unhurried out-breath is familiar from many traditions; this 4–6 count comes from recent studies.",
+    "pa": "ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਵਿੱਚ ਵਰਤੀ ਲੈਅ ਹੈ। ਲੰਮਾ ਅਤੇ ਹੌਲੀ ਬਾਹਰਲਾ ਸਾਹ ਕਈ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ; ੪–੬ ਦੀ ਇਹ ਗਿਣਤੀ ਹਾਲੀਆ ਅਧਿਐਨਾਂ ਤੋਂ ਹੈ।"
+  },
+  "caution": {
+    "en": "Let the out-breath be easy, never pushed. If six seconds feels long, choose shorter phases.",
+    "pa": "ਬਾਹਰਲਾ ਸਾਹ ਸੌਖਾ ਰੱਖੋ, ਕਦੇ ਜ਼ੋਰ ਨਾਲ ਨਹੀਂ। ਜੇ ਛੇ ਸਕਿੰਟ ਲੰਮੇ ਲੱਗਣ ਤਾਂ ਛੋਟੇ ਪੜਾਅ ਚੁਣੋ।"
   },
   "phases": [
     {

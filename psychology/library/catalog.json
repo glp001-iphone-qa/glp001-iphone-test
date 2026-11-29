@@ -1,0 +1,266 @@
+{
+  "schema": "glp.psychology.library.v1",
+  "checked": "2026-11-29",
+  "notice": {
+    "en": "Historical originals are presented with their edition and source. The companion lessons are original English/Punjabi education; the source books remain in their original English editions. Availability and reuse status are recorded for named jurisdictions, not assumed worldwide. Later translations, introductions and revisions may have separate rights.",
+    "pa": "ਇਤਿਹਾਸਕ ਮੂਲ ਲਿਖਤਾਂ ਆਪਣੇ ਸੰਸਕਰਣ ਅਤੇ ਸਰੋਤ ਨਾਲ ਦਿੱਤੀਆਂ ਹਨ। ਸਾਥੀ ਪਾਠ ਮੂਲ ਅੰਗਰੇਜ਼ੀ/ਪੰਜਾਬੀ ਸਿੱਖਿਆ ਹਨ; ਸਰੋਤ ਕਿਤਾਬਾਂ ਆਪਣੇ ਅੰਗਰੇਜ਼ੀ ਸੰਸਕਰਣ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ। ਉਪਲਬਧਤਾ ਅਤੇ ਮੁੜ ਵਰਤੋਂ ਦੇ ਹੱਕ ਨਾਮ ਦਿੱਤੇ ਦੇਸ਼ਾਂ ਲਈ ਦਰਜ ਹਨ, ਸਾਰੇ ਸੰਸਾਰ ਲਈ ਨਹੀਂ ਮੰਨੇ ਗਏ। ਬਾਅਦ ਦੇ ਅਨੁਵਾਦਾਂ, ਭੂਮਿਕਾਵਾਂ ਅਤੇ ਸੋਧਾਂ ਦੇ ਵੱਖ ਹੱਕ ਹੋ ਸਕਦੇ ਹਨ।"
+  },
+  "books": [
+    {
+      "id": "james-varieties-1902",
+      "title": {
+        "en": "The Varieties of Religious Experience",
+        "pa": "ਧਾਰਮਿਕ ਤਜਰਬਿਆਂ ਦੇ ਵੱਖ ਰੂਪ"
+      },
+      "author": "William James",
+      "mode": "local-full-text",
+      "edition": {
+        "year": 1902,
+        "publisher": "Longmans, Green, and Co., New York; London and Bombay",
+        "language": "en",
+        "translator": null
+      },
+      "summary": {
+        "en": "The complete historical English text of James's twenty lectures, with his preface, contents, postscript and index, from a verified 1902 copy.",
+        "pa": "ਜੇਮਜ਼ ਦੇ ਵੀਹ ਲੈਕਚਰਾਂ ਦੀ ਪੂਰੀ ਇਤਿਹਾਸਕ ਅੰਗਰੇਜ਼ੀ ਲਿਖਤ, ਭੂਮਿਕਾ, ਵਿਸ਼ਾ-ਸੂਚੀ, ਅੰਤਲੇ ਨੋਟ ਅਤੇ ਸ਼ਬਦ-ਸੂਚੀ ਸਮੇਤ, ਜਾਂਚੀ ੧੯੦੨ ਦੀ ਕਾਪੀ ਤੋਂ।"
+      },
+      "readingNote": {
+        "en": "This is archival OCR, not a proofread critical edition. Words, handwritten marginal notes and line endings can be misread; use the original scan to check a passage. All text-bearing book pages are included. Historical terms and accounts of illness, religion and unusual states reflect their period and are not current medical guidance or instructions to reproduce an experience. The full text is English; Punjabi navigation and the companion explain its context.",
+        "pa": "ਇਹ ਸਕੈਨ ਤੋਂ ਮਸ਼ੀਨ ਨਾਲ ਪਛਾਣੀ ਲਿਖਤ ਹੈ, ਸ਼ਬਦ-ਸ਼ਬਦ ਸੋਧਿਆ ਵਿਦਵਤਾਪੂਰਨ ਸੰਸਕਰਣ ਨਹੀਂ। ਸ਼ਬਦ, ਹਾਸ਼ੀਏ ਦੇ ਹੱਥ-ਲਿਖਤ ਨੋਟ ਅਤੇ ਲਾਈਨਾਂ ਦੇ ਅੰਤ ਗ਼ਲਤ ਪੜ੍ਹੇ ਹੋ ਸਕਦੇ ਹਨ; ਅੰਸ਼ ਦੀ ਪੁਸ਼ਟੀ ਲਈ ਮੂਲ ਸਕੈਨ ਵੇਖੋ। ਲਿਖਤ ਵਾਲੇ ਸਾਰੇ ਕਿਤਾਬੀ ਸਫ਼ੇ ਸ਼ਾਮਲ ਹਨ। ਬਿਮਾਰੀ, ਧਰਮ ਅਤੇ ਅਸਧਾਰਨ ਅਵਸਥਾਵਾਂ ਦੇ ਇਤਿਹਾਸਕ ਸ਼ਬਦ ਆਪਣੇ ਸਮੇਂ ਦੇ ਹਨ, ਅੱਜ ਦਾ ਡਾਕਟਰੀ ਮਾਰਗਦਰਸ਼ਨ ਜਾਂ ਤਜਰਬਾ ਦੁਹਰਾਉਣ ਦੀਆਂ ਹਦਾਇਤਾਂ ਨਹੀਂ। ਪੂਰੀ ਲਿਖਤ ਅੰਗਰੇਜ਼ੀ ਹੈ; ਪੰਜਾਬੀ ਨੈਵੀਗੇਸ਼ਨ ਅਤੇ ਸਾਥੀ ਪਾਠ ਹਾਲਾਤ ਸਮਝਾਉਂਦੇ ਹਨ।"
+      },
+      "rightsNotice": {
+        "en": "The original 1902 English text is public domain under the checked U.S., U.K. and Canadian terms. This statement does not cover later editorial additions or every jurisdiction. No modern introduction is included.",
+        "pa": "ਜਾਂਚੇ ਅਮਰੀਕੀ, ਬਰਤਾਨਵੀ ਅਤੇ ਕੈਨੇਡੀਅਨ ਨਿਯਮਾਂ ਹੇਠ ੧੯੦੨ ਦੀ ਮੂਲ ਅੰਗਰੇਜ਼ੀ ਲਿਖਤ ਦੇ ਕਾਪੀਰਾਈਟ ਦੀ ਮਿਆਦ ਮੁੱਕ ਚੁੱਕੀ ਹੈ। ਇਹ ਗੱਲ ਬਾਅਦ ਦੇ ਸੰਪਾਦਕੀ ਜੋੜਾਂ ਜਾਂ ਹਰ ਦੇਸ਼ ਲਈ ਨਹੀਂ। ਕੋਈ ਆਧੁਨਿਕ ਭੂਮਿਕਾ ਸ਼ਾਮਲ ਨਹੀਂ।"
+      },
+      "rights": [
+        {
+          "jurisdiction": "US",
+          "status": "public-domain",
+          "basis": {
+            "en": "Published in 1902; the ordinary U.S. term for this published text has expired. The archive records its U.S. copyright review.",
+            "pa": "ਸਾਲ ੧੯੦੨ ਵਿੱਚ ਛਪੀ; ਇਸ ਛਪੀ ਲਿਖਤ ਦੀ ਆਮ ਅਮਰੀਕੀ ਮਿਆਦ ਮੁੱਕ ਚੁੱਕੀ ਹੈ। ਆਰਕਾਈਵ ਵਿੱਚ ਅਮਰੀਕੀ ਕਾਪੀਰਾਈਟ ਜਾਂਚ ਦਰਜ ਹੈ।"
+          },
+          "sourceUrls": [
+            "https://www.copyright.gov/circs/circ15a.pdf",
+            "https://archive.org/details/varietiesofrelig00jameuoft"
+          ]
+        },
+        {
+          "jurisdiction": "GB",
+          "status": "public-domain",
+          "basis": {
+            "en": "James died in 1910; the ordinary life-plus-70 term for his original text has expired.",
+            "pa": "ਜੇਮਜ਼ ਦੀ ਮੌਤ ੧੯੧੦ ਵਿੱਚ ਹੋਈ; ਮੂਲ ਲਿਖਤ ਲਈ ਜੀਵਨ ਤੋਂ ਬਾਅਦ ੭੦ ਸਾਲ ਦੀ ਆਮ ਮਿਆਦ ਮੁੱਕ ਚੁੱਕੀ ਹੈ।"
+          },
+          "sourceUrls": [
+            "https://www.legislation.gov.uk/ukpga/1988/48/section/12",
+            "https://archive.org/details/varietiesofrelig00jameuoft"
+          ]
+        },
+        {
+          "jurisdiction": "CA",
+          "status": "public-domain",
+          "basis": {
+            "en": "The original text was already out of copyright before Canada's 2022 term extension, which does not revive expired protection.",
+            "pa": "ਕੈਨੇਡਾ ਵਿੱਚ ੨੦੨੨ ਦੀ ਮਿਆਦ ਵਧਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਮੂਲ ਲਿਖਤ ਦੀ ਮਿਆਦ ਮੁੱਕ ਗਈ ਸੀ; ਵਾਧਾ ਮੁੱਕੇ ਹੱਕ ਮੁੜ ਨਹੀਂ ਲਿਆਉਂਦਾ।"
+          },
+          "sourceUrls": [
+            "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright"
+          ]
+        }
+      ],
+      "sourceUrl": "https://archive.org/details/varietiesofrelig00jameuoft",
+      "readerUrl": "https://archive.org/details/varietiesofrelig00jameuoft/mode/1up",
+      "textPath": "psychology/library/texts/james-1902.json",
+      "textSha256": "3e1040a062fc3453864d1872543c873c51b36817b406ac7b8984339fe432517e",
+      "textBytes": 1195036,
+      "pageCount": 542,
+      "companion": "history-william-james",
+      "provenance": {
+        "provider": "Internet Archive; Thomas Fisher Rare Book Library, University of Toronto",
+        "sourceId": "varietiesofrelig00jameuoft",
+        "checked": "2026-11-29",
+        "inspectionScope": "Title-page scan visually verified: 1902, Longmans, Green, and Co. Preface, printed contents, all fourteen grouped lecture starts covering lectures I–XX, postscript and index boundaries checked. All main-text source leaves 17–550 are present. This is not a claim that every OCR word or every historical claim was reviewed.",
+        "transformation": "Parsed source DjVu XML WORD/LINE/PARAGRAPH structure into ordered page text using each OBJECT usemap leaf identifier. Normalized horizontal whitespace only. Preserved OCR spelling, punctuation, marginalia and line breaks. Included source leaves 7–550; omitted two text-empty leaves (8 and 544), library preliminaries and trailing blanks. Front-matter roman page labels and main page 1 supplied from verified book sequence. No modern introductions or later editorial prose imported.",
+        "sourceFiles": [
+          {
+            "url": "https://archive.org/download/varietiesofrelig00jameuoft/varietiesofrelig00jameuoft_djvu.xml",
+            "sha256": "1432b62cd5039ecc748eeea0d6876a0cdb8afc8feb388b723147034f05b161b7",
+            "bytes": 15333772
+          },
+          {
+            "url": "https://archive.org/download/varietiesofrelig00jameuoft/varietiesofrelig00jameuoft_scandata.xml",
+            "sha256": "742dccf3859f5a724687ad8133ea74734e8e4674f1d7d4b7f844a9a74500ba33",
+            "bytes": 292991
+          }
+        ],
+        "rejectedCandidates": "varietiesofrelig00jame is a 1911 printing despite a 1902 secondary catalog date. varietiesofrelig03jame has a 1935 title page despite its 1902 item metadata. Neither source was used in the final reader."
+      },
+      "accessLabel": {
+        "en": "Read the complete historical text",
+        "pa": "ਪੂਰੀ ਇਤਿਹਾਸਕ ਲਿਖਤ ਪੜ੍ਹੋ"
+      }
+    },
+    {
+      "id": "jung-types-1923",
+      "title": {
+        "en": "Psychological Types, or The Psychology of Individuation",
+        "pa": "ਮਨੋਵਿਗਿਆਨਕ ਕਿਸਮਾਂ, ਜਾਂ ਵਿਅਕਤੀ ਬਣਨ ਦਾ ਮਨੋਵਿਗਿਆਨ"
+      },
+      "author": "C. G. Jung",
+      "mode": "external-full-text",
+      "edition": {
+        "year": 1923,
+        "publisher": "Kegan Paul, Trench, Trubner & Co., London; Harcourt, Brace & Company, New York",
+        "language": "en",
+        "translator": "H. Godwin Baynes (title-page spelling; also known as H. Godwyn Baynes)"
+      },
+      "summary": {
+        "en": "Read the original Baynes English translation in the University of Victoria's scanned 1923 copy. This is the complete external book, not the frequently linked Chapter X excerpt.",
+        "pa": "ਵਿਕਟੋਰੀਆ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਕੈਨ ਕੀਤੀ ੧੯੨੩ ਦੀ ਕਾਪੀ ਵਿੱਚ ਬੇਨਜ਼ ਦਾ ਮੂਲ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਪੜ੍ਹੋ। ਇਹ ਬਾਹਰੀ ਪੂਰੀ ਕਿਤਾਬ ਹੈ, ਆਮ ਤੌਰ ਉੱਤੇ ਦਿੱਤਾ ਦਸਵੇਂ ਅਧਿਆਇ ਦਾ ਇਕੱਲਾ ਅੰਸ਼ ਨਹੀਂ।"
+      },
+      "readingNote": {
+        "en": "This historical typology is not a clinical diagnosis or a validated test for assigning a fixed identity. The source includes period assumptions about people and cultures. Read the room's Jung companions alongside it. The scan and its OCR are supplied by the external archive; later revised translations and introductions are different editions.",
+        "pa": "ਇਹ ਇਤਿਹਾਸਕ ਕਿਸਮਾਂ ਦਾ ਸਿਧਾਂਤ ਹੈ, ਕਲੀਨੀਕੀ ਨਿਦਾਨ ਜਾਂ ਪੱਕੀ ਪਛਾਣ ਦੇਣ ਵਾਲਾ ਪਰਖਿਆ ਟੈਸਟ ਨਹੀਂ। ਸਰੋਤ ਵਿੱਚ ਲੋਕਾਂ ਅਤੇ ਸਭਿਆਚਾਰਾਂ ਬਾਰੇ ਆਪਣੇ ਸਮੇਂ ਦੀਆਂ ਧਾਰਣਾਵਾਂ ਹਨ। ਨਾਲ ਕਮਰੇ ਦੇ ਯੁੰਗ ਸਾਥੀ ਪਾਠ ਪੜ੍ਹੋ। ਸਕੈਨ ਅਤੇ ਮਸ਼ੀਨ-ਪਛਾਣੀ ਲਿਖਤ ਬਾਹਰੀ ਆਰਕਾਈਵ ਤੋਂ ਹਨ; ਬਾਅਦ ਦੇ ਸੋਧੇ ਅਨੁਵਾਦ ਅਤੇ ਭੂਮਿਕਾਵਾਂ ਵੱਖ ਸੰਸਕਰਣ ਹਨ।"
+      },
+      "rightsNotice": {
+        "en": "This exact 1923 edition is public domain in the United States. Jung's underlying text remains protected under ordinary U.K. terms through 2031. The room links to the archive rather than hosting this full text, and does not grant worldwide reuse permission.",
+        "pa": "ਇਸ ਖ਼ਾਸ ੧੯੨੩ ਦੇ ਸੰਸਕਰਣ ਦੀ ਅਮਰੀਕਾ ਵਿੱਚ ਕਾਪੀਰਾਈਟ ਮਿਆਦ ਮੁੱਕ ਚੁੱਕੀ ਹੈ। ਆਮ ਬਰਤਾਨਵੀ ਨਿਯਮਾਂ ਹੇਠ ਯੁੰਗ ਦੀ ਮੂਲ ਲਿਖਤ ੨੦੩੧ ਦੇ ਅੰਤ ਤੱਕ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੀ ਹੈ। ਕਮਰਾ ਪੂਰੀ ਲਿਖਤ ਆਪਣੇ ਕੋਲ ਰੱਖਣ ਦੀ ਥਾਂ ਆਰਕਾਈਵ ਨਾਲ ਜੋੜਦਾ ਹੈ ਅਤੇ ਸਾਰੇ ਸੰਸਾਰ ਲਈ ਮੁੜ ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦਾ।"
+      },
+      "rights": [
+        {
+          "jurisdiction": "US",
+          "status": "public-domain",
+          "basis": {
+            "en": "The verified edition was published in 1923; its ordinary U.S. published-work term has expired.",
+            "pa": "ਜਾਂਚਿਆ ਸੰਸਕਰਣ ੧੯੨੩ ਵਿੱਚ ਛਪਿਆ; ਛਪੀ ਰਚਨਾ ਦੀ ਆਮ ਅਮਰੀਕੀ ਮਿਆਦ ਮੁੱਕ ਚੁੱਕੀ ਹੈ।"
+          },
+          "sourceUrls": [
+            "https://www.copyright.gov/circs/circ15a.pdf",
+            "https://archive.org/details/psychological_types"
+          ]
+        },
+        {
+          "jurisdiction": "GB",
+          "status": "in-copyright",
+          "basis": {
+            "en": "Jung died in 1961. Under ordinary life-plus-70 terms, the underlying text remains protected through 31 December 2031; the older translator's term does not remove the author's rights.",
+            "pa": "ਯੁੰਗ ਦੀ ਮੌਤ ੧੯੬੧ ਵਿੱਚ ਹੋਈ। ਜੀਵਨ ਤੋਂ ਬਾਅਦ ੭੦ ਸਾਲ ਦੇ ਆਮ ਨਿਯਮ ਹੇਠ ਮੂਲ ਲਿਖਤ ੩੧ ਦਸੰਬਰ ੨੦੩੧ ਤੱਕ ਸੁਰੱਖਿਅਤ ਹੈ; ਅਨੁਵਾਦਕ ਦੀ ਪਹਿਲਾਂ ਮੁੱਕੀ ਮਿਆਦ ਲੇਖਕ ਦੇ ਹੱਕ ਨਹੀਂ ਮਿਟਾਉਂਦੀ।"
+          },
+          "sourceUrls": [
+            "https://www.legislation.gov.uk/ukpga/1988/48/section/12",
+            "https://iaap.org/jung-analytical-psychology/carl-gustav-jung/"
+          ],
+          "expires": "2031-12-31"
+        },
+        {
+          "jurisdiction": "CA",
+          "status": "public-domain",
+          "basis": {
+            "en": "The original author and Baynes translation terms had expired under Canada's former rules before the 2022 extension; expired protection was not revived. Later revisions are separate.",
+            "pa": "ਕੈਨੇਡਾ ਦੇ ਪੁਰਾਣੇ ਨਿਯਮਾਂ ਹੇਠ ਮੂਲ ਲੇਖਕ ਅਤੇ ਬੇਨਜ਼ ਅਨੁਵਾਦ ਦੀਆਂ ਮਿਆਦਾਂ ੨੦੨੨ ਦੇ ਵਾਧੇ ਤੋਂ ਪਹਿਲਾਂ ਮੁੱਕ ਚੁੱਕੀਆਂ ਸਨ; ਮੁੱਕੀ ਸੁਰੱਖਿਆ ਮੁੜ ਨਹੀਂ ਆਈ। ਬਾਅਦ ਦੀਆਂ ਸੋਧਾਂ ਵੱਖ ਹਨ।"
+          },
+          "sourceUrls": [
+            "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright",
+            "https://archives.shef.ac.uk/repositories/3/archival_objects/13067"
+          ]
+        }
+      ],
+      "sourceUrl": "https://archive.org/details/psychological_types",
+      "readerUrl": "https://archive.org/details/psychological_types/mode/1up",
+      "companion": "jung-types-limits",
+      "provenance": {
+        "provider": "Internet Archive; University of Victoria Libraries",
+        "sourceId": "psychological_types",
+        "checked": "2026-11-29",
+        "inspectionScope": "Title-page scan visually inspected: 1923, C. G. Jung, H. Godwin Baynes, London Kegan Paul and New York Harcourt, Brace. Opening transcription and contents inspected; full archive reader and download options present. No full text imported and no claim of exhaustive chapter review.",
+        "sourceFiles": []
+      },
+      "accessLabel": {
+        "en": "Read the 1923 scanned edition",
+        "pa": "੧੯੨੩ ਦਾ ਸਕੈਨ ਸੰਸਕਰਣ ਪੜ੍ਹੋ"
+      }
+    },
+    {
+      "id": "freud-ego-id-1927",
+      "title": {
+        "en": "The Ego and the Id",
+        "pa": "ਈਗੋ ਅਤੇ ਇਡ"
+      },
+      "author": "Sigmund Freud",
+      "mode": "external-full-text",
+      "edition": {
+        "year": 1927,
+        "publisher": "Hogarth Press, London",
+        "language": "en",
+        "translator": "Joan Riviere",
+        "editor": "Ernest Jones"
+      },
+      "summary": {
+        "en": "The 1927 Joan Riviere English translation, identified in Project Gutenberg's exact-edition catalog. Follow the provider's reading and download links.",
+        "pa": "ਜੋਆਨ ਰਿਵੀਅਰ ਦਾ ੧੯੨੭ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ, ਪ੍ਰੋਜੈਕਟ ਗੁਟਨਬਰਗ ਦੀ ਖ਼ਾਸ ਸੰਸਕਰਣ ਸੂਚੀ ਵਿੱਚ ਦਰਜ। ਪੜ੍ਹਨ ਅਤੇ ਡਾਊਨਲੋਡ ਲਈ ਪ੍ਰਦਾਤਾ ਦੇ ਲਿੰਕ ਵਰਤੋ।"
+      },
+      "readingNote": {
+        "en": "Read this as a historical psychoanalytic model, not a complete account of modern psychology or a method for recovering memories. The companion introduces selected ideas. This edition should not be confused with later revised translations, editorial additions or modern introductions. The exact-edition catalog was verified; the provider's full-text files could not be fetched during this check. The link opens its catalog and available reading options.",
+        "pa": "ਇਸ ਨੂੰ ਇਤਿਹਾਸਕ ਮਨੋਵਿਸ਼ਲੇਸ਼ਣ ਮਾਡਲ ਵਜੋਂ ਪੜ੍ਹੋ, ਆਧੁਨਿਕ ਮਨੋਵਿਗਿਆਨ ਦਾ ਪੂਰਾ ਵੇਰਵਾ ਜਾਂ ਯਾਦਾਂ ਕੱਢਣ ਦਾ ਢੰਗ ਨਾ ਮੰਨੋ। ਸਾਥੀ ਪਾਠ ਚੁਣੀਆਂ ਧਾਰਣਾਵਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਇਹ ਸੰਸਕਰਣ ਬਾਅਦ ਦੇ ਸੋਧੇ ਅਨੁਵਾਦਾਂ, ਸੰਪਾਦਕੀ ਜੋੜਾਂ ਜਾਂ ਆਧੁਨਿਕ ਭੂਮਿਕਾਵਾਂ ਨਾਲ ਨਾ ਮਿਲਾਓ। ਖ਼ਾਸ ਸੰਸਕਰਣ ਦੀ ਸੂਚੀ ਜਾਂਚੀ ਗਈ; ਇਸ ਜਾਂਚ ਵੇਲੇ ਪ੍ਰਦਾਤਾ ਦੀ ਪੂਰੀ ਲਿਖਤ ਵਾਲੀਆਂ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹੀਆਂ। ਲਿੰਕ ਉਸ ਦੀ ਸੂਚੀ ਅਤੇ ਪੜ੍ਹਨ ਲਈ ਮਿਲਦੇ ਵਿਕਲਪ ਖੋਲ੍ਹਦਾ ਹੈ।"
+      },
+      "rightsNotice": {
+        "en": "Project Gutenberg marks this edition public domain in the USA. Riviere's translation remains protected under ordinary U.K. terms through 2032. The room supplies an external catalog link, not a hosted full-text copy or worldwide reuse permission.",
+        "pa": "ਪ੍ਰੋਜੈਕਟ ਗੁਟਨਬਰਗ ਇਸ ਸੰਸਕਰਣ ਨੂੰ ਅਮਰੀਕਾ ਵਿੱਚ ਮੁੱਕੀ ਕਾਪੀਰਾਈਟ ਮਿਆਦ ਵਾਲਾ ਦੱਸਦਾ ਹੈ। ਆਮ ਬਰਤਾਨਵੀ ਨਿਯਮਾਂ ਹੇਠ ਰਿਵੀਅਰ ਦਾ ਅਨੁਵਾਦ ੨੦੩੨ ਦੇ ਅੰਤ ਤੱਕ ਸੁਰੱਖਿਅਤ ਹੈ। ਕਮਰਾ ਬਾਹਰੀ ਸੂਚੀ ਦਾ ਲਿੰਕ ਦਿੰਦਾ ਹੈ, ਪੂਰੀ ਲਿਖਤ ਦੀ ਆਪਣੀ ਕਾਪੀ ਜਾਂ ਸਾਰੇ ਸੰਸਾਰ ਦੀ ਮੁੜ ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।"
+      },
+      "rights": [
+        {
+          "jurisdiction": "US",
+          "status": "public-domain",
+          "basis": {
+            "en": "The 1927 edition's ordinary U.S. term has expired; Project Gutenberg explicitly identifies its U.S. public-domain status.",
+            "pa": "੧੯੨੭ ਦੇ ਸੰਸਕਰਣ ਦੀ ਆਮ ਅਮਰੀਕੀ ਮਿਆਦ ਮੁੱਕ ਗਈ ਹੈ; ਪ੍ਰੋਜੈਕਟ ਗੁਟਨਬਰਗ ਅਮਰੀਕੀ ਦਰਜਾ ਸਪਸ਼ਟ ਦੱਸਦਾ ਹੈ।"
+          },
+          "sourceUrls": [
+            "https://www.copyright.gov/circs/circ15a.pdf",
+            "https://www.gutenberg.org/ebooks/79682"
+          ]
+        },
+        {
+          "jurisdiction": "GB",
+          "status": "in-copyright",
+          "basis": {
+            "en": "Riviere died in 1962; ordinary life-plus-70 protection for her translation continues through 31 December 2032. Freud's earlier death does not clear the translation.",
+            "pa": "ਰਿਵੀਅਰ ਦੀ ਮੌਤ ੧੯੬੨ ਵਿੱਚ ਹੋਈ; ਅਨੁਵਾਦ ਲਈ ਜੀਵਨ ਤੋਂ ਬਾਅਦ ੭੦ ਸਾਲ ਦੀ ਆਮ ਸੁਰੱਖਿਆ ੩੧ ਦਸੰਬਰ ੨੦੩੨ ਤੱਕ ਰਹਿੰਦੀ ਹੈ। ਫ਼ਰਾਇਡ ਦੀ ਪਹਿਲਾਂ ਮੌਤ ਅਨੁਵਾਦ ਦੇ ਹੱਕ ਨਹੀਂ ਮਿਟਾਉਂਦੀ।"
+          },
+          "sourceUrls": [
+            "https://www.legislation.gov.uk/ukpga/1988/48/section/12",
+            "https://www.gutenberg.org/ebooks/79682"
+          ],
+          "expires": "2032-12-31"
+        },
+        {
+          "jurisdiction": "CA",
+          "status": "public-domain",
+          "basis": {
+            "en": "The original text and Riviere translation were out of copyright under Canada's former rules before the 2022 extension, which did not revive them. New editorial material is separate.",
+            "pa": "ਕੈਨੇਡਾ ਦੇ ਪੁਰਾਣੇ ਨਿਯਮਾਂ ਹੇਠ ਮੂਲ ਲਿਖਤ ਅਤੇ ਰਿਵੀਅਰ ਅਨੁਵਾਦ ਦੀ ਮਿਆਦ ੨੦੨੨ ਦੇ ਵਾਧੇ ਤੋਂ ਪਹਿਲਾਂ ਮੁੱਕ ਗਈ ਸੀ ਅਤੇ ਮੁੜ ਨਹੀਂ ਆਈ। ਨਵੀਂ ਸੰਪਾਦਕੀ ਸਮੱਗਰੀ ਵੱਖ ਹੈ।"
+          },
+          "sourceUrls": [
+            "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright",
+            "https://www.copyright.gov/circs/circ14.pdf"
+          ]
+        }
+      ],
+      "sourceUrl": "https://www.gutenberg.org/ebooks/79682",
+      "readerUrl": "https://www.gutenberg.org/ebooks/79682",
+      "companion": "history-freud",
+      "provenance": {
+        "provider": "Project Gutenberg",
+        "sourceId": "79682",
+        "checked": "2026-11-29",
+        "inspectionScope": "Indexed official catalog metadata inspected: title, author, translator, editor, Hogarth Press 1927 and U.S. public-domain status. Direct full-text requests returned service-unavailable responses during this check; no full text was downloaded or represented as inspected. External availability may depend on provider and location.",
+        "sourceFiles": []
+      },
+      "accessLabel": {
+        "en": "Open the 1927 edition catalog",
+        "pa": "੧੯੨੭ ਦੇ ਸੰਸਕਰਣ ਦੀ ਸੂਚੀ ਖੋਲ੍ਹੋ"
+      }
+    }
+  ]
+}

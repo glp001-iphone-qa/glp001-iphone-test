@@ -1,13 +1,16 @@
 {
   "schema": "glp.psychology.catalog.v1",
-  "buildDate": "2026-11-28",
+  "buildDate": "2026-11-29",
   "editorialStatus": "AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING",
   "languages": [
     "en",
     "pa"
   ],
-  "lessonCount": 158,
-  "sourceCount": 302,
+  "lessonCount": 171,
+  "connectionCount": 6,
+  "historicalEditionCount": 3,
+  "localOriginalTextCount": 1,
+  "sourceCount": 323,
   "pathways": [
     {
       "id": "aa",
@@ -586,12 +589,36 @@
     "psychology/clinical-psychology.html",
     "psychology/clinical-recovery-care-pa.html",
     "psychology/clinical-recovery-care.html",
+    "psychology/connection-anger-pa.html",
+    "psychology/connection-anger.html",
+    "psychology/connection-ego-defenses-pa.html",
+    "psychology/connection-ego-defenses.html",
+    "psychology/connection-fear-worry-pa.html",
+    "psychology/connection-fear-worry.html",
+    "psychology/connection-responsibility-repair-pa.html",
+    "psychology/connection-responsibility-repair.html",
+    "psychology/connection-shame-pa.html",
+    "psychology/connection-shame.html",
+    "psychology/connection-suffering-trauma-pa.html",
+    "psychology/connection-suffering-trauma.html",
+    "psychology/connections-pa.html",
+    "psychology/connections.html",
+    "psychology/diagnosis-now-next-pa.html",
+    "psychology/diagnosis-now-next.html",
     "psychology/ego-defenses-pa.html",
     "psychology/ego-defenses.html",
     "psychology/emotions-regulation-pa.html",
     "psychology/emotions-regulation.html",
     "psychology/glossary-pa.html",
     "psychology/glossary.html",
+    "psychology/history-attachment-pa.html",
+    "psychology/history-attachment.html",
+    "psychology/history-carl-rogers-pa.html",
+    "psychology/history-carl-rogers.html",
+    "psychology/history-freud-pa.html",
+    "psychology/history-freud.html",
+    "psychology/history-william-james-pa.html",
+    "psychology/history-william-james.html",
     "psychology/index-pa.html",
     "psychology/index.html",
     "psychology/jung-archetypes-dreams-pa.html",
@@ -604,6 +631,10 @@
     "psychology/jung-persona-shadow.html",
     "psychology/jung-types-limits-pa.html",
     "psychology/jung-types-limits.html",
+    "psychology/library-james-pa.html",
+    "psychology/library-james.html",
+    "psychology/library-pa.html",
+    "psychology/library.html",
     "psychology/meetings-sponsorship-pa.html",
     "psychology/meetings-sponsorship.html",
     "psychology/mental-health-atlas-pa.html",
@@ -668,6 +699,8 @@
     "psychology/personality-traits-severity.html",
     "psychology/personality-treatment-choices-pa.html",
     "psychology/personality-treatment-choices.html",
+    "psychology/polyvagal-evidence-pa.html",
+    "psychology/polyvagal-evidence.html",
     "psychology/practice-pa.html",
     "psychology/practice.html",
     "psychology/returning-to-support-pa.html",
@@ -728,6 +761,8 @@
     "psychology/tbks-19.html",
     "psychology/tbks-20-pa.html",
     "psychology/tbks-20.html",
+    "psychology/tbks-reading-evidence-pa.html",
+    "psychology/tbks-reading-evidence.html",
     "psychology/theme-acceptance-help-pa.html",
     "psychology/theme-acceptance-help.html",
     "psychology/theme-anger-resentment-pa.html",
@@ -2956,6 +2991,205 @@
         "px-book-loving",
         "px-nimh-bpd",
         "px-nice-bpd"
+      ]
+    },
+    {
+      "id": "connection-ego-defenses",
+      "section": "themes",
+      "title": {
+        "en": "Ego and defenses: what am I protecting?",
+        "pa": "ਈਗੋ ਅਤੇ ਬਚਾਅ ਦੇ ਢੰਗ: ਮੈਂ ਕਿਸ ਦੀ ਰੱਖਿਆ ਕਰ ਰਿਹਾ ਜਾਂ ਰਹੀ ਹਾਂ?"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "c-apa-ego",
+        "c-apa-defenses",
+        "r-aa-10",
+        "bx-jung-shadow",
+        "bx-jung-persona"
+      ]
+    },
+    {
+      "id": "connection-shame",
+      "section": "themes",
+      "title": {
+        "en": "Shame, dignity and honest responsibility",
+        "pa": "ਸ਼ਰਮ, ਇੱਜ਼ਤ ਅਤੇ ਇਮਾਨਦਾਰ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "a-apa-shame-guilt",
+        "a-brown-shame",
+        "bx-brown-gifts",
+        "r-aa-05"
+      ]
+    },
+    {
+      "id": "connection-fear-worry",
+      "section": "themes",
+      "title": {
+        "en": "Fear and worry: uncertainty, support and choice",
+        "pa": "ਡਰ ਅਤੇ ਚਿੰਤਾ: ਅਨਿਸ਼ਚਿਤਤਾ, ਸਹਿਯੋਗ ਅਤੇ ਚੋਣ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "a-nhs-fear",
+        "a-nimh-therapy",
+        "ax-aa-inventory-text",
+        "bx-brown-atlas"
+      ]
+    },
+    {
+      "id": "connection-anger",
+      "section": "themes",
+      "title": {
+        "en": "Anger: feeling, resentment and the next action",
+        "pa": "ਗੁੱਸਾ: ਭਾਵਨਾ, ਰੰਜਿਸ਼ ਅਤੇ ਅਗਲਾ ਕਰਮ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "a-nhs-anger",
+        "r-aa-04",
+        "a-dbt-uw",
+        "a-linehan-book"
+      ]
+    },
+    {
+      "id": "connection-suffering-trauma",
+      "section": "themes",
+      "title": {
+        "en": "Suffering and trauma: companionship and choice",
+        "pa": "ਦੁੱਖ ਅਤੇ ਸਦਮਾ: ਸਾਥ ਅਤੇ ਚੋਣ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "r-nimh-ptsd",
+        "r-va-therapy",
+        "r-aa-about",
+        "r-niaaa-support",
+        "bx-tbks-excerpt",
+        "a-herman-paper",
+        "a-herman-book"
+      ]
+    },
+    {
+      "id": "connection-responsibility-repair",
+      "section": "themes",
+      "title": {
+        "en": "Responsibility and repair: truth made practical",
+        "pa": "ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਸੁਧਾਰ: ਸੱਚ ਨੂੰ ਅਮਲ ਵਿੱਚ ਲਿਆਉਣਾ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "cx-shabados-sggs",
+        "r-aa-08",
+        "r-aa-09",
+        "a-nhs-relationships",
+        "bx-brown-rising"
+      ]
+    },
+    {
+      "id": "tbks-reading-evidence",
+      "section": "books",
+      "title": {
+        "en": "Reading The Body Keeps the Score critically",
+        "pa": "ਦ ਬਾਡੀ ਕੀਪਸ ਦ ਸਕੋਰ ਨੂੰ ਪਰਖ ਕੇ ਪੜ੍ਹਨਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "eh-tbks-publisher",
+        "eh-scheeringa-2025",
+        "eh-va-ptsd-therapy"
+      ]
+    },
+    {
+      "id": "polyvagal-evidence",
+      "section": "trauma",
+      "title": {
+        "en": "Polyvagal theory: model, measures and debate",
+        "pa": "ਪੌਲੀਵੇਗਲ ਸਿਧਾਂਤ: ਮਾਡਲ, ਮਾਪ ਅਤੇ ਬਹਿਸ"
+      },
+      "kind": "research",
+      "sources": [
+        "eh-grossman-2026",
+        "eh-porges-2026",
+        "eh-va-ptsd-therapy"
+      ]
+    },
+    {
+      "id": "diagnosis-now-next",
+      "section": "mind",
+      "title": {
+        "en": "Diagnosis today and proposals for tomorrow",
+        "pa": "ਅੱਜ ਦਾ ਨਿਦਾਨ ਅਤੇ ਭਵਿੱਖ ਲਈ ਸੁਝਾਅ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "eh-apa-roadmap-jan",
+        "eh-apa-roadmap-nov",
+        "eh-apa-future-faq",
+        "eh-who-cddr"
+      ]
+    },
+    {
+      "id": "history-freud",
+      "section": "books",
+      "title": {
+        "en": "Freud: conflict, ego and the limits of a model",
+        "pa": "ਫ਼ਰਾਇਡ: ਅੰਦਰੂਨੀ ਟਕਰਾਅ, ਈਗੋ ਅਤੇ ਮਾਡਲ ਦੀਆਂ ਹੱਦਾਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "eh-freud-museum",
+        "eh-freud-manuscript",
+        "eh-freud-1927",
+        "eh-nimh-psychotherapy"
+      ]
+    },
+    {
+      "id": "history-william-james",
+      "section": "books",
+      "title": {
+        "en": "William James: experience, meaning and change",
+        "pa": "ਵਿਲੀਅਮ ਜੇਮਜ਼: ਤਜਰਬਾ, ਅਰਥ ਅਤੇ ਬਦਲਾਅ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "eh-james-1902",
+        "eh-aa-spiritual-experience"
+      ]
+    },
+    {
+      "id": "history-carl-rogers",
+      "section": "books",
+      "title": {
+        "en": "Carl Rogers: understanding within a helping relationship",
+        "pa": "ਕਾਰਲ ਰੌਜਰਜ਼: ਮਦਦਗਾਰ ਰਿਸ਼ਤੇ ਵਿੱਚ ਸਮਝ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "eh-rogers-1957",
+        "eh-empathy-2018",
+        "eh-nimh-psychotherapy"
+      ]
+    },
+    {
+      "id": "history-attachment",
+      "section": "books",
+      "title": {
+        "en": "Bowlby and Ainsworth: attachment in context",
+        "pa": "ਬੌਲਬੀ ਅਤੇ ਐਨਜ਼ਵਰਥ: ਹਾਲਾਤ ਵਿੱਚ ਲਗਾਵ ਸਮਝਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "eh-bowlby-1958",
+        "eh-ainsworth-1979",
+        "eh-nice-attachment"
       ]
     }
   ]

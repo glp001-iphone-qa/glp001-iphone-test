@@ -1,11 +1,13 @@
 {
-  "buildId": "qa9-684e6b8",
-  "preparedAtUtc": "2026-11-29T01:51:52.241894+00:00",
+  "buildId": "qa10-3926dbf",
+  "preparedAtUtc": "2026-11-29T14:43:36.360575+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "684e6b81e4390626ea43335076e8a64a70af271a",
-  "integrationCheckoutHead": "684e6b81e4390626ea43335076e8a64a70af271a",
+  "sourceCommit": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
+  "integrationCheckoutHead": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
+    "PR88_expanded_psychology_room": "a3d9309997f456d23f9c07df78fa72987294acbe",
+    "PR89_reviewed_breathing_and_simran": "bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729",
     "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
     "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
@@ -16,6 +18,8 @@
     "PR83_Farid_1_to_64_reader": "27ac7565f8308d1f34d866bbc86c141b08eceee5"
   },
   "componentHeadsAreAncestors": {
+    "PR88_expanded_psychology_room": true,
+    "PR89_reviewed_breathing_and_simran": true,
     "PR87_complete_psychology_room": true,
     "PR85_quiet_preview_home": true,
     "PR86_visible_collections_shared_appearance": true,
@@ -25,9 +29,9 @@
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "3c7191649319d727cf6266533ad0b4cf56700a70",
-  "cacheVersion": "iphone-qa9-684e6b8-20261129-015152",
-  "sourceRuntimeDigest": "be8b6805f22d27b5ecc4f5868d3b1d3376c8941dc49f40bf51b80c2034dfd7d9",
+  "previousQaCommit": "afd924ae4399b1f11abcf0af33be1669f1f1862c",
+  "cacheVersion": "iphone-qa10-3926dbf-20261129-144336",
+  "sourceRuntimeDigest": "d8bb5e443494a61f212048e6be8b62a4503f2c2b1d7cfd2fa735b67552848764",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
   "phoneGuide": "start.html",
   "previousGuideAlias": "preview.html",
@@ -50,14 +54,21 @@
   "meditationAndBreathingIncluded": true,
   "gurmatBreathStudyIncluded": true,
   "psychologyRoomIncluded": true,
-  "psychologyNewLessons": 158,
-  "psychologyAddedLessons": 97,
+  "psychologyNewLessons": 171,
+  "psychologyTotalLessons": 171,
+  "psychologyAddedLessons": 13,
   "psychologyStudyPaths": 6,
+  "mindRoomName": "ਮਨ · The Mind",
+  "comparisonLessons": 6,
+  "historicalEditions": 3,
+  "localHistoricalOriginals": 1,
+  "breathingPractices": 8,
+  "manualSimranCompanionIncluded": true,
   "psychologyLanguages": [
     "en",
     "pa"
   ],
-  "psychologyHtmlPages": 352,
+  "psychologyHtmlPages": 384,
   "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
   "listenAlongIncluded": true,
   "youtubeProviderKeyConfigured": false,
@@ -70,5 +81,5 @@
   "physicalIphoneAcceptance": "NOT_RECORDED",
   "physicalIpadAcceptance": "NOT_RECORDED",
   "familySiteRelease": false,
-  "previewAuthorization": "Founder requested the complete Psychology Room, preserving the current visible collection entrances, shared appearance and latest verified Hukamnama in the isolated phone/iPad preview, 28 November 2026."
+  "previewAuthorization": "Founder delegated combining the Mind Room, AA, books, verified comparison lessons, reviewed Breathing and Simran into the existing isolated preview, 29 November 2026. Production and personal data remain preserved."
 }

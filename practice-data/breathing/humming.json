@@ -1,0 +1,92 @@
+{
+  "schema": "glp.breathing-practice.v2",
+  "id": "humming",
+  "order": 30,
+  "group": "core",
+  "mode": "paced",
+  "paceChoice": "standard-and-shorter",
+  "sourceIds": [
+    "study-weitzberg",
+    "text-hatha-yoga-pradipika"
+  ],
+  "name": {
+    "en": "Humming breath",
+    "pa": "ਗੁਣਗੁਣਾਉਂਦਾ ਸਾਹ"
+  },
+  "description": {
+    "en": "Breathe in gently through your nose, then breathe out with a soft, low hum, lips closed. No holding.",
+    "pa": "ਨੱਕ ਰਾਹੀਂ ਹੌਲੀ ਸਾਹ ਅੰਦਰ ਲਓ, ਫਿਰ ਬੁੱਲ੍ਹ ਬੰਦ ਰੱਖ ਕੇ ਹੌਲੀ, ਨੀਵੀਂ ਗੁਣਗੁਣਾਹਟ ਨਾਲ ਸਾਹ ਬਾਹਰ ਛੱਡੋ। ਸਾਹ ਨਾ ਰੋਕੋ।"
+  },
+  "evidence": {
+    "en": "Humming has mostly been studied as physiology. In a 2002 study of ten healthy men, nasal nitric oxide rose about fifteen-fold while humming, compared with quietly breathing out. That does not show that humming calms you or treats any condition.",
+    "pa": "ਗੁਣਗੁਣਾਉਣ ਦਾ ਅਧਿਐਨ ਜ਼ਿਆਦਾਤਰ ਸਰੀਰਕ ਪੱਖ ਤੋਂ ਹੋਇਆ ਹੈ। ੨੦੦੨ ਦੇ ਦਸ ਤੰਦਰੁਸਤ ਮਰਦਾਂ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਗੁਣਗੁਣਾਉਂਦਿਆਂ ਨੱਕ ਵਿੱਚ ਨਾਈਟ੍ਰਿਕ ਔਕਸਾਈਡ ਚੁੱਪ-ਚਾਪ ਸਾਹ ਛੱਡਣ ਨਾਲੋਂ ਲਗਭਗ ਪੰਦਰਾਂ ਗੁਣਾ ਵਧਿਆ। ਇਸ ਤੋਂ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਗੁਣਗੁਣਾਉਣ ਨਾਲ ਮਨ ਸ਼ਾਂਤ ਹੁੰਦਾ ਹੈ ਜਾਂ ਕਿਸੇ ਬਿਮਾਰੀ ਦਾ ਇਲਾਜ ਹੁੰਦਾ ਹੈ।"
+  },
+  "choiceNote": {
+    "en": "A soft hum on the out-breath · No holds",
+    "pa": "ਬਾਹਰਲੇ ਸਾਹ ਨਾਲ ਹੌਲੀ ਗੁਣਗੁਣਾਹਟ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ"
+  },
+  "adaptation": {
+    "en": "A gentle adaptation without the traditional breath retention. The 4-second in-breath and 6-second hum borrow the studied longer-exhale timing; this combination has not been clinically tested.",
+    "pa": "ਇਹ ਪਰੰਪਰਾਗਤ ਤੌਰ ਉੱਤੇ ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ ਸੌਖਾ ਢਾਲਿਆ ਰੂਪ ਹੈ। ੪ ਸਕਿੰਟ ਅੰਦਰ ਅਤੇ ੬ ਸਕਿੰਟ ਗੁਣਗੁਣਾਹਟ ਦਾ ਸਮਾਂ ਖੋਜੀ ਗਈ ਲੰਮੇ ਬਾਹਰਲੇ ਸਾਹ ਵਾਲੀ ਲੈਅ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ; ਇਸ ਮੇਲ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+  },
+  "origin": {
+    "en": "From Bhramari, the “bee” breath of the Hatha Yoga Pradipika (2.68), where it is one of eight practices built around breath retention. This gentle version has no breath-holding.",
+    "pa": "ਇਹ ਹਠ ਯੋਗ ਪ੍ਰਦੀਪਿਕਾ (੨.੬੮) ਦੇ ‘ਭ੍ਰਾਮਰੀ’, ਭਾਵ ਭੌਰੇ ਵਾਲੇ ਸਾਹ, ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਉੱਥੇ ਇਹ ਸਾਹ ਰੋਕਣ ਉੱਤੇ ਆਧਾਰਿਤ ਅੱਠ ਅਭਿਆਸਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਇਸ ਸੌਖੇ ਰੂਪ ਵਿੱਚ ਸਾਹ ਨਹੀਂ ਰੋਕਣਾ।"
+  },
+  "caution": {
+    "en": "Skip it with ear pain, a sinus infection or a blocked nose. Keep the hum quiet and easy; stop if you feel light-headed.",
+    "pa": "ਕੰਨ ਦਰਦ, ਸਾਈਨਸ ਦੀ ਲਾਗ ਜਾਂ ਬੰਦ ਨੱਕ ਹੋਵੇ ਤਾਂ ਇਹ ਅਭਿਆਸ ਛੱਡ ਦਿਓ। ਗੁਣਗੁਣਾਹਟ ਹੌਲੀ ਅਤੇ ਸੌਖੀ ਰੱਖੋ; ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
+  },
+  "phases": [
+    {
+      "kind": "in",
+      "label": {
+        "en": "Breathe in",
+        "pa": "ਸਾਹ ਅੰਦਰ ਲਓ"
+      },
+      "shortLabel": {
+        "en": "In",
+        "pa": "ਅੰਦਰ"
+      },
+      "detail": {
+        "en": "Gently, through your nose",
+        "pa": "ਨੱਕ ਰਾਹੀਂ, ਹੌਲੀ"
+      }
+    },
+    {
+      "kind": "out",
+      "label": {
+        "en": "Hum softly",
+        "pa": "ਹੌਲੀ ਗੁਣਗੁਣਾਓ"
+      },
+      "shortLabel": {
+        "en": "Hum",
+        "pa": "ਗੁਣਗੁਣਾਓ"
+      },
+      "detail": {
+        "en": "A quiet hum as you breathe out, lips closed, jaw soft",
+        "pa": "ਬੁੱਲ੍ਹ ਬੰਦ, ਜਬਾੜ੍ਹਾ ਢਿੱਲਾ; ਸਾਹ ਛੱਡਦਿਆਂ ਹੌਲੀ ਗੁਣਗੁਣਾਓ"
+      }
+    }
+  ],
+  "paces": [
+    {
+      "id": "standard",
+      "durationsMs": [
+        4000,
+        6000
+      ],
+      "evidenceRelationship": "tradition-adaptation",
+      "sourceId": "text-hatha-yoga-pradipika"
+    },
+    {
+      "id": "shorter",
+      "durationsMs": [
+        3000,
+        5000
+      ],
+      "evidenceRelationship": "comfort-adaptation",
+      "sourceId": null
+    }
+  ]
+}

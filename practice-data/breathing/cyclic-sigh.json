@@ -1,8 +1,10 @@
 {
-  "schema": "glp.breathing-practice.v1",
+  "schema": "glp.breathing-practice.v2",
   "id": "cyclic-sigh",
-  "order": 40,
+  "order": 50,
+  "group": "core",
   "mode": "manual",
+  "paceChoice": "standard-and-shorter",
   "sourceIds": [
     "study-balban",
     "study-wang"
@@ -26,6 +28,14 @@
   "adaptation": {
     "en": "A gentle, self-paced introduction. The 2023 study used repeated practice for five minutes; it did not prescribe seconds for each phase. This introduction avoids maximal breaths and fixed timing, so it is an adaptation. The optional visual pace draws its timing from a different 2026 study. This guide has not been clinically tested.",
     "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਸੌਖਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ੨੦੨੩ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇਸ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਚਾਹੋ ਤਾਂ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਲੈਅ ਦਾ ਸਮਾਂ ੨੦੨੬ ਦੇ ਇੱਕ ਵੱਖਰੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
+  },
+  "origin": {
+    "en": "Sighs happen naturally, often without our noticing. Repeating them slowly as an exercise was studied by a Stanford team in 2023.",
+    "pa": "ਹਉਕਾ ਆਪਣੇ ਆਪ ਆਉਂਦਾ ਹੈ, ਅਕਸਰ ਸਾਨੂੰ ਪਤਾ ਵੀ ਨਹੀਂ ਲੱਗਦਾ। ਇਸ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਅਭਿਆਸ ਵਜੋਂ ਦੁਹਰਾਉਣ ਦਾ ਅਧਿਐਨ ੨੦੨੩ ਵਿੱਚ ਸਟੈਨਫ਼ੋਰਡ ਦੀ ਇੱਕ ਟੀਮ ਨੇ ਕੀਤਾ।"
+  },
+  "caution": {
+    "en": "Keep both in-breaths gentle; this is not a maximal breath. Stop if you feel light-headed.",
+    "pa": "ਦੋਵੇਂ ਵਾਰ ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ; ਪੂਰਾ ਜ਼ੋਰ ਲਾ ਕੇ ਸਾਹ ਨਹੀਂ ਭਰਨਾ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ।"
   },
   "phases": [
     {

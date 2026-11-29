@@ -1,8 +1,10 @@
 {
-  "schema": "glp.breathing-practice.v1",
+  "schema": "glp.breathing-practice.v2",
   "id": "box",
-  "order": 30,
+  "order": 70,
+  "group": "more",
   "mode": "paced",
+  "paceChoice": "standard-and-shorter",
   "sourceIds": [
     "study-mcallister",
     "study-marchant"
@@ -26,6 +28,14 @@
   "adaptation": {
     "en": "The standard timings have been studied. No single pace suits everyone.",
     "pa": "ਮਿਆਰੀ ਸਮਿਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕੋ ਲੈਅ ਹਰ ਕਿਸੇ ਲਈ ਢੁਕਵੀਂ ਨਹੀਂ ਹੁੰਦੀ।"
+  },
+  "origin": {
+    "en": "Popular in modern stress-management and performance training. The four equal counts are a modern convention, not a traditional practice.",
+    "pa": "ਇਹ ਆਧੁਨਿਕ ਤਣਾਅ-ਪ੍ਰਬੰਧ ਅਤੇ ਕਾਰਗੁਜ਼ਾਰੀ ਦੀ ਸਿਖਲਾਈ ਵਿੱਚ ਪ੍ਰਚਲਿਤ ਹੈ। ਚਾਰ ਬਰਾਬਰ ਗਿਣਤੀਆਂ ਆਧੁਨਿਕ ਰੀਤ ਹਨ, ਕੋਈ ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਨਹੀਂ।"
+  },
+  "caution": {
+    "en": "Never strain during a hold. Breathe whenever you need to; the screen can wait.",
+    "pa": "ਸਾਹ ਰੋਕਣ ਵੇਲੇ ਕਦੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਜਦੋਂ ਲੋੜ ਹੋਵੇ ਸਾਹ ਲਓ; ਸਕਰੀਨ ਉਡੀਕ ਕਰ ਸਕਦੀ ਹੈ।"
   },
   "phases": [
     {
