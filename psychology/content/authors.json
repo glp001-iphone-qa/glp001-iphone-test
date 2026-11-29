@@ -1,0 +1,2830 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "authors",
+  "sources": [
+    {
+      "id": "a-body",
+      "title": "The Body Keeps the Score — publisher description",
+      "url": "https://www.penguinrandomhouse.com/books/313183/the-body-keeps-the-score-by-bessel-van-der-kolk-md/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher description inspected to identify the book and broad themes. The complete book was not read; no chapter reconstruction is offered."
+    },
+    {
+      "id": "a-brown-guide",
+      "title": "Brené Brown — Which Book Do I Read First?",
+      "url": "https://brenebrown.com/articles/2019/04/26/book-read-first/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Author reading guide inspected for The Gifts of Imperfection, Daring Greatly, Rising Strong and Atlas of the Heart. Full books were not read."
+    },
+    {
+      "id": "a-brown-research",
+      "title": "Brené Brown — Research",
+      "url": "https://brenebrown.com/the-research/",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Author description of grounded-theory methods inspected. It describes qualitative research, not evidence that these app activities treat a disorder."
+    },
+    {
+      "id": "a-brown-shame",
+      "title": "Brown — Shame Resilience Theory: A Grounded Theory Study on Women and Shame",
+      "url": "https://journals.sagepub.com/doi/10.1606/1044-3894.3483",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Original paper abstract inspected; qualitative study of 215 women. It does not validate these original prompts."
+    },
+    {
+      "id": "a-jung-symbols",
+      "title": "Man and His Symbols — publisher description",
+      "url": "https://www.penguinrandomhouse.com/books/89056/man-and-his-symbols-by-carl-g-jung/9780593499993/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher description inspected. This introduces a work by Jung and collaborators; the complete book was not read."
+    },
+    {
+      "id": "a-jung-institute",
+      "title": "C. G. Jung Institute of Los Angeles — About Analytical Psychology",
+      "url": "https://www.junginla.org/about/analytical-psychology/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Institute account inspected for persona, shadow and individuation. It explains the school’s concepts and is not independent proof of their biological reality."
+    },
+    {
+      "id": "a-jung-aa",
+      "title": "AA Archives — Dr. Carl Jung and Alcoholics Anonymous, Winter 2013",
+      "url": "https://www.aa.org/sites/default/files/newsletters/f-151-markings_winter-2013.pdf",
+      "kind": "recovery-tradition",
+      "checked": "2026-11-28",
+      "note": "Official archive account inspected through indexed text, including the 1961 correspondence. Historical medical statements are not current treatment recommendations."
+    },
+    {
+      "id": "a-herman-book",
+      "title": "Judith Herman — Trauma and Recovery, publisher description",
+      "url": "https://www.hachettebookgroup.com/titles/judith-lewis-herman/trauma-and-recovery/9780465098736/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher account inspected for the book’s attention to trauma and social context; complete book not read."
+    },
+    {
+      "id": "a-herman-paper",
+      "title": "Judith Herman — Recovery from psychological trauma",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1046/j.1440-1819.1998.0520s5S145.x",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Author’s 1998 paper abstract inspected for safety, remembering and mourning, and reconnection as a conceptual recovery model."
+    },
+    {
+      "id": "a-frankl",
+      "title": "Viktor Frankl — Man’s Search for Meaning, Beacon Press",
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P2354.aspx",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Original English-language publisher description inspected; memoir and meaning-oriented perspective, not a trial of this app’s exercises."
+    },
+    {
+      "id": "a-mi",
+      "title": "Miller and Rollnick — Motivational Interviewing, Fourth Edition",
+      "url": "https://www.guilford.com/books/Motivational-Interviewing/Miller-Rollnick/9781462552795",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher account inspected for the four tasks of MI and autonomy-supporting change conversations; full book not read."
+    },
+    {
+      "id": "a-neff-books",
+      "title": "Kristin Neff — Books",
+      "url": "https://self-compassion.org/books-by-kristin-neff/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Author’s book descriptions inspected for Self-Compassion and Fierce Self-Compassion; complete books not read."
+    },
+    {
+      "id": "a-neff-definition",
+      "title": "Kristin Neff — What is Self-Compassion?",
+      "url": "https://self-compassion.org/what-is-self-compassion/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Author explanation inspected for kindness, common humanity and mindfulness. No effectiveness claim is inferred for these original prompts."
+    },
+    {
+      "id": "a-mom",
+      "title": "Greenberger and Padesky — Mind Over Mood, Second Edition",
+      "url": "https://www.guilford.com/books/Mind-Over-Mood/Greenberger-Padesky/9781462520428",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher description inspected for the book’s CBT orientation; full book not read and worksheets not reproduced."
+    },
+    {
+      "id": "a-mom-faq",
+      "title": "Mind Over Mood — publisher FAQs",
+      "url": "https://www.guilford.com/books/Mind-Over-Mood/Greenberger-Padesky/9781462520428/faq",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher FAQ inspected. Permission for certain personal/client copies does not authorize internet distribution of the worksheets."
+    },
+    {
+      "id": "a-linehan-book",
+      "title": "Marsha Linehan — DBT Skills Training Handouts and Worksheets, Revised Edition",
+      "url": "https://www.guilford.com/books/DBT-Skills-Training-Handouts-and-Worksheets/Marsha-Linehan/9781462556342/summary",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "2025 edition description inspected for the four skills modules; proprietary handouts and worksheets not reproduced."
+    },
+    {
+      "id": "a-dbt-uw",
+      "title": "University of Washington — Dialectical Behavior Therapy",
+      "url": "https://depts.washington.edu/uwbrtc/about-us/dialectical-behavior-therapy/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Developer clinic’s treatment overview inspected for acceptance/change, four skill areas and the components of comprehensive DBT."
+    },
+    {
+      "id": "a-linehan-biography",
+      "title": "Behavioral Tech Institute — Marsha Linehan",
+      "url": "https://behavioraltech.org/staff-member/marsha-linehan-phd-abpp/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Developer organization’s biography inspected for the origin of DBT and Linehan’s Zen training; this does not equate DBT with a religious practice."
+    },
+    {
+      "id": "a-va-trauma",
+      "title": "VA National Center for PTSD — Common Reactions After Trauma",
+      "url": "https://ptsd.va.gov/understand/isitptsd/common_reactions.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official public guidance inspected for physical/emotional responses and the distinction between common reactions and PTSD."
+    },
+    {
+      "id": "a-va-treatment",
+      "title": "VA National Center for PTSD — Overview of Psychotherapy for PTSD",
+      "url": "https://ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Overview of 2023 VA/DoD guidance inspected for CPT, PE and EMDR; a recommendation for clinical treatment does not validate an app reflection."
+    },
+    {
+      "id": "a-nimh-therapy",
+      "title": "NIMH — Psychotherapies",
+      "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official overview inspected for CBT, different therapy approaches and matching treatment to individual needs."
+    },
+    {
+      "id": "a-apa-defense",
+      "title": "APA Dictionary — Defense mechanism",
+      "url": "https://dictionary.apa.org/defense-mechanism",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Dictionary definition inspected. Defense is a theoretical explanatory concept, not a diagnosis inferred from one disagreement."
+    },
+    {
+      "id": "a-cci-perfectionism",
+      "title": "Centre for Clinical Interventions — Perfectionism",
+      "url": "https://www.cci.health.wa.gov.au/resources/looking-after-yourself/perfectionism",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Western Australia public clinical resource overview inspected; its workbooks are linked, not reproduced."
+    },
+    {
+      "id": "a-nhs-anger",
+      "title": "NHS — Anger",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public guidance inspected for anger, responses, support and relationship safety; local UK service routes are not assumed for every reader."
+    },
+    {
+      "id": "a-nhs-fear",
+      "title": "NHS — Anxiety, fear and panic",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public guidance inspected for anxiety, avoidance and seeking assessment. This room does not conduct exposure therapy."
+    },
+    {
+      "id": "a-attachment",
+      "title": "APA — Attachment bonds: Understanding our closest relationships",
+      "url": "https://www.apa.org/news/podcasts/speaking-of-psychology/attachment-bonds",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Researcher interview inspected through indexed text for adult attachment anxiety/avoidance and the possibility of change; not a diagnostic questionnaire."
+    },
+    {
+      "id": "a-nhs-relationships",
+      "title": "NHS — Maintaining healthy relationships and mental wellbeing",
+      "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/maintaining-healthy-relationships-and-mental-wellbeing/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public guidance inspected for communication, boundaries, support and relationship safety."
+    },
+    {
+      "id": "a-nhs-grief",
+      "title": "NHS — Grief after bereavement or loss",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public guidance inspected for variable grief reactions and nonsequential experiences; not a universal timetable."
+    },
+    {
+      "id": "a-niaaa-cravings",
+      "title": "NIAAA Rethinking Drinking — How to Stop Alcohol Cravings",
+      "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official advice inspected for recognizing cues, planning support and coping; no worksheet is reproduced and no withdrawal plan is offered."
+    },
+    {
+      "id": "a-nimh-visit",
+      "title": "NIMH — Tips for Talking With a Health Care Provider About Your Mental Health",
+      "url": "https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official guidance inspected for preparing concerns, describing symptoms and asking about treatment options."
+    },
+    {
+      "id": "a-memory",
+      "title": "American Psychiatric Association — Therapies Focused on Memories of Childhood Physical and Sexual Abuse",
+      "url": "https://www.psychiatry.org/getattachment/930fb215-2147-40e9-9d44-f06d84fc64de/Position-2013-Memories-Child-Abuse.pdf",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Professional position statement inspected through indexed text for memory fallibility and avoiding pressure to recover memories."
+    },
+    {
+      "id": "a-apa-shame-guilt",
+      "title": "APA — What’s the difference between guilt and shame? With June Tangney",
+      "url": "https://www.apa.org/news/podcasts/speaking-of-psychology/guilt-shame",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Researcher interview introduction inspected for distinguishing shame/guilt and guilt about events outside one’s responsibility."
+    },
+    {
+      "id": "a-nhs-loneliness",
+      "title": "NHS Every Mind Matters — Dealing with loneliness",
+      "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public guidance inspected for subjective loneliness, varied circumstances and options for connection. Local service numbers are not reproduced."
+    },
+    {
+      "id": "a-niaaa-care",
+      "title": "NIAAA — Treatment for Alcohol Problems: Finding and Getting Help",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official treatment overview inspected through indexed text for professional care and the potential danger of alcohol withdrawal; no dosing or detox instructions are reproduced."
+    },
+    {
+      "id": "a-aa-steps",
+      "title": "Alcoholics Anonymous — The Twelve Steps",
+      "url": "https://www.aa.org/the-twelve-steps",
+      "kind": "recovery-tradition",
+      "checked": "2026-11-28",
+      "note": "Official page inspected through indexed text for the recovery context of inventory, amends, spiritual language and service. Exact Step text is not reproduced."
+    },
+    {
+      "id": "a-aa-service",
+      "title": "Alcoholics Anonymous — Participating in A.A.",
+      "url": "https://www.aa.org/participating-in-aa",
+      "kind": "recovery-tradition",
+      "checked": "2026-11-28",
+      "note": "Official service description inspected through indexed text; used for the AA context rather than a claim that volunteering treats a disorder."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "book-body-keeps-score",
+      "section": "books",
+      "title": {
+        "en": "The Body Keeps the Score",
+        "pa": "The Body Keeps the Score: ਸਦਮੇ ਨੂੰ ਸਮਝਣਾ"
+      },
+      "summary": {
+        "en": "Explore trauma and bodily experience while separating a book’s perspective from clinical evidence.",
+        "pa": "ਸਦਮੇ ਅਤੇ ਸਰੀਰਕ ਅਨੁਭਵ ਨੂੰ ਸਮਝੋ; ਕਿਤਾਬ ਦੇ ਨਜ਼ਰੀਏ ਅਤੇ ਕਲੀਨੀਕੀ ਸਬੂਤ ਦਾ ਫ਼ਰਕ ਵੇਖੋ।"
+      },
+      "tags": [
+        "trauma",
+        "body",
+        "memory",
+        "books",
+        "van der Kolk"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "The Body Keeps the Score, by Bessel van der Kolk, draws attention to trauma’s effects on bodily experience, relationships and the sense of safety. This introduction selects broad ideas verified in the publisher’s description; it does not reconstruct the book.",
+          "One useful question is what is happening now, without treating every sensation as evidence of a hidden past."
+        ],
+        "pa": [
+          "ਬੈਸਲ ਵੈਨ ਡਰ ਕੋਲਕ ਦੀ The Body Keeps the Score ਸਦਮੇ ਦੇ ਸਰੀਰਕ ਅਨੁਭਵ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਅਹਿਸਾਸ ਉੱਤੇ ਅਸਰ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦੀ ਹੈ। ਇਹ ਜਾਣ-ਪਛਾਣ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਜਾਂਚੇ ਮੁੱਖ ਵਿਚਾਰ ਲੈਂਦੀ ਹੈ; ਪੂਰੀ ਕਿਤਾਬ ਦਾ ਦੁਬਾਰਾ ਵਰਣਨ ਨਹੀਂ ਕਰਦੀ।",
+          "ਇੱਕ ਲਾਭਦਾਇਕ ਸਵਾਲ ਹੈ: ਇਸ ਵੇਲੇ ਕੀ ਹੋ ਰਿਹਾ ਹੈ? ਹਰ ਸਰੀਰਕ ਅਹਿਸਾਸ ਨੂੰ ਕਿਸੇ ਲੁਕੇ ਹੋਏ ਅਤੀਤ ਦਾ ਸਬੂਤ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "The body is part of the experience",
+            "body": [
+              "Clinical guidance recognizes that trauma responses can involve sleep, attention, emotions and physical arousal. That does not mean a racing heart identifies the cause or proves PTSD. A bodily experience is real even when its explanation remains uncertain."
+            ]
+          },
+          {
+            "heading": "Reading with two questions",
+            "body": [
+              "Ask separately what the author proposes and what evidence supports a particular treatment. The VA identifies CPT, PE and EMDR among recommended PTSD treatments. A popular book’s discussion of several approaches does not establish that all have equivalent support."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਰੀਰ ਵੀ ਅਨੁਭਵ ਦਾ ਹਿੱਸਾ ਹੈ",
+            "body": [
+              "ਕਲੀਨੀਕੀ ਮਾਰਗਦਰਸ਼ਨ ਮੰਨਦਾ ਹੈ ਕਿ ਸਦਮੇ ਤੋਂ ਬਾਅਦ ਨੀਂਦ, ਧਿਆਨ, ਭਾਵਨਾਵਾਂ ਅਤੇ ਸਰੀਰਕ ਉਤੇਜਨਾ ਪ੍ਰਭਾਵਿਤ ਹੋ ਸਕਦੇ ਹਨ। ਪਰ ਤੇਜ਼ ਧੜਕਣ ਕਾਰਨ ਨਹੀਂ ਦੱਸਦੀ ਅਤੇ PTSD ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। ਕਾਰਨ ਅਣਜਾਣ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਸਰੀਰਕ ਅਨੁਭਵ ਅਸਲੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਪੜ੍ਹਨ ਵੇਲੇ ਦੋ ਸਵਾਲ",
+            "body": [
+              "ਲੇਖਕ ਕੀ ਸਮਝਾਉਂਦਾ ਹੈ ਅਤੇ ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਜ ਲਈ ਕੀ ਸਬੂਤ ਹੈ—ਇਹ ਵੱਖਰੇ ਸਵਾਲ ਹਨ। VA ਨੇ PTSD ਲਈ CPT, PE ਅਤੇ EMDR ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਹੈ। ਮਸ਼ਹੂਰ ਕਿਤਾਬ ਵਿੱਚ ਕਈ ਤਰੀਕੇ ਆਉਣ ਨਾਲ ਸਭ ਦੇ ਸਬੂਤ ਬਰਾਬਰ ਨਹੀਂ ਹੋ ਜਾਂਦੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare the sources",
+            "body": [
+              "Read the publisher’s introduction beside the VA overview. Choose one statement about bodily experience and one about treatment. What kind of evidence would each need? Notice when a personal story illustrates experience rather than tests a treatment."
+            ]
+          },
+          {
+            "heading": "Preserve choice",
+            "body": [
+              "Imagine designing a learning page for someone who dislikes concentrating on bodily sensations. How could it offer an outward-looking option, a pause and an easy exit? Choice should remain available without asking the reader to disclose a trauma history."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਰੋਤਾਂ ਦੀ ਤੁਲਨਾ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਜਾਣ-ਪਛਾਣ ਨਾਲ VA ਦਾ ਵੇਰਵਾ ਪੜ੍ਹੋ। ਸਰੀਰਕ ਅਨੁਭਵ ਬਾਰੇ ਇੱਕ ਗੱਲ ਅਤੇ ਇਲਾਜ ਬਾਰੇ ਇੱਕ ਗੱਲ ਚੁਣੋ। ਹਰ ਗੱਲ ਲਈ ਕਿਹੋ ਜਿਹਾ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ? ਨਿੱਜੀ ਕਹਾਣੀ ਅਨੁਭਵ ਸਮਝਾ ਸਕਦੀ ਹੈ, ਪਰ ਇਲਾਜ ਦੀ ਜਾਂਚ ਨਹੀਂ ਬਣ ਜਾਂਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਚੋਣ ਕਾਇਮ ਰੱਖੋ",
+            "body": [
+              "ਉਸ ਵਿਅਕਤੀ ਲਈ ਪਾਠ ਸੋਚੋ ਜਿਸ ਨੂੰ ਸਰੀਰਕ ਅਹਿਸਾਸਾਂ ਉੱਤੇ ਧਿਆਨ ਦੇਣਾ ਪਸੰਦ ਨਹੀਂ। ਆਲੇ-ਦੁਆਲੇ ਵੱਲ ਧਿਆਨ ਦੇਣ, ਰੁਕਣ ਜਾਂ ਬਾਹਰ ਆਉਣ ਦੀ ਚੋਣ ਕਿਵੇਂ ਮਿਲੇਗੀ? ਇਹ ਚੋਣ ਦੇਣ ਲਈ ਉਸ ਤੋਂ ਸਦਮੇ ਦੀ ਨਿੱਜੀ ਕਹਾਣੀ ਮੰਗਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A reader notices tense shoulders during an argument. They describe the tension, look around the room and decide to pause. They do not conclude that the sensation reveals a forgotten event.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਬਹਿਸ ਦੌਰਾਨ ਕਿਸੇ ਦੇ ਮੋਢੇ ਤਣ ਜਾਂਦੇ ਹਨ। ਉਹ ਤਣਾਅ ਨੂੰ ਨੋਟ ਕਰਦਾ ਹੈ, ਕਮਰੇ ਵੱਲ ਵੇਖਦਾ ਹੈ ਅਤੇ ਕੁਝ ਦੇਰ ਰੁਕਦਾ ਹੈ। ਉਹ ਇਸ ਅਹਿਸਾਸ ਤੋਂ ਕਿਸੇ ਭੁੱਲੀ ਘਟਨਾ ਦਾ ਨਤੀਜਾ ਨਹੀਂ ਕੱਢਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Optionally name one neutral thing you can see.",
+          "Decide whether to continue reading, change topics or stop.",
+          "Write a question for a clinician if physical symptoms or distress need assessment."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਸਾਹਮਣੇ ਦਿਸਦੀ ਇੱਕ ਸਧਾਰਨ ਚੀਜ਼ ਦਾ ਨਾਂ ਲਵੋ।",
+          "ਫ਼ੈਸਲਾ ਕਰੋ ਕਿ ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖਣਾ ਹੈ, ਵਿਸ਼ਾ ਬਦਲਣਾ ਹੈ ਜਾਂ ਰੁਕਣਾ ਹੈ।",
+          "ਜੇ ਸਰੀਰਕ ਲੱਛਣਾਂ ਜਾਂ ਪਰੇਸ਼ਾਨੀ ਦੀ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ ਤਾਂ ਕਲੀਨੀਸ਼ਨ ਲਈ ਸਵਾਲ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is an educational introduction, not trauma treatment or memory recovery. Sensations do not establish past events; these optional prompts have not been validated as an intervention.",
+        "pa": "ਇਹ ਜਾਣ-ਪਛਾਣ ਹੈ, ਸਦਮੇ ਦਾ ਇਲਾਜ ਜਾਂ ਭੁੱਲੀਆਂ ਯਾਦਾਂ ਲੱਭਣ ਦਾ ਤਰੀਕਾ ਨਹੀਂ। ਸਰੀਰਕ ਅਹਿਸਾਸ ਪੁਰਾਣੀਆਂ ਘਟਨਾਵਾਂ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ; ਇਹ ਸਵਾਲ ਇਲਾਜ ਵਜੋਂ ਪਰਖੇ ਨਹੀਂ ਗਏ।"
+      },
+      "sources": [
+        "a-body",
+        "a-va-trauma",
+        "a-va-treatment",
+        "a-memory"
+      ],
+      "related": [
+        "body-and-memory",
+        "trauma-treatment",
+        "safety-grounding",
+        "author-judith-herman"
+      ]
+    },
+    {
+      "id": "author-brene-brown",
+      "section": "books",
+      "title": {
+        "en": "Brené Brown: shame, courage and connection",
+        "pa": "ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ: ਸ਼ਰਮ, ਹਿੰਮਤ ਅਤੇ ਜੁੜਾਵ"
+      },
+      "summary": {
+        "en": "Four books offer distinct routes into self-worth, vulnerability, setbacks and emotional language.",
+        "pa": "ਚਾਰ ਕਿਤਾਬਾਂ ਆਪਣੀ ਕਦਰ, ਖੁੱਲ੍ਹਾਪਣ, ਠੋਕਰਾਂ ਅਤੇ ਭਾਵਨਾਵਾਂ ਦੀ ਭਾਸ਼ਾ ਨੂੰ ਵੱਖਰੇ ਰਾਹਾਂ ਨਾਲ ਸਮਝਾਉਂਦੀਆਂ ਹਨ।"
+      },
+      "tags": [
+        "Brené Brown",
+        "shame",
+        "vulnerability",
+        "emotions",
+        "books"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Brown’s work invites attention to how shame, vulnerability and connection shape experience. Her research account describes qualitative grounded theory: listening to people’s experiences to develop explanatory ideas.",
+          "The following book map comes from her own reading guide. The activities here are original educational reflections, not licensed Brown exercises."
+        ],
+        "pa": [
+          "ਬ੍ਰਾਊਨ ਦਾ ਕੰਮ ਸ਼ਰਮ, ਆਪਣੇ ਆਪ ਨੂੰ ਖੁੱਲ੍ਹ ਕੇ ਦੱਸਣ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਜੁੜਾਵ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ। ਉਸ ਦੇ ਖੋਜ ਵੇਰਵੇ ਵਿੱਚ ਗੁਣਾਤਮਕ grounded theory ਹੈ: ਲੋਕਾਂ ਦੇ ਅਨੁਭਵ ਸੁਣ ਕੇ ਸਮਝਾਉਣ ਵਾਲੇ ਵਿਚਾਰ ਬਣਾਉਣਾ।",
+          "ਹੇਠਾਂ ਕਿਤਾਬਾਂ ਦਾ ਨਕਸ਼ਾ ਉਸ ਦੀ ਆਪਣੀ ਪੜ੍ਹਨ-ਗਾਈਡ ਤੋਂ ਲਿਆ ਹੈ। ਇੱਥੇ ਦਿੱਤੇ ਅਭਿਆਸ ਸਾਡੇ ਮੂਲ ਚਿੰਤਨ-ਸਵਾਲ ਹਨ, ਬ੍ਰਾਊਨ ਦੇ ਲਾਇਸੰਸਸ਼ੁਦਾ ਅਭਿਆਸ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Four different entrances",
+            "body": [
+              "The Gifts of Imperfection introduces living with imperfection and self-worth. Daring Greatly emphasizes courage and vulnerability. Rising Strong explores how people respond after painful setbacks. Atlas of the Heart develops language for emotions and human experiences. Readers can enter through the question that matters to them."
+            ]
+          },
+          {
+            "heading": "Connection requires judgment",
+            "body": [
+              "Vulnerability need not mean telling everyone everything. In this room, a useful application is choosing what to share, with whom and for what purpose. The wish to be understood can coexist with privacy, professional boundaries and the right to withhold a story."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਚਾਰ ਵੱਖਰੇ ਦਰਵਾਜ਼ੇ",
+            "body": [
+              "The Gifts of Imperfection ਅਪੂਰਨਤਾ ਨਾਲ ਜੀਣ ਅਤੇ ਆਪਣੀ ਕਦਰ ਬਾਰੇ ਹੈ। Daring Greatly ਹਿੰਮਤ ਅਤੇ ਖੁੱਲ੍ਹਾਪਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੀ ਹੈ। Rising Strong ਦੁਖਦਾਈ ਠੋਕਰ ਤੋਂ ਬਾਅਦ ਸੰਭਲਣ ਵੱਲ ਵੇਖਦੀ ਹੈ। Atlas of the Heart ਭਾਵਨਾਵਾਂ ਅਤੇ ਮਨੁੱਖੀ ਅਨੁਭਵਾਂ ਲਈ ਸ਼ਬਦ ਦਿੰਦੀ ਹੈ। ਪਾਠਕ ਆਪਣੇ ਸਵਾਲ ਅਨੁਸਾਰ ਸ਼ੁਰੂ ਕਰ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਜੁੜਾਵ ਲਈ ਸੋਚ-ਸਮਝ ਲੋੜੀਂਦੀ ਹੈ",
+            "body": [
+              "ਖੁੱਲ੍ਹਾਪਣ ਦਾ ਅਰਥ ਹਰ ਕਿਸੇ ਨੂੰ ਸਭ ਕੁਝ ਦੱਸਣਾ ਨਹੀਂ। ਇੱਥੇ ਇੱਕ ਵਰਤੋਂ ਇਹ ਹੈ ਕਿ ਕੀ ਸਾਂਝਾ ਕਰਨਾ ਹੈ, ਕਿਸ ਨਾਲ ਅਤੇ ਕਿਸ ਮਕਸਦ ਲਈ। ਸਮਝੇ ਜਾਣ ਦੀ ਇੱਛਾ ਨਾਲ ਨਿੱਜਤਾ, ਪੇਸ਼ਾਵਰ ਹੱਦਾਂ ਅਤੇ ਗੱਲ ਨਾ ਦੱਸਣ ਦਾ ਹੱਕ ਵੀ ਰਹਿ ਸਕਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "What the research can tell us",
+            "body": [
+              "Read Brown’s methods account and distinguish an interview-based theory from a treatment trial. Which questions can interviews illuminate? What further study would be needed to say a particular programme reduces symptoms in a specified population? Popularity answers neither question."
+            ]
+          },
+          {
+            "heading": "Create your own reading question",
+            "body": [
+              "Choose one book and one everyday problem: hiding a mistake, lacking words for a feeling or recovering after criticism. Describe what you hope to understand. Then ask what would count as a helpful change, without demanding a perfect emotional response."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਖੋਜ ਕੀ ਦੱਸ ਸਕਦੀ ਹੈ",
+            "body": [
+              "ਬ੍ਰਾਊਨ ਦਾ ਖੋਜ-ਤਰੀਕਾ ਪੜ੍ਹੋ ਅਤੇ ਇੰਟਰਵਿਊਆਂ ਤੋਂ ਬਣੀ ਸਮਝ ਨੂੰ ਇਲਾਜ ਦੀ ਟ੍ਰਾਇਲ ਤੋਂ ਵੱਖ ਕਰੋ। ਇੰਟਰਵਿਊ ਕਿਹੜੇ ਸਵਾਲ ਸਪਸ਼ਟ ਕਰਦੇ ਹਨ? ਕਿਸੇ ਨਿਸ਼ਚਿਤ ਸਮੂਹ ਦੇ ਲੱਛਣ ਘਟਣ ਦਾ ਦਾਅਵਾ ਕਰਨ ਲਈ ਹੋਰ ਕੀ ਖੋਜ ਚਾਹੀਦੀ ਹੈ? ਲੋਕਪ੍ਰਿਯਤਾ ਆਪਣੇ ਆਪ ਇਹ ਜਵਾਬ ਨਹੀਂ ਦਿੰਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਆਪਣਾ ਪੜ੍ਹਨ-ਸਵਾਲ ਬਣਾਓ",
+            "body": [
+              "ਇੱਕ ਕਿਤਾਬ ਅਤੇ ਇੱਕ ਰੋਜ਼ਮਰ੍ਹਾ ਮੁਸ਼ਕਲ ਚੁਣੋ: ਗਲਤੀ ਲੁਕਾਉਣਾ, ਭਾਵਨਾ ਲਈ ਸ਼ਬਦ ਨਾ ਮਿਲਣਾ ਜਾਂ ਆਲੋਚਨਾ ਤੋਂ ਬਾਅਦ ਸੰਭਲਣਾ। ਲਿਖੋ ਕਿ ਕੀ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਫਿਰ ਸੋਚੋ ਕਿ ਮਦਦਗਾਰ ਤਬਦੀਲੀ ਕੀ ਹੋਵੇਗੀ; ਆਪਣੇ ਆਪ ਤੋਂ ਬਿਲਕੁਲ ਠੀਕ ਭਾਵਨਾਤਮਕ ਜਵਾਬ ਦੀ ਮੰਗ ਨਾ ਕਰੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Meena missed a deadline and wants to disappear. She tells a trusted colleague the specific mistake and proposes a new date. She keeps unrelated personal details private.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਮੀਨਾ ਕੰਮ ਸਮੇਂ ਸਿਰ ਨਹੀਂ ਦੇ ਸਕੀ ਅਤੇ ਸਭ ਤੋਂ ਲੁਕਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਉਹ ਭਰੋਸੇਯੋਗ ਸਾਥੀ ਨੂੰ ਖ਼ਾਸ ਗਲਤੀ ਦੱਸਦੀ ਅਤੇ ਨਵੀਂ ਤਾਰੀਖ਼ ਸੁਝਾਉਂਦੀ ਹੈ। ਗੈਰ-ਸੰਬੰਧਤ ਨਿੱਜੀ ਗੱਲਾਂ ਆਪਣੇ ਕੋਲ ਰੱਖਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name a feeling without turning it into your identity.",
+          "Choose a person who has earned your trust, if you want to share.",
+          "State one fact, one need and one realistic next step."
+        ],
+        "pa": [
+          "ਭਾਵਨਾ ਦਾ ਨਾਂ ਲਵੋ; ਉਸ ਨੂੰ ਆਪਣੀ ਪੂਰੀ ਪਛਾਣ ਨਾ ਬਣਾਓ।",
+          "ਸਾਂਝਾ ਕਰਨਾ ਹੋਵੇ ਤਾਂ ਭਰੋਸੇਯੋਗ ਵਿਅਕਤੀ ਚੁਣੋ।",
+          "ਇੱਕ ਤੱਥ, ਇੱਕ ਲੋੜ ਅਤੇ ਇੱਕ ਸੰਭਵ ਅਗਲਾ ਕਦਮ ਦੱਸੋ।"
+        ]
+      },
+      "limits": {
+        "en": "These are selected author perspectives, not diagnoses or proven treatments for a specific disorder. The four books were not read in full for this collection.",
+        "pa": "ਇਹ ਲੇਖਕ ਦੇ ਚੁਣੇ ਨਜ਼ਰੀਏ ਹਨ, ਨਿਦਾਨ ਜਾਂ ਕਿਸੇ ਖ਼ਾਸ ਬਿਮਾਰੀ ਦੇ ਪਰਖੇ ਇਲਾਜ ਨਹੀਂ। ਇਸ ਸੰਗ੍ਰਹਿ ਲਈ ਚਾਰੇ ਪੂਰੀਆਂ ਕਿਤਾਬਾਂ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ।"
+      },
+      "sources": [
+        "a-brown-guide",
+        "a-brown-research",
+        "a-brown-shame"
+      ],
+      "related": [
+        "theme-shame-guilt",
+        "theme-perfectionism",
+        "theme-defensiveness",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "author-carl-jung",
+      "section": "books",
+      "title": {
+        "en": "Carl Jung: persona, shadow and meaning",
+        "pa": "ਕਾਰਲ ਯੁੰਗ: ਪਰਸੋਨਾ, ਛਾਇਆ ਅਤੇ ਅਰਥ"
+      },
+      "summary": {
+        "en": "Explore an interpretive school and its documented AA connection without mistaking symbolism for diagnosis.",
+        "pa": "ਵਿਆਖਿਆ ਦੇ ਇੱਕ ਸਕੂਲ ਅਤੇ AA ਨਾਲ ਉਸ ਦੇ ਇਤਿਹਾਸਕ ਜੋੜ ਨੂੰ ਸਮਝੋ; ਪ੍ਰਤੀਕਾਂ ਨੂੰ ਨਿਦਾਨ ਨਾ ਮੰਨੋ।"
+      },
+      "tags": [
+        "Carl Jung",
+        "persona",
+        "shadow",
+        "meaning",
+        "AA history"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Jungian analytical psychology offers ways to think about identity, symbols and the parts of experience people acknowledge or disown. These are theoretical lenses, not a universal explanation of mental illness.",
+          "Man and His Symbols, written by Jung and collaborators, is an entry point. This collection uses inspected source descriptions rather than retelling its chapters."
+        ],
+        "pa": [
+          "ਯੁੰਗ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣਾਤਮਕ ਮਨੋਵਿਗਿਆਨ ਪਛਾਣ, ਪ੍ਰਤੀਕਾਂ ਅਤੇ ਅਨੁਭਵ ਦੇ ਉਹਨਾਂ ਹਿੱਸਿਆਂ ਬਾਰੇ ਸੋਚਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਅਸੀਂ ਮੰਨਦੇ ਜਾਂ ਨਕਾਰਦੇ ਹਾਂ। ਇਹ ਸਿਧਾਂਤਕ ਨਜ਼ਰੀਏ ਹਨ; ਹਰ ਮਾਨਸਿਕ ਬਿਮਾਰੀ ਦੀ ਇੱਕੋ ਵਿਆਖਿਆ ਨਹੀਂ।",
+          "ਯੁੰਗ ਅਤੇ ਉਸ ਦੇ ਸਹਿਯੋਗੀਆਂ ਦੀ Man and His Symbols ਸ਼ੁਰੂਆਤੀ ਕਿਤਾਬ ਹੈ। ਇਹ ਸੰਗ੍ਰਹਿ ਜਾਂਚੇ ਸਰੋਤਾਂ ਦੇ ਵੇਰਵਿਆਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ; ਕਿਤਾਬ ਦੇ ਅਧਿਆਇ ਦੁਬਾਰਾ ਨਹੀਂ ਸੁਣਾਉਂਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A vocabulary for reflection",
+            "body": [
+              "In Jung’s framework, persona concerns the social face we present, shadow refers to disowned aspects of ourselves, and individuation concerns developing a more integrated life. Use these as invitations to consider possibilities; they cannot establish another person’s unconscious motives."
+            ]
+          },
+          {
+            "heading": "The historical AA bridge",
+            "body": [
+              "AA’s archive describes the 1961 correspondence between Bill W. and Jung and Jung’s earlier influence through Rowland H. The exchange discusses spiritual meaning and recovery. It documents an influence, not a clinical trial or evidence that addiction has only a spiritual cause."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਚਾਰ ਲਈ ਸ਼ਬਦਾਵਲੀ",
+            "body": [
+              "ਯੁੰਗ ਦੇ ਢਾਂਚੇ ਵਿੱਚ persona ਸਮਾਜ ਅੱਗੇ ਦਿਸਦਾ ਚਿਹਰਾ ਹੈ, shadow ਆਪਣੇ ਅਣਮੰਨੇ ਪੱਖਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ, ਅਤੇ individuation ਜੀਵਨ ਦੇ ਪੱਖਾਂ ਨੂੰ ਵੱਧ ਇਕੱਠਾ ਸਮਝਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਹੈ। ਇਹ ਸੰਭਾਵਨਾਵਾਂ ਸੋਚਣ ਲਈ ਵਰਤੋ; ਕਿਸੇ ਹੋਰ ਦੀਆਂ ਬੇਸੁਧ ਨੀਅਤਾਂ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "AA ਨਾਲ ਇਤਿਹਾਸਕ ਜੋੜ",
+            "body": [
+              "AA ਦੇ ਅਭਿਲੇਖ ਵਿੱਚ Bill W. ਅਤੇ ਯੁੰਗ ਦੇ 1961 ਦੇ ਪੱਤਰ ਅਤੇ Rowland H. ਰਾਹੀਂ ਪਹਿਲਾਂ ਦਾ ਪ੍ਰਭਾਵ ਦਰਜ ਹੈ। ਇਸ ਸੰਵਾਦ ਵਿੱਚ ਰੂਹਾਨੀ ਅਰਥ ਅਤੇ ਰਿਕਵਰੀ ਦੀ ਗੱਲ ਹੈ। ਇਹ ਪ੍ਰਭਾਵ ਦਾ ਇਤਿਹਾਸ ਹੈ, ਕਲੀਨੀਕੀ ਟ੍ਰਾਇਲ ਜਾਂ ਇਹ ਸਬੂਤ ਨਹੀਂ ਕਿ ਲਤ ਦਾ ਕੇਵਲ ਰੂਹਾਨੀ ਕਾਰਨ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Interpretation versus observation",
+            "body": [
+              "Read the institute’s description of analytical psychology. Pick a concept and describe one observable event separately from your interpretation. What alternative account fits the same event? Keeping alternatives visible prevents a symbolic explanation from becoming an accusation."
+            ]
+          },
+          {
+            "heading": "Read history in its time",
+            "body": [
+              "Compare the AA archive with current recovery-care information. Earlier statements about medicine’s limits should not be reused as modern advice to decline treatment. Ask how community and personal meaning might matter alongside, rather than determine, a medical treatment decision."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੇਖੀ ਗੱਲ ਅਤੇ ਵਿਆਖਿਆ",
+            "body": [
+              "ਸੰਸਥਾ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣਾਤਮਕ ਮਨੋਵਿਗਿਆਨ ਬਾਰੇ ਵੇਰਵਾ ਪੜ੍ਹੋ। ਇੱਕ ਵਿਚਾਰ ਚੁਣੋ ਅਤੇ ਵੇਖੀ ਘਟਨਾ ਨੂੰ ਆਪਣੀ ਵਿਆਖਿਆ ਤੋਂ ਵੱਖ ਲਿਖੋ। ਹੋਰ ਕਿਹੜੀ ਸਮਝ ਉਸੇ ਘਟਨਾ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ? ਹੋਰ ਸੰਭਾਵਨਾਵਾਂ ਯਾਦ ਰੱਖਣ ਨਾਲ ਪ੍ਰਤੀਕਾਤਮਕ ਸਮਝ ਦੋਸ਼ ਨਹੀਂ ਬਣਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਇਤਿਹਾਸ ਨੂੰ ਉਸ ਦੇ ਸਮੇਂ ਵਿੱਚ ਪੜ੍ਹੋ",
+            "body": [
+              "AA ਅਭਿਲੇਖ ਦੀ ਅੱਜ ਦੀ ਰਿਕਵਰੀ-ਦੇਖਭਾਲ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। ਪੁਰਾਣੇ ਸਮੇਂ ਵਿੱਚ ਦਵਾਈ ਦੀਆਂ ਹੱਦਾਂ ਬਾਰੇ ਕਹੀਆਂ ਗੱਲਾਂ ਨੂੰ ਅੱਜ ਇਲਾਜ ਠੁਕਰਾਉਣ ਦੀ ਸਲਾਹ ਨਾ ਬਣਾਓ। ਸਮਾਜਕ ਸਹਾਰਾ ਅਤੇ ਨਿੱਜੀ ਅਰਥ ਡਾਕਟਰੀ ਫ਼ੈਸਲੇ ਨਾਲ ਕਿਵੇਂ ਚੱਲ ਸਕਦੇ ਹਨ, ਇਹ ਪੁੱਛੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Arun feels he must always appear capable. A Jungian reflection asks what this public role leaves out. He considers tiredness and the wish for help without declaring that he has discovered a hidden disorder.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਅਰੁਣ ਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਉਹ ਹਮੇਸ਼ਾ ਕਾਬਲ ਦਿਸਣਾ ਚਾਹੀਦਾ ਹੈ। ਯੁੰਗੀ ਚਿੰਤਨ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇਸ ਸਮਾਜਕ ਭੂਮਿਕਾ ਵਿੱਚ ਕੀ ਰਹਿ ਜਾਂਦਾ ਹੈ। ਉਹ ਥਕਾਵਟ ਅਤੇ ਮਦਦ ਦੀ ਲੋੜ ਬਾਰੇ ਸੋਚਦਾ ਹੈ; ਕਿਸੇ ਲੁਕੀ ਬਿਮਾਰੀ ਦਾ ਐਲਾਨ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Name one role you value.",
+          "Consider one feeling that role makes difficult to express.",
+          "Choose a safe, ordinary way to express that feeling, or keep it as a private question."
+        ],
+        "pa": [
+          "ਆਪਣੀ ਇੱਕ ਪਿਆਰੀ ਭੂਮਿਕਾ ਦਾ ਨਾਂ ਲਵੋ।",
+          "ਸੋਚੋ ਕਿ ਉਸ ਭੂਮਿਕਾ ਵਿੱਚ ਕਿਹੜੀ ਭਾਵਨਾ ਦੱਸਣੀ ਔਖੀ ਲੱਗਦੀ ਹੈ।",
+          "ਉਸ ਨੂੰ ਦੱਸਣ ਦਾ ਸੁਰੱਖਿਅਤ ਸਧਾਰਨ ਤਰੀਕਾ ਚੁਣੋ, ਜਾਂ ਸਵਾਲ ਆਪਣੇ ਕੋਲ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Jungian symbols are interpretive concepts. This page does not decode dreams, recover memories, establish biological archetypes or equate Jung’s ideas with Gurbani.",
+        "pa": "ਯੁੰਗੀ ਪ੍ਰਤੀਕ ਵਿਆਖਿਆ ਦੇ ਵਿਚਾਰ ਹਨ। ਇਹ ਪੰਨਾ ਸੁਪਨਿਆਂ ਦਾ ਪੱਕਾ ਅਰਥ, ਭੁੱਲੀਆਂ ਯਾਦਾਂ ਜਾਂ ਜੀਵ-ਵਿਗਿਆਨਕ ਆਰਕੀਟਾਈਪ ਨਹੀਂ ਲੱਭਦਾ ਅਤੇ ਯੁੰਗ ਦੇ ਵਿਚਾਰਾਂ ਨੂੰ ਗੁਰਬਾਣੀ ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਰੱਖਦਾ।"
+      },
+      "sources": [
+        "a-jung-symbols",
+        "a-jung-institute",
+        "a-jung-aa",
+        "a-niaaa-care"
+      ],
+      "related": [
+        "aa-overview",
+        "clinical-recovery-care",
+        "theme-defensiveness",
+        "theme-meaning-service"
+      ]
+    },
+    {
+      "id": "author-judith-herman",
+      "section": "books",
+      "title": {
+        "en": "Judith Herman: safety and reconnection",
+        "pa": "ਜੂਡਿਥ ਹਰਮਨ: ਸੁਰੱਖਿਆ ਅਤੇ ਮੁੜ ਜੁੜਨਾ"
+      },
+      "summary": {
+        "en": "Consider trauma in its social context and recovery as a process that preserves agency.",
+        "pa": "ਸਦਮੇ ਨੂੰ ਸਮਾਜਕ ਸੰਦਰਭ ਵਿੱਚ ਵੇਖੋ ਅਤੇ ਰਿਕਵਰੀ ਵਿੱਚ ਵਿਅਕਤੀ ਦੀ ਚੋਣ ਦਾ ਹੱਕ ਕਾਇਮ ਰੱਖੋ।"
+      },
+      "tags": [
+        "Judith Herman",
+        "trauma",
+        "safety",
+        "relationships",
+        "recovery"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Trauma and Recovery places individual suffering in a wider social and political context. Herman’s work invites attention to safety, relationships and the conditions surrounding a person, as well as their internal experience.",
+          "Her recovery model is a way of organizing care. It should not become a timetable that readers are expected to follow correctly."
+        ],
+        "pa": [
+          "Trauma and Recovery ਨਿੱਜੀ ਦੁੱਖ ਨੂੰ ਵੱਡੇ ਸਮਾਜਕ ਅਤੇ ਰਾਜਨੀਤਿਕ ਸੰਦਰਭ ਵਿੱਚ ਵੇਖਦੀ ਹੈ। ਹਰਮਨ ਦਾ ਕੰਮ ਵਿਅਕਤੀ ਦੇ ਅੰਦਰਲੇ ਅਨੁਭਵ ਨਾਲ ਸੁਰੱਖਿਆ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਹਾਲਾਤਾਂ ਉੱਤੇ ਵੀ ਧਿਆਨ ਦਿਵਾਉਂਦਾ ਹੈ।",
+          "ਉਸ ਦਾ ਰਿਕਵਰੀ ਮਾਡਲ ਦੇਖਭਾਲ ਸਮਝਣ ਦਾ ਢੰਗ ਹੈ। ਇਹ ਐਸਾ ਟਾਈਮਟੇਬਲ ਨਹੀਂ ਬਣਨਾ ਚਾਹੀਦਾ ਜਿਸ ਨੂੰ ਪਾਠਕ ਬਿਲਕੁਲ ਠੀਕ ਕ੍ਰਮ ਵਿੱਚ ਪੂਰਾ ਕਰੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Three concerns, not three compulsory tasks",
+            "body": [
+              "Herman describes establishing safety, remembering and mourning, and reconnecting with ordinary life. This room uses those concerns to ask what support is appropriate now. It does not require a reader to tell a trauma story before they can seek friendship, work or meaning."
+            ]
+          },
+          {
+            "heading": "Agency belongs to the person",
+            "body": [
+              "Consider how a learning environment can offer choices about language, detail and stopping. A person may want practical support, fewer demands or a trusted companion rather than an explanation. Respecting their stated need is different from deciding what they must reveal to recover."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤਿੰਨ ਚਿੰਤਾਵਾਂ, ਲਾਜ਼ਮੀ ਕੰਮ ਨਹੀਂ",
+            "body": [
+              "ਹਰਮਨ ਸੁਰੱਖਿਆ ਬਣਾਉਣ, ਯਾਦ ਅਤੇ ਸੋਗ ਨਾਲ ਜੁੜੇ ਕੰਮ, ਅਤੇ ਆਮ ਜੀਵਨ ਨਾਲ ਮੁੜ ਜੁੜਨ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇਹ ਕਮਰਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਹੁਣ ਕਿਹੜਾ ਸਹਾਰਾ ਠੀਕ ਹੈ। ਦੋਸਤੀ, ਕੰਮ ਜਾਂ ਅਰਥ ਵੱਲ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸੇ ਨੂੰ ਸਦਮੇ ਦੀ ਕਹਾਣੀ ਸੁਣਾਉਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ ਲਗਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਚੋਣ ਵਿਅਕਤੀ ਦੀ ਹੈ",
+            "body": [
+              "ਸਿੱਖਣ ਵਾਲੀ ਥਾਂ ਭਾਸ਼ਾ, ਵੇਰਵੇ ਅਤੇ ਰੁਕਣ ਦੀ ਚੋਣ ਕਿਵੇਂ ਦੇ ਸਕਦੀ ਹੈ? ਵਿਅਕਤੀ ਨੂੰ ਵਿਆਖਿਆ ਦੀ ਥਾਂ ਅਮਲੀ ਮਦਦ, ਘੱਟ ਮੰਗਾਂ ਜਾਂ ਭਰੋਸੇਯੋਗ ਸਾਥ ਦੀ ਲੋੜ ਹੋ ਸਕਦੀ ਹੈ। ਉਸ ਦੀ ਦੱਸੀ ਲੋੜ ਦਾ ਆਦਰ ਕਰਨਾ ਅਤੇ ਉਸ ਤੋਂ ਕੀ ਖੁਲਵਾਉਣਾ ਹੈ ਇਹ ਤੈਅ ਕਰਨਾ ਵੱਖ ਗੱਲਾਂ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the author’s model critically",
+            "body": [
+              "Read Herman’s paper summary and the publisher’s account of the book. Which statements organize understanding, and which would require treatment-outcome research? A framework can guide useful questions without proving that everybody needs the same sequence."
+            ]
+          },
+          {
+            "heading": "Look beyond individual effort",
+            "body": [
+              "Imagine someone has no quiet place to sleep or faces an unsafe relationship. What practical conditions matter before asking for more reflection? Identify a change in the environment, a source of support and a decision that should remain theirs."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਲੇਖਕ ਦਾ ਮਾਡਲ ਸੋਚ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਹਰਮਨ ਦੇ ਲੇਖ ਦਾ ਸਾਰ ਅਤੇ ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵੇਰਵਾ ਪੜ੍ਹੋ। ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਸਮਝ ਬਣਾਉਂਦੀਆਂ ਹਨ ਅਤੇ ਕਿਹੜੀਆਂ ਲਈ ਇਲਾਜ ਦੇ ਨਤੀਜਿਆਂ ਦੀ ਖੋਜ ਚਾਹੀਦੀ ਹੈ? ਕੋਈ ਢਾਂਚਾ ਚੰਗੇ ਸਵਾਲ ਦੇ ਸਕਦਾ ਹੈ, ਪਰ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ ਕਿ ਹਰ ਕਿਸੇ ਨੂੰ ਉਹੀ ਕ੍ਰਮ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਨਿੱਜੀ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਪਰੇ ਵੇਖੋ",
+            "body": [
+              "ਸੋਚੋ ਕਿਸੇ ਕੋਲ ਸ਼ਾਂਤ ਨੀਂਦ ਦੀ ਥਾਂ ਨਹੀਂ ਜਾਂ ਰਿਸ਼ਤਾ ਅਸੁਰੱਖਿਅਤ ਹੈ। ਉਸ ਤੋਂ ਹੋਰ ਚਿੰਤਨ ਮੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਅਮਲੀ ਹਾਲਾਤ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ? ਵਾਤਾਵਰਨ ਦੀ ਇੱਕ ਤਬਦੀਲੀ, ਇੱਕ ਸਹਾਰਾ ਅਤੇ ਉਸ ਦਾ ਆਪਣਾ ਰਹਿਣ ਵਾਲਾ ਫ਼ੈਸਲਾ ਪਛਾਣੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A person declines to discuss an upsetting event but asks a friend to accompany them to an appointment. The friend agrees without making disclosure the price of support.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਇੱਕ ਵਿਅਕਤੀ ਦੁਖਦਾਈ ਘਟਨਾ ਬਾਰੇ ਗੱਲ ਨਹੀਂ ਕਰਨਾ ਚਾਹੁੰਦਾ, ਪਰ ਦੋਸਤ ਨੂੰ ਮੁਲਾਕਾਤ ਉੱਤੇ ਨਾਲ ਜਾਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਦੋਸਤ ਮਦਦ ਦੇ ਬਦਲੇ ਕਹਾਣੀ ਸੁਣਾਉਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ ਲਾਉਂਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Name one practical condition that would make today easier.",
+          "List one kind of support you would welcome and one you would decline.",
+          "Choose whether to ask for help; no personal history is required here."
+        ],
+        "pa": [
+          "ਇੱਕ ਅਮਲੀ ਹਾਲਤ ਦੱਸੋ ਜਿਸ ਨਾਲ ਅੱਜ ਦਾ ਦਿਨ ਸੌਖਾ ਹੋਵੇ।",
+          "ਇੱਕ ਮਦਦ ਜੋ ਚਾਹੁੰਦੇ ਹੋ ਅਤੇ ਇੱਕ ਜੋ ਨਹੀਂ ਚਾਹੁੰਦੇ, ਲਿਖੋ।",
+          "ਮਦਦ ਮੰਗਣੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਆਪ ਚੁਣੋ; ਇੱਥੇ ਨਿੱਜੀ ਇਤਿਹਾਸ ਲਿਖਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This introduction does not conduct trauma processing or prescribe stages. The complete book was not read, and a conceptual model is not evidence for this app as treatment.",
+        "pa": "ਇਹ ਪਾਠ ਸਦਮੇ ਦੀ ਪ੍ਰੋਸੈਸਿੰਗ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਪੜਾਅ ਲਾਗੂ ਨਹੀਂ ਕਰਦਾ। ਪੂਰੀ ਕਿਤਾਬ ਨਹੀਂ ਪੜ੍ਹੀ ਗਈ; ਵਿਚਾਰਕ ਮਾਡਲ ਇਸ ਐਪ ਦੇ ਇਲਾਜ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-herman-book",
+        "a-herman-paper"
+      ],
+      "related": [
+        "understanding-trauma",
+        "trauma-relationships",
+        "theme-boundaries-repair",
+        "theme-acceptance-help"
+      ]
+    },
+    {
+      "id": "author-viktor-frankl",
+      "section": "books",
+      "title": {
+        "en": "Viktor Frankl: meaning and chosen responsibility",
+        "pa": "ਵਿਕਟਰ ਫ੍ਰੈਂਕਲ: ਅਰਥ ਅਤੇ ਆਪਣੀ ਚੁਣੀ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "summary": {
+        "en": "Use a meaning-oriented perspective without turning suffering into an obligation or moral test.",
+        "pa": "ਅਰਥ ਦੇ ਨਜ਼ਰੀਏ ਨਾਲ ਸੋਚੋ; ਦੁੱਖ ਨੂੰ ਫ਼ਰਜ਼ ਜਾਂ ਇਖ਼ਲਾਕੀ ਇਮਤਿਹਾਨ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "Viktor Frankl",
+        "meaning",
+        "values",
+        "responsibility",
+        "books"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Man’s Search for Meaning combines Frankl’s account of surviving Nazi concentration camps with a perspective on meaning in human life. Its historical setting deserves attention rather than use as a slogan about staying positive.",
+          "Here the useful invitation is to consider personally chosen values, while recognizing limits, injustice and the need for support."
+        ],
+        "pa": [
+          "Man’s Search for Meaning ਵਿੱਚ ਨਾਜ਼ੀ ਕੈਦ-ਕੈਂਪਾਂ ਤੋਂ ਬਚੇ ਫ੍ਰੈਂਕਲ ਦਾ ਅਨੁਭਵ ਅਤੇ ਮਨੁੱਖੀ ਜੀਵਨ ਦੇ ਅਰਥ ਬਾਰੇ ਨਜ਼ਰੀਆ ਹੈ। ਇਸ ਦੇ ਇਤਿਹਾਸਕ ਸੰਦਰਭ ਨੂੰ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ; ਸਿਰਫ਼ ਹਮੇਸ਼ਾ ਖੁਸ਼ ਰਹਿਣ ਦਾ ਨਾਅਰਾ ਨਹੀਂ ਬਣਾਉਣਾ।",
+          "ਇੱਥੇ ਸੱਦਾ ਇਹ ਹੈ ਕਿ ਆਪਣੀਆਂ ਚੁਣੀਆਂ ਕਦਰਾਂ ਬਾਰੇ ਸੋਚੀਏ ਅਤੇ ਨਾਲ ਹੱਦਾਂ, ਅਨਿਆਂ ਤੇ ਸਹਾਰੇ ਦੀ ਲੋੜ ਨੂੰ ਮੰਨੀਏ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Meaning is personally situated",
+            "body": [
+              "A practical application is to distinguish what matters to you from what others expect you to find meaningful. Caring, learning, creative work, rest or keeping a promise can matter in different ways. No reader must adopt a single purpose to use this room."
+            ]
+          },
+          {
+            "heading": "Responsibility has limits",
+            "body": [
+              "In this original application, chosen responsibility means identifying an action that is actually available. It does not mean accepting blame for illness, abuse or events outside your influence. Sometimes the available action is asking for protection, allowing rest or postponing a decision."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅਰਥ ਨਿੱਜੀ ਸੰਦਰਭ ਨਾਲ ਜੁੜਿਆ ਹੈ",
+            "body": [
+              "ਇੱਕ ਅਮਲੀ ਵਰਤੋਂ ਇਹ ਹੈ ਕਿ ਆਪਣੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਗੱਲ ਅਤੇ ਹੋਰਾਂ ਦੀ ਉਮੀਦ ਨੂੰ ਵੱਖ ਕਰੋ। ਸੰਭਾਲ, ਸਿੱਖਣਾ, ਰਚਨਾਤਮਕ ਕੰਮ, ਆਰਾਮ ਜਾਂ ਵਾਅਦਾ ਨਿਭਾਉਣਾ ਵੱਖਰੇ ਤਰੀਕਿਆਂ ਨਾਲ ਅਰਥ ਰੱਖ ਸਕਦੇ ਹਨ। ਇਸ ਕਮਰੇ ਲਈ ਇੱਕੋ ਜੀਵਨ-ਮਕਸਦ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਜ਼ਿੰਮੇਵਾਰੀ ਦੀਆਂ ਹੱਦਾਂ ਹਨ",
+            "body": [
+              "ਇਸ ਮੂਲ ਚਿੰਤਨ ਵਿੱਚ ਚੁਣੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਮਤਲਬ ਉਹ ਕੰਮ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਤੁਹਾਡੇ ਵੱਸ ਵਿੱਚ ਹੈ। ਬਿਮਾਰੀ, ਜ਼ੁਲਮ ਜਾਂ ਬੇਵੱਸ ਘਟਨਾਵਾਂ ਦਾ ਦੋਸ਼ ਆਪਣੇ ਸਿਰ ਲੈਣਾ ਨਹੀਂ। ਕਈ ਵਾਰ ਉਪਲਬਧ ਕਦਮ ਸੁਰੱਖਿਆ ਮੰਗਣਾ, ਆਰਾਮ ਕਰਨਾ ਜਾਂ ਫ਼ੈਸਲਾ ਮੁਲਤਵੀ ਕਰਨਾ ਹੁੰਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate memoir and evidence",
+            "body": [
+              "Read the publisher’s introduction and identify where it describes lived experience and where it presents a psychological viewpoint. What can testimony teach that a trial cannot? What treatment claims would still need separate evidence? Respect for a memoir does not settle every clinical question."
+            ]
+          },
+          {
+            "heading": "Examine a difficult value conflict",
+            "body": [
+              "Imagine loyalty to a friend conflicts with the need for rest. Write one action that honours each value without pretending both can be satisfied completely. Consider what a sustainable compromise would look like this week, not for your whole life."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਵੈ-ਕਥਾ ਅਤੇ ਸਬੂਤ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਵੇਖੋ ਕਿ ਕਿੱਥੇ ਜੀਵਿਆ ਅਨੁਭਵ ਹੈ ਅਤੇ ਕਿੱਥੇ ਮਨੋਵਿਗਿਆਨਕ ਨਜ਼ਰੀਆ। ਗਵਾਹੀ ਕੀ ਸਿਖਾ ਸਕਦੀ ਹੈ ਜੋ ਟ੍ਰਾਇਲ ਨਹੀਂ ਦੱਸਦੀ? ਕਿਹੜੇ ਇਲਾਜੀ ਦਾਅਵਿਆਂ ਲਈ ਫਿਰ ਵੀ ਵੱਖਰੇ ਸਬੂਤ ਚਾਹੀਦੇ ਹਨ? ਸਵੈ-ਕਥਾ ਦਾ ਆਦਰ ਹਰ ਕਲੀਨੀਕੀ ਸਵਾਲ ਦਾ ਜਵਾਬ ਨਹੀਂ ਬਣਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਕਦਰਾਂ ਦੇ ਟਕਰਾਅ ਨੂੰ ਵੇਖੋ",
+            "body": [
+              "ਸੋਚੋ ਦੋਸਤ ਨਾਲ ਵਫ਼ਾਦਾਰੀ ਅਤੇ ਆਪਣੇ ਆਰਾਮ ਦੀ ਲੋੜ ਟਕਰਾਉਂਦੀਆਂ ਹਨ। ਹਰ ਕਦਰ ਦਾ ਆਦਰ ਕਰਨ ਵਾਲਾ ਇੱਕ ਕੰਮ ਲਿਖੋ; ਦੋਵੇਂ ਪੂਰੀਆਂ ਹੋ ਜਾਣ ਦਾ ਦਿਖਾਵਾ ਨਾ ਕਰੋ। ਪੂਰੀ ਜ਼ਿੰਦਗੀ ਦੀ ਥਾਂ ਇਸ ਹਫ਼ਤੇ ਲਈ ਟਿਕਾਊ ਸਮਝੌਤਾ ਸੋਚੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: After a difficult month, Leela cannot take on a large volunteer role. She chooses a short weekly call to someone she cares about and protects time for rest. The small act is enough for now.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਔਖੇ ਮਹੀਨੇ ਤੋਂ ਬਾਅਦ ਲੀਲਾ ਵੱਡੀ ਸੇਵਾਦਾਰ ਭੂਮਿਕਾ ਨਹੀਂ ਲੈ ਸਕਦੀ। ਉਹ ਪਿਆਰੇ ਵਿਅਕਤੀ ਨੂੰ ਹਫ਼ਤੇ ਵਿੱਚ ਛੋਟੀ ਕਾਲ ਕਰਦੀ ਹੈ ਅਤੇ ਆਰਾਮ ਲਈ ਸਮਾਂ ਰੱਖਦੀ ਹੈ। ਹੁਣ ਲਈ ਇਹ ਛੋਟਾ ਕੰਮ ਕਾਫ਼ੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose one value in your own words.",
+          "Name a modest action available today.",
+          "Ask what support or boundary would make it sustainable."
+        ],
+        "pa": [
+          "ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਇੱਕ ਕਦਰ ਚੁਣੋ।",
+          "ਅੱਜ ਸੰਭਵ ਇੱਕ ਛੋਟਾ ਕੰਮ ਦੱਸੋ।",
+          "ਪੁੱਛੋ ਕਿ ਇਸ ਨੂੰ ਨਿਭਾਉਣ ਲਈ ਕਿਹੜਾ ਸਹਾਰਾ ਜਾਂ ਹੱਦ ਚਾਹੀਦੀ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "Finding meaning is not a duty, a cure or proof of resilience. This original exercise does not reproduce logotherapy, and it never requires accepting avoidable suffering.",
+        "pa": "ਅਰਥ ਲੱਭਣਾ ਫ਼ਰਜ਼, ਇਲਾਜ ਜਾਂ ਹਿੰਮਤ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਇਹ ਮੂਲ ਅਭਿਆਸ ਪੂਰੀ ਲੋਗੋਥੈਰੇਪੀ ਨਹੀਂ ਅਤੇ ਬਚ ਸਕਣ ਵਾਲਾ ਦੁੱਖ ਸਹਿਣ ਦੀ ਮੰਗ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "sources": [
+        "a-frankl"
+      ],
+      "related": [
+        "theme-meaning-service",
+        "theme-loneliness-grief",
+        "theme-boundaries-repair",
+        "author-carl-jung"
+      ]
+    },
+    {
+      "id": "book-motivational-interviewing",
+      "section": "books",
+      "title": {
+        "en": "Motivational interviewing: talking about change",
+        "pa": "ਪ੍ਰੇਰਕ ਸੰਵਾਦ: ਤਬਦੀਲੀ ਬਾਰੇ ਗੱਲਬਾਤ"
+      },
+      "summary": {
+        "en": "Explore ambivalence and personal reasons for change without pressure or manipulation.",
+        "pa": "ਦਬਾਅ ਜਾਂ ਚਾਲਾਕੀ ਤੋਂ ਬਿਨਾਂ ਦੋਧੇਪਣ ਅਤੇ ਤਬਦੀਲੀ ਦੇ ਨਿੱਜੀ ਕਾਰਨਾਂ ਨੂੰ ਸਮਝੋ।"
+      },
+      "tags": [
+        "motivational interviewing",
+        "Miller",
+        "Rollnick",
+        "change",
+        "ambivalence"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Miller and Rollnick’s Motivational Interviewing describes a collaborative approach to conversations about change. A person can want something to change and also have reasons for continuing the current pattern.",
+          "This lesson introduces that tension without treating it as dishonesty, weak character or a problem to defeat in an argument."
+        ],
+        "pa": [
+          "ਮਿਲਰ ਅਤੇ ਰੋਲਨਿਕ ਦੀ Motivational Interviewing ਤਬਦੀਲੀ ਬਾਰੇ ਸਹਿਯੋਗੀ ਗੱਲਬਾਤ ਦਾ ਤਰੀਕਾ ਸਮਝਾਉਂਦੀ ਹੈ। ਵਿਅਕਤੀ ਤਬਦੀਲੀ ਚਾਹ ਸਕਦਾ ਹੈ ਅਤੇ ਨਾਲ ਮੌਜੂਦਾ ਢੰਗ ਜਾਰੀ ਰੱਖਣ ਦੇ ਕਾਰਨ ਵੀ ਹੋ ਸਕਦੇ ਹਨ।",
+          "ਇਹ ਪਾਠ ਉਸ ਦੋਧੇਪਣ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ; ਉਸ ਨੂੰ ਬੇਈਮਾਨੀ, ਕਮਜ਼ੋਰ ਚਰਿੱਤਰ ਜਾਂ ਬਹਿਸ ਜਿੱਤ ਕੇ ਖ਼ਤਮ ਕਰਨ ਵਾਲੀ ਸਮੱਸਿਆ ਨਹੀਂ ਮੰਨਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Four tasks with a shared direction",
+            "body": [
+              "The fourth-edition account describes engaging, focusing, evoking and planning. These concern building a working relationship, agreeing on a direction, drawing out the person’s own reasons, and considering action. Planning too early can skip the question of what the person actually wants."
+            ]
+          },
+          {
+            "heading": "Listening without taking ownership",
+            "body": [
+              "For an ordinary conversation, ask permission to discuss a concern and listen for both sides. Reflect what you heard before offering ideas. Supporting autonomy includes accepting that the person may disagree, decline the conversation or choose a different goal."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਾਂਝੀ ਦਿਸ਼ਾ ਵਾਲੇ ਚਾਰ ਕੰਮ",
+            "body": [
+              "ਚੌਥੇ ਐਡੀਸ਼ਨ ਵਿੱਚ ਜੁੜਨਾ, ਕੇਂਦਰ ਤੈਅ ਕਰਨਾ, ਆਪਣੇ ਕਾਰਨ ਉਭਾਰਨਾ ਅਤੇ ਯੋਜਨਾ ਬਣਾਉਣਾ ਦੱਸੇ ਹਨ। ਇਸ ਵਿੱਚ ਸਹਿਯੋਗੀ ਰਿਸ਼ਤਾ, ਮੰਨੀ ਦਿਸ਼ਾ, ਵਿਅਕਤੀ ਦੇ ਆਪਣੇ ਕਾਰਨ ਅਤੇ ਅਮਲੀ ਕਦਮ ਸ਼ਾਮਲ ਹਨ। ਜਲਦੀ ਯੋਜਨਾ ਬਣਾਉਣ ਨਾਲ ਇਹ ਸਵਾਲ ਰਹਿ ਸਕਦਾ ਹੈ ਕਿ ਵਿਅਕਤੀ ਚਾਹੁੰਦਾ ਕੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸੁਣੋ, ਫ਼ੈਸਲਾ ਆਪਣੇ ਹੱਥ ਨਾ ਲਵੋ",
+            "body": [
+              "ਰੋਜ਼ਮਰ੍ਹਾ ਗੱਲ ਵਿੱਚ ਚਿੰਤਾ ਬਾਰੇ ਬੋਲਣ ਦੀ ਇਜਾਜ਼ਤ ਲਵੋ ਅਤੇ ਦੋਵੇਂ ਪਾਸੇ ਸੁਣੋ। ਸੁਝਾਅ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਸਮਝ ਦੱਸੋ। ਖੁਦਮੁਖਤਿਆਰੀ ਦਾ ਆਦਰ ਇਹ ਵੀ ਹੈ ਕਿ ਵਿਅਕਤੀ ਅਸਹਿਮਤ ਹੋ ਸਕੇ, ਗੱਲ ਨਾ ਕਰੇ ਜਾਂ ਹੋਰ ਮੰਜ਼ਿਲ ਚੁਣੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Identify the target of change",
+            "body": [
+              "Read the publisher’s outline. Imagine two people disagree about the goal: one wants fewer arguments and the other wants complete agreement. What would a genuinely shared focus require? A conversation is not collaborative merely because questions replace commands."
+            ]
+          },
+          {
+            "heading": "Explore rather than persuade",
+            "body": [
+              "For a low-stakes habit, list what you appreciate about it and what concerns you. Which reasons are yours, and which are borrowed from someone else? Consider a small question you want to answer before making a plan. These notes need not be shared."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤਬਦੀਲੀ ਦਾ ਮਕਸਦ ਪਛਾਣੋ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਖ਼ਾਕਾ ਪੜ੍ਹੋ। ਦੋ ਲੋਕਾਂ ਵਿੱਚ ਇੱਕ ਘੱਟ ਬਹਿਸ ਚਾਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜਾ ਪੂਰੀ ਸਹਿਮਤੀ। ਅਸਲੀ ਸਾਂਝੀ ਦਿਸ਼ਾ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੈ? ਹੁਕਮਾਂ ਦੀ ਥਾਂ ਸਵਾਲ ਕਰਨਾ ਹੀ ਗੱਲਬਾਤ ਨੂੰ ਸਹਿਯੋਗੀ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਮਨਾਉਣ ਦੀ ਥਾਂ ਜਾਣੋ",
+            "body": [
+              "ਕਿਸੇ ਘੱਟ ਖ਼ਤਰੇ ਵਾਲੀ ਆਦਤ ਬਾਰੇ ਲਿਖੋ ਕਿ ਉਸ ਵਿੱਚ ਕੀ ਚੰਗਾ ਲੱਗਦਾ ਹੈ ਅਤੇ ਕੀ ਚਿੰਤਾ ਹੈ। ਕਿਹੜੇ ਕਾਰਨ ਆਪਣੇ ਹਨ ਅਤੇ ਕਿਹੜੇ ਹੋਰਾਂ ਤੋਂ ਆਏ ਹਨ? ਯੋਜਨਾ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਚੁਣੋ ਜਿਸ ਦਾ ਜਵਾਬ ਚਾਹੀਦਾ ਹੈ। ਇਹ ਨੋਟ ਸਾਂਝੇ ਕਰਨੇ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A friend wants to join a course but fears losing free time. Instead of saying they lack motivation, a listener asks what the course would make possible and what time they want to protect.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਦੋਸਤ ਕੋਰਸ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹੈ ਪਰ ਖ਼ਾਲੀ ਸਮਾਂ ਗੁਆਉਣ ਤੋਂ ਡਰਦਾ ਹੈ। ਉਸ ਨੂੰ ਬੇਪ੍ਰੇਰਿਤ ਕਹਿਣ ਦੀ ਥਾਂ ਸਾਥੀ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕੋਰਸ ਨਾਲ ਕੀ ਸੰਭਵ ਹੋਵੇਗਾ ਅਤੇ ਕਿਹੜਾ ਸਮਾਂ ਬਚਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Ask whether the person wants listening, information or planning.",
+          "Summarize both sides in neutral language.",
+          "Invite one self-chosen next step, including further thought."
+        ],
+        "pa": [
+          "ਪੁੱਛੋ ਕਿ ਵਿਅਕਤੀ ਸੁਣਨ ਵਾਲਾ ਸਾਥ, ਜਾਣਕਾਰੀ ਜਾਂ ਯੋਜਨਾ ਚਾਹੁੰਦਾ ਹੈ।",
+          "ਦੋਵੇਂ ਪਾਸਿਆਂ ਦਾ ਬਿਨਾਂ ਫ਼ੈਸਲਾ ਸੁਣਾਏ ਸਾਰ ਦਿਓ।",
+          "ਉਸ ਦਾ ਆਪਣਾ ਚੁਣਿਆ ਅਗਲਾ ਕਦਮ ਪੁੱਛੋ; ਹੋਰ ਸੋਚਣਾ ਵੀ ਕਦਮ ਹੋ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "A few communication prompts are not a full MI intervention or a method for covertly steering others. Treatment decisions require the appropriate clinical context.",
+        "pa": "ਕੁਝ ਗੱਲਬਾਤੀ ਸਵਾਲ ਪੂਰਾ MI ਇਲਾਜ ਜਾਂ ਕਿਸੇ ਨੂੰ ਲੁਕਵੇਂ ਢੰਗ ਨਾਲ ਮੋੜਨ ਦਾ ਤਰੀਕਾ ਨਹੀਂ। ਇਲਾਜ ਦੇ ਫ਼ੈਸਲੇ ਲਈ ਢੁੱਕਵਾਂ ਕਲੀਨੀਕੀ ਸੰਦਰਭ ਚਾਹੀਦਾ ਹੈ।"
+      },
+      "sources": [
+        "a-mi"
+      ],
+      "related": [
+        "theme-acceptance-help",
+        "theme-craving-control",
+        "clinical-recovery-care",
+        "thoughts-learning-habits"
+      ]
+    },
+    {
+      "id": "author-kristin-neff",
+      "section": "books",
+      "title": {
+        "en": "Kristin Neff: compassion with accountability",
+        "pa": "ਕ੍ਰਿਸਟਿਨ ਨੇਫ਼: ਦਇਆ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "summary": {
+        "en": "Meet self-compassion as a way of responding to difficulty while keeping care and responsibility together.",
+        "pa": "ਮੁਸ਼ਕਲ ਦਾ ਜਵਾਬ ਆਪਣੀ ਸੰਭਾਲ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਇਕੱਠਾ ਰੱਖ ਕੇ ਦੇਣ ਦਾ ਨਜ਼ਰੀਆ ਸਮਝੋ।"
+      },
+      "tags": [
+        "Kristin Neff",
+        "self-compassion",
+        "self-criticism",
+        "accountability",
+        "books"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Neff’s framework describes self-compassion through kindness, awareness of shared human difficulty and mindful attention. The focus is how a person responds when life is painful or they feel inadequate.",
+          "Her books Self-Compassion and Fierce Self-Compassion offer related perspectives on care, motivation and protection. This page introduces selected ideas from inspected author materials."
+        ],
+        "pa": [
+          "ਨੇਫ਼ ਦਾ ਢਾਂਚਾ ਆਪਣੇ ਨਾਲ ਦਇਆ ਨੂੰ ਨਰਮੀ, ਮਨੁੱਖੀ ਮੁਸ਼ਕਲਾਂ ਦੀ ਸਾਂਝ ਅਤੇ ਸਚੇਤ ਧਿਆਨ ਰਾਹੀਂ ਸਮਝਾਉਂਦਾ ਹੈ। ਧਿਆਨ ਇਸ ਉੱਤੇ ਹੈ ਕਿ ਦੁੱਖ ਜਾਂ ਅਯੋਗਤਾ ਮਹਿਸੂਸ ਹੋਣ ਵੇਲੇ ਵਿਅਕਤੀ ਆਪਣੇ ਨਾਲ ਕਿਵੇਂ ਪੇਸ਼ ਆਉਂਦਾ ਹੈ।",
+          "ਉਸ ਦੀਆਂ Self-Compassion ਅਤੇ Fierce Self-Compassion ਕਿਤਾਬਾਂ ਸੰਭਾਲ, ਪ੍ਰੇਰਣਾ ਅਤੇ ਸੁਰੱਖਿਆ ਬਾਰੇ ਸੰਬੰਧਿਤ ਨਜ਼ਰੀਏ ਦਿੰਦੀਆਂ ਹਨ। ਇਹ ਪੰਨਾ ਜਾਂਚੀ ਲੇਖਕ-ਸਮੱਗਰੀ ਤੋਂ ਚੁਣੇ ਵਿਚਾਰ ਪੇਸ਼ ਕਰਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Care can be practical",
+            "body": [
+              "A useful original application is to ask what response would reduce unnecessary cruelty while addressing the actual problem. Depending on the situation, that could mean correcting an error, getting information, making a request or allowing recovery time. A kind sentence is not required to feel convincing immediately."
+            ]
+          },
+          {
+            "heading": "Responsibility without a verdict on your worth",
+            "body": [
+              "Keep the description specific: what happened, who was affected, and what can be done? A broad judgment that you are worthless supplies little practical information. Likewise, reassurance that nothing matters can avoid consequences. Look for language that is both accurate and humane."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸੰਭਾਲ ਅਮਲੀ ਹੋ ਸਕਦੀ ਹੈ",
+            "body": [
+              "ਇੱਕ ਮੂਲ ਵਰਤੋਂ ਇਹ ਪੁੱਛਣਾ ਹੈ ਕਿ ਅਸਲ ਸਮੱਸਿਆ ਨੂੰ ਵੇਖਦੇ ਹੋਏ ਬੇਲੋੜੀ ਸਖ਼ਤੀ ਕਿਵੇਂ ਘਟਾਈਏ। ਕਦੇ ਗਲਤੀ ਠੀਕ ਕਰਨੀ, ਜਾਣਕਾਰੀ ਲੈਣੀ, ਬੇਨਤੀ ਕਰਨੀ ਜਾਂ ਸੰਭਲਣ ਲਈ ਸਮਾਂ ਦੇਣਾ ਹੋ ਸਕਦਾ ਹੈ। ਨਰਮ ਵਾਕ ਤੁਰੰਤ ਸੱਚਾ ਮਹਿਸੂਸ ਹੋਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਕਦਰ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਜ਼ਿੰਮੇਵਾਰੀ",
+            "body": [
+              "ਵੇਰਵਾ ਖ਼ਾਸ ਰੱਖੋ: ਕੀ ਹੋਇਆ, ਕਿਸ ਉੱਤੇ ਅਸਰ ਪਿਆ ਅਤੇ ਕੀ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ? ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਕਾਰ ਕਹਿਣਾ ਅਮਲੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਦਿੰਦਾ। ਦੂਜੇ ਪਾਸੇ ਇਹ ਕਹਿਣਾ ਕਿ ਕੋਈ ਗੱਲ ਹੀ ਨਹੀਂ, ਨਤੀਜਿਆਂ ਤੋਂ ਬਚ ਸਕਦਾ ਹੈ। ਸਹੀ ਅਤੇ ਮਨੁੱਖੀ ਭਾਸ਼ਾ ਲੱਭੋ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Understand the framework’s scope",
+            "body": [
+              "Read Neff’s definition and book descriptions. Which statements define a concept, and which would need outcome evidence? Avoid assuming that an author’s explanation validates every exercise inspired by it. This collection’s practice is an original reflection, not a researched programme."
+            ]
+          },
+          {
+            "heading": "Try an alternative response on paper",
+            "body": [
+              "Choose a minor invented mistake rather than a painful personal event. Write an overly harsh response, an evasive response and a specific caring response. Compare which response names the problem and leaves room for action. You do not need to share any of them."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਢਾਂਚੇ ਦੀ ਹੱਦ ਸਮਝੋ",
+            "body": [
+              "ਨੇਫ਼ ਦੀ ਪਰਿਭਾਸ਼ਾ ਅਤੇ ਕਿਤਾਬਾਂ ਦੇ ਵੇਰਵੇ ਪੜ੍ਹੋ। ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਵਿਚਾਰ ਦੀ ਪਰਿਭਾਸ਼ਾ ਹਨ ਅਤੇ ਕਿਹੜੀਆਂ ਲਈ ਨਤੀਜਿਆਂ ਦੇ ਸਬੂਤ ਚਾਹੀਦੇ ਹਨ? ਲੇਖਕ ਦੀ ਵਿਆਖਿਆ ਉਸ ਤੋਂ ਪ੍ਰੇਰਿਤ ਹਰ ਅਭਿਆਸ ਨੂੰ ਪਰਖਿਆ ਹੋਇਆ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਇਸ ਸੰਗ੍ਰਹਿ ਦਾ ਅਭਿਆਸ ਮੂਲ ਚਿੰਤਨ ਹੈ, ਖੋਜਿਆ ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਕਾਗਜ਼ ਉੱਤੇ ਹੋਰ ਜਵਾਬ ਸੋਚੋ",
+            "body": [
+              "ਕਿਸੇ ਦਰਦਨਾਕ ਨਿੱਜੀ ਘਟਨਾ ਦੀ ਥਾਂ ਛੋਟੀ ਬਣਾਈ ਗਲਤੀ ਚੁਣੋ। ਇੱਕ ਬਹੁਤ ਸਖ਼ਤ, ਇੱਕ ਟਾਲਣ ਵਾਲਾ ਅਤੇ ਇੱਕ ਖ਼ਾਸ ਦਇਆਵਾਨ ਜਵਾਬ ਲਿਖੋ। ਵੇਖੋ ਕਿਹੜਾ ਸਮੱਸਿਆ ਦੱਸਦਾ ਅਤੇ ਕਾਰਵਾਈ ਦੀ ਥਾਂ ਛੱਡਦਾ ਹੈ। ਕੋਈ ਵੀ ਜਵਾਬ ਸਾਂਝਾ ਕਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Dev forgets to return borrowed equipment. He acknowledges the inconvenience, arranges its return and changes his reminder system. He can regret the mistake without calling himself a failure.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਦੇਵ ਉਧਾਰ ਲਿਆ ਸਾਮਾਨ ਵਾਪਸ ਕਰਨਾ ਭੁੱਲ ਜਾਂਦਾ ਹੈ। ਉਹ ਹੋਈ ਔਖ ਮੰਨਦਾ, ਵਾਪਸੀ ਦਾ ਪ੍ਰਬੰਧ ਕਰਦਾ ਅਤੇ ਯਾਦ ਦਿਵਾਉਣ ਦਾ ਢੰਗ ਬਦਲਦਾ ਹੈ। ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਨਾਕਾਮ ਕਹੇ ਬਿਨਾਂ ਗਲਤੀ ਉੱਤੇ ਅਫ਼ਸੋਸ ਕਰ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Describe a small problem with observable facts.",
+          "Name one response that combines care and action.",
+          "If compassionate language feels uncomfortable, use neutral respectful words instead."
+        ],
+        "pa": [
+          "ਛੋਟੀ ਸਮੱਸਿਆ ਨੂੰ ਵੇਖੇ ਤੱਥਾਂ ਨਾਲ ਦੱਸੋ।",
+          "ਸੰਭਾਲ ਅਤੇ ਕਾਰਵਾਈ ਜੋੜਦਾ ਇੱਕ ਜਵਾਬ ਚੁਣੋ।",
+          "ਦਇਆਵਾਨ ਭਾਸ਼ਾ ਅਸੁਖਾਵੀਂ ਲੱਗੇ ਤਾਂ ਸਧਾਰਨ ਆਦਰਪੂਰਨ ਸ਼ਬਦ ਵਰਤੋ।"
+        ]
+      },
+      "limits": {
+        "en": "No one must produce warmth or forgiveness on demand. This is not a validated self-compassion programme, and the complete books were not read for this introduction.",
+        "pa": "ਕਿਸੇ ਨੂੰ ਮੰਗੇ ਜਾਣ ਉੱਤੇ ਤੁਰੰਤ ਨਰਮੀ ਜਾਂ ਮਾਫ਼ੀ ਮਹਿਸੂਸ ਕਰਨੀ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਇਹ ਪਰਖਿਆ self-compassion ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ; ਇਸ ਜਾਣ-ਪਛਾਣ ਲਈ ਪੂਰੀਆਂ ਕਿਤਾਬਾਂ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ।"
+      },
+      "sources": [
+        "a-neff-books",
+        "a-neff-definition"
+      ],
+      "related": [
+        "theme-self-compassion",
+        "theme-perfectionism",
+        "theme-shame-guilt",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "book-mind-over-mood",
+      "section": "books",
+      "title": {
+        "en": "Mind Over Mood: examining thoughts and actions",
+        "pa": "Mind Over Mood: ਸੋਚ ਅਤੇ ਅਮਲ ਨੂੰ ਵੇਖਣਾ"
+      },
+      "summary": {
+        "en": "An introduction to a CBT-oriented workbook, with an original example rather than copied worksheets.",
+        "pa": "CBT ਵਾਲੀ ਵਰਕਬੁੱਕ ਦੀ ਜਾਣ-ਪਛਾਣ; ਨਕਲ ਕੀਤੇ ਵਰਕਸ਼ੀਟਾਂ ਦੀ ਥਾਂ ਮੂਲ ਮਿਸਾਲ।"
+      },
+      "tags": [
+        "CBT",
+        "Mind Over Mood",
+        "Greenberger",
+        "Padesky",
+        "thoughts"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Mind Over Mood, by Dennis Greenberger and Christine Padesky, introduces cognitive-behavioral skills. One central question is whether an interpretation is accurate and helpful enough to guide the next action.",
+          "Exploring a thought does not require denying a feeling or pretending a difficult situation is positive."
+        ],
+        "pa": [
+          "ਡੈਨਿਸ ਗ੍ਰੀਨਬਰਗਰ ਅਤੇ ਕ੍ਰਿਸਟੀਨ ਪਡੈਸਕੀ ਦੀ Mind Over Mood ਸੋਚ ਅਤੇ ਵਰਤਾਰੇ ਨਾਲ ਜੁੜੇ CBT ਹੁਨਰ ਸਮਝਾਉਂਦੀ ਹੈ। ਮੁੱਖ ਸਵਾਲਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ ਕਿ ਕੋਈ ਵਿਆਖਿਆ ਅਗਲਾ ਕਦਮ ਚੁਣਨ ਲਈ ਕਿੰਨੀ ਸਹੀ ਅਤੇ ਮਦਦਗਾਰ ਹੈ।",
+          "ਕਿਸੇ ਸੋਚ ਨੂੰ ਜਾਂਚਣ ਲਈ ਭਾਵਨਾ ਨੂੰ ਨਕਾਰਨਾ ਜਾਂ ਔਖੇ ਹਾਲਾਤ ਨੂੰ ਚੰਗਾ ਕਹਿਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Describe before you conclude",
+            "body": [
+              "For this original learning exercise, distinguish the event from what you believe it means. A message can remain unanswered; the reason is not yet known. You may still feel hurt. Naming uncertainty allows the feeling and the incomplete information to coexist."
+            ]
+          },
+          {
+            "heading": "Change can involve action",
+            "body": [
+              "NIMH describes CBT as attending to patterns of thought and behavior. Reflection alone may not answer a practical problem. A respectful question, a clearer arrangement or a manageable task can provide new information. Any action must fit the situation rather than serve as a test of another person."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਤੀਜੇ ਤੋਂ ਪਹਿਲਾਂ ਵੇਰਵਾ",
+            "body": [
+              "ਇਸ ਮੂਲ ਅਭਿਆਸ ਵਿੱਚ ਘਟਨਾ ਅਤੇ ਉਸ ਦੇ ਆਪਣੇ ਬਣਾਏ ਅਰਥ ਨੂੰ ਵੱਖ ਕਰੋ। ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਨਹੀਂ ਆਇਆ ਹੋ ਸਕਦਾ ਹੈ; ਕਾਰਨ ਹਾਲੇ ਅਣਜਾਣ ਹੈ। ਦੁੱਖ ਫਿਰ ਵੀ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ। ਅਣਸ਼ਚਿਤਤਾ ਮੰਨਣ ਨਾਲ ਭਾਵਨਾ ਅਤੇ ਅਧੂਰੀ ਜਾਣਕਾਰੀ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਤਬਦੀਲੀ ਵਿੱਚ ਅਮਲ ਵੀ ਹੈ",
+            "body": [
+              "NIMH ਦੇ ਵੇਰਵੇ ਅਨੁਸਾਰ CBT ਸੋਚ ਅਤੇ ਵਰਤਾਰੇ ਦੇ ਢੰਗਾਂ ਨੂੰ ਵੇਖਦੀ ਹੈ। ਕੇਵਲ ਸੋਚਣਾ ਅਮਲੀ ਮੁਸ਼ਕਲ ਦਾ ਜਵਾਬ ਨਹੀਂ ਹੁੰਦਾ। ਆਦਰ ਨਾਲ ਪੁੱਛਣਾ, ਸਪਸ਼ਟ ਬੰਦੋਬਸਤ ਜਾਂ ਛੋਟਾ ਕੰਮ ਨਵੀਂ ਜਾਣਕਾਰੀ ਦੇ ਸਕਦਾ ਹੈ। ਕਾਰਵਾਈ ਹਾਲਾਤ ਲਈ ਢੁੱਕਵੀਂ ਹੋਵੇ, ਕਿਸੇ ਹੋਰ ਦਾ ਇਮਤਿਹਾਨ ਨਾ ਬਣੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read with permission in mind",
+            "body": [
+              "The publisher provides information about obtaining the book and its worksheets. Personal-copy permissions are not permission to distribute worksheets online. This room therefore uses its own questions and points to the authorized materials; it does not reconstruct the workbook’s exercises."
+            ]
+          },
+          {
+            "heading": "Test the quality of an interpretation",
+            "body": [
+              "Use the made-up example below. List what is known, what remains unknown and which explanation you favour. What would change your mind? Consider whether more checking would clarify the matter or merely repeat the same uncertainty. Discuss persistent difficulty with an appropriate clinician."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਸਮਝੋ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਕਿਤਾਬ ਅਤੇ ਵਰਕਸ਼ੀਟਾਂ ਲੈਣ ਬਾਰੇ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ। ਨਿੱਜੀ ਨਕਲ ਦੀ ਇਜਾਜ਼ਤ ਆਨਲਾਈਨ ਵੰਡਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ। ਇਸ ਲਈ ਕਮਰਾ ਆਪਣੇ ਸਵਾਲ ਵਰਤਦਾ ਅਤੇ ਅਧਿਕਾਰਤ ਸਮੱਗਰੀ ਵੱਲ ਲਿੰਕ ਦਿੰਦਾ ਹੈ; ਵਰਕਬੁੱਕ ਦੇ ਅਭਿਆਸ ਦੁਬਾਰਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਵਿਆਖਿਆ ਦੀ ਜਾਂਚ",
+            "body": [
+              "ਹੇਠਲੀ ਬਣਾਈ ਮਿਸਾਲ ਵਰਤੋ। ਕੀ ਪਤਾ ਹੈ, ਕੀ ਅਣਜਾਣ ਹੈ ਅਤੇ ਕਿਹੜੀ ਸਮਝ ਵੱਲ ਮਨ ਜਾਂਦਾ ਹੈ, ਲਿਖੋ। ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਰਾਏ ਬਦਲੇਗੀ? ਕੀ ਹੋਰ ਜਾਂਚ ਸਪਸ਼ਟਤਾ ਦੇਵੇਗੀ ਜਾਂ ਉਹੀ ਅਣਸ਼ਚਿਤਤਾ ਦੁਹਰਾਏਗੀ? ਲਗਾਤਾਰ ਔਖ ਹੋਵੇ ਤਾਂ ਢੁੱਕਵੇਂ ਕਲੀਨੀਸ਼ਨ ਨਾਲ ਗੱਲ ਕਰੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A neighbour does not wave back. Mira initially assumes she is disliked. She also considers that the neighbour may not have seen her. At their next ordinary meeting, she greets them without staging a test.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਗੁਆਂਢੀ ਹੱਥ ਹਿਲਾਉਣ ਦਾ ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ। ਮੀਰਾ ਪਹਿਲਾਂ ਸੋਚਦੀ ਹੈ ਕਿ ਉਹ ਉਸ ਨੂੰ ਪਸੰਦ ਨਹੀਂ ਕਰਦਾ। ਫਿਰ ਸੋਚਦੀ ਹੈ ਕਿ ਸ਼ਾਇਦ ਉਸ ਨੇ ਵੇਖਿਆ ਹੀ ਨਹੀਂ। ਅਗਲੀ ਆਮ ਮੁਲਾਕਾਤ ਵਿੱਚ ਉਹ ਬਿਨਾਂ ਕੋਈ ਇਮਤਿਹਾਨ ਬਣਾਏ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕਹਿੰਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Write one event in a sentence without guessed motives.",
+          "Add one plausible alternative explanation.",
+          "Choose a proportionate action, including waiting for more information."
+        ],
+        "pa": [
+          "ਅੰਦਾਜ਼ੇ ਵਾਲੀ ਨੀਅਤ ਜੋੜੇ ਬਿਨਾਂ ਇੱਕ ਘਟਨਾ ਲਿਖੋ।",
+          "ਇੱਕ ਹੋਰ ਸੰਭਵ ਸਮਝ ਜੋੜੋ।",
+          "ਹਾਲਾਤ ਦੇ ਮੁਤਾਬਕ ਕਦਮ ਚੁਣੋ; ਹੋਰ ਜਾਣਕਾਰੀ ਦੀ ਉਡੀਕ ਵੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "This introduction does not deliver a complete CBT course or replace assessment. The book was not read in full, and this original example is not a validated worksheet.",
+        "pa": "ਇਹ ਜਾਣ-ਪਛਾਣ ਪੂਰਾ CBT ਕੋਰਸ ਜਾਂ ਜਾਂਚ ਦਾ ਬਦਲ ਨਹੀਂ। ਪੂਰੀ ਕਿਤਾਬ ਨਹੀਂ ਪੜ੍ਹੀ ਗਈ ਅਤੇ ਇਹ ਮੂਲ ਮਿਸਾਲ ਪਰਖੀ ਵਰਕਸ਼ੀਟ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-mom",
+        "a-mom-faq",
+        "a-nimh-therapy"
+      ],
+      "related": [
+        "thoughts-learning-habits",
+        "theme-fear-avoidance",
+        "theme-defensiveness",
+        "therapy-approaches"
+      ]
+    },
+    {
+      "id": "author-marsha-linehan",
+      "section": "books",
+      "title": {
+        "en": "Marsha Linehan: acceptance and change",
+        "pa": "ਮਾਰਸ਼ਾ ਲਿਨਹੈਨ: ਸਵੀਕਾਰਤਾ ਅਤੇ ਤਬਦੀਲੀ"
+      },
+      "summary": {
+        "en": "Learn what DBT skills address and how a skills introduction differs from comprehensive treatment.",
+        "pa": "DBT ਹੁਨਰਾਂ ਦਾ ਮਕਸਦ ਅਤੇ ਹੁਨਰਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ ਤੇ ਪੂਰੇ ਇਲਾਜ ਦਾ ਫ਼ਰਕ ਸਮਝੋ।"
+      },
+      "tags": [
+        "Marsha Linehan",
+        "DBT",
+        "emotion regulation",
+        "distress tolerance",
+        "books"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Linehan developed dialectical behavior therapy, or DBT. A central idea is that acknowledging present experience and working toward change can both be appropriate.",
+          "The revised DBT Skills Training Handouts and Worksheets presents four skill areas. This collection introduces them without reproducing the book or conducting a DBT programme."
+        ],
+        "pa": [
+          "ਲਿਨਹੈਨ ਨੇ dialectical behavior therapy, ਜਾਂ DBT, ਵਿਕਸਿਤ ਕੀਤੀ। ਇਸ ਦਾ ਇੱਕ ਮੁੱਖ ਵਿਚਾਰ ਹੈ ਕਿ ਮੌਜੂਦਾ ਅਨੁਭਵ ਨੂੰ ਮੰਨਣਾ ਅਤੇ ਤਬਦੀਲੀ ਲਈ ਕੰਮ ਕਰਨਾ ਦੋਵੇਂ ਠੀਕ ਹੋ ਸਕਦੇ ਹਨ।",
+          "DBT Skills Training Handouts and Worksheets ਦੇ ਸੋਧੇ ਐਡੀਸ਼ਨ ਵਿੱਚ ਚਾਰ ਹੁਨਰ-ਖੇਤਰ ਹਨ। ਇਹ ਸੰਗ੍ਰਹਿ ਕਿਤਾਬ ਦੀ ਨਕਲ ਜਾਂ ਪੂਰਾ DBT ਪ੍ਰੋਗਰਾਮ ਚਲਾਏ ਬਿਨਾਂ ਉਹਨਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ ਦਿੰਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Four areas of skill",
+            "body": [
+              "Mindfulness concerns attending to the present; distress tolerance concerns getting through difficult moments; emotion regulation concerns understanding and responding to emotions; interpersonal effectiveness concerns requests, boundaries and relationships. Each area requires context and practice rather than a promise that one technique fits everyone."
+            ]
+          },
+          {
+            "heading": "Skills sit within a treatment structure",
+            "body": [
+              "Comprehensive DBT includes individual therapy, skills training, coaching and a therapist consultation team. A reading page provides none of those relationships. DBT’s development also drew on Zen practice; teaching a clinical skill here does not make it a Sikh religious practice."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹੁਨਰਾਂ ਦੇ ਚਾਰ ਖੇਤਰ",
+            "body": [
+              "Mindfulness ਮੌਜੂਦਾ ਪਲ ਵੱਲ ਧਿਆਨ ਹੈ; distress tolerance ਔਖੇ ਪਲ ਵਿੱਚ ਟਿਕਣ ਦੇ ਹੁਨਰ ਹਨ; emotion regulation ਭਾਵਨਾਵਾਂ ਨੂੰ ਸਮਝਣ ਅਤੇ ਜਵਾਬ ਦੇਣ ਨਾਲ ਹੈ; interpersonal effectiveness ਬੇਨਤੀਆਂ, ਹੱਦਾਂ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਨਾਲ ਹੈ। ਹਰ ਖੇਤਰ ਲਈ ਸੰਦਰਭ ਅਤੇ ਅਭਿਆਸ ਚਾਹੀਦਾ ਹੈ; ਇੱਕ ਤਰੀਕਾ ਸਭ ਨੂੰ ਠੀਕ ਆਉਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਹੁਨਰ ਇਲਾਜ ਦੇ ਢਾਂਚੇ ਵਿੱਚ ਹੁੰਦੇ ਹਨ",
+            "body": [
+              "ਪੂਰੇ DBT ਵਿੱਚ ਨਿੱਜੀ ਥੈਰੇਪੀ, ਹੁਨਰ-ਸਿਖਲਾਈ, ਕੋਚਿੰਗ ਅਤੇ ਥੈਰੇਪਿਸਟਾਂ ਦੀ ਸਲਾਹ-ਟੀਮ ਸ਼ਾਮਲ ਹੈ। ਪੜ੍ਹਨ ਵਾਲਾ ਪੰਨਾ ਇਹ ਰਿਸ਼ਤੇ ਨਹੀਂ ਦੇ ਸਕਦਾ। DBT ਦੇ ਵਿਕਾਸ ਉੱਤੇ ਜ਼ੈਨ ਅਭਿਆਸ ਦਾ ਪ੍ਰਭਾਵ ਵੀ ਸੀ; ਇੱਥੇ ਕਲੀਨੀਕੀ ਹੁਨਰ ਸਿਖਾਉਣਾ ਉਸ ਨੂੰ ਸਿੱਖ ਧਾਰਮਿਕ ਅਭਿਆਸ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish a programme from a tip",
+            "body": [
+              "Read the University of Washington overview and identify what supports a person between appointments and what supports the clinicians. What would be missing if those elements were replaced by a list of exercises? Use that distinction when comparing services that use the name DBT."
+            ]
+          },
+          {
+            "heading": "Hold two accurate statements",
+            "body": [
+              "Consider a minor disappointment. Write one sentence acknowledging the feeling and another identifying a choice. Do both remain true? Acceptance of a fact does not require approval of harmful behaviour, and changing an action need not invalidate the emotion that preceded it."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪ੍ਰੋਗਰਾਮ ਅਤੇ ਸੁਝਾਅ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਵਾਸ਼ਿੰਗਟਨ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਵੇਰਵਾ ਪੜ੍ਹੋ। ਮੁਲਾਕਾਤਾਂ ਵਿਚਕਾਰ ਵਿਅਕਤੀ ਨੂੰ ਕਿਹੜਾ ਸਹਾਰਾ ਅਤੇ ਕਲੀਨੀਸ਼ਨਾਂ ਨੂੰ ਕਿਹੜੀ ਮਦਦ ਮਿਲਦੀ ਹੈ? ਜੇ ਉਹਨਾਂ ਦੀ ਥਾਂ ਸਿਰਫ਼ ਅਭਿਆਸਾਂ ਦੀ ਸੂਚੀ ਹੋਵੇ ਤਾਂ ਕੀ ਘਾਟ ਰਹੇਗੀ? DBT ਨਾਂ ਵਰਤਣ ਵਾਲੀਆਂ ਸੇਵਾਵਾਂ ਦੀ ਤੁਲਨਾ ਵੇਲੇ ਇਹ ਫ਼ਰਕ ਯਾਦ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਦੋ ਸਹੀ ਗੱਲਾਂ ਇਕੱਠੀਆਂ",
+            "body": [
+              "ਛੋਟੀ ਨਿਰਾਸ਼ਾ ਸੋਚੋ। ਇੱਕ ਵਾਕ ਭਾਵਨਾ ਮੰਨਣ ਲਈ ਅਤੇ ਦੂਜਾ ਆਪਣੇ ਕਦਮ ਲਈ ਲਿਖੋ। ਕੀ ਦੋਵੇਂ ਸਹੀ ਹਨ? ਤੱਥ ਮੰਨਣ ਦਾ ਅਰਥ ਨੁਕਸਾਨਦਾਇਕ ਵਰਤਾਰੇ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ; ਅਮਲ ਬਦਲਣ ਨਾਲ ਪਹਿਲੀ ਭਾਵਨਾ ਝੂਠੀ ਨਹੀਂ ਹੋ ਜਾਂਦੀ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: An event is cancelled. Tara is disappointed and still chooses to inform her friend calmly. She does not have to stop feeling disappointed before deciding how to communicate.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਇੱਕ ਸਮਾਗਮ ਰੱਦ ਹੋ ਜਾਂਦਾ ਹੈ। ਤਾਰਾ ਨਿਰਾਸ਼ ਹੈ, ਫਿਰ ਵੀ ਦੋਸਤ ਨੂੰ ਸ਼ਾਂਤ ਢੰਗ ਨਾਲ ਦੱਸਣ ਦਾ ਫ਼ੈਸਲਾ ਕਰਦੀ ਹੈ। ਗੱਲ ਕਰਨ ਦਾ ਤਰੀਕਾ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਨਿਰਾਸ਼ਾ ਖ਼ਤਮ ਹੋਣੀ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Name the feeling without ranking it as good or bad.",
+          "Identify one immediate need and one longer-term goal.",
+          "Choose a response that respects both where possible."
+        ],
+        "pa": [
+          "ਭਾਵਨਾ ਨੂੰ ਚੰਗੀ ਜਾਂ ਮਾੜੀ ਦਾ ਦਰਜਾ ਦਿੱਤੇ ਬਿਨਾਂ ਨਾਂ ਦਿਓ।",
+          "ਇੱਕ ਹੁਣ ਦੀ ਲੋੜ ਅਤੇ ਇੱਕ ਲੰਮੇ ਸਮੇਂ ਦਾ ਮਕਸਦ ਪਛਾਣੋ।",
+          "ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ, ਦੋਵਾਂ ਦਾ ਆਦਰ ਕਰਦਾ ਜਵਾਬ ਚੁਣੋ।"
+        ]
+      },
+      "limits": {
+        "en": "These original prompts are not comprehensive DBT, crisis coaching or validated skills training. Treatment evidence for a clinical programme cannot be transferred to this reading page.",
+        "pa": "ਇਹ ਮੂਲ ਸਵਾਲ ਪੂਰਾ DBT, ਸੰਕਟ ਕੋਚਿੰਗ ਜਾਂ ਪਰਖੀ ਹੁਨਰ-ਸਿਖਲਾਈ ਨਹੀਂ। ਕਲੀਨੀਕੀ ਪ੍ਰੋਗਰਾਮ ਦੇ ਸਬੂਤ ਇਸ ਪੜ੍ਹਨ ਵਾਲੇ ਪੰਨੇ ਉੱਤੇ ਲਾਗੂ ਨਹੀਂ ਮੰਨੇ ਜਾ ਸਕਦੇ।"
+      },
+      "sources": [
+        "a-linehan-book",
+        "a-dbt-uw",
+        "a-linehan-biography"
+      ],
+      "related": [
+        "emotions-regulation",
+        "pd-borderline",
+        "therapy-approaches",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "theme-defensiveness",
+      "section": "themes",
+      "title": {
+        "en": "When criticism makes me defensive",
+        "pa": "ਜਦੋਂ ਆਲੋਚਨਾ ਸੁਣ ਕੇ ਬਚਾਅ ਕਰਨ ਲੱਗ ਪੈਂਦੇ ਹਾਂ"
+      },
+      "summary": {
+        "en": "Separate feedback, interpretation and response while leaving room for accountability and boundaries.",
+        "pa": "ਫੀਡਬੈਕ, ਉਸ ਦੀ ਵਿਆਖਿਆ ਅਤੇ ਆਪਣੇ ਜਵਾਬ ਨੂੰ ਵੱਖ ਕਰੋ; ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਹੱਦਾਂ ਦੋਵੇਂ ਰੱਖੋ।"
+      },
+      "tags": [
+        "defensiveness",
+        "criticism",
+        "ego",
+        "shame",
+        "repair"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Defensiveness can look like explaining immediately, counterattacking or shutting down. Begin with the particular interaction rather than deciding that someone’s character or unconscious motives have been revealed.",
+          "The goal of this original reflection is a response that fits the facts, including the possibility that criticism is partly accurate, mistaken or unsafe."
+        ],
+        "pa": [
+          "ਆਪਣਾ ਬਚਾਅ ਕਰਨ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਤੁਰੰਤ ਸਫ਼ਾਈ ਦੇਣ, ਉਲਟ ਦੋਸ਼ ਲਾਉਣ ਜਾਂ ਚੁੱਪ ਹੋ ਜਾਣ ਵਾਂਗ ਦਿਸ ਸਕਦੀ ਹੈ। ਖ਼ਾਸ ਗੱਲਬਾਤ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ; ਇਹ ਨਾ ਮੰਨ ਲਵੋ ਕਿ ਕਿਸੇ ਦਾ ਪੂਰਾ ਚਰਿੱਤਰ ਜਾਂ ਬੇਸੁਧ ਨੀਅਤ ਸਾਹਮਣੇ ਆ ਗਈ ਹੈ।",
+          "ਇਸ ਮੂਲ ਚਿੰਤਨ ਦਾ ਮਕਸਦ ਤੱਥਾਂ ਅਨੁਸਾਰ ਜਵਾਬ ਹੈ। ਆਲੋਚਨਾ ਕੁਝ ਹੱਦ ਤੱਕ ਸਹੀ, ਗਲਤ ਜਾਂ ਅਸੁਰੱਖਿਅਤ ਵੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What was said, and what did it mean to you?",
+            "body": [
+              "Someone may identify a missed task while you hear a judgment about your worth. Those are different statements. Write the actual request or complaint first, then your interpretation. Do not assume the interpretation is false; look for the information that would clarify it."
+            ]
+          },
+          {
+            "heading": "Different perspectives remain different",
+            "body": [
+              "Defense mechanisms are concepts from psychological theory. CBT attends to thoughts and actions; Brown’s work offers language for shame and vulnerability; Jung offers an interpretive lens on self-image. Any of these may suggest a question, but none establishes the reason for a particular reaction."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕੀ ਕਿਹਾ ਗਿਆ ਅਤੇ ਤੁਹਾਨੂੰ ਕੀ ਅਰਥ ਲੱਗਾ?",
+            "body": [
+              "ਕੋਈ ਰਹਿ ਗਏ ਕੰਮ ਦੀ ਗੱਲ ਕਰ ਸਕਦਾ ਹੈ, ਪਰ ਤੁਹਾਨੂੰ ਆਪਣੀ ਕਦਰ ਉੱਤੇ ਫ਼ੈਸਲਾ ਸੁਣਾਈ ਦੇਵੇ। ਇਹ ਵੱਖਰੀਆਂ ਗੱਲਾਂ ਹਨ। ਪਹਿਲਾਂ ਅਸਲ ਬੇਨਤੀ ਜਾਂ ਸ਼ਿਕਾਇਤ, ਫਿਰ ਆਪਣੀ ਸਮਝ ਲਿਖੋ। ਸਮਝ ਨੂੰ ਆਪਣੇ ਆਪ ਗਲਤ ਨਾ ਮੰਨੋ; ਸਪਸ਼ਟ ਕਰਨ ਵਾਲੀ ਜਾਣਕਾਰੀ ਵੇਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਨਜ਼ਰੀਏ ਵੱਖਰੇ ਰਹਿੰਦੇ ਹਨ",
+            "body": [
+              "ਬਚਾਅ-ਤਰੀਕੇ ਮਨੋਵਿਗਿਆਨਕ ਸਿਧਾਂਤ ਦੇ ਵਿਚਾਰ ਹਨ। CBT ਸੋਚ ਅਤੇ ਅਮਲ ਵੇਖਦੀ ਹੈ; ਬ੍ਰਾਊਨ ਸ਼ਰਮ ਅਤੇ ਖੁੱਲ੍ਹਾਪਣ ਦੀ ਭਾਸ਼ਾ ਦਿੰਦੀ ਹੈ; ਯੁੰਗ ਆਪਣੀ ਤਸਵੀਰ ਬਾਰੇ ਵਿਆਖਿਆ ਦਾ ਨਜ਼ਰੀਆ ਦਿੰਦਾ ਹੈ। ਇਹ ਸਵਾਲ ਸੁਝਾ ਸਕਦੇ ਹਨ, ਪਰ ਖ਼ਾਸ ਪ੍ਰਤੀਕਿਰਿਆ ਦਾ ਕਾਰਨ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare accountability with self-attack",
+            "body": [
+              "In the example, identify what the person can acknowledge without accepting a global accusation. What would an apology address? What would it leave outside their responsibility? A precise account should make repair more concrete rather than increase the amount of blame."
+            ]
+          },
+          {
+            "heading": "Choose the relevant question",
+            "body": [
+              "Read the defense definition beside one author collection. Does the proposed explanation help you ask a better question or merely label the other person? Consider context, timing and power. A calm tone does not make an unfair demand reasonable."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਕੋਸਣਾ",
+            "body": [
+              "ਮਿਸਾਲ ਵਿੱਚ ਵੇਖੋ ਕਿ ਪੂਰੇ ਵਿਅਕਤੀ ਉੱਤੇ ਦੋਸ਼ ਮੰਨੇ ਬਿਨਾਂ ਕੀ ਗੱਲ ਮੰਨੀ ਜਾ ਸਕਦੀ ਹੈ। ਮਾਫ਼ੀ ਕਿਸ ਗੱਲ ਲਈ ਹੋਵੇਗੀ? ਕਿਹੜੀ ਗੱਲ ਉਸ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਤੋਂ ਬਾਹਰ ਹੈ? ਸਹੀ ਵੇਰਵਾ ਸੁਧਾਰ ਨੂੰ ਸਪਸ਼ਟ ਕਰੇ, ਸਿਰਫ਼ ਦੋਸ਼ ਨਾ ਵਧਾਏ।"
+            ]
+          },
+          {
+            "heading": "ਢੁੱਕਵਾਂ ਸਵਾਲ ਚੁਣੋ",
+            "body": [
+              "ਬਚਾਅ ਦੀ ਪਰਿਭਾਸ਼ਾ ਅਤੇ ਇੱਕ ਲੇਖਕ ਦਾ ਪਾਠ ਇਕੱਠੇ ਪੜ੍ਹੋ। ਵਿਆਖਿਆ ਚੰਗਾ ਸਵਾਲ ਬਣਾਉਂਦੀ ਹੈ ਜਾਂ ਦੂਜੇ ਉੱਤੇ ਲੇਬਲ ਲਾਉਂਦੀ ਹੈ? ਹਾਲਾਤ, ਸਮਾਂ ਅਤੇ ਤਾਕਤ ਦਾ ਫ਼ਰਕ ਸੋਚੋ। ਸ਼ਾਂਤ ਲਹਿਜ਼ਾ ਨਾਜਾਇਜ਼ ਮੰਗ ਨੂੰ ਜਾਇਜ਼ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A friend says, “You said you would call.” Rani first wants to list excuses. She acknowledges the missed call and offers a new time, while asking that the conversation avoid personal insults.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਦੋਸਤ ਕਹਿੰਦਾ ਹੈ, “ਤੂੰ ਕਾਲ ਕਰਨ ਲਈ ਕਿਹਾ ਸੀ।” ਰਾਣੀ ਪਹਿਲਾਂ ਬਹਾਨੇ ਦੇਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਉਹ ਰਹਿ ਗਈ ਕਾਲ ਮੰਨਦੀ, ਨਵਾਂ ਸਮਾਂ ਸੁਝਾਉਂਦੀ ਅਤੇ ਨਿੱਜੀ ਬੇਇਜ਼ਤੀ ਤੋਂ ਬਿਨਾਂ ਗੱਲ ਕਰਨ ਲਈ ਕਹਿੰਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Describe the feedback as closely as you can.",
+          "Name the first response you wanted to make.",
+          "Choose one accurate acknowledgment, question or boundary."
+        ],
+        "pa": [
+          "ਫੀਡਬੈਕ ਨੂੰ ਜਿੰਨਾ ਹੋ ਸਕੇ ਅਸਲ ਸ਼ਬਦਾਂ ਦੇ ਨੇੜੇ ਦੱਸੋ।",
+          "ਆਪਣਾ ਪਹਿਲਾ ਮਨ ਵਿੱਚ ਆਇਆ ਜਵਾਬ ਨੋਟ ਕਰੋ।",
+          "ਇੱਕ ਸਹੀ ਮੰਨਤਾ, ਸਵਾਲ ਜਾਂ ਹੱਦ ਚੁਣੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This reflection cannot identify a disorder, trauma history or hidden motive. Unsafe or coercive interactions call for safety and support rather than a requirement to become more vulnerable.",
+        "pa": "ਇਹ ਚਿੰਤਨ ਬਿਮਾਰੀ, ਸਦਮੇ ਦਾ ਇਤਿਹਾਸ ਜਾਂ ਲੁਕੀ ਨੀਅਤ ਨਹੀਂ ਲੱਭ ਸਕਦਾ। ਅਸੁਰੱਖਿਅਤ ਜਾਂ ਜ਼ਬਰ ਵਾਲੀ ਗੱਲਬਾਤ ਵਿੱਚ ਸੁਰੱਖਿਆ ਅਤੇ ਸਹਾਰਾ ਚਾਹੀਦਾ ਹੈ, ਹੋਰ ਖੁੱਲ੍ਹਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-apa-defense",
+        "a-nimh-therapy",
+        "a-brown-guide",
+        "a-jung-institute"
+      ],
+      "related": [
+        "ego-defenses",
+        "theme-shame-guilt",
+        "theme-boundaries-repair",
+        "aa-10"
+      ]
+    },
+    {
+      "id": "theme-shame-guilt",
+      "section": "themes",
+      "title": {
+        "en": "Shame, guilt and proportionate responsibility",
+        "pa": "ਸ਼ਰਮ, ਦੋਸ਼-ਭਾਵਨਾ ਅਤੇ ਢੁੱਕਵੀਂ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "summary": {
+        "en": "Examine what a feeling is pointing to without treating it as a verdict about your worth or fault.",
+        "pa": "ਭਾਵਨਾ ਕਿਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੀ ਹੈ ਵੇਖੋ; ਉਸ ਨੂੰ ਆਪਣੀ ਕਦਰ ਜਾਂ ਕਸੂਰ ਦਾ ਅੰਤਿਮ ਫ਼ੈਸਲਾ ਨਾ ਮੰਨੋ।"
+      },
+      "tags": [
+        "shame",
+        "guilt",
+        "responsibility",
+        "Brené Brown",
+        "repair"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "A useful distinction is whether attention centres on an action you regret or a global judgment about yourself. Guilt and shame can overlap, and people use the words differently.",
+          "Neither feeling proves that you caused harm. Responsibility still needs attention to what happened, what was within your control and what obligations were reasonable."
+        ],
+        "pa": [
+          "ਇੱਕ ਲਾਭਦਾਇਕ ਫ਼ਰਕ ਹੈ ਕਿ ਧਿਆਨ ਪਛਤਾਵੇ ਵਾਲੇ ਕੰਮ ਉੱਤੇ ਹੈ ਜਾਂ ਆਪਣੇ ਪੂਰੇ ਵਿਅਕਤੀ ਬਾਰੇ ਫ਼ੈਸਲੇ ਉੱਤੇ। ਦੋਸ਼-ਭਾਵਨਾ ਅਤੇ ਸ਼ਰਮ ਮਿਲ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਲੋਕ ਇਹ ਸ਼ਬਦ ਵੱਖ ਤਰੀਕਿਆਂ ਨਾਲ ਵਰਤਦੇ ਹਨ।",
+          "ਕੋਈ ਵੀ ਭਾਵਨਾ ਆਪਣੇ ਆਪ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ ਕਿ ਨੁਕਸਾਨ ਤੁਹਾਡੇ ਕਾਰਨ ਹੋਇਆ। ਜ਼ਿੰਮੇਵਾਰੀ ਲਈ ਘਟਨਾ, ਆਪਣੇ ਵੱਸ ਦੀਆਂ ਗੱਲਾਂ ਅਤੇ ਜਾਇਜ਼ ਉਮੀਦਾਂ ਵੇਖਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Move from verdict to description",
+            "body": [
+              "Instead of deciding whether you are a good or bad person, describe a specific event and its consequences. If you made an error, a concrete repair may be possible. If you were blamed unfairly, the next task may be clarification or support rather than apology."
+            ]
+          },
+          {
+            "heading": "Keep the sources in their own roles",
+            "body": [
+              "Researcher June Tangney discusses distinctions between shame and guilt. Brown’s qualitative work examines shame and connection. AA inventory belongs to a recovery tradition. These perspectives can inform different questions; they do not make every painful feeling evidence of moral failure."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਫ਼ੈਸਲੇ ਤੋਂ ਵੇਰਵੇ ਵੱਲ",
+            "body": [
+              "ਚੰਗਾ ਜਾਂ ਮਾੜਾ ਵਿਅਕਤੀ ਹੋਣ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਦੀ ਥਾਂ ਖ਼ਾਸ ਘਟਨਾ ਅਤੇ ਨਤੀਜੇ ਦੱਸੋ। ਗਲਤੀ ਹੋਈ ਹੈ ਤਾਂ ਸੁਧਾਰ ਸੰਭਵ ਹੋ ਸਕਦਾ ਹੈ। ਜੇ ਬੇਇਨਸਾਫ਼ੀ ਨਾਲ ਦੋਸ਼ ਲੱਗਾ ਹੈ ਤਾਂ ਮਾਫ਼ੀ ਦੀ ਥਾਂ ਸਪਸ਼ਟਤਾ ਜਾਂ ਸਹਾਰਾ ਲੋੜੀਂਦਾ ਹੋ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸਰੋਤਾਂ ਦੀ ਆਪਣੀ ਭੂਮਿਕਾ",
+            "body": [
+              "ਖੋਜਕਾਰ ਜੂਨ ਟੈਂਗਨੀ ਸ਼ਰਮ ਅਤੇ ਦੋਸ਼-ਭਾਵਨਾ ਦਾ ਫ਼ਰਕ ਸਮਝਾਉਂਦੀ ਹੈ। ਬ੍ਰਾਊਨ ਦੀ ਗੁਣਾਤਮਕ ਖੋਜ ਸ਼ਰਮ ਅਤੇ ਜੁੜਾਵ ਨੂੰ ਵੇਖਦੀ ਹੈ। AA ਦਾ ਆਪਣਾ ਲੇਖਾ-ਜੋਖਾ ਰਿਕਵਰੀ ਪਰੰਪਰਾ ਹੈ। ਇਹ ਵੱਖਰੇ ਸਵਾਲ ਦੇ ਸਕਦੇ ਹਨ; ਹਰ ਦਰਦਨਾਕ ਭਾਵਨਾ ਇਖ਼ਲਾਕੀ ਨਾਕਾਮੀ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Ask what standard is being applied",
+            "body": [
+              "Choose an invented situation involving a missed expectation. Was the expectation agreed, realistic and fair? Would you apply it equally to another person in the same circumstances? Consider whether the person is responsible for an action, an outcome, or neither."
+            ]
+          },
+          {
+            "heading": "Plan repair without demanding relief",
+            "body": [
+              "If repair is appropriate, what action would address the effect on another person? How could it respect their wish for time or distance? An apology is not a contract that obliges someone else to forgive you or make guilt disappear."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਿਹੜਾ ਮਿਆਰ ਲੱਗ ਰਿਹਾ ਹੈ?",
+            "body": [
+              "ਪੂਰੀ ਨਾ ਹੋਈ ਉਮੀਦ ਵਾਲੀ ਬਣਾਈ ਮਿਸਾਲ ਚੁਣੋ। ਕੀ ਉਮੀਦ ਪਹਿਲਾਂ ਮੰਨੀ, ਹਕੀਕਤੀ ਅਤੇ ਨਿਆਂਪੂਰਨ ਸੀ? ਕੀ ਉਹੀ ਹਾਲਾਤਾਂ ਵਿੱਚ ਦੂਜੇ ਵਿਅਕਤੀ ਉੱਤੇ ਵੀ ਉਹੀ ਮਿਆਰ ਲਾਉਂਦੇ? ਵਿਅਕਤੀ ਕੰਮ, ਨਤੀਜੇ ਜਾਂ ਦੋਵਾਂ ਵਿੱਚੋਂ ਕਿਸ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਹੈ, ਸੋਚੋ।"
+            ]
+          },
+          {
+            "heading": "ਸੁਕੂਨ ਦੀ ਮੰਗ ਬਿਨਾਂ ਸੁਧਾਰ",
+            "body": [
+              "ਜੇ ਸੁਧਾਰ ਠੀਕ ਹੈ ਤਾਂ ਦੂਜੇ ਉੱਤੇ ਪਏ ਅਸਰ ਨੂੰ ਕਿਹੜਾ ਕੰਮ ਸੰਬੋਧੇਗਾ? ਉਹਨਾਂ ਦੀ ਸਮੇਂ ਜਾਂ ਦੂਰੀ ਦੀ ਮੰਗ ਦਾ ਆਦਰ ਕਿਵੇਂ ਹੋਵੇ? ਮਾਫ਼ੀ ਮੰਗਣਾ ਐਸਾ ਕਰਾਰ ਨਹੀਂ ਕਿ ਦੂਜਾ ਜ਼ਰੂਰ ਮਾਫ਼ ਕਰੇ ਜਾਂ ਤੁਹਾਡੀ ਦੋਸ਼-ਭਾਵਨਾ ਮਿਟਾਏ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Someone misses a gathering because their child is ill and feels guilty. They can express regret for missing it without agreeing that caring for their child was a wrongdoing.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਬੱਚੇ ਦੀ ਬਿਮਾਰੀ ਕਾਰਨ ਕੋਈ ਮਿਲਣੀ ਵਿੱਚ ਨਹੀਂ ਜਾ ਸਕਦਾ ਅਤੇ ਦੋਸ਼-ਭਾਵਨਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹੈ। ਨਾ ਪਹੁੰਚਣ ਦਾ ਅਫ਼ਸੋਸ ਦੱਸ ਸਕਦਾ ਹੈ, ਪਰ ਬੱਚੇ ਦੀ ਦੇਖਭਾਲ ਨੂੰ ਗਲਤ ਕੰਮ ਮੰਨਣ ਦੀ ਲੋੜ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Name the event and the feeling separately.",
+          "Identify your actual responsibility and its limits.",
+          "Choose repair, clarification, support or no action according to the facts."
+        ],
+        "pa": [
+          "ਘਟਨਾ ਅਤੇ ਭਾਵਨਾ ਵੱਖ ਲਿਖੋ।",
+          "ਆਪਣੀ ਅਸਲ ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਉਸ ਦੀ ਹੱਦ ਪਛਾਣੋ।",
+          "ਤੱਥਾਂ ਅਨੁਸਾਰ ਸੁਧਾਰ, ਸਪਸ਼ਟਤਾ, ਸਹਾਰਾ ਜਾਂ ਕੁਝ ਨਾ ਕਰਨ ਦੀ ਚੋਣ ਕਰੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Emotion labels are aids to reflection, not diagnoses or moral judgments. This activity is not a clinical assessment and must not be used to assign blame for abuse or victimization.",
+        "pa": "ਭਾਵਨਾ ਦੇ ਨਾਂ ਚਿੰਤਨ ਲਈ ਹਨ, ਨਿਦਾਨ ਜਾਂ ਇਖ਼ਲਾਕੀ ਫ਼ੈਸਲੇ ਨਹੀਂ। ਇਹ ਕਲੀਨੀਕੀ ਜਾਂਚ ਨਹੀਂ ਅਤੇ ਜ਼ੁਲਮ ਦੇ ਪੀੜਤ ਨੂੰ ਦੋਸ਼ੀ ਠਹਿਰਾਉਣ ਲਈ ਨਹੀਂ ਵਰਤਿਆ ਜਾ ਸਕਦਾ।"
+      },
+      "sources": [
+        "a-apa-shame-guilt",
+        "a-brown-shame",
+        "a-aa-steps"
+      ],
+      "related": [
+        "author-brene-brown",
+        "theme-self-compassion",
+        "theme-boundaries-repair",
+        "aa-04"
+      ]
+    },
+    {
+      "id": "theme-perfectionism",
+      "section": "themes",
+      "title": {
+        "en": "Perfectionism and flexible standards",
+        "pa": "ਪਰਫੈਕਸ਼ਨਿਜ਼ਮ ਅਤੇ ਲਚਕੀਲੇ ਮਿਆਰ"
+      },
+      "summary": {
+        "en": "Distinguish care for quality from rules that make worth depend on never falling short.",
+        "pa": "ਚੰਗੇ ਕੰਮ ਦੀ ਪਰਵਾਹ ਅਤੇ ਕਦੇ ਘਾਟ ਨਾ ਰਹਿਣ ਉੱਤੇ ਆਪਣੀ ਕਦਰ ਟਿਕਾਉਣ ਵਾਲੇ ਨਿਯਮ ਵੱਖ ਕਰੋ।"
+      },
+      "tags": [
+        "perfectionism",
+        "standards",
+        "self-worth",
+        "procrastination",
+        "flexibility"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "High standards can serve a useful purpose. The question here is what happens when standards become inflexible, carry a high personal cost or dominate how you judge your worth.",
+          "This is an invitation to examine a rule in context, not a request to become careless or to lower requirements where safety matters."
+        ],
+        "pa": [
+          "ਉੱਚੇ ਮਿਆਰ ਲਾਭਦਾਇਕ ਹੋ ਸਕਦੇ ਹਨ। ਇੱਥੇ ਸਵਾਲ ਹੈ ਕਿ ਜਦੋਂ ਉਹ ਅੜੀਅਲ ਹੋ ਜਾਣ, ਵੱਡੀ ਨਿੱਜੀ ਕੀਮਤ ਲੈਣ ਜਾਂ ਆਪਣੀ ਕਦਰ ਦੇ ਮੁੱਖ ਮਾਪ ਬਣ ਜਾਣ ਤਾਂ ਕੀ ਹੁੰਦਾ ਹੈ।",
+          "ਇਹ ਨਿਯਮ ਨੂੰ ਹਾਲਾਤ ਅਨੁਸਾਰ ਵੇਖਣ ਦਾ ਸੱਦਾ ਹੈ; ਬੇਪਰਵਾਹ ਹੋਣ ਜਾਂ ਸੁਰੱਖਿਆ ਲਈ ਲੋੜੀਂਦੇ ਮਿਆਰ ਘਟਾਉਣ ਦੀ ਮੰਗ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Notice the cost as well as the aim",
+            "body": [
+              "The Centre for Clinical Interventions distinguishes healthy striving from unrelenting standards that continue despite harmful costs. In a personal example, ask what the extra effort adds and what it displaces. More time spent is not automatically more useful care."
+            ]
+          },
+          {
+            "heading": "Separate the task from identity",
+            "body": [
+              "Completing a task can matter without becoming a test of whether you deserve respect. Brown and Neff offer author perspectives on imperfection and self-compassion. Here the original application is to define the task’s purpose before deciding what level of refinement it needs."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਕਸਦ ਨਾਲ ਕੀਮਤ ਵੀ ਵੇਖੋ",
+            "body": [
+              "Centre for Clinical Interventions ਸਿਹਤਮੰਦ ਕੋਸ਼ਿਸ਼ ਅਤੇ ਨੁਕਸਾਨ ਦੇ ਬਾਵਜੂਦ ਚੱਲਦੇ ਬੇਹੱਦ ਮਿਆਰਾਂ ਵਿੱਚ ਫ਼ਰਕ ਕਰਦਾ ਹੈ। ਆਪਣੀ ਮਿਸਾਲ ਵਿੱਚ ਪੁੱਛੋ ਕਿ ਵਧੇਰੇ ਮਿਹਨਤ ਕੀ ਜੋੜਦੀ ਅਤੇ ਕਿਸ ਚੀਜ਼ ਦਾ ਸਮਾਂ ਲੈਂਦੀ ਹੈ। ਵੱਧ ਸਮਾਂ ਲਾਉਣਾ ਹਮੇਸ਼ਾ ਵਧੀਆ ਸੰਭਾਲ ਨਹੀਂ ਹੁੰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਕੰਮ ਅਤੇ ਪਛਾਣ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਕੰਮ ਪੂਰਾ ਹੋਣਾ ਮਹੱਤਵਪੂਰਨ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਆਦਰ ਦੇ ਹੱਕਦਾਰ ਹੋਣ ਦਾ ਇਮਤਿਹਾਨ ਬਣਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਬ੍ਰਾਊਨ ਅਤੇ ਨੇਫ਼ ਅਪੂਰਨਤਾ ਅਤੇ ਆਪਣੇ ਨਾਲ ਦਇਆ ਦੇ ਨਜ਼ਰੀਏ ਦਿੰਦੀਆਂ ਹਨ। ਇੱਥੇ ਮੂਲ ਵਰਤੋਂ ਪਹਿਲਾਂ ਕੰਮ ਦਾ ਮਕਸਦ ਅਤੇ ਫਿਰ ਲੋੜੀਂਦੀ ਨਿਖਾਰ ਦੀ ਹੱਦ ਤੈਅ ਕਰਨਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Inspect the rule",
+            "body": [
+              "Take a low-stakes example such as arranging a personal bookshelf. What rule says it is finished? Who created that rule? Compare the consequences of stopping with the consequences of spending another hour. Do not use a safety-critical task for this reflection."
+            ]
+          },
+          {
+            "heading": "Broaden the basis of worth",
+            "body": [
+              "Read the CCI overview, then identify aspects of life that matter independently of achievement. What would count as being a dependable friend, a curious learner or someone who rests appropriately? Avoid turning those alternatives into a fresh list of perfect standards."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਿਯਮ ਦੀ ਜਾਂਚ",
+            "body": [
+              "ਨਿੱਜੀ ਕਿਤਾਬਾਂ ਦੀ ਅਲਮਾਰੀ ਵਰਗਾ ਘੱਟ ਖ਼ਤਰੇ ਵਾਲਾ ਕੰਮ ਲਵੋ। ਕਿਹੜਾ ਨਿਯਮ ਦੱਸਦਾ ਹੈ ਕਿ ਕੰਮ ਮੁੱਕ ਗਿਆ? ਉਹ ਕਿਸ ਨੇ ਬਣਾਇਆ? ਰੁਕਣ ਦੇ ਨਤੀਜੇ ਅਤੇ ਹੋਰ ਘੰਟਾ ਲਾਉਣ ਦੇ ਨਤੀਜੇ ਤੁਲਨਾ ਕਰੋ। ਇਸ ਅਭਿਆਸ ਲਈ ਸੁਰੱਖਿਆ-ਸੰਵੇਦਨਸ਼ੀਲ ਕੰਮ ਨਾ ਚੁਣੋ।"
+            ]
+          },
+          {
+            "heading": "ਕਦਰ ਦਾ ਆਧਾਰ ਫੈਲਾਓ",
+            "body": [
+              "CCI ਦਾ ਵੇਰਵਾ ਪੜ੍ਹ ਕੇ ਜੀਵਨ ਦੇ ਉਹ ਪੱਖ ਚੁਣੋ ਜੋ ਪ੍ਰਾਪਤੀਆਂ ਤੋਂ ਬਿਨਾਂ ਵੀ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ। ਭਰੋਸੇਯੋਗ ਦੋਸਤ, ਸਿੱਖਣ ਲਈ ਉਤਸੁਕ ਵਿਅਕਤੀ ਜਾਂ ਢੁੱਕਵਾਂ ਆਰਾਮ ਕਰਨ ਵਾਲਾ ਹੋਣਾ ਕੀ ਹੋਵੇਗਾ? ਇਹਨਾਂ ਨੂੰ ਵੀ ਨਵੀਂ ਪਰਫੈਕਟ ਸੂਚੀ ਨਾ ਬਣਾਓ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Jas rewrites a casual invitation repeatedly. He decides the message needs the date, place and a friendly tone. Once those are clear, he sends it and spends the saved time preparing for the visit.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਜਸ ਸਧਾਰਨ ਸੱਦਾ ਵਾਰ-ਵਾਰ ਲਿਖਦਾ ਹੈ। ਉਹ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਤਾਰੀਖ਼, ਥਾਂ ਅਤੇ ਦੋਸਤਾਨਾ ਲਹਿਜ਼ਾ ਕਾਫ਼ੀ ਹਨ। ਇਹ ਸਪਸ਼ਟ ਹੋਣ ਉੱਤੇ ਭੇਜ ਦਿੰਦਾ ਅਤੇ ਬਚਿਆ ਸਮਾਂ ਮਿਲਣ ਦੀ ਤਿਆਰੀ ਵਿੱਚ ਲਾਉਂਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a low-stakes personal task.",
+          "Write its purpose and a reasonable stopping point.",
+          "Notice what you predict will happen if you stop there; reflection is enough."
+        ],
+        "pa": [
+          "ਘੱਟ ਖ਼ਤਰੇ ਵਾਲਾ ਨਿੱਜੀ ਕੰਮ ਚੁਣੋ।",
+          "ਉਸ ਦਾ ਮਕਸਦ ਅਤੇ ਢੁੱਕਵਾਂ ਮੁਕਾਉਣ ਦਾ ਬਿੰਦੂ ਲਿਖੋ।",
+          "ਨੋਟ ਕਰੋ ਕਿ ਉੱਥੇ ਰੁਕਣ ਉੱਤੇ ਕੀ ਹੋਣ ਦਾ ਅੰਦਾਜ਼ਾ ਹੈ; ਸੋਚਣਾ ਹੀ ਕਾਫ਼ੀ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "Perfectionism is not synonymous with OCPD or OCD. This original prompt does not diagnose either condition or authorize relaxing clinical, legal or safety requirements.",
+        "pa": "ਪਰਫੈਕਸ਼ਨਿਜ਼ਮ OCPD ਜਾਂ OCD ਦਾ ਦੂਜਾ ਨਾਂ ਨਹੀਂ। ਇਹ ਮੂਲ ਸਵਾਲ ਦੋਵਾਂ ਦਾ ਨਿਦਾਨ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਕਲੀਨੀਕੀ, ਕਾਨੂੰਨੀ ਜਾਂ ਸੁਰੱਖਿਆ ਮਿਆਰ ਢਿੱਲੇ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-cci-perfectionism",
+        "a-brown-guide",
+        "a-neff-books"
+      ],
+      "related": [
+        "pd-ocpd",
+        "theme-self-compassion",
+        "author-brene-brown",
+        "author-kristin-neff"
+      ]
+    },
+    {
+      "id": "theme-anger-resentment",
+      "section": "themes",
+      "title": {
+        "en": "Anger, resentment and the next response",
+        "pa": "ਗੁੱਸਾ, ਰੰਜ ਅਤੇ ਅਗਲਾ ਜਵਾਬ"
+      },
+      "summary": {
+        "en": "Hear what anger may be pointing to while choosing actions that respect safety and responsibility.",
+        "pa": "ਗੁੱਸਾ ਕਿਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ ਵੇਖੋ ਅਤੇ ਸੁਰੱਖਿਆ ਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਵਾਲਾ ਅਮਲ ਚੁਣੋ।"
+      },
+      "tags": [
+        "anger",
+        "resentment",
+        "boundaries",
+        "emotion regulation",
+        "repair"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Anger is an emotion; the action taken with it is a separate question. It may arise around unfairness, frustration or feeling threatened, but the feeling alone does not tell us which account of an event is accurate.",
+          "This original lesson uses resentment to mean returning to a sense of injury. It invites reflection without requiring forgiveness."
+        ],
+        "pa": [
+          "ਗੁੱਸਾ ਭਾਵਨਾ ਹੈ; ਉਸ ਨਾਲ ਕੀਤਾ ਅਮਲ ਵੱਖਰਾ ਸਵਾਲ ਹੈ। ਬੇਇਨਸਾਫ਼ੀ, ਰੁਕਾਵਟ ਜਾਂ ਖ਼ਤਰੇ ਦਾ ਅਹਿਸਾਸ ਇਸ ਨਾਲ ਜੁੜ ਸਕਦਾ ਹੈ, ਪਰ ਭਾਵਨਾ ਇਕੱਲੀ ਨਹੀਂ ਦੱਸਦੀ ਕਿ ਘਟਨਾ ਦੀ ਕਿਹੜੀ ਸਮਝ ਸਹੀ ਹੈ।",
+          "ਇਸ ਮੂਲ ਪਾਠ ਵਿੱਚ ਰੰਜ ਦਾ ਅਰਥ ਸੱਟ ਲੱਗਣ ਦੀ ਭਾਵਨਾ ਵੱਲ ਮੁੜ-ਮੁੜ ਜਾਣਾ ਹੈ। ਇਹ ਮਾਫ਼ ਕਰਨ ਦੀ ਸ਼ਰਤ ਬਿਨਾਂ ਚਿੰਤਨ ਦਾ ਸੱਦਾ ਦਿੰਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Find the concrete concern",
+            "body": [
+              "Identify what happened and what matters about it: a broken agreement, a limit crossed or an expectation not met. A specific concern makes a request possible. Global claims about another person’s character usually leave less room to establish what needs to change."
+            ]
+          },
+          {
+            "heading": "Choose how to respond",
+            "body": [
+              "NHS guidance suggests noticing anger early and allowing time before reacting. In this reflection, consider whether to pause, ask a question, make a request or seek support. A pause can include a plan to return to the conversation; silence need not become punishment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਖ਼ਾਸ ਚਿੰਤਾ ਲੱਭੋ",
+            "body": [
+              "ਦੱਸੋ ਕੀ ਹੋਇਆ ਅਤੇ ਕਿਉਂ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ: ਵਾਅਦਾ ਟੁੱਟਿਆ, ਹੱਦ ਲੰਘੀ ਜਾਂ ਉਮੀਦ ਪੂਰੀ ਨਹੀਂ ਹੋਈ। ਖ਼ਾਸ ਚਿੰਤਾ ਨਾਲ ਸਪਸ਼ਟ ਬੇਨਤੀ ਬਣਦੀ ਹੈ। ਕਿਸੇ ਦੇ ਪੂਰੇ ਚਰਿੱਤਰ ਬਾਰੇ ਦਾਅਵੇ ਅਕਸਰ ਇਹ ਸਪਸ਼ਟ ਨਹੀਂ ਕਰਦੇ ਕਿ ਕੀ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਜਵਾਬ ਦਾ ਤਰੀਕਾ ਚੁਣੋ",
+            "body": [
+              "NHS ਮਾਰਗਦਰਸ਼ਨ ਗੁੱਸਾ ਛੇਤੀ ਪਛਾਣਣ ਅਤੇ ਜਵਾਬ ਤੋਂ ਪਹਿਲਾਂ ਸਮਾਂ ਲੈਣ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ। ਇੱਥੇ ਸੋਚੋ ਕਿ ਰੁਕਣਾ, ਸਵਾਲ ਕਰਨਾ, ਬੇਨਤੀ ਕਰਨੀ ਜਾਂ ਸਹਾਰਾ ਲੈਣਾ ਠੀਕ ਹੈ। ਰੁਕਣ ਨਾਲ ਗੱਲਬਾਤ ਵੱਲ ਮੁੜਨ ਦਾ ਸਮਾਂ ਵੀ ਹੋ ਸਕਦਾ ਹੈ; ਚੁੱਪ ਸਜ਼ਾ ਨਾ ਬਣੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish feeling, story and conduct",
+            "body": [
+              "Use a made-up disagreement. Name the feeling, the explanation you gave it and the behaviour you chose. Which parts can be checked with another person? Which parts are private experience? Understanding anger does not excuse intimidation or harm."
+            ]
+          },
+          {
+            "heading": "What remains unfinished?",
+            "body": [
+              "Ask whether the repeated thought concerns an unresolved practical issue, a wish to be understood or an outcome you cannot obtain. Different questions may need different responses. Read the emotion-regulation and boundary lessons before choosing an action; do not force reconciliation where safety is uncertain."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਭਾਵਨਾ, ਕਹਾਣੀ ਅਤੇ ਅਮਲ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਬਣਾਈ ਹੋਈ ਅਸਹਿਮਤੀ ਲਵੋ। ਭਾਵਨਾ, ਉਸ ਦਾ ਆਪਣੇ ਬਣਾਇਆ ਕਾਰਨ ਅਤੇ ਕੀਤਾ ਅਮਲ ਦੱਸੋ। ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਦੂਜੇ ਨਾਲ ਜਾਂਚੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ? ਕਿਹੜੀਆਂ ਨਿੱਜੀ ਅਨੁਭਵ ਹਨ? ਗੁੱਸਾ ਸਮਝਣ ਨਾਲ ਧਮਕੀ ਜਾਂ ਨੁਕਸਾਨ ਜਾਇਜ਼ ਨਹੀਂ ਹੋ ਜਾਂਦੇ।"
+            ]
+          },
+          {
+            "heading": "ਕੀ ਅਧੂਰਾ ਰਹਿ ਗਿਆ?",
+            "body": [
+              "ਪੁੱਛੋ ਕਿ ਵਾਰ-ਵਾਰ ਆਉਂਦੀ ਸੋਚ ਅਣਸੁਲਝੇ ਅਮਲੀ ਮਸਲੇ, ਸਮਝੇ ਜਾਣ ਦੀ ਇੱਛਾ ਜਾਂ ਨਾ ਮਿਲ ਸਕਣ ਵਾਲੇ ਨਤੀਜੇ ਬਾਰੇ ਹੈ। ਵੱਖਰੇ ਸਵਾਲਾਂ ਦੇ ਵੱਖਰੇ ਜਵਾਬ ਹੋ ਸਕਦੇ ਹਨ। ਅਮਲ ਤੋਂ ਪਹਿਲਾਂ ਭਾਵਨਾ-ਸੰਭਾਲ ਅਤੇ ਹੱਦਾਂ ਵਾਲੇ ਪਾਠ ਪੜ੍ਹੋ; ਸੁਰੱਖਿਆ ਅਣਸ਼ਚਿਤ ਹੋਵੇ ਤਾਂ ਸੁਲ੍ਹਾ ਜ਼ਬਰਦਸਤੀ ਨਾ ਕਰੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Two housemates disagree about noise. One feels ignored and wants to shout. They pause, name the late-night noise as the issue and propose a specific quiet period instead of attacking each other’s character.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਦੋ ਘਰ-ਸਾਥੀ ਸ਼ੋਰ ਉੱਤੇ ਅਸਹਿਮਤ ਹਨ। ਇੱਕ ਨੂੰ ਅਣਸੁਣਿਆ ਮਹਿਸੂਸ ਹੁੰਦਾ ਅਤੇ ਚੀਕਣ ਦਾ ਮਨ ਕਰਦਾ ਹੈ। ਉਹ ਰੁਕ ਕੇ ਦੇਰ ਰਾਤ ਦੇ ਸ਼ੋਰ ਨੂੰ ਮਸਲਾ ਦੱਸਦੇ ਅਤੇ ਚਰਿੱਤਰ ਉੱਤੇ ਹਮਲੇ ਦੀ ਥਾਂ ਸ਼ਾਂਤ ਸਮੇਂ ਦਾ ਸੁਝਾਅ ਦਿੰਦੇ ਹਨ।"
+      },
+      "practice": {
+        "en": [
+          "State the concern in one factual sentence.",
+          "Name a response you can take without threatening or humiliating anyone.",
+          "If a conversation is unsafe, choose distance and appropriate support."
+        ],
+        "pa": [
+          "ਚਿੰਤਾ ਨੂੰ ਤੱਥ ਵਾਲੇ ਇੱਕ ਵਾਕ ਵਿੱਚ ਦੱਸੋ।",
+          "ਬਿਨਾਂ ਧਮਕੀ ਜਾਂ ਬੇਇਜ਼ਤੀ ਵਾਲਾ ਆਪਣਾ ਇੱਕ ਕਦਮ ਚੁਣੋ।",
+          "ਗੱਲਬਾਤ ਅਸੁਰੱਖਿਅਤ ਹੋਵੇ ਤਾਂ ਦੂਰੀ ਅਤੇ ਢੁੱਕਵਾਂ ਸਹਾਰਾ ਚੁਣੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Anger does not diagnose a personality disorder. These prompts are not an anger-treatment programme and should not be used to pressure someone to remain in an abusive interaction.",
+        "pa": "ਗੁੱਸਾ ਵਿਅਕਤਿਤਵ ਵਿਗਾੜ ਦਾ ਨਿਦਾਨ ਨਹੀਂ। ਇਹ ਸਵਾਲ ਗੁੱਸੇ ਦੇ ਇਲਾਜ ਦਾ ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ ਅਤੇ ਕਿਸੇ ਨੂੰ ਜ਼ੁਲਮ ਵਾਲੀ ਗੱਲਬਾਤ ਵਿੱਚ ਰੱਖਣ ਲਈ ਨਹੀਂ ਵਰਤਣੇ।"
+      },
+      "sources": [
+        "a-nhs-anger",
+        "a-nhs-relationships"
+      ],
+      "related": [
+        "emotions-regulation",
+        "theme-boundaries-repair",
+        "aa-04",
+        "author-marsha-linehan"
+      ]
+    },
+    {
+      "id": "theme-fear-avoidance",
+      "section": "themes",
+      "title": {
+        "en": "Fear, avoidance and informed choice",
+        "pa": "ਡਰ, ਟਾਲਣਾ ਅਤੇ ਸਮਝ ਕੇ ਚੋਣ ਕਰਨੀ"
+      },
+      "summary": {
+        "en": "Ask what a feared situation requires without confusing sensible protection with every form of avoidance.",
+        "pa": "ਡਰ ਵਾਲੇ ਹਾਲਾਤ ਵਿੱਚ ਲੋੜ ਕੀ ਹੈ ਪੁੱਛੋ; ਹਰ ਟਾਲਣ ਨੂੰ ਸਹੀ ਸੁਰੱਖਿਆ ਜਾਂ ਹਰ ਸੁਰੱਖਿਆ ਨੂੰ ਸਮੱਸਿਆ ਨਾ ਮੰਨੋ।"
+      },
+      "tags": [
+        "fear",
+        "avoidance",
+        "anxiety",
+        "uncertainty",
+        "choice"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Fear can alert a person to danger, and avoiding a genuinely unsafe situation can be sensible. Some patterns of avoidance also narrow daily life. Determining which situation applies requires context rather than a slogan to face every fear.",
+          "This page helps formulate a question; it does not prescribe exposure exercises."
+        ],
+        "pa": [
+          "ਡਰ ਖ਼ਤਰੇ ਵੱਲ ਸਚੇਤ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਅਸਲ ਅਸੁਰੱਖਿਅਤ ਹਾਲਾਤ ਤੋਂ ਬਚਣਾ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ। ਕੁਝ ਟਾਲਣ ਦੇ ਢੰਗ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਘਟਾ ਵੀ ਸਕਦੇ ਹਨ। ਕਿਹੜੀ ਗੱਲ ਲਾਗੂ ਹੈ, ਇਹ ਸੰਦਰਭ ਨਾਲ ਸਮਝਦੀ ਹੈ; ਹਰ ਡਰ ਦਾ ਸਾਹਮਣਾ ਕਰਨ ਦਾ ਨਾਅਰਾ ਕਾਫ਼ੀ ਨਹੀਂ।",
+          "ਇਹ ਪੰਨਾ ਸਵਾਲ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ; exposure ਦੇ ਅਭਿਆਸ ਨਹੀਂ ਦਿੰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Describe the feared outcome",
+            "body": [
+              "Ask what you predict will happen, how likely it seems and what information you lack. Avoid treating the intensity of fear as a measurement of probability. Practical barriers, past experience and current circumstances may all matter when deciding what support is needed."
+            ]
+          },
+          {
+            "heading": "Match support to the problem",
+            "body": [
+              "NHS guidance recognizes that anxiety can affect feelings, physical experience and behaviour. When it persists or interferes with life, assessment can help clarify the problem. In the meantime, an ordinary planning question may identify information, accompaniment or a different arrangement that would help."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਡਰੇ ਹੋਏ ਨਤੀਜੇ ਦਾ ਵੇਰਵਾ",
+            "body": [
+              "ਪੁੱਛੋ ਕਿ ਕੀ ਹੋਣ ਦਾ ਅੰਦਾਜ਼ਾ ਹੈ, ਕਿੰਨਾ ਸੰਭਵ ਲੱਗਦਾ ਹੈ ਅਤੇ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਨਹੀਂ। ਡਰ ਦੀ ਤੀਬਰਤਾ ਨੂੰ ਘਟਨਾ ਦੀ ਸੰਭਾਵਨਾ ਦਾ ਮਾਪ ਨਾ ਮੰਨੋ। ਅਮਲੀ ਰੁਕਾਵਟਾਂ, ਪੁਰਾਣਾ ਅਨੁਭਵ ਅਤੇ ਹੁਣ ਦੇ ਹਾਲਾਤ ਲੋੜੀਂਦਾ ਸਹਾਰਾ ਤੈਅ ਕਰਨ ਵਿੱਚ ਮਹੱਤਵ ਰੱਖ ਸਕਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਰਾ ਸਮੱਸਿਆ ਨਾਲ ਮੇਲ ਖਾਏ",
+            "body": [
+              "NHS ਮੰਨਦਾ ਹੈ ਕਿ ਚਿੰਤਾ ਭਾਵਨਾ, ਸਰੀਰ ਅਤੇ ਵਰਤਾਰੇ ਉੱਤੇ ਅਸਰ ਕਰ ਸਕਦੀ ਹੈ। ਲਗਾਤਾਰ ਰਹੇ ਜਾਂ ਜੀਵਨ ਵਿੱਚ ਰੁਕਾਵਟ ਪਾਏ ਤਾਂ ਜਾਂਚ ਮਸਲਾ ਸਪਸ਼ਟ ਕਰ ਸਕਦੀ ਹੈ। ਸਧਾਰਨ ਯੋਜਨਾ ਦਾ ਸਵਾਲ ਇਹ ਦੱਸ ਸਕਦਾ ਹੈ ਕਿ ਜਾਣਕਾਰੀ, ਨਾਲ ਜਾਣ ਵਾਲਾ ਸਾਥ ਜਾਂ ਵੱਖਰਾ ਪ੍ਰਬੰਧ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare safety and certainty",
+            "body": [
+              "Choose an everyday uncertainty, such as attending an unfamiliar class. What would make it reasonably safe, and what would demand impossible certainty? Notice the difference between obtaining useful information and repeatedly seeking a guarantee no one can provide."
+            ]
+          },
+          {
+            "heading": "Respect the limits of self-guided work",
+            "body": [
+              "Read the therapy overview to understand that clinician-guided methods are tailored to a problem. A severe trauma reminder, intrusive obsession or unexplained physical symptom should not be converted into a generic challenge. Write questions for an appropriate professional instead of designing treatment here."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸੁਰੱਖਿਆ ਅਤੇ ਪੂਰੇ ਯਕੀਨ ਦੀ ਤੁਲਨਾ",
+            "body": [
+              "ਅਣਜਾਣ ਕਲਾਸ ਵਿੱਚ ਜਾਣ ਵਰਗੀ ਰੋਜ਼ਾਨਾ ਅਣਸ਼ਚਿਤਤਾ ਚੁਣੋ। ਵਾਜਬ ਸੁਰੱਖਿਆ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਕਿਹੜੀ ਮੰਗ ਅਸੰਭਵ ਪੂਰਾ ਯਕੀਨ ਚਾਹੁੰਦੀ ਹੈ? ਲਾਭਦਾਇਕ ਜਾਣਕਾਰੀ ਲੈਣ ਅਤੇ ਨਾ ਮਿਲ ਸਕਣ ਵਾਲੀ ਗਾਰੰਟੀ ਵਾਰ-ਵਾਰ ਮੰਗਣ ਵਿੱਚ ਫ਼ਰਕ ਵੇਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਆਪਣੇ ਆਪ ਕੰਮ ਕਰਨ ਦੀ ਹੱਦ",
+            "body": [
+              "ਥੈਰੇਪੀ ਦਾ ਵੇਰਵਾ ਪੜ੍ਹੋ ਕਿ ਕਲੀਨੀਸ਼ਨ ਦੇ ਤਰੀਕੇ ਖ਼ਾਸ ਸਮੱਸਿਆ ਲਈ ਹੁੰਦੇ ਹਨ। ਤੀਖੇ ਸਦਮਾ-ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੇ ਮਾਮਲੇ, ਅਣਚਾਹੇ ਵਾਰ-ਵਾਰ ਵਿਚਾਰ ਜਾਂ ਅਣਸਮਝੇ ਸਰੀਰਕ ਲੱਛਣ ਨੂੰ ਆਮ ਚੁਣੌਤੀ ਨਾ ਬਣਾਓ। ਇੱਥੇ ਇਲਾਜ ਤਿਆਰ ਕਰਨ ਦੀ ਥਾਂ ਪੇਸ਼ਾਵਰ ਲਈ ਸਵਾਲ ਲਿਖੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A person avoids a community class because they do not know its format. They ask the organizer about the schedule and whether observing first is welcome. They retain the choice to attend or decline.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਕਿਸੇ ਨੂੰ ਕਮਿਊਨਿਟੀ ਕਲਾਸ ਦਾ ਢੰਗ ਪਤਾ ਨਹੀਂ, ਇਸ ਲਈ ਟਾਲਦਾ ਹੈ। ਉਹ ਸਮਾਂ ਅਤੇ ਪਹਿਲਾਂ ਸਿਰਫ਼ ਵੇਖਣ ਦੀ ਇਜਾਜ਼ਤ ਬਾਰੇ ਪ੍ਰਬੰਧਕ ਨੂੰ ਪੁੱਛਦਾ ਹੈ। ਜਾਣ ਜਾਂ ਨਾ ਜਾਣ ਦੀ ਚੋਣ ਆਪਣੇ ਕੋਲ ਰੱਖਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name the exact uncertainty rather than your whole future.",
+          "Identify one piece of information or support that could clarify it.",
+          "Decide whether this belongs in everyday planning or a clinical conversation."
+        ],
+        "pa": [
+          "ਪੂਰੇ ਭਵਿੱਖ ਦੀ ਥਾਂ ਖ਼ਾਸ ਅਣਸ਼ਚਿਤਤਾ ਦਾ ਨਾਂ ਲਵੋ।",
+          "ਸਪਸ਼ਟ ਕਰਨ ਵਾਲੀ ਇੱਕ ਜਾਣਕਾਰੀ ਜਾਂ ਸਹਾਰਾ ਪਛਾਣੋ।",
+          "ਤੈਅ ਕਰੋ ਕਿ ਇਹ ਰੋਜ਼ਮਰ੍ਹਾ ਯੋਜਨਾ ਹੈ ਜਾਂ ਕਲੀਨੀਕੀ ਗੱਲਬਾਤ ਦੀ ਲੋੜ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not exposure therapy or a test of courage. Do not use it to ignore real danger, unexplained symptoms or professional advice about an individual condition.",
+        "pa": "ਇਹ exposure ਥੈਰੇਪੀ ਜਾਂ ਹਿੰਮਤ ਦਾ ਇਮਤਿਹਾਨ ਨਹੀਂ। ਅਸਲ ਖ਼ਤਰੇ, ਅਣਸਮਝੇ ਲੱਛਣ ਜਾਂ ਆਪਣੀ ਹਾਲਤ ਬਾਰੇ ਪੇਸ਼ਾਵਰ ਸਲਾਹ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਨ ਲਈ ਨਾ ਵਰਤੋ।"
+      },
+      "sources": [
+        "a-nhs-fear",
+        "a-nimh-therapy"
+      ],
+      "related": [
+        "thoughts-learning-habits",
+        "therapy-approaches",
+        "theme-acceptance-help",
+        "assessment-and-diagnosis"
+      ]
+    },
+    {
+      "id": "theme-attachment",
+      "section": "themes",
+      "title": {
+        "en": "Attachment, closeness and relationship patterns",
+        "pa": "ਜੁੜਾਵ, ਨੇੜਤਾ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਢੰਗ"
+      },
+      "summary": {
+        "en": "Explore needs for connection and space without turning attachment styles into permanent labels.",
+        "pa": "ਨੇੜਤਾ ਅਤੇ ਆਪਣੀ ਥਾਂ ਦੀ ਲੋੜ ਸਮਝੋ; attachment ਦੇ ਢੰਗਾਂ ਨੂੰ ਪੱਕੇ ਲੇਬਲ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "attachment",
+        "closeness",
+        "relationships",
+        "anxiety",
+        "avoidance"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Attachment research offers ways to study how people experience closeness and security in relationships. Adult patterns are often discussed through dimensions such as anxiety about connection and avoidance of dependence.",
+          "These ideas are not a quick diagnosis of yourself or a partner. A relationship needs to be understood in its current context."
+        ],
+        "pa": [
+          "Attachment ਦੀ ਖੋਜ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਨੇੜਤਾ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਅਨੁਭਵ ਨੂੰ ਸਮਝਣ ਦੇ ਢੰਗ ਦਿੰਦੀ ਹੈ। ਵੱਡਿਆਂ ਦੇ ਢੰਗਾਂ ਵਿੱਚ ਜੁੜਾਵ ਬਾਰੇ ਚਿੰਤਾ ਅਤੇ ਨਿਰਭਰਤਾ ਤੋਂ ਪਾਸਾ ਕਰਨ ਵਰਗੇ ਪੱਖ ਵੇਖੇ ਜਾਂਦੇ ਹਨ।",
+          "ਇਹ ਆਪਣੇ ਜਾਂ ਸਾਥੀ ਦੇ ਤੁਰੰਤ ਨਿਦਾਨ ਦਾ ਤਰੀਕਾ ਨਹੀਂ। ਰਿਸ਼ਤੇ ਨੂੰ ਉਸ ਦੇ ਅੱਜ ਦੇ ਹਾਲਾਤਾਂ ਵਿੱਚ ਸਮਝਣਾ ਚਾਹੀਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A pattern is not a fixed identity",
+            "body": [
+              "The APA researcher interview describes early and ongoing experiences and the possibility of change. Rather than deciding you are a particular type forever, ask when a pattern appears, with whom and under what conditions. Different relationships may offer different levels of reliability and safety."
+            ]
+          },
+          {
+            "heading": "Translate a label into a request",
+            "body": [
+              "Instead of telling another person they are avoidant or needy, describe an interaction and what would help. A request for a check-in and a request for quiet time can both be understandable. The task is to negotiate realistic expectations, not eliminate anyone’s need."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਢੰਗ ਪੱਕੀ ਪਛਾਣ ਨਹੀਂ",
+            "body": [
+              "APA ਦੀ ਖੋਜਕਾਰ ਨਾਲ ਗੱਲਬਾਤ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਜਾਰੀ ਅਨੁਭਵਾਂ ਅਤੇ ਬਦਲਣ ਦੀ ਸੰਭਾਵਨਾ ਦਾ ਜ਼ਿਕਰ ਕਰਦੀ ਹੈ। ਆਪਣੇ ਆਪ ਨੂੰ ਹਮੇਸ਼ਾ ਲਈ ਇੱਕ ਕਿਸਮ ਮੰਨਣ ਦੀ ਥਾਂ ਪੁੱਛੋ ਕਿ ਢੰਗ ਕਦੋਂ, ਕਿਸ ਨਾਲ ਅਤੇ ਕਿਹੜੇ ਹਾਲਾਤ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਵੱਖਰੇ ਰਿਸ਼ਤੇ ਵੱਖਰਾ ਭਰੋਸਾ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਸਕਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਬਲ ਦੀ ਥਾਂ ਬੇਨਤੀ",
+            "body": [
+              "ਦੂਜੇ ਨੂੰ ਟਾਲਣ ਵਾਲਾ ਜਾਂ ਚਿੰਬੜਨ ਵਾਲਾ ਕਹਿਣ ਦੀ ਥਾਂ ਘਟਨਾ ਅਤੇ ਆਪਣੀ ਲੋੜ ਦੱਸੋ। ਹਾਲ-ਚਾਲ ਪੁੱਛਣ ਦੀ ਬੇਨਤੀ ਅਤੇ ਸ਼ਾਂਤ ਸਮੇਂ ਦੀ ਬੇਨਤੀ ਦੋਵੇਂ ਸਮਝਣਯੋਗ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਕੰਮ ਵਾਜਬ ਉਮੀਦਾਂ ਤੈਅ ਕਰਨਾ ਹੈ, ਕਿਸੇ ਦੀ ਲੋੜ ਮਿਟਾਉਣਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Examine the inference",
+            "body": [
+              "Read the attachment interview and identify what the research concepts describe. Then consider a delayed reply to a message. How many explanations fit that one event? A single interaction cannot establish a stable style, childhood cause or intention to hurt."
+            ]
+          },
+          {
+            "heading": "Notice the relationship itself",
+            "body": [
+              "Consider whether agreements are clear, whether each person can say no and whether requests are answered consistently. Those observations may be more useful than assigning a type. Cultural expectations and practical demands should also be discussed rather than assumed to have one universal meaning."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਤੀਜਾ ਕਿਵੇਂ ਕੱਢਿਆ?",
+            "body": [
+              "Attachment ਵਾਲੀ ਗੱਲਬਾਤ ਪੜ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਖੋਜ ਦੇ ਵਿਚਾਰ ਕੀ ਦੱਸਦੇ ਹਨ। ਫਿਰ ਸੁਨੇਹੇ ਦੇ ਦੇਰ ਨਾਲ ਆਏ ਜਵਾਬ ਨੂੰ ਲਵੋ। ਇੱਕ ਘਟਨਾ ਦੀਆਂ ਕਿੰਨੀਆਂ ਸਮਝਾਂ ਹੋ ਸਕਦੀਆਂ ਹਨ? ਇੱਕ ਵਾਰ ਦੀ ਗੱਲ ਪੱਕਾ ਢੰਗ, ਬਚਪਨ ਦਾ ਕਾਰਨ ਜਾਂ ਨੁਕਸਾਨ ਦੇਣ ਦੀ ਨੀਅਤ ਨਹੀਂ ਦੱਸਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਰਿਸ਼ਤਾ ਖੁਦ ਵੇਖੋ",
+            "body": [
+              "ਕੀ ਸਮਝੌਤੇ ਸਪਸ਼ਟ ਹਨ, ਕੀ ਦੋਵੇਂ ਨਾ ਕਹਿ ਸਕਦੇ ਹਨ ਅਤੇ ਕੀ ਬੇਨਤੀਆਂ ਦਾ ਭਰੋਸੇਯੋਗ ਜਵਾਬ ਮਿਲਦਾ ਹੈ? ਇਹ ਵੇਰਵੇ ਕਿਸਮ ਲਾਉਣ ਨਾਲੋਂ ਵੱਧ ਕੰਮ ਦੇ ਹੋ ਸਕਦੇ ਹਨ। ਸੱਭਿਆਚਾਰਕ ਉਮੀਦਾਂ ਅਤੇ ਅਮਲੀ ਮੰਗਾਂ ਬਾਰੇ ਵੀ ਗੱਲ ਹੋਵੇ; ਇੱਕੋ ਸਰਬਭੌਮ ਅਰਥ ਨਾ ਮੰਨੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: One friend wants frequent messages; another has limited phone access at work. They agree on an evening check-in instead of interpreting every daytime silence as rejection or lack of care.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਇੱਕ ਦੋਸਤ ਵਾਰ-ਵਾਰ ਸੁਨੇਹੇ ਚਾਹੁੰਦਾ ਹੈ; ਦੂਜੇ ਨੂੰ ਕੰਮ ਉੱਤੇ ਫ਼ੋਨ ਘੱਟ ਮਿਲਦਾ ਹੈ। ਦਿਨ ਦੀ ਹਰ ਚੁੱਪ ਨੂੰ ਨਕਾਰ ਜਾਂ ਬੇਪਰਵਾਹੀ ਮੰਨਣ ਦੀ ਥਾਂ ਸ਼ਾਮ ਦੇ ਹਾਲ-ਚਾਲ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਦੇ ਹਨ।"
+      },
+      "practice": {
+        "en": [
+          "Describe one recurring interaction without an attachment label.",
+          "State your need as a request the other person can accept, discuss or decline.",
+          "Ask what arrangement works for both people."
+        ],
+        "pa": [
+          "Attachment ਲੇਬਲ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਦੁਹਰਾਉਂਦੀ ਗੱਲਬਾਤ ਦੱਸੋ।",
+          "ਆਪਣੀ ਲੋੜ ਐਸੀ ਬੇਨਤੀ ਵਿੱਚ ਦੱਸੋ ਜਿਸ ਨੂੰ ਦੂਜਾ ਮੰਨ, ਵਿਚਾਰ ਜਾਂ ਇਨਕਾਰ ਕਰ ਸਕੇ।",
+          "ਦੋਵਾਂ ਲਈ ਢੁੱਕਵਾਂ ਪ੍ਰਬੰਧ ਪੁੱਛੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Attachment styles are not personality-disorder diagnoses or excuses for abuse. This page does not infer childhood experiences, predict relationship destiny or assess a partner from a description.",
+        "pa": "Attachment ਦੇ ਢੰਗ ਵਿਅਕਤਿਤਵ ਵਿਗਾੜ ਦੇ ਨਿਦਾਨ ਜਾਂ ਜ਼ੁਲਮ ਦੇ ਬਹਾਨੇ ਨਹੀਂ। ਇਹ ਪੰਨਾ ਬਚਪਨ ਦਾ ਅੰਦਾਜ਼ਾ, ਰਿਸ਼ਤੇ ਦਾ ਭਵਿੱਖ ਜਾਂ ਵੇਰਵੇ ਤੋਂ ਸਾਥੀ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "sources": [
+        "a-attachment",
+        "a-nhs-relationships"
+      ],
+      "related": [
+        "personality-foundations",
+        "trauma-relationships",
+        "theme-boundaries-repair",
+        "theme-loneliness-grief"
+      ]
+    },
+    {
+      "id": "theme-boundaries-repair",
+      "section": "themes",
+      "title": {
+        "en": "Boundaries, accountability and repair",
+        "pa": "ਹੱਦਾਂ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਰਿਸ਼ਤੇ ਦਾ ਸੁਧਾਰ"
+      },
+      "summary": {
+        "en": "Make room for clear limits and honest repair without making either depend on forced reconciliation.",
+        "pa": "ਸਪਸ਼ਟ ਹੱਦਾਂ ਅਤੇ ਇਮਾਨਦਾਰ ਸੁਧਾਰ ਲਈ ਥਾਂ ਬਣਾਓ; ਜ਼ਬਰਦਸਤੀ ਸੁਲ੍ਹਾ ਦੀ ਸ਼ਰਤ ਨਾ ਰੱਖੋ।"
+      },
+      "tags": [
+        "boundaries",
+        "repair",
+        "consent",
+        "accountability",
+        "relationships"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "A boundary describes what you can participate in and what you will do to protect a limit. A request asks another person for something. Neither guarantees agreement.",
+          "Repair addresses the effects of an action. It can involve acknowledgment and change while respecting the other person’s choice about contact, forgiveness and reconciliation."
+        ],
+        "pa": [
+          "ਹੱਦ ਦੱਸਦੀ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਸ ਵਿੱਚ ਹਿੱਸਾ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਉਸ ਹੱਦ ਲਈ ਕੀ ਕਰੋਗੇ। ਬੇਨਤੀ ਦੂਜੇ ਤੋਂ ਕੁਝ ਮੰਗਦੀ ਹੈ। ਕੋਈ ਵੀ ਸਹਿਮਤੀ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।",
+          "ਸੁਧਾਰ ਆਪਣੇ ਕੰਮ ਦੇ ਅਸਰ ਨੂੰ ਸੰਬੋਧਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਗੱਲ ਮੰਨਣਾ ਅਤੇ ਤਬਦੀਲੀ ਹੋ ਸਕਦੀ ਹੈ; ਨਾਲ ਦੂਜੇ ਦੀ ਸੰਪਰਕ, ਮਾਫ਼ੀ ਅਤੇ ਸੁਲ੍ਹਾ ਬਾਰੇ ਚੋਣ ਦਾ ਆਦਰ ਰਹਿੰਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Make the limit understandable",
+            "body": [
+              "An original way to formulate a boundary is to identify the situation, your limit and an action within your control. For example, you may leave a discussion when shouting begins and offer another time to talk. A boundary is not a device for controlling another adult’s choices."
+            ]
+          },
+          {
+            "heading": "Repair belongs to the person affected too",
+            "body": [
+              "Ask whether contact is welcome and whether a proposed repair addresses the actual harm. Repeated apologies can become another demand if they require the other person to reassure you. A change in conduct may matter more than an elaborate explanation."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹੱਦ ਸਮਝ ਆਉਣ ਵਾਲੀ ਬਣਾਓ",
+            "body": [
+              "ਹੱਦ ਬਣਾਉਣ ਦਾ ਇੱਕ ਮੂਲ ਢੰਗ ਹੈ: ਹਾਲਾਤ, ਆਪਣੀ ਸੀਮਾ ਅਤੇ ਆਪਣੇ ਵੱਸ ਦਾ ਕਦਮ ਦੱਸੋ। ਜਿਵੇਂ ਚੀਕਾਂ ਸ਼ੁਰੂ ਹੋਣ ਉੱਤੇ ਗੱਲ ਛੱਡਣਾ ਅਤੇ ਹੋਰ ਸਮਾਂ ਦੇਣਾ। ਹੱਦ ਕਿਸੇ ਹੋਰ ਵੱਡੇ ਦੀਆਂ ਚੋਣਾਂ ਕਾਬੂ ਕਰਨ ਦਾ ਸੰਦ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਸੁਧਾਰ ਵਿੱਚ ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਦੀ ਚੋਣ",
+            "body": [
+              "ਪੁੱਛੋ ਕਿ ਸੰਪਰਕ ਮਨਜ਼ੂਰ ਹੈ ਅਤੇ ਸੁਝਾਇਆ ਸੁਧਾਰ ਅਸਲ ਨੁਕਸਾਨ ਨੂੰ ਛੂਹਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਵਾਰ-ਵਾਰ ਮਾਫ਼ੀ ਹੋਰ ਮੰਗ ਬਣ ਸਕਦੀ ਹੈ ਜੇ ਦੂਜੇ ਨੂੰ ਤੁਹਾਨੂੰ ਤਸੱਲੀ ਦੇਣੀ ਪਵੇ। ਵਰਤਾਰੇ ਦੀ ਤਬਦੀਲੀ ਲੰਮੀ ਸਫ਼ਾਈ ਨਾਲੋਂ ਵੱਧ ਅਰਥ ਰੱਖ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare different frameworks",
+            "body": [
+              "NHS guidance discusses relationship boundaries; DBT includes interpersonal effectiveness; AA has its own approach to amends. Read each in its own setting. Similar attention to relationships does not mean the methods are interchangeable or that every reader should make direct contact."
+            ]
+          },
+          {
+            "heading": "Evaluate the proposed repair",
+            "body": [
+              "Use an invented breach of an agreement. Who would benefit from contact, and who might bear its cost? Could practical correction happen without reopening a relationship? Consider consent, confidentiality and safety before choosing a message or meeting."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੱਖਰੇ ਢਾਂਚੇ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "NHS ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਹੱਦਾਂ ਦੱਸਦਾ ਹੈ; DBT ਵਿੱਚ interpersonal effectiveness ਹੈ; AA ਦਾ ਸੁਧਾਰ ਕਰਨ ਦਾ ਆਪਣਾ ਰਾਹ ਹੈ। ਹਰ ਇੱਕ ਨੂੰ ਉਸ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਪੜ੍ਹੋ। ਰਿਸ਼ਤਿਆਂ ਦੀ ਸਾਂਝੀ ਪਰਵਾਹ ਤਰੀਕਿਆਂ ਨੂੰ ਬਦਲ ਕੇ ਵਰਤਣਯੋਗ ਜਾਂ ਸਿੱਧਾ ਸੰਪਰਕ ਸਭ ਲਈ ਲਾਜ਼ਮੀ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਸੁਝਾਏ ਸੁਧਾਰ ਦੀ ਜਾਂਚ",
+            "body": [
+              "ਸਮਝੌਤਾ ਟੁੱਟਣ ਦੀ ਬਣਾਈ ਮਿਸਾਲ ਲਵੋ। ਸੰਪਰਕ ਦਾ ਫ਼ਾਇਦਾ ਕਿਸ ਨੂੰ ਅਤੇ ਬੋਝ ਕਿਸ ਨੂੰ ਹੋਵੇਗਾ? ਕੀ ਰਿਸ਼ਤਾ ਮੁੜ ਖੋਲ੍ਹੇ ਬਿਨਾਂ ਅਮਲੀ ਸੁਧਾਰ ਹੋ ਸਕਦਾ ਹੈ? ਸੁਨੇਹੇ ਜਾਂ ਮੁਲਾਕਾਤ ਤੋਂ ਪਹਿਲਾਂ ਰਜ਼ਾਮੰਦੀ, ਨਿੱਜਤਾ ਅਤੇ ਸੁਰੱਖਿਆ ਵੇਖੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A person repeatedly cancels shared plans. They acknowledge the inconvenience and propose only commitments they can keep. Their friend asks for some space, which they respect without demanding immediate forgiveness.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਕੋਈ ਸਾਂਝੇ ਪ੍ਰੋਗਰਾਮ ਵਾਰ-ਵਾਰ ਰੱਦ ਕਰਦਾ ਹੈ। ਉਹ ਹੋਈ ਔਖ ਮੰਨਦਾ ਅਤੇ ਕੇਵਲ ਨਿਭ ਸਕਣ ਵਾਲੇ ਵਾਅਦੇ ਕਰਦਾ ਹੈ। ਦੋਸਤ ਕੁਝ ਦੂਰੀ ਮੰਗਦਾ ਹੈ; ਉਹ ਤੁਰੰਤ ਮਾਫ਼ੀ ਦੀ ਮੰਗ ਬਿਨਾਂ ਉਸ ਦਾ ਆਦਰ ਕਰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name one limit in terms of your own participation.",
+          "If repair is needed, identify the affected person’s likely needs without assuming you know them.",
+          "Consider asking permission before further discussion."
+        ],
+        "pa": [
+          "ਆਪਣੀ ਸ਼ਮੂਲੀਅਤ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਇੱਕ ਹੱਦ ਦੱਸੋ।",
+          "ਸੁਧਾਰ ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ ਪ੍ਰਭਾਵਿਤ ਵਿਅਕਤੀ ਦੀਆਂ ਸੰਭਵ ਲੋੜਾਂ ਸੋਚੋ, ਪੱਕਾ ਜਾਣਦੇ ਹੋਣ ਦਾ ਦਾਅਵਾ ਨਾ ਕਰੋ।",
+          "ਹੋਰ ਗੱਲ ਤੋਂ ਪਹਿਲਾਂ ਇਜਾਜ਼ਤ ਪੁੱਛਣ ਬਾਰੇ ਸੋਚੋ।"
+        ]
+      },
+      "limits": {
+        "en": "These prompts are not instructions to contact an unsafe person. Forgiveness, restored contact and reconciliation are separate choices; no exercise or recovery step removes the need to consider harm.",
+        "pa": "ਇਹ ਸਵਾਲ ਅਸੁਰੱਖਿਅਤ ਵਿਅਕਤੀ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਦੇ ਹੁਕਮ ਨਹੀਂ। ਮਾਫ਼ੀ, ਮੁੜ ਸੰਪਰਕ ਅਤੇ ਸੁਲ੍ਹਾ ਵੱਖਰੀਆਂ ਚੋਣਾਂ ਹਨ; ਅਭਿਆਸ ਜਾਂ ਰਿਕਵਰੀ ਕਦਮ ਨੁਕਸਾਨ ਵੇਖਣ ਦੀ ਲੋੜ ਨਹੀਂ ਮਿਟਾਉਂਦਾ।"
+      },
+      "sources": [
+        "a-nhs-relationships",
+        "a-dbt-uw",
+        "a-aa-steps"
+      ],
+      "related": [
+        "aa-08",
+        "aa-09",
+        "author-marsha-linehan",
+        "theme-shame-guilt"
+      ]
+    },
+    {
+      "id": "theme-loneliness-grief",
+      "section": "themes",
+      "title": {
+        "en": "Loneliness, grief and forms of connection",
+        "pa": "ਇਕੱਲਾਪਣ, ਸੋਗ ਅਤੇ ਜੁੜਨ ਦੇ ਰਾਹ"
+      },
+      "summary": {
+        "en": "Understand different losses and kinds of connection without prescribing a timetable for grief.",
+        "pa": "ਵੱਖਰੇ ਨੁਕਸਾਨ ਅਤੇ ਜੁੜਾਵ ਸਮਝੋ; ਸੋਗ ਲਈ ਪੱਕਾ ਟਾਈਮਟੇਬਲ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "loneliness",
+        "grief",
+        "loss",
+        "connection",
+        "support"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Loneliness concerns the connection a person experiences, not simply the number of people nearby. Grief concerns loss and can include many changing feelings. The two may meet, but they are not the same experience.",
+          "This lesson leaves room for companionship, remembrance and quiet time without making one response the correct way to cope."
+        ],
+        "pa": [
+          "ਇਕੱਲਾਪਣ ਮਹਿਸੂਸ ਹੋ ਰਹੇ ਜੁੜਾਵ ਨਾਲ ਹੈ, ਸਿਰਫ਼ ਨੇੜੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਨਹੀਂ। ਸੋਗ ਨੁਕਸਾਨ ਨਾਲ ਜੁੜਿਆ ਹੈ ਅਤੇ ਕਈ ਬਦਲਦੀਆਂ ਭਾਵਨਾਵਾਂ ਲਿਆ ਸਕਦਾ ਹੈ। ਦੋਵੇਂ ਮਿਲ ਸਕਦੇ ਹਨ, ਪਰ ਇੱਕੋ ਅਨੁਭਵ ਨਹੀਂ।",
+          "ਇਹ ਪਾਠ ਸਾਥ, ਯਾਦ ਅਤੇ ਸ਼ਾਂਤ ਸਮੇਂ ਲਈ ਥਾਂ ਛੱਡਦਾ ਹੈ; ਕਿਸੇ ਇੱਕ ਜਵਾਬ ਨੂੰ ਨਿਭਣ ਦਾ ਸਹੀ ਤਰੀਕਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Ask what kind of connection is missing",
+            "body": [
+              "A person may want someone who knows their history, a shared activity or help with ordinary tasks. Adding more social events may not address every need. Consider what contact would feel welcome and what demands would make the day harder."
+            ]
+          },
+          {
+            "heading": "Allow variation in grief",
+            "body": [
+              "NHS guidance describes grief after different losses and cautions that familiar stage descriptions need not occur in order. A difficult anniversary does not by itself mean a person has failed to move forward. Ongoing distress that makes life difficult can be discussed with a clinician."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਿਹੜੇ ਜੁੜਾਵ ਦੀ ਘਾਟ ਹੈ?",
+            "body": [
+              "ਕਿਸੇ ਨੂੰ ਪੁਰਾਣਾ ਇਤਿਹਾਸ ਜਾਣਨ ਵਾਲਾ ਸਾਥੀ, ਸਾਂਝੀ ਰੁਚੀ ਜਾਂ ਆਮ ਕੰਮਾਂ ਵਿੱਚ ਮਦਦ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਹੋਰ ਮਿਲਣੀਆਂ ਹਰ ਲੋੜ ਪੂਰੀ ਨਹੀਂ ਕਰਦੀਆਂ। ਸੋਚੋ ਕਿਹੜਾ ਸੰਪਰਕ ਚੰਗਾ ਲੱਗੇਗਾ ਅਤੇ ਕਿਹੜੀਆਂ ਮੰਗਾਂ ਦਿਨ ਹੋਰ ਔਖਾ ਕਰਨਗੀਆਂ।"
+            ]
+          },
+          {
+            "heading": "ਸੋਗ ਦੇ ਫ਼ਰਕਾਂ ਲਈ ਥਾਂ",
+            "body": [
+              "NHS ਵੱਖਰੇ ਨੁਕਸਾਨਾਂ ਤੋਂ ਸੋਗ ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ ਅਤੇ ਦੱਸਦਾ ਹੈ ਕਿ ਜਾਣੇ-ਪਛਾਣੇ ਪੜਾਅ ਲਾਜ਼ਮੀ ਕ੍ਰਮ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੇ। ਵਰ੍ਹੇਗੰਢ ਉੱਤੇ ਦੁੱਖ ਆਪਣੇ ਆਪ ਅੱਗੇ ਨਾ ਵਧ ਸਕਣ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਜੀਵਨ ਔਖਾ ਕਰਨ ਵਾਲੀ ਜਾਰੀ ਪਰੇਸ਼ਾਨੀ ਕਲੀਨੀਸ਼ਨ ਨਾਲ ਵਿਚਾਰੀ ਜਾ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate support from replacement",
+            "body": [
+              "Imagine a person missing someone who died. What could a friend offer without implying that a new relationship replaces the person lost? Consider practical help, listening or sharing an ordinary activity. Ask permission rather than deciding what their grief needs."
+            ]
+          },
+          {
+            "heading": "Read without universalizing",
+            "body": [
+              "Compare the loneliness and grief sources. Which suggestions fit a person with limited mobility, limited money or little private time? Adapt the question to their actual circumstances. A meaningful small contact can be a choice, not a quota to meet."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਹਾਰਾ ਬਦਲ ਨਹੀਂ ਹੁੰਦਾ",
+            "body": [
+              "ਕਿਸੇ ਵਿਛੜੇ ਵਿਅਕਤੀ ਨੂੰ ਯਾਦ ਕਰਨ ਵਾਲੇ ਨੂੰ ਸੋਚੋ। ਦੋਸਤ ਕੀ ਦੇ ਸਕਦਾ ਹੈ ਬਿਨਾਂ ਇਹ ਦੱਸੇ ਕਿ ਨਵਾਂ ਰਿਸ਼ਤਾ ਉਸ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ? ਅਮਲੀ ਮਦਦ, ਸੁਣਨਾ ਜਾਂ ਆਮ ਸਾਂਝਾ ਕੰਮ ਸੋਚੋ। ਉਸ ਦੇ ਸੋਗ ਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ ਤੈਅ ਕਰਨ ਦੀ ਥਾਂ ਇਜਾਜ਼ਤ ਪੁੱਛੋ।"
+            ]
+          },
+          {
+            "heading": "ਸਭ ਉੱਤੇ ਇੱਕੋ ਗੱਲ ਨਾ ਲਾਓ",
+            "body": [
+              "ਇਕੱਲਾਪਣ ਅਤੇ ਸੋਗ ਦੇ ਸਰੋਤ ਤੁਲਨਾ ਕਰੋ। ਘੱਟ ਤੁਰਨ-ਫਿਰਨ, ਘੱਟ ਪੈਸੇ ਜਾਂ ਘੱਟ ਨਿੱਜੀ ਸਮੇਂ ਵਾਲੇ ਨੂੰ ਕਿਹੜਾ ਸੁਝਾਅ ਠੀਕ ਹੈ? ਸਵਾਲ ਅਸਲ ਹਾਲਾਤ ਅਨੁਸਾਰ ਬਣਾਓ। ਅਰਥਪੂਰਨ ਛੋਟਾ ਸੰਪਰਕ ਚੋਣ ਹੈ, ਪੂਰੀ ਕਰਨ ਵਾਲੀ ਗਿਣਤੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: After moving, Asha misses familiar conversations. She asks an old friend for a short call and visits a local group as an observer. She does not expect either contact to remove all loneliness immediately.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਘਰ ਬਦਲਣ ਤੋਂ ਬਾਅਦ ਆਸ਼ਾ ਜਾਣੀਆਂ ਗੱਲਬਾਤਾਂ ਨੂੰ ਯਾਦ ਕਰਦੀ ਹੈ। ਪੁਰਾਣੇ ਦੋਸਤ ਨਾਲ ਛੋਟੀ ਕਾਲ ਮੰਗਦੀ ਅਤੇ ਸਥਾਨਕ ਸਮੂਹ ਵਿੱਚ ਪਹਿਲਾਂ ਵੇਖਣ ਜਾਂਦੀ ਹੈ। ਉਹ ਤੁਰੰਤ ਸਾਰਾ ਇਕੱਲਾਪਣ ਮਿਟਣ ਦੀ ਉਮੀਦ ਨਹੀਂ ਰੱਖਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "Name the kind of contact or quiet you want today.",
+          "Choose one small invitation or request, if welcome.",
+          "Leave room to decline, rest or seek more support."
+        ],
+        "pa": [
+          "ਅੱਜ ਚਾਹੀਦਾ ਸਾਥ ਜਾਂ ਸ਼ਾਂਤੀ ਦੱਸੋ।",
+          "ਚੰਗਾ ਲੱਗੇ ਤਾਂ ਇੱਕ ਛੋਟਾ ਸੱਦਾ ਜਾਂ ਬੇਨਤੀ ਚੁਣੋ।",
+          "ਇਨਕਾਰ, ਆਰਾਮ ਜਾਂ ਹੋਰ ਸਹਾਰੇ ਲਈ ਥਾਂ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not a grief assessment or a promise that social activity resolves loss. Severe, persistent or worsening distress deserves appropriate support; there is no required timetable here.",
+        "pa": "ਇਹ ਸੋਗ ਦੀ ਜਾਂਚ ਜਾਂ ਮਿਲਣ-ਜੁਲਣ ਨਾਲ ਨੁਕਸਾਨ ਮਿਟਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ। ਤੀਖੀ, ਲਗਾਤਾਰ ਜਾਂ ਵਧਦੀ ਪਰੇਸ਼ਾਨੀ ਲਈ ਢੁੱਕਵਾਂ ਸਹਾਰਾ ਲਵੋ; ਇੱਥੇ ਲਾਜ਼ਮੀ ਸਮਾਂ-ਸੀਮਾ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-nhs-loneliness",
+        "a-nhs-grief"
+      ],
+      "related": [
+        "theme-attachment",
+        "theme-acceptance-help",
+        "author-judith-herman",
+        "author-viktor-frankl"
+      ]
+    },
+    {
+      "id": "theme-craving-control",
+      "section": "themes",
+      "title": {
+        "en": "Craving, cues and supported choices",
+        "pa": "ਤਲਬ, ਸੰਕੇਤ ਅਤੇ ਸਹਾਰੇ ਨਾਲ ਚੋਣਾਂ"
+      },
+      "summary": {
+        "en": "Understand an urge in its setting and prepare support without making recovery a test of willpower.",
+        "pa": "ਤਲਬ ਨੂੰ ਉਸ ਦੇ ਹਾਲਾਤ ਵਿੱਚ ਸਮਝੋ ਅਤੇ ਸਹਾਰਾ ਸੋਚੋ; ਰਿਕਵਰੀ ਨੂੰ ਇਰਾਦੇ ਦਾ ਇਮਤਿਹਾਨ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "craving",
+        "alcohol",
+        "cues",
+        "control",
+        "recovery"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "A craving can involve thoughts, feelings and bodily sensations. It deserves attention without becoming a verdict about character or proof that a person has chosen to give up.",
+          "This lesson focuses on understanding a situation and identifying support. It does not decide a treatment goal or provide instructions for stopping alcohol."
+        ],
+        "pa": [
+          "ਤਲਬ ਵਿੱਚ ਸੋਚਾਂ, ਭਾਵਨਾਵਾਂ ਅਤੇ ਸਰੀਰਕ ਅਹਿਸਾਸ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਇਸ ਵੱਲ ਧਿਆਨ ਦੇਣਾ ਚਾਹੀਦਾ ਹੈ, ਪਰ ਚਰਿੱਤਰ ਦਾ ਫ਼ੈਸਲਾ ਜਾਂ ਹਾਰ ਮੰਨਣ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਾਉਣਾ।",
+          "ਇਹ ਪਾਠ ਹਾਲਾਤ ਸਮਝਣ ਅਤੇ ਸਹਾਰਾ ਪਛਾਣਣ ਲਈ ਹੈ। ਇਲਾਜ ਦਾ ਮਕਸਦ ਤੈਅ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਸ਼ਰਾਬ ਛੱਡਣ ਦੇ ਡਾਕਟਰੀ ਹੁਕਮ ਨਹੀਂ ਦਿੰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Notice the context",
+            "body": [
+              "NIAAA describes recognizing cues, reducing avoidable triggers and preparing ways to cope. In an original reflection, ask where you were, what was happening and what you needed. You can use an invented example if personal tracking feels intrusive or unhelpful."
+            ]
+          },
+          {
+            "heading": "Make support part of the plan",
+            "body": [
+              "Possible questions include who could be contacted, which setting could be left and what practical help is available. A plan can include clinical care and chosen recovery support. More severe difficulty calls for more support, not a harsher judgment about the person’s effort."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹਾਲਾਤ ਨੂੰ ਨੋਟ ਕਰੋ",
+            "body": [
+              "NIAAA ਸੰਕੇਤ ਪਛਾਣਣ, ਟਲ ਸਕਣ ਵਾਲੇ ਉਕਸਾਵੇ ਘਟਾਉਣ ਅਤੇ ਨਿਭਣ ਦੇ ਤਰੀਕੇ ਪਹਿਲਾਂ ਸੋਚਣ ਬਾਰੇ ਦੱਸਦਾ ਹੈ। ਇਸ ਮੂਲ ਚਿੰਤਨ ਵਿੱਚ ਪੁੱਛੋ: ਕਿੱਥੇ ਸੀ, ਕੀ ਹੋ ਰਿਹਾ ਸੀ ਅਤੇ ਕੀ ਲੋੜ ਸੀ? ਨਿੱਜੀ ਨੋਟ ਕਰਨਾ ਔਖਾ ਲੱਗੇ ਤਾਂ ਬਣਾਈ ਮਿਸਾਲ ਵਰਤੋ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਰੇ ਨੂੰ ਯੋਜਨਾ ਵਿੱਚ ਰੱਖੋ",
+            "body": [
+              "ਕਿਸ ਨੂੰ ਸੰਪਰਕ ਕਰ ਸਕਦੇ ਹੋ, ਕਿਹੜੀ ਥਾਂ ਛੱਡ ਸਕਦੇ ਹੋ ਅਤੇ ਕਿਹੜੀ ਅਮਲੀ ਮਦਦ ਹੈ—ਇਹ ਸਵਾਲ ਹਨ। ਯੋਜਨਾ ਵਿੱਚ ਕਲੀਨੀਕੀ ਦੇਖਭਾਲ ਅਤੇ ਆਪਣਾ ਚੁਣਿਆ ਰਿਕਵਰੀ ਸਹਾਰਾ ਹੋ ਸਕਦਾ ਹੈ। ਵੱਧ ਮੁਸ਼ਕਲ ਲਈ ਵੱਧ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਕੋਸ਼ਿਸ਼ ਉੱਤੇ ਹੋਰ ਸਖ਼ਤ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish craving from other problems",
+            "body": [
+              "Read the NIAAA resource alongside clinical recovery care. An urge, intoxication and withdrawal are different issues. What question should be taken to a clinician rather than answered by a coping prompt? Do not use this reflection to plan unsupported detoxification."
+            ]
+          },
+          {
+            "heading": "Explore ambivalence without bargaining with safety",
+            "body": [
+              "MI can help organize a conversation about competing wishes; AA offers a distinct recovery tradition. In a made-up scenario, identify the person’s goal and the support they have chosen. What would help them discuss difficulty honestly without hiding it to avoid judgment?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤਲਬ ਅਤੇ ਹੋਰ ਮਸਲੇ ਵੱਖ ਕਰੋ",
+            "body": [
+              "NIAAA ਦਾ ਸਰੋਤ ਅਤੇ ਕਲੀਨੀਕੀ ਰਿਕਵਰੀ ਪਾਠ ਇਕੱਠੇ ਪੜ੍ਹੋ। ਤਲਬ, ਨਸ਼ੇ ਵਿੱਚ ਹੋਣਾ ਅਤੇ withdrawal ਵੱਖਰੇ ਮਸਲੇ ਹਨ। ਕਿਹੜਾ ਸਵਾਲ ਅਭਿਆਸ ਦੀ ਥਾਂ ਕਲੀਨੀਸ਼ਨ ਲਈ ਹੈ? ਇਸ ਚਿੰਤਨ ਨਾਲ ਬਿਨਾਂ ਸਹਾਰੇ detox ਦੀ ਯੋਜਨਾ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਸੁਰੱਖਿਆ ਬਿਨਾਂ ਘਟਾਏ ਦੋਧੇਪਣ ਵੇਖੋ",
+            "body": [
+              "MI ਵਿਰੋਧੀ ਇੱਛਾਵਾਂ ਦੀ ਗੱਲਬਾਤ ਸਮਝਾਉਂਦਾ ਹੈ; AA ਵੱਖਰੀ ਰਿਕਵਰੀ ਪਰੰਪਰਾ ਹੈ। ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਵਿਅਕਤੀ ਦਾ ਮਕਸਦ ਅਤੇ ਚੁਣਿਆ ਸਹਾਰਾ ਪਛਾਣੋ। ਕੀ ਮਦਦ ਕਰੇਗਾ ਕਿ ਉਹ ਨਿੰਦਿਆ ਦੇ ਡਰ ਨਾਲ ਲੁਕਾਉਣ ਦੀ ਥਾਂ ਔਖ ਇਮਾਨਦਾਰੀ ਨਾਲ ਦੱਸ ਸਕੇ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: At a social event, a person notices an urge to drink and feels embarrassed. They leave with a trusted friend and discuss the experience with their support team, using it as information for planning.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਸਮਾਜਕ ਮਿਲਣੀ ਵਿੱਚ ਕਿਸੇ ਨੂੰ ਪੀਣ ਦੀ ਤਲਬ ਅਤੇ ਸ਼ਰਮ ਮਹਿਸੂਸ ਹੁੰਦੀ ਹੈ। ਉਹ ਭਰੋਸੇਯੋਗ ਦੋਸਤ ਨਾਲ ਨਿਕਲਦਾ ਅਤੇ ਆਪਣੀ ਸਹਾਇਤਾ-ਟੀਮ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ। ਅਨੁਭਵ ਨੂੰ ਅਗਲੀ ਯੋਜਨਾ ਦੀ ਜਾਣਕਾਰੀ ਵਜੋਂ ਵਰਤਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use an invented cue and identify one possible support.",
+          "Write a simple way to ask that person or service for help.",
+          "Keep medical questions and withdrawal concerns for qualified care."
+        ],
+        "pa": [
+          "ਬਣਾਇਆ ਸੰਕੇਤ ਲਵੋ ਅਤੇ ਇੱਕ ਸੰਭਵ ਸਹਾਰਾ ਪਛਾਣੋ।",
+          "ਉਸ ਵਿਅਕਤੀ ਜਾਂ ਸੇਵਾ ਤੋਂ ਮਦਦ ਮੰਗਣ ਦਾ ਸਧਾਰਨ ਵਾਕ ਲਿਖੋ।",
+          "ਡਾਕਟਰੀ ਸਵਾਲ ਅਤੇ withdrawal ਦੀਆਂ ਚਿੰਤਾਵਾਂ ਢੁੱਕਵੀਂ ਦੇਖਭਾਲ ਲਈ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "No prompt guarantees control of a craving. Alcohol withdrawal can require urgent medical care; this page is neither detox guidance nor a substitute for an individual recovery plan.",
+        "pa": "ਕੋਈ ਸਵਾਲ ਤਲਬ ਕਾਬੂ ਕਰਨ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ। ਸ਼ਰਾਬ ਦਾ withdrawal ਤੁਰੰਤ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਮੰਗ ਸਕਦਾ ਹੈ; ਇਹ ਪੰਨਾ detox ਮਾਰਗਦਰਸ਼ਨ ਜਾਂ ਨਿੱਜੀ ਰਿਕਵਰੀ ਯੋਜਨਾ ਦਾ ਬਦਲ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-niaaa-cravings",
+        "a-mi",
+        "a-niaaa-care",
+        "a-aa-steps"
+      ],
+      "related": [
+        "clinical-recovery-care",
+        "returning-to-support",
+        "aa-01",
+        "book-motivational-interviewing"
+      ]
+    },
+    {
+      "id": "theme-acceptance-help",
+      "section": "themes",
+      "title": {
+        "en": "Accepting what is happening and asking for help",
+        "pa": "ਹੋ ਰਹੀ ਗੱਲ ਮੰਨਣਾ ਅਤੇ ਮਦਦ ਮੰਗਣਾ"
+      },
+      "summary": {
+        "en": "Keep agency while recognizing a difficulty and choosing what kind of support to request.",
+        "pa": "ਮੁਸ਼ਕਲ ਮੰਨਦੇ ਅਤੇ ਸਹਾਰਾ ਚੁਣਦੇ ਸਮੇਂ ਆਪਣੀ ਚੋਣ ਦਾ ਹੱਕ ਕਾਇਮ ਰੱਖੋ।"
+      },
+      "tags": [
+        "acceptance",
+        "help",
+        "autonomy",
+        "support",
+        "willingness"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Acceptance can mean acknowledging a present fact so that a useful decision becomes possible. It need not mean approving of the situation, abandoning change or agreeing with every explanation offered.",
+          "Asking for help can be a specific act: requesting information, company, practical assistance or a professional assessment."
+        ],
+        "pa": [
+          "ਸਵੀਕਾਰਤਾ ਦਾ ਮਤਲਬ ਮੌਜੂਦਾ ਤੱਥ ਮੰਨਣਾ ਹੋ ਸਕਦਾ ਹੈ ਤਾਂ ਜੋ ਮਦਦਗਾਰ ਫ਼ੈਸਲਾ ਸੰਭਵ ਹੋਵੇ। ਇਸ ਦਾ ਅਰਥ ਹਾਲਾਤ ਦੀ ਮਨਜ਼ੂਰੀ, ਤਬਦੀਲੀ ਛੱਡਣਾ ਜਾਂ ਹਰ ਵਿਆਖਿਆ ਨਾਲ ਸਹਿਮਤ ਹੋਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।",
+          "ਮਦਦ ਮੰਗਣਾ ਖ਼ਾਸ ਕੰਮ ਹੋ ਸਕਦਾ ਹੈ: ਜਾਣਕਾਰੀ, ਸਾਥ, ਅਮਲੀ ਸਹਾਇਤਾ ਜਾਂ ਪੇਸ਼ਾਵਰ ਜਾਂਚ ਦੀ ਬੇਨਤੀ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Name the fact you can act on",
+            "body": [
+              "Instead of solving your whole life, identify the current difficulty in ordinary words. You may know that sleep, work or relationships are affected without knowing the diagnosis or cause. A useful request can begin with the effect you have noticed."
+            ]
+          },
+          {
+            "heading": "Choose the role of the helper",
+            "body": [
+              "A friend may listen or accompany you; a peer group may offer shared experience; a qualified professional can assess and discuss treatment. Clarify what you are asking for and what the other person can offer. No single relationship needs to provide every form of support."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਉਹ ਤੱਥ ਦੱਸੋ ਜਿਸ ਉੱਤੇ ਕਦਮ ਲੈ ਸਕਦੇ ਹੋ",
+            "body": [
+              "ਪੂਰੀ ਜ਼ਿੰਦਗੀ ਹੱਲ ਕਰਨ ਦੀ ਥਾਂ ਹੁਣ ਦੀ ਮੁਸ਼ਕਲ ਸਧਾਰਨ ਸ਼ਬਦਾਂ ਵਿੱਚ ਦੱਸੋ। ਨਿਦਾਨ ਜਾਂ ਕਾਰਨ ਪਤਾ ਨਾ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਨੀਂਦ, ਕੰਮ ਜਾਂ ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਅਸਰ ਪਤਾ ਹੋ ਸਕਦਾ ਹੈ। ਲਾਭਦਾਇਕ ਬੇਨਤੀ ਵੇਖੇ ਅਸਰ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਮਦਦਗਾਰ ਦੀ ਭੂਮਿਕਾ ਚੁਣੋ",
+            "body": [
+              "ਦੋਸਤ ਸੁਣ ਜਾਂ ਨਾਲ ਜਾ ਸਕਦਾ ਹੈ; ਸਾਥੀ-ਸਮੂਹ ਸਾਂਝਾ ਅਨੁਭਵ ਦੇ ਸਕਦਾ ਹੈ; ਯੋਗ ਪੇਸ਼ਾਵਰ ਜਾਂਚ ਅਤੇ ਇਲਾਜ ਦੀ ਗੱਲ ਕਰ ਸਕਦਾ ਹੈ। ਤੁਸੀਂ ਕੀ ਮੰਗਦੇ ਹੋ ਅਤੇ ਦੂਜਾ ਕੀ ਦੇ ਸਕਦਾ ਹੈ ਸਪਸ਼ਟ ਕਰੋ। ਇੱਕ ਰਿਸ਼ਤੇ ਤੋਂ ਹਰ ਸਹਾਰਾ ਲੈਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare acceptance and surrender carefully",
+            "body": [
+              "DBT uses acceptance alongside change; AA uses its own spiritual and recovery language. Read the relevant lessons rather than assuming those terms have identical meanings. What interpretation preserves responsibility and agency? Which interpretation would wrongly excuse harm or prevent appropriate care?"
+            ]
+          },
+          {
+            "heading": "Prepare a useful care conversation",
+            "body": [
+              "NIMH recommends preparing concerns and questions for a health visit. Consider what you want the clinician to understand, what outcome matters and what options you want explained. You can ask about a recommendation, express reservations and seek clarification without first being certain of a diagnosis."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਵੀਕਾਰਤਾ ਅਤੇ ਸਮਰਪਣ ਸੋਚ ਕੇ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "DBT ਸਵੀਕਾਰਤਾ ਨਾਲ ਤਬਦੀਲੀ ਜੋੜਦੀ ਹੈ; AA ਦੀ ਆਪਣੀ ਰੂਹਾਨੀ ਅਤੇ ਰਿਕਵਰੀ ਭਾਸ਼ਾ ਹੈ। ਸ਼ਬਦ ਇੱਕੋ ਅਰਥ ਦੇ ਮੰਨਣ ਦੀ ਥਾਂ ਸੰਬੰਧਿਤ ਪਾਠ ਪੜ੍ਹੋ। ਕਿਹੜੀ ਸਮਝ ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਚੋਣ ਕਾਇਮ ਰੱਖਦੀ ਹੈ? ਕਿਹੜੀ ਗਲਤੀ ਨਾਲ ਨੁਕਸਾਨ ਜਾਇਜ਼ ਜਾਂ ਢੁੱਕਵਾਂ ਇਲਾਜ ਰੋਕ ਸਕਦੀ ਹੈ?"
+            ]
+          },
+          {
+            "heading": "ਦੇਖਭਾਲ ਦੀ ਗੱਲ ਲਈ ਤਿਆਰੀ",
+            "body": [
+              "NIMH ਸਿਹਤ ਮੁਲਾਕਾਤ ਲਈ ਚਿੰਤਾਵਾਂ ਅਤੇ ਸਵਾਲ ਤਿਆਰ ਕਰਨ ਦੀ ਸਲਾਹ ਦਿੰਦਾ ਹੈ। ਸੋਚੋ ਕਲੀਨੀਸ਼ਨ ਕੀ ਸਮਝੇ, ਕਿਹੜਾ ਨਤੀਜਾ ਮਹੱਤਵ ਰੱਖੇ ਅਤੇ ਕਿਹੜੀਆਂ ਚੋਣਾਂ ਸਮਝਾਈਆਂ ਜਾਣ। ਨਿਦਾਨ ਦਾ ਪੂਰਾ ਯਕੀਨ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਸਿਫ਼ਾਰਸ਼ ਬਾਰੇ ਪੁੱਛ, ਚਿੰਤਾ ਦੱਸ ਅਤੇ ਸਪਸ਼ਟਤਾ ਮੰਗ ਸਕਦੇ ਹੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Someone has been struggling to concentrate and postpones seeking help because they cannot explain why. They book an appointment and prepare a description of the difficulty and its effect on daily life.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਕਿਸੇ ਨੂੰ ਧਿਆਨ ਲਾਉਣ ਵਿੱਚ ਔਖ ਹੈ, ਪਰ ਕਾਰਨ ਨਾ ਸਮਝਣ ਕਰਕੇ ਮਦਦ ਟਾਲਦਾ ਹੈ। ਉਹ ਮੁਲਾਕਾਤ ਲੈਂਦਾ ਅਤੇ ਮੁਸ਼ਕਲ ਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਉੱਤੇ ਉਸ ਦੇ ਅਸਰ ਦਾ ਵੇਰਵਾ ਤਿਆਰ ਕਰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Complete: “The difficulty I notice is…”",
+          "Complete: “The kind of help I want first is…”",
+          "Write one question that would help you make an informed choice."
+        ],
+        "pa": [
+          "ਵਾਕ ਪੂਰਾ ਕਰੋ: “ਮੈਨੂੰ ਦਿਸਦੀ ਮੁਸ਼ਕਲ ਹੈ…”",
+          "ਵਾਕ ਪੂਰਾ ਕਰੋ: “ਪਹਿਲਾਂ ਮੈਨੂੰ ਇਸ ਕਿਸਮ ਦੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ…”",
+          "ਸਮਝ ਕੇ ਚੋਣ ਕਰਨ ਲਈ ਇੱਕ ਸਵਾਲ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Acceptance is not consent to mistreatment or a reason to stop prescribed care. This reflection cannot determine the diagnosis, urgency or treatment appropriate for a reader.",
+        "pa": "ਸਵੀਕਾਰਤਾ ਬਦਸਲੂਕੀ ਦੀ ਰਜ਼ਾਮੰਦੀ ਜਾਂ ਤੈਅ ਇਲਾਜ ਛੱਡਣ ਦਾ ਕਾਰਨ ਨਹੀਂ। ਇਹ ਚਿੰਤਨ ਪਾਠਕ ਦਾ ਨਿਦਾਨ, ਤੁਰੰਤਤਾ ਜਾਂ ਢੁੱਕਵਾਂ ਇਲਾਜ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+      },
+      "sources": [
+        "a-dbt-uw",
+        "a-nimh-visit",
+        "a-aa-steps"
+      ],
+      "related": [
+        "aa-01",
+        "aa-03",
+        "clinical-recovery-care",
+        "assessment-and-diagnosis"
+      ]
+    },
+    {
+      "id": "theme-self-compassion",
+      "section": "themes",
+      "title": {
+        "en": "Responding to the inner critic with care",
+        "pa": "ਅੰਦਰਲੀ ਆਲੋਚਨਾ ਨੂੰ ਸੰਭਾਲ ਨਾਲ ਜਵਾਬ"
+      },
+      "summary": {
+        "en": "Find language that is specific, respectful and useful when self-criticism becomes harsh.",
+        "pa": "ਜਦੋਂ ਆਪਣੇ ਆਪ ਨਾਲ ਬਹੁਤ ਸਖ਼ਤੀ ਹੋਵੇ ਤਾਂ ਖ਼ਾਸ, ਆਦਰਪੂਰਨ ਅਤੇ ਕੰਮ ਦੀ ਭਾਸ਼ਾ ਲੱਭੋ।"
+      },
+      "tags": [
+        "self-compassion",
+        "inner critic",
+        "self-criticism",
+        "care",
+        "responsibility"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Self-criticism may contain a concern worth examining, but its tone and its claims still deserve scrutiny. Calling yourself a failure does not specify what went wrong or how to respond.",
+          "This original reflection asks for an accurate and respectful next sentence. It does not require loving every part of yourself or immediately feeling better."
+        ],
+        "pa": [
+          "ਆਪਣੀ ਆਲੋਚਨਾ ਵਿੱਚ ਵੇਖਣਯੋਗ ਚਿੰਤਾ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਉਸ ਦਾ ਲਹਿਜ਼ਾ ਅਤੇ ਦਾਅਵੇ ਵੀ ਜਾਂਚਣੇ ਚਾਹੀਦੇ ਹਨ। ਆਪਣੇ ਆਪ ਨੂੰ ਨਾਕਾਮ ਕਹਿਣਾ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਕੀ ਗਲਤ ਹੋਇਆ ਜਾਂ ਕੀ ਕਰਨਾ ਹੈ।",
+          "ਇਹ ਮੂਲ ਚਿੰਤਨ ਅਗਲਾ ਸਹੀ ਅਤੇ ਆਦਰਪੂਰਨ ਵਾਕ ਲੱਭਦਾ ਹੈ। ਆਪਣੇ ਹਰ ਪੱਖ ਨੂੰ ਪਿਆਰ ਕਰਨਾ ਜਾਂ ਤੁਰੰਤ ਚੰਗਾ ਮਹਿਸੂਸ ਕਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Extract the concern from the insult",
+            "body": [
+              "An inner statement might combine a practical concern with a global insult. Keep the part that can guide action and question the rest. If there is no clear action, consider whether the statement needs attention now or whether rest, support or further information is more useful."
+            ]
+          },
+          {
+            "heading": "Compare care with avoidance",
+            "body": [
+              "Neff’s account of self-compassion emphasizes a caring response to difficulty. In this application, care can include acknowledging effects on others, setting a limit or correcting a mistake. It need not involve reassurance that nothing happened. A neutral, fair tone is an acceptable starting point."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬੇਇਜ਼ਤੀ ਵਿੱਚੋਂ ਚਿੰਤਾ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਅੰਦਰਲੀ ਗੱਲ ਅਮਲੀ ਚਿੰਤਾ ਅਤੇ ਪੂਰੇ ਵਿਅਕਤੀ ਦੀ ਬੇਇਜ਼ਤੀ ਮਿਲਾ ਸਕਦੀ ਹੈ। ਅਮਲ ਦੱਸਣ ਵਾਲਾ ਹਿੱਸਾ ਰੱਖੋ ਅਤੇ ਬਾਕੀ ਜਾਂਚੋ। ਸਪਸ਼ਟ ਕੰਮ ਨਾ ਹੋਵੇ ਤਾਂ ਸੋਚੋ ਕਿ ਇਸ ਗੱਲ ਨੂੰ ਹੁਣ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਆਰਾਮ, ਸਹਾਰਾ ਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਵੱਧ ਕੰਮ ਆਉਣਗੇ।"
+            ]
+          },
+          {
+            "heading": "ਸੰਭਾਲ ਅਤੇ ਟਾਲਣਾ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "ਨੇਫ਼ ਆਪਣੇ ਨਾਲ ਦਇਆ ਨੂੰ ਮੁਸ਼ਕਲ ਵੇਲੇ ਸੰਭਾਲ ਵਾਲੇ ਜਵਾਬ ਵਜੋਂ ਸਮਝਾਉਂਦੀ ਹੈ। ਇਸ ਵਰਤੋਂ ਵਿੱਚ ਦੂਜਿਆਂ ਉੱਤੇ ਅਸਰ ਮੰਨਣਾ, ਹੱਦ ਰੱਖਣਾ ਜਾਂ ਗਲਤੀ ਠੀਕ ਕਰਨਾ ਵੀ ਸੰਭਾਲ ਹੈ। ਇਹ ਲਾਜ਼ਮੀ ਨਹੀਂ ਕਿ ਕੁਝ ਹੋਇਆ ਹੀ ਨਹੀਂ ਕਹੀਏ। ਸਧਾਰਨ ਨਿਆਂਪੂਰਨ ਲਹਿਜ਼ਾ ਚੰਗੀ ਸ਼ੁਰੂਆਤ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Change the scale of the judgment",
+            "body": [
+              "Take an invented minor error. Compare a statement about the person’s whole identity with a statement about one action at one time. Which contains information that can be checked? Which helps identify a proportionate response? Avoid turning compassionate language into another standard you must meet perfectly."
+            ]
+          },
+          {
+            "heading": "Notice context without inventing a cause",
+            "body": [
+              "Ask what makes the critical voice louder: a deadline, a disagreement or tiredness, for example. These are questions to explore, not a claim that you have found its origin. Read the author collection for its framework and keep this exercise separate from clinical treatment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਫ਼ੈਸਲੇ ਦਾ ਪੈਮਾਨਾ ਬਦਲੋ",
+            "body": [
+              "ਛੋਟੀ ਬਣਾਈ ਗਲਤੀ ਲਵੋ। ਪੂਰੀ ਪਛਾਣ ਬਾਰੇ ਵਾਕ ਦੀ ਇੱਕ ਵੇਲੇ ਦੇ ਇੱਕ ਕੰਮ ਵਾਲੇ ਵਾਕ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਜਾਂਚੀ ਜਾ ਸਕਦੀ ਹੈ? ਕਿਹੜਾ ਢੁੱਕਵਾਂ ਜਵਾਬ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ? ਦਇਆਵਾਨ ਭਾਸ਼ਾ ਨੂੰ ਵੀ ਪਰਫੈਕਟ ਹੋਣ ਦਾ ਨਵਾਂ ਮਿਆਰ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਕਾਰਨ ਘੜੇ ਬਿਨਾਂ ਹਾਲਾਤ ਵੇਖੋ",
+            "body": [
+              "ਪੁੱਛੋ ਆਲੋਚਨਾ ਕਦੋਂ ਉੱਚੀ ਹੁੰਦੀ ਹੈ: ਮਿਆਦ ਨੇੜੇ, ਅਸਹਿਮਤੀ ਜਾਂ ਥਕਾਵਟ ਵਿੱਚ? ਇਹ ਵੇਖਣ ਵਾਲੇ ਸਵਾਲ ਹਨ, ਮੂਲ ਕਾਰਨ ਲੱਭ ਲੈਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ। ਢਾਂਚੇ ਲਈ ਲੇਖਕ ਵਾਲਾ ਪਾਠ ਪੜ੍ਹੋ ਅਤੇ ਇਸ ਅਭਿਆਸ ਨੂੰ ਕਲੀਨੀਕੀ ਇਲਾਜ ਤੋਂ ਵੱਖ ਰੱਖੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A learner forgets a new word and thinks they are hopeless. They replace the verdict with: “I have not remembered this word yet; I can review it later.” Their frustration is allowed to remain.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਸਿੱਖਣ ਵਾਲਾ ਨਵਾਂ ਸ਼ਬਦ ਭੁੱਲ ਕੇ ਆਪਣੇ ਆਪ ਨੂੰ ਬਿਲਕੁਲ ਨਿਕੰਮਾ ਮੰਨਦਾ ਹੈ। ਉਹ ਕਹਿੰਦਾ ਹੈ: “ਇਹ ਸ਼ਬਦ ਹਾਲੇ ਯਾਦ ਨਹੀਂ ਹੋਇਆ; ਬਾਅਦ ਵਿੱਚ ਵੇਖ ਸਕਦਾ ਹਾਂ।” ਖਿਝ ਫਿਰ ਵੀ ਰਹਿ ਸਕਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Use a small or invented mistake.",
+          "Write a fair description without an insult or exaggerated reassurance.",
+          "Choose one realistic response and allow the feeling to take its own time."
+        ],
+        "pa": [
+          "ਛੋਟੀ ਜਾਂ ਬਣਾਈ ਗਲਤੀ ਵਰਤੋ।",
+          "ਬੇਇਜ਼ਤੀ ਜਾਂ ਵਧੀ-ਚੜ੍ਹੀ ਤਸੱਲੀ ਬਿਨਾਂ ਨਿਆਂਪੂਰਨ ਵੇਰਵਾ ਲਿਖੋ।",
+          "ਇੱਕ ਹਕੀਕਤੀ ਜਵਾਬ ਚੁਣੋ ਅਤੇ ਭਾਵਨਾ ਨੂੰ ਆਪਣੇ ਸਮੇਂ ਨਾਲ ਬਦਲਣ ਦਿਓ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not a validated intervention or a demand to silence difficult thoughts. Persistent distress, intrusive thoughts or impaired functioning may need assessment beyond an educational exercise.",
+        "pa": "ਇਹ ਪਰਖਿਆ ਇਲਾਜ ਜਾਂ ਔਖੇ ਵਿਚਾਰ ਚੁੱਪ ਕਰਾਉਣ ਦੀ ਮੰਗ ਨਹੀਂ। ਜਾਰੀ ਪਰੇਸ਼ਾਨੀ, ਅਣਚਾਹੇ ਵਿਚਾਰ ਜਾਂ ਕੰਮਕਾਜ ਵਿੱਚ ਰੁਕਾਵਟ ਲਈ ਸਿੱਖਣ ਵਾਲੇ ਅਭਿਆਸ ਤੋਂ ਅੱਗੇ ਜਾਂਚ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ।"
+      },
+      "sources": [
+        "a-neff-definition",
+        "a-nimh-therapy"
+      ],
+      "related": [
+        "author-kristin-neff",
+        "theme-perfectionism",
+        "theme-shame-guilt",
+        "theme-acceptance-help"
+      ]
+    },
+    {
+      "id": "theme-meaning-service",
+      "section": "themes",
+      "title": {
+        "en": "Meaning, service and sustainable contribution",
+        "pa": "ਅਰਥ, ਸੇਵਾ ਅਤੇ ਨਿਭ ਸਕਣ ਵਾਲਾ ਯੋਗਦਾਨ"
+      },
+      "summary": {
+        "en": "Consider personally meaningful action while respecting limits, consent and different traditions.",
+        "pa": "ਨਿੱਜੀ ਅਰਥ ਵਾਲਾ ਅਮਲ ਸੋਚੋ; ਹੱਦਾਂ, ਰਜ਼ਾਮੰਦੀ ਅਤੇ ਵੱਖਰੀਆਂ ਪਰੰਪਰਾਵਾਂ ਦਾ ਆਦਰ ਰੱਖੋ।"
+      },
+      "tags": [
+        "meaning",
+        "service",
+        "values",
+        "contribution",
+        "purpose"
+      ],
+      "kind": "original-reflection",
+      "simple": {
+        "en": [
+          "Meaning can be explored through what you care about and how you choose to participate in life. Service is one possible expression; learning, relationships, creativity and rest may also matter.",
+          "This reflection does not rank people by usefulness or require a grand purpose. Receiving care is also part of human life."
+        ],
+        "pa": [
+          "ਅਰਥ ਇਸ ਰਾਹੀਂ ਵੇਖਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਸ ਦੀ ਪਰਵਾਹ ਕਰਦੇ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਕਿਵੇਂ ਹਿੱਸਾ ਲੈਂਦੇ ਹੋ। ਸੇਵਾ ਇੱਕ ਰਾਹ ਹੈ; ਸਿੱਖਣਾ, ਰਿਸ਼ਤੇ, ਰਚਨਾ ਅਤੇ ਆਰਾਮ ਵੀ ਮਹੱਤਵ ਰੱਖ ਸਕਦੇ ਹਨ।",
+          "ਇਹ ਚਿੰਤਨ ਲਾਭਕਾਰੀ ਹੋਣ ਅਨੁਸਾਰ ਲੋਕਾਂ ਦਾ ਦਰਜਾ ਨਹੀਂ ਬਣਾਉਂਦਾ ਅਤੇ ਵੱਡਾ ਮਕਸਦ ਲਾਜ਼ਮੀ ਨਹੀਂ ਕਰਦਾ। ਸੰਭਾਲ ਪ੍ਰਾਪਤ ਕਰਨੀ ਵੀ ਮਨੁੱਖੀ ਜੀਵਨ ਦਾ ਹਿੱਸਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Let the action fit the value",
+            "body": [
+              "Frankl’s perspective invites questions about meaning and responsibility. In this original application, name a value and an action that expresses it within your actual capacity. A small reliable act may fit better than a large promise that leaves you depleted or someone else disappointed."
+            ]
+          },
+          {
+            "heading": "Ask what is helpful to the recipient",
+            "body": [
+              "Contribution should respond to a real need rather than a wish to feel indispensable. Ask whether help is wanted, what form is useful and what boundaries apply. The person receiving help retains choice; declining your offer does not diminish your worth."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅਮਲ ਕਦਰ ਨਾਲ ਮੇਲ ਖਾਏ",
+            "body": [
+              "ਫ੍ਰੈਂਕਲ ਦਾ ਨਜ਼ਰੀਆ ਅਰਥ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਬਾਰੇ ਸਵਾਲ ਦਿੰਦਾ ਹੈ। ਇਸ ਮੂਲ ਵਰਤੋਂ ਵਿੱਚ ਇੱਕ ਕਦਰ ਅਤੇ ਆਪਣੀ ਅਸਲ ਸਮਰੱਥਾ ਵਿੱਚ ਉਸ ਨੂੰ ਦੱਸਦਾ ਕੰਮ ਚੁਣੋ। ਛੋਟਾ ਨਿਭਣ ਵਾਲਾ ਕੰਮ ਵੱਡੇ ਵਾਅਦੇ ਨਾਲੋਂ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ ਜੋ ਤੁਹਾਨੂੰ ਥਕਾਏ ਜਾਂ ਦੂਜੇ ਨੂੰ ਨਿਰਾਸ਼ ਕਰੇ।"
+            ]
+          },
+          {
+            "heading": "ਲੈਣ ਵਾਲੇ ਲਈ ਕੀ ਮਦਦ ਹੈ?",
+            "body": [
+              "ਯੋਗਦਾਨ ਅਸਲ ਲੋੜ ਦਾ ਜਵਾਬ ਹੋਵੇ, ਆਪਣੇ ਲਾਜ਼ਮੀ ਮਹਿਸੂਸ ਕਰਨ ਦੀ ਇੱਛਾ ਦਾ ਨਹੀਂ। ਪੁੱਛੋ ਕਿ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਕਿਹੜੀ ਸ਼ਕਲ ਵਿੱਚ ਅਤੇ ਕਿਹੜੀਆਂ ਹੱਦਾਂ ਨਾਲ। ਮਦਦ ਲੈਣ ਵਾਲੇ ਦੀ ਚੋਣ ਰਹਿੰਦੀ ਹੈ; ਇਨਕਾਰ ਨਾਲ ਤੁਹਾਡੀ ਕਦਰ ਨਹੀਂ ਘਟਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Keep the traditions distinct",
+            "body": [
+              "AA service, Frankl’s account of meaning and Sikh seva each have their own context. Shared interest in contribution does not make them the same teaching. Follow the appropriate existing destinations for each tradition; this page creates no new Gurbani interpretation or equivalence."
+            ]
+          },
+          {
+            "heading": "Examine sustainability",
+            "body": [
+              "Imagine helping with a community project. What can you offer, how long can you offer it and who can share the work? How will you notice when the commitment needs to change? A meaningful action can include an honest limit rather than endless availability."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਰੰਪਰਾਵਾਂ ਵੱਖਰੀਆਂ ਰੱਖੋ",
+            "body": [
+              "AA ਦੀ ਸੇਵਾ, ਫ੍ਰੈਂਕਲ ਦਾ ਅਰਥ ਬਾਰੇ ਨਜ਼ਰੀਆ ਅਤੇ ਸਿੱਖ ਸੇਵਾ ਦੇ ਆਪਣੇ ਸੰਦਰਭ ਹਨ। ਯੋਗਦਾਨ ਦੀ ਸਾਂਝੀ ਗੱਲ ਉਹਨਾਂ ਨੂੰ ਇੱਕੋ ਸਿੱਖਿਆ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਹਰ ਪਰੰਪਰਾ ਲਈ ਉਸ ਦੇ ਮੌਜੂਦਾ ਢੁੱਕਵੇਂ ਪਾਠ ਵੱਲ ਜਾਓ; ਇਹ ਪੰਨਾ ਗੁਰਬਾਣੀ ਦੀ ਨਵੀਂ ਵਿਆਖਿਆ ਜਾਂ ਬਰਾਬਰੀ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਨਿਭਣਯੋਗਤਾ ਵੇਖੋ",
+            "body": [
+              "ਕਮਿਊਨਿਟੀ ਕੰਮ ਵਿੱਚ ਮਦਦ ਦੀ ਮਿਸਾਲ ਲਵੋ। ਕੀ ਦੇ ਸਕਦੇ ਹੋ, ਕਿੰਨੇ ਸਮੇਂ ਲਈ ਅਤੇ ਕੌਣ ਕੰਮ ਸਾਂਝਾ ਕਰ ਸਕਦਾ ਹੈ? ਕਿਵੇਂ ਪਤਾ ਲੱਗੇਗਾ ਕਿ ਵਾਅਦਾ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ? ਅਰਥਪੂਰਨ ਅਮਲ ਵਿੱਚ ਬੇਅੰਤ ਹਾਜ਼ਰੀ ਦੀ ਥਾਂ ਇਮਾਨਦਾਰ ਹੱਦ ਵੀ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A volunteer can help for one hour, not a full day. They state that clearly, complete an agreed task and leave on time. The contribution remains worthwhile without becoming a test of self-sacrifice.",
+        "pa": "ਬਣਾਈ ਮਿਸਾਲ: ਸੇਵਾਦਾਰ ਇੱਕ ਘੰਟਾ ਦੇ ਸਕਦਾ ਹੈ, ਪੂਰਾ ਦਿਨ ਨਹੀਂ। ਉਹ ਸਪਸ਼ਟ ਦੱਸਦਾ, ਤੈਅ ਕੰਮ ਕਰਦਾ ਅਤੇ ਸਮੇਂ ਉੱਤੇ ਜਾਂਦਾ ਹੈ। ਯੋਗਦਾਨ ਆਪਣੀ ਕੁਰਬਾਨੀ ਦਾ ਇਮਤਿਹਾਨ ਬਣੇ ਬਿਨਾਂ ਵੀ ਅਰਥ ਰੱਖਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name one value that matters to you today.",
+          "Choose an action that someone actually welcomes or that serves a clear personal purpose.",
+          "State a limit that makes the action sustainable."
+        ],
+        "pa": [
+          "ਅੱਜ ਆਪਣੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਇੱਕ ਕਦਰ ਦੱਸੋ।",
+          "ਉਹ ਕੰਮ ਚੁਣੋ ਜੋ ਦੂਜਾ ਸੱਚਮੁੱਚ ਚਾਹੁੰਦਾ ਹੋਵੇ ਜਾਂ ਸਪਸ਼ਟ ਨਿੱਜੀ ਮਕਸਦ ਪੂਰਾ ਕਰੇ।",
+          "ਨਿਭ ਸਕਣ ਲਈ ਇੱਕ ਹੱਦ ਦੱਸੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Service is not a cure, a measure of spiritual worth or a requirement to tolerate exploitation. This original reflection does not replace any tradition’s own teachings or clinical care.",
+        "pa": "ਸੇਵਾ ਇਲਾਜ, ਰੂਹਾਨੀ ਕਦਰ ਦਾ ਮਾਪ ਜਾਂ ਸ਼ੋਸ਼ਣ ਸਹਿਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ। ਇਹ ਮੂਲ ਚਿੰਤਨ ਕਿਸੇ ਪਰੰਪਰਾ ਦੀ ਆਪਣੀ ਸਿੱਖਿਆ ਜਾਂ ਕਲੀਨੀਕੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ।"
+      },
+      "sources": [
+        "a-frankl",
+        "a-nhs-loneliness",
+        "a-aa-service"
+      ],
+      "related": [
+        "author-viktor-frankl",
+        "aa-12",
+        "theme-boundaries-repair",
+        "theme-loneliness-grief"
+      ]
+    }
+  ]
+}

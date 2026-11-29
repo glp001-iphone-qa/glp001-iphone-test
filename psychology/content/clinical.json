@@ -1,0 +1,2495 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "clinical",
+  "sources": [
+    {
+      "id": "c-apa-ebpp",
+      "title": "American Psychological Association — Evidence-Based Practice in Psychology",
+      "url": "https://www.apa.org/practice/guidelines/evidence-based-statement.html",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Policy definition and roles of research, clinical expertise, culture and preferences inspected."
+    },
+    {
+      "id": "c-nimh-therapy",
+      "title": "NIMH — Psychotherapies",
+      "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "General psychotherapy, treatment selection and questions for a therapist inspected."
+    },
+    {
+      "id": "c-apa-bpd-guideline",
+      "title": "American Psychiatric Association — BPD Guideline Statements and Implementation (2024)",
+      "url": "https://psychiatryonline.org/doi/full/10.1176/appi.books.9780890428009.apapgpersondisorder03",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed assessment recommendations and therapy comparison inspected; full paid manual not reproduced."
+    },
+    {
+      "id": "c-who-cddr",
+      "title": "WHO — ICD-11 Clinical Descriptions and Diagnostic Requirements (2024)",
+      "url": "https://www.who.int/publications/i/item/9789240077263",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official publication and WHO PDF mirrored by drugsandalcohol.ie inspected, including personality severity/trait domains and complex PTSD. Diagnostic criteria are not reproduced."
+    },
+    {
+      "id": "c-apa-personality",
+      "title": "American Psychiatric Association — What Are Personality Disorders?",
+      "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "DSM-5-TR categories, impairment, context and need for professional assessment inspected."
+    },
+    {
+      "id": "c-nih-habits",
+      "title": "NIH News in Health — Breaking Bad Habits",
+      "url": "https://newsinhealth.nih.gov/2012/01/breaking-bad-habits",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "NIH educational account of repetition, cues and habit change; this older overview is not evidence for a specific app exercise."
+    },
+    {
+      "id": "c-nimh-selfcare",
+      "title": "NIMH — Caring for Your Mental Health",
+      "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Self-care and connection as supports, with professional help for persistent or severe difficulties, inspected."
+    },
+    {
+      "id": "c-apa-ego",
+      "title": "APA Dictionary of Psychology — Ego",
+      "url": "https://dictionary.apa.org/ego",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Terminology within psychoanalytic theory inspected; this is not a biological model validation."
+    },
+    {
+      "id": "c-apa-defenses",
+      "title": "APA Dictionary of Psychology — Defense Mechanism",
+      "url": "https://dictionary.apa.org/defense-mechanism",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Origin and conceptual role of defenses inspected; not a diagnostic instrument."
+    },
+    {
+      "id": "c-apa-rationalization",
+      "title": "APA Dictionary of Psychology — Rationalization",
+      "url": "https://dictionary.apa.org/rationalization",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-intellectualization",
+      "title": "APA Dictionary of Psychology — Intellectualization",
+      "url": "https://dictionary.apa.org/intellectualization",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-projection",
+      "title": "APA Dictionary of Psychology — Projection",
+      "url": "https://dictionary.apa.org/projection",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-reaction-formation",
+      "title": "APA Dictionary of Psychology — Reaction Formation",
+      "url": "https://dictionary.apa.org/reaction-formation",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-repression",
+      "title": "APA Dictionary of Psychology — Repression",
+      "url": "https://dictionary.apa.org/repression",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-splitting",
+      "title": "APA Dictionary of Psychology — Splitting",
+      "url": "https://dictionary.apa.org/splitting",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-apa-sublimation",
+      "title": "APA Dictionary of Psychology — Sublimation",
+      "url": "https://dictionary.apa.org/sublimation",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Dictionary concept inspected; interpretation remains distinct from an established motive in any individual."
+    },
+    {
+      "id": "c-nice-depression",
+      "title": "NICE NG222 — Depression in Adults: Treatment and Management",
+      "url": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed treatment descriptions inspected; direct page/PDF retrieval returned 403. Used only for broad modality orientation, not prescribing."
+    },
+    {
+      "id": "c-act",
+      "title": "Association for Contextual Behavioral Science — Acceptance and Commitment Therapy",
+      "url": "https://contextualscience.org/act",
+      "kind": "therapy-framework",
+      "checked": "2026-11-28",
+      "note": "The professional association's description of psychological flexibility and values-based action inspected; not an independent efficacy review."
+    },
+    {
+      "id": "c-nimh-bpd",
+      "title": "NIMH — Borderline Personality Disorder",
+      "url": "https://www.nimh.nih.gov/health/publications/borderline-personality-disorder",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Symptoms, overlap with bipolar disorder, psychotherapy and possibilities for improvement inspected."
+    },
+    {
+      "id": "c-niaaa-care",
+      "title": "NIAAA — Recommend Evidence-Based Treatment: Know the Options",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/recommend-evidence-based-treatment-know-options",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Behavioral approaches, motivational enhancement, family support and distinction from mutual support inspected."
+    },
+    {
+      "id": "c-va-ptsd",
+      "title": "VA National Center for PTSD — Overview of Psychotherapy for PTSD",
+      "url": "https://www.ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "2023 VA/DoD recommendations for CPT, PE and EMDR inspected; no self-administered trauma treatment provided."
+    },
+    {
+      "id": "c-who-disorders",
+      "title": "WHO — Mental Disorders",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/mental-disorders",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official condition overview inspected for depression, anxiety, psychosis and related conditions; no prevalence figures used."
+    },
+    {
+      "id": "c-nimh-ocd",
+      "title": "NIMH — Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over",
+      "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Distinction between obsessions, compulsions and ordinary habits inspected; criteria not copied."
+    },
+    {
+      "id": "c-nimh-bipolar",
+      "title": "NIMH — Bipolar Disorder",
+      "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Mood/energy episodes, longitudinal assessment and medical differential inspected."
+    },
+    {
+      "id": "c-nimh-eating",
+      "title": "NIMH — Eating Disorders: What You Need to Know",
+      "url": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Condition range and the importance of care across body sizes inspected."
+    },
+    {
+      "id": "c-nimh-adhd",
+      "title": "NIMH — Attention-Deficit/Hyperactivity Disorder: What You Need to Know",
+      "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Developmental history and overlap with sleep, stress and other conditions inspected."
+    },
+    {
+      "id": "c-nimh-autism",
+      "title": "NIMH — Autism Spectrum Disorder",
+      "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Developmental, sensory and communication differences and varying support needs inspected."
+    },
+    {
+      "id": "c-pd-paranoid",
+      "title": "Merck/MSD Manual Professional — Paranoid Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/paranoid-personality-disorder-ppd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-schizoid",
+      "title": "Merck/MSD Manual Professional — Schizoid Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/schizoid-personality-disorder-scpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-schizotypal",
+      "title": "Merck/MSD Manual Professional — Schizotypal Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/schizotypal-personality-disorder-stpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-antisocial",
+      "title": "Merck/MSD Manual Professional — Antisocial Personality Disorder",
+      "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/antisocial-personality-disorder-aspd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-histrionic",
+      "title": "Merck/MSD Manual Professional — Histrionic Personality Disorder",
+      "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/histrionic-personality-disorder-hpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-narcissistic",
+      "title": "Merck/MSD Manual Professional — Narcissistic Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-avoidant",
+      "title": "Merck/MSD Manual Professional — Avoidant Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/avoidant-personality-disorder-avpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-dependent",
+      "title": "Merck/MSD Manual Professional — Dependent Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/dependent-personality-disorder-dpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-pd-ocpd",
+      "title": "Merck/MSD Manual Professional — Obsessive-Compulsive Personality Disorder",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/obsessive-compulsive-personality-disorder-ocpd",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Clinician-authored reference inspected for the specific pattern and care limitations. This is a clinical reference, not an original trial; diagnostic checklists and dosing are not reproduced."
+    },
+    {
+      "id": "c-nice-aspd",
+      "title": "NICE CG77 — Antisocial Personality Disorder: Recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg77/chapter/Recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed recommendations on structured cognitive/behavioral care and co-occurring conditions inspected."
+    },
+    {
+      "id": "c-dictionary-paranoid",
+      "title": "APA Dictionary of Psychology — Paranoid Personality Disorder",
+      "url": "https://dictionary.apa.org/paranoid-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-schizoid",
+      "title": "APA Dictionary of Psychology — Schizoid Personality Disorder",
+      "url": "https://dictionary.apa.org/schizoid-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-schizotypal",
+      "title": "APA Dictionary of Psychology — Schizotypal Personality Disorder",
+      "url": "https://dictionary.apa.org/schizotypal-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-antisocial",
+      "title": "APA Dictionary of Psychology — Antisocial Personality Disorder",
+      "url": "https://dictionary.apa.org/antisocial-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-histrionic",
+      "title": "APA Dictionary of Psychology — Histrionic Personality Disorder",
+      "url": "https://dictionary.apa.org/histrionic-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-narcissistic",
+      "title": "APA Dictionary of Psychology — Narcissistic Personality Disorder",
+      "url": "https://dictionary.apa.org/narcissistic-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-avoidant",
+      "title": "APA Dictionary of Psychology — Avoidant Personality Disorder",
+      "url": "https://dictionary.apa.org/avoidant-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-dependent",
+      "title": "APA Dictionary of Psychology — Dependent Personality Disorder",
+      "url": "https://dictionary.apa.org/dependent-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-ocpd",
+      "title": "APA Dictionary of Psychology — Obsessive-Compulsive Personality Disorder",
+      "url": "https://dictionary.apa.org/obsessive-compulsive-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-dictionary-borderline",
+      "title": "APA Dictionary of Psychology — Borderline Personality Disorder",
+      "url": "https://dictionary.apa.org/borderline-personality-disorder",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Definition inspected for terminology; diagnostic criteria are not reproduced. Some legacy phrasing in the reference is not adopted in this lesson."
+    },
+    {
+      "id": "c-apa-bpd-update",
+      "title": "American Psychiatric Association — Updated BPD Practice Guideline (2024)",
+      "url": "https://www.psychiatry.org/news-room/news-releases/updated-borderline-personality-disorder-guideline",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed guideline announcement inspected, including pattern, potential for improvement and structured treatment."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "clinical-psychology",
+      "section": "mind",
+      "title": {
+        "en": "How clinical psychology works",
+        "pa": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
+      },
+      "summary": {
+        "en": "Understanding a person, choosing help and checking whether it helps.",
+        "pa": "ਵਿਅਕਤੀ ਨੂੰ ਸਮਝਣਾ, ਢੁੱਕਵੀਂ ਮਦਦ ਚੁਣਨਾ ਅਤੇ ਉਸ ਦਾ ਅਸਰ ਵੇਖਣਾ।"
+      },
+      "tags": [
+        "assessment",
+        "science",
+        "mind",
+        "culture"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Clinical psychology brings scientific study into conversations about distress, behavior and daily life. It asks what is happening, what may be sustaining it and what improvement would matter to this person. Ego and defenses are useful topics within a much wider field."
+        ],
+        "pa": [
+          "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ ਵਿਗਿਆਨਕ ਅਧਿਐਨ ਨੂੰ ਮਨ ਦੀ ਤਕਲੀਫ਼, ਵਰਤਾਰੇ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਦੀ ਸਮਝ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕੀ ਹੋ ਰਿਹਾ ਹੈ, ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਇਸ ਨੂੰ ਜਾਰੀ ਰੱਖ ਰਹੀਆਂ ਹਨ ਅਤੇ ਇਸ ਵਿਅਕਤੀ ਲਈ ਕਿਹੜਾ ਸੁਧਾਰ ਮਾਇਨੇ ਰੱਖੇਗਾ। ਈਗੋ ਅਤੇ ਬਚਾਅ ਦੇ ਢੰਗ ਇਸ ਵੱਡੇ ਵਿਸ਼ੇ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Three kinds of knowledge",
+            "body": [
+              "Evidence-based practice combines relevant research, professional judgment and the person's circumstances, culture and preferences. None can simply replace the others. A study average may not describe an individual; a persuasive personal story cannot establish how well a treatment works."
+            ]
+          },
+          {
+            "heading": "A collaborative process",
+            "body": [
+              "Assessment gathers information. A formulation connects possible influences into an explanation that can be revised. A treatment plan proposes specific goals and ways to work toward them. Review asks whether life is becoming more manageable, and whether the explanation or approach needs changing."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਗਿਆਨ ਦੇ ਤਿੰਨ ਸਰੋਤ",
+            "body": [
+              "ਸਬੂਤਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਕੰਮ ਵਿੱਚ ਸੰਬੰਧਿਤ ਖੋਜ, ਪੇਸ਼ਾਵਰ ਸਮਝ ਅਤੇ ਵਿਅਕਤੀ ਦੀਆਂ ਹਾਲਤਾਂ, ਸਭਿਆਚਾਰ ਤੇ ਪਸੰਦਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਇੱਕ ਦੂਜੇ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦਾ। ਖੋਜ ਦਾ ਔਸਤ ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਨਹੀਂ ਦਰਸਾਉਂਦਾ; ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਨਿੱਜੀ ਕਹਾਣੀ ਇਲਾਜ ਦਾ ਅਸਰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਮਿਲ ਕੇ ਅੱਗੇ ਵਧਣਾ",
+            "body": [
+              "ਮੁਲਾਂਕਣ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਕਰਦਾ ਹੈ। ਫਾਰਮੂਲੇਸ਼ਨ ਸੰਭਾਵੀ ਕਾਰਨਾਂ ਤੇ ਪ੍ਰਭਾਵਾਂ ਨੂੰ ਇੱਕ ਅਜਿਹੀ ਵਿਆਖਿਆ ਵਿੱਚ ਜੋੜਦਾ ਹੈ ਜੋ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ। ਇਲਾਜ ਦੀ ਯੋਜਨਾ ਸਪਸ਼ਟ ਟੀਚੇ ਅਤੇ ਉਨ੍ਹਾਂ ਵੱਲ ਕੰਮ ਕਰਨ ਦੇ ਢੰਗ ਰੱਖਦੀ ਹੈ। ਫਿਰ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਜੀਵਨ ਸੰਭਾਲਣਾ ਆਸਾਨ ਹੋ ਰਿਹਾ ਹੈ ਜਾਂ ਵਿਆਖਿਆ ਅਤੇ ਢੰਗ ਬਦਲਣ ਦੀ ਲੋੜ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read a claim carefully",
+            "body": [
+              "Open the APA policy source. Identify the difference between evidence about a group and a decision for one person. Imagine two people with the same difficulty who have different resources, preferences and family responsibilities. What would you need to learn before proposing the same plan?"
+            ]
+          },
+          {
+            "heading": "Make the goal observable",
+            "body": [
+              "Consider a goal such as feeling better. Translate it into something the person values: attending a class, having a calmer conversation or completing a necessary task. Then ask what would count as meaningful progress without turning the person into a score."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦਾਅਵੇ ਨੂੰ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "APA ਦੀ ਨੀਤੀ ਵਾਲਾ ਸਰੋਤ ਖੋਲ੍ਹੋ। ਸਮੂਹ ਬਾਰੇ ਸਬੂਤ ਅਤੇ ਇੱਕ ਵਿਅਕਤੀ ਲਈ ਫ਼ੈਸਲੇ ਵਿੱਚ ਫ਼ਰਕ ਲੱਭੋ। ਇੱਕੋ ਮੁਸ਼ਕਲ ਵਾਲੇ ਦੋ ਲੋਕ ਸੋਚੋ ਜਿਨ੍ਹਾਂ ਦੇ ਸਾਧਨ, ਪਸੰਦਾਂ ਅਤੇ ਪਰਿਵਾਰਕ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਵੱਖ ਹਨ। ਇੱਕੋ ਯੋਜਨਾ ਸੁਝਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਜਾਣਨਾ ਚਾਹੋਗੇ?"
+            ]
+          },
+          {
+            "heading": "ਟੀਚਾ ਸਮਝ ਆਉਣ ਯੋਗ ਬਣਾਓ",
+            "body": [
+              "ਚੰਗਾ ਮਹਿਸੂਸ ਕਰਨਾ ਇੱਕ ਟੀਚਾ ਹੈ। ਇਸ ਨੂੰ ਮਾਇਨੇ ਵਾਲੀ ਗੱਲ ਵਿੱਚ ਬਦਲੋ: ਕਲਾਸ ਜਾਣਾ, ਸ਼ਾਂਤ ਗੱਲਬਾਤ ਕਰਨਾ ਜਾਂ ਜ਼ਰੂਰੀ ਕੰਮ ਪੂਰਾ ਕਰਨਾ। ਫਿਰ ਪੁੱਛੋ ਕਿ ਵਿਅਕਤੀ ਨੂੰ ਸਿਰਫ਼ ਅੰਕਾਂ ਵਿੱਚ ਤੋਲੇ ਬਿਨਾਂ ਅਰਥਪੂਰਨ ਤਰੱਕੀ ਕਿਵੇਂ ਪਛਾਣੀ ਜਾਵੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A student says, “I am lazy.” A useful first conversation asks about the unfinished work, sleep, mood, distractions and available support before accepting that description.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਵਿਦਿਆਰਥੀ ਕਹਿੰਦਾ ਹੈ, “ਮੈਂ ਆਲਸੀ ਹਾਂ।” ਪਹਿਲੀ ਲਾਭਕਾਰੀ ਗੱਲਬਾਤ ਇਸ ਲੇਬਲ ਨੂੰ ਮੰਨਣ ਤੋਂ ਪਹਿਲਾਂ ਅਧੂਰੇ ਕੰਮ, ਨੀਂਦ, ਮਨੋਦਸ਼ਾ, ਧਿਆਨ ਭਟਕਣ ਅਤੇ ਮਿਲ ਰਹੀ ਮਦਦ ਬਾਰੇ ਪੁੱਛਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose an ordinary difficulty and write one question about context, one about strengths and one about your desired change. Keep the explanation open."
+        ],
+        "pa": [
+          "ਰੋਜ਼ਾਨਾ ਦੀ ਕੋਈ ਮੁਸ਼ਕਲ ਚੁਣੋ। ਹਾਲਾਤ ਬਾਰੇ ਇੱਕ ਸਵਾਲ, ਆਪਣੀਆਂ ਤਾਕਤਾਂ ਬਾਰੇ ਇੱਕ ਅਤੇ ਚਾਹੀਦੇ ਬਦਲਾਅ ਬਾਰੇ ਇੱਕ ਲਿਖੋ। ਵਿਆਖਿਆ ਨੂੰ ਖੁੱਲ੍ਹਾ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is a learning map, not a clinical assessment. Professional titles and permitted roles vary by jurisdiction.",
+        "pa": "ਇਹ ਸਿੱਖਣ ਦਾ ਨਕਸ਼ਾ ਹੈ, ਕਲੀਨਿਕਲ ਮੁਲਾਂਕਣ ਨਹੀਂ। ਪੇਸ਼ਾਵਰ ਅਹੁਦੇ ਅਤੇ ਕੰਮ ਦੀਆਂ ਮਨਜ਼ੂਰ ਹੱਦਾਂ ਥਾਂ ਅਨੁਸਾਰ ਵੱਖ ਹੁੰਦੀਆਂ ਹਨ।"
+      },
+      "sources": [
+        "c-apa-ebpp",
+        "c-nimh-therapy"
+      ],
+      "related": [
+        "assessment-and-diagnosis",
+        "therapy-approaches",
+        "ego-defenses"
+      ]
+    },
+    {
+      "id": "assessment-and-diagnosis",
+      "section": "mind",
+      "title": {
+        "en": "Assessment, diagnosis and formulation",
+        "pa": "ਮੁਲਾਂਕਣ, ਨਿਦਾਨ ਅਤੇ ਵਿਅਕਤੀਗਤ ਸਮਝ"
+      },
+      "summary": {
+        "en": "Why the same symptom can lead to different explanations.",
+        "pa": "ਇੱਕੋ ਲੱਛਣ ਦੀਆਂ ਵੱਖ ਵਿਆਖਿਆਵਾਂ ਕਿਉਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
+      },
+      "tags": [
+        "diagnosis",
+        "assessment",
+        "uncertainty"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "An assessment explores the person's experience over time. A diagnosis names a recognized clinical pattern. A formulation asks how this particular person's difficulties developed and continue. These are related tasks, but knowing a diagnostic name does not reveal someone's whole story."
+        ],
+        "pa": [
+          "ਮੁਲਾਂਕਣ ਸਮੇਂ ਦੇ ਨਾਲ ਵਿਅਕਤੀ ਦੇ ਅਨੁਭਵ ਨੂੰ ਸਮਝਦਾ ਹੈ। ਨਿਦਾਨ ਕਿਸੇ ਮੰਨੇ ਹੋਏ ਕਲੀਨਿਕਲ ਨਮੂਨੇ ਨੂੰ ਨਾਮ ਦਿੰਦਾ ਹੈ। ਫਾਰਮੂਲੇਸ਼ਨ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇਸ ਵਿਅਕਤੀ ਦੀ ਮੁਸ਼ਕਲ ਕਿਵੇਂ ਬਣੀ ਅਤੇ ਜਾਰੀ ਕਿਵੇਂ ਹੈ। ਇਹ ਜੁੜੇ ਕੰਮ ਹਨ, ਪਰ ਨਿਦਾਨ ਦਾ ਨਾਮ ਪੂਰੀ ਕਹਾਣੀ ਨਹੀਂ ਦੱਸਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Information before a conclusion",
+            "body": [
+              "A clinician considers symptoms, duration, changes in functioning, medical and treatment history, substance effects, relationships and culture. Safety and the person's goals also matter. With permission, another perspective may help clarify the history; disagreement between accounts is something to explore, not proof that someone is dishonest."
+            ]
+          },
+          {
+            "heading": "Alternatives and uncertainty",
+            "body": [
+              "Poor concentration can occur in several conditions and during sleep disruption. A questionnaire can organize information, but its result needs interpretation. Useful assessment asks what supports an explanation, what does not fit and what further observation could change it."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਤੀਜੇ ਤੋਂ ਪਹਿਲਾਂ ਜਾਣਕਾਰੀ",
+            "body": [
+              "ਕਲੀਨਿਸ਼ਨ ਲੱਛਣ, ਮਿਆਦ, ਰੋਜ਼ਾਨਾ ਕੰਮ ਵਿੱਚ ਬਦਲਾਅ, ਸਰੀਰਕ ਸਿਹਤ ਅਤੇ ਪੁਰਾਣੇ ਇਲਾਜ, ਪਦਾਰਥਾਂ ਦੇ ਪ੍ਰਭਾਵ, ਰਿਸ਼ਤੇ ਅਤੇ ਸਭਿਆਚਾਰ ਵੇਖਦਾ ਹੈ। ਸੁਰੱਖਿਆ ਅਤੇ ਵਿਅਕਤੀ ਦੇ ਟੀਚੇ ਵੀ ਜ਼ਰੂਰੀ ਹਨ। ਇਜਾਜ਼ਤ ਨਾਲ ਕਿਸੇ ਹੋਰ ਦੀ ਜਾਣਕਾਰੀ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ; ਬਿਆਨਾਂ ਵਿੱਚ ਫ਼ਰਕ ਬੇਈਮਾਨੀ ਦਾ ਸਬੂਤ ਨਹੀਂ, ਸਮਝਣ ਵਾਲੀ ਗੱਲ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਹੋਰ ਸੰਭਾਵਨਾਵਾਂ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ",
+            "body": [
+              "ਧਿਆਨ ਦੀ ਮੁਸ਼ਕਲ ਕਈ ਹਾਲਤਾਂ ਵਿੱਚ ਅਤੇ ਨੀਂਦ ਖਰਾਬ ਹੋਣ ਨਾਲ ਹੋ ਸਕਦੀ ਹੈ। ਸਵਾਲਨਾਮਾ ਜਾਣਕਾਰੀ ਸਜਾ ਸਕਦਾ ਹੈ, ਪਰ ਨਤੀਜੇ ਦੀ ਵਿਆਖਿਆ ਲੋੜੀਂਦੀ ਹੈ। ਚੰਗਾ ਮੁਲਾਂਕਣ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕਿਹੜੀ ਗੱਲ ਵਿਆਖਿਆ ਦਾ ਸਾਥ ਦਿੰਦੀ ਹੈ, ਕੀ ਨਹੀਂ ਮਿਲਦਾ ਅਤੇ ਹੋਰ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਇਸ ਨੂੰ ਬਦਲ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare two histories",
+            "body": [
+              "Imagine one person whose attention problems began this month and another with a similar problem since school. List the questions that become different. Avoid choosing a diagnosis. The purpose is to see why onset and context change the next question."
+            ]
+          },
+          {
+            "heading": "Read the assessment recommendation",
+            "body": [
+              "In the APA guideline, find the initial-assessment section. Which parts concern symptoms, which concern life context and which concern preferences? Consider what would be lost if an assessment contained only a symptom count. This guideline concerns BPD; its specific recommendations are not universal criteria."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦੋ ਇਤਿਹਾਸ ਮਿਲਾ ਕੇ ਵੇਖੋ",
+            "body": [
+              "ਇੱਕ ਵਿਅਕਤੀ ਸੋਚੋ ਜਿਸ ਨੂੰ ਧਿਆਨ ਦੀ ਮੁਸ਼ਕਲ ਇਸ ਮਹੀਨੇ ਸ਼ੁਰੂ ਹੋਈ ਅਤੇ ਦੂਜਾ ਜਿਸ ਨੂੰ ਸਕੂਲ ਤੋਂ ਹੈ। ਵੱਖ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ ਲਿਖੋ। ਨਿਦਾਨ ਨਾ ਚੁਣੋ। ਮਕਸਦ ਸਮਝਣਾ ਹੈ ਕਿ ਸ਼ੁਰੂਆਤ ਅਤੇ ਹਾਲਾਤ ਅਗਲਾ ਸਵਾਲ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਮੁਲਾਂਕਣ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਪੜ੍ਹੋ",
+            "body": [
+              "APA ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ ਵਿੱਚ ਮੁੱਢਲੇ ਮੁਲਾਂਕਣ ਦਾ ਭਾਗ ਵੇਖੋ। ਕਿਹੜੇ ਹਿੱਸੇ ਲੱਛਣਾਂ, ਕਿਹੜੇ ਜੀਵਨ ਦੇ ਹਾਲਾਤ ਅਤੇ ਕਿਹੜੇ ਪਸੰਦਾਂ ਬਾਰੇ ਹਨ? ਜੇ ਸਿਰਫ਼ ਲੱਛਣ ਗਿਣੇ ਜਾਣ ਤਾਂ ਕੀ ਛੁੱਟੇਗਾ? ਇਹ ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ BPD ਲਈ ਹੈ; ਇਸ ਦੀਆਂ ਖਾਸ ਸਿਫ਼ਾਰਸ਼ਾਂ ਹਰ ਨਿਦਾਨ ਦੇ ਮਾਪਦੰਡ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A person becomes forgetful after starting night shifts. Recording when the change began helps a clinician ask useful questions without assuming a lifelong attention disorder.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਰਾਤ ਦੀਆਂ ਡਿਊਟੀਆਂ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਬਾਅਦ ਕੋਈ ਭੁੱਲਣ ਲੱਗਦਾ ਹੈ। ਬਦਲਾਅ ਕਦੋਂ ਆਇਆ ਇਹ ਲਿਖਣਾ, ਉਮਰ ਭਰ ਦੀ ਧਿਆਨ ਦੀ ਬਿਮਾਰੀ ਮੰਨੇ ਬਿਨਾਂ, ਕਲੀਨਿਸ਼ਨ ਨੂੰ ਲਾਭਕਾਰੀ ਸਵਾਲ ਪੁੱਛਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Prepare three notes for a future appointment: what changed, what daily activity is affected and what help you hope for. Do not score yourself from this page."
+        ],
+        "pa": [
+          "ਅਗਲੀ ਮੁਲਾਕਾਤ ਲਈ ਤਿੰਨ ਗੱਲਾਂ ਲਿਖੋ: ਕੀ ਬਦਲਿਆ, ਰੋਜ਼ਾਨਾ ਦਾ ਕਿਹੜਾ ਕੰਮ ਪ੍ਰਭਾਵਿਤ ਹੈ ਅਤੇ ਕਿਹੜੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ। ਇਸ ਪੰਨੇ ਤੋਂ ਆਪਣੇ ਅੰਕ ਨਾ ਬਣਾਓ।"
+        ]
+      },
+      "limits": {
+        "en": "The page cannot distinguish medical, psychiatric or situational causes in an individual. New severe changes need prompt professional assessment.",
+        "pa": "ਇਹ ਪੰਨਾ ਕਿਸੇ ਵਿਅਕਤੀ ਦੇ ਸਰੀਰਕ, ਮਨੋਚਿਕਿਤਸਕ ਜਾਂ ਹਾਲਾਤੀ ਕਾਰਨਾਂ ਵਿੱਚ ਫ਼ਰਕ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਨਵੇਂ ਗੰਭੀਰ ਬਦਲਾਅ ਲਈ ਜਲਦੀ ਪੇਸ਼ਾਵਰ ਮੁਲਾਂਕਣ ਲੋੜੀਂਦਾ ਹੈ।"
+      },
+      "sources": [
+        "c-apa-bpd-guideline",
+        "c-nimh-adhd",
+        "c-nimh-bipolar"
+      ],
+      "related": [
+        "clinical-psychology",
+        "mental-health-atlas",
+        "personality-foundations"
+      ]
+    },
+    {
+      "id": "thoughts-learning-habits",
+      "section": "mind",
+      "title": {
+        "en": "Thoughts, learning and habits",
+        "pa": "ਵਿਚਾਰ, ਸਿੱਖਣਾ ਅਤੇ ਆਦਤਾਂ"
+      },
+      "summary": {
+        "en": "How interpretations, cues and repeated actions can become a loop.",
+        "pa": "ਅਰਥ ਕੱਢਣ, ਇਸ਼ਾਰਿਆਂ ਅਤੇ ਵਾਰ-ਵਾਰ ਕੀਤੀਆਂ ਕਿਰਿਆਵਾਂ ਦਾ ਚੱਕਰ।"
+      },
+      "tags": [
+        "habits",
+        "learning",
+        "thoughts",
+        "avoidance"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A thought is something the mind produces; it can be useful, mistaken or incomplete. A habit is an action that becomes easier to repeat in a familiar situation. Looking at both helps us ask how a response begins and what keeps it going."
+        ],
+        "pa": [
+          "ਵਿਚਾਰ ਮਨ ਵਿੱਚ ਉੱਭਰਦਾ ਹੈ; ਉਹ ਲਾਭਕਾਰੀ, ਗਲਤ ਜਾਂ ਅਧੂਰਾ ਹੋ ਸਕਦਾ ਹੈ। ਆਦਤ ਉਹ ਕੰਮ ਹੈ ਜੋ ਜਾਣੇ-ਪਛਾਣੇ ਹਾਲਾਤ ਵਿੱਚ ਦੁਹਰਾਉਣਾ ਆਸਾਨ ਹੋ ਜਾਂਦਾ ਹੈ। ਦੋਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਸਮਝ ਸਕਦੇ ਹਾਂ ਕਿ ਪ੍ਰਤੀਕਿਰਿਆ ਕਿਵੇਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਜਾਰੀ ਕਿਉਂ ਰਹਿੰਦੀ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Event and interpretation",
+            "body": [
+              "CBT examines links among thinking, feeling and behavior. For learning, separate what you observed from what you concluded. A delayed reply is observable; the belief that you no longer matter is an interpretation. Checking an interpretation does not require pretending that genuine mistreatment is harmless."
+            ]
+          },
+          {
+            "heading": "What a behavior delivers",
+            "body": [
+              "Repetition and familiar cues can support habits. Immediate enjoyment or relief may make a response attractive even when later consequences are unwelcome. An ordinary habit map can therefore ask: what came before, what did I do, and what changed immediately afterward? It is a working description rather than a complete account of the brain."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਘਟਨਾ ਅਤੇ ਉਸ ਦਾ ਅਰਥ",
+            "body": [
+              "CBT ਸੋਚ, ਭਾਵਨਾ ਅਤੇ ਵਰਤਾਰੇ ਦੇ ਸੰਬੰਧ ਵੇਖਦੀ ਹੈ। ਸਿੱਖਣ ਲਈ ਜੋ ਵੇਖਿਆ ਅਤੇ ਜੋ ਨਤੀਜਾ ਕੱਢਿਆ, ਉਨ੍ਹਾਂ ਨੂੰ ਵੱਖ ਕਰੋ। ਜਵਾਬ ਦੇਰ ਨਾਲ ਆਉਣਾ ਵੇਖੀ ਗੱਲ ਹੈ; ਆਪਣੀ ਕਦਰ ਨਾ ਰਹਿਣਾ ਇੱਕ ਵਿਆਖਿਆ ਹੈ। ਵਿਆਖਿਆ ਪਰਖਣ ਦਾ ਮਤਲਬ ਅਸਲ ਮਾੜੇ ਸਲੂਕ ਨੂੰ ਬੇਨੁਕਸਾਨ ਕਹਿਣਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਵਰਤਾਰੇ ਨਾਲ ਤੁਰੰਤ ਕੀ ਮਿਲਦਾ ਹੈ",
+            "body": [
+              "ਦੁਹਰਾਵਾ ਅਤੇ ਜਾਣੇ-ਪਛਾਣੇ ਇਸ਼ਾਰੇ ਆਦਤ ਨੂੰ ਸਹਾਰਾ ਦੇ ਸਕਦੇ ਹਨ। ਤੁਰੰਤ ਮਜ਼ਾ ਜਾਂ ਰਾਹਤ ਕਿਸੇ ਕਿਰਿਆ ਨੂੰ ਖਿੱਚਵੀਂ ਬਣਾ ਸਕਦੀ ਹੈ, ਭਾਵੇਂ ਬਾਅਦ ਦਾ ਨਤੀਜਾ ਪਸੰਦ ਨਾ ਹੋਵੇ। ਆਦਤ ਦਾ ਸਧਾਰਨ ਨਕਸ਼ਾ ਪੁੱਛਦਾ ਹੈ: ਪਹਿਲਾਂ ਕੀ ਹੋਇਆ, ਮੈਂ ਕੀ ਕੀਤਾ ਅਤੇ ਤੁਰੰਤ ਬਾਅਦ ਕੀ ਬਦਲਿਆ? ਇਹ ਦਿਮਾਗ ਦੀ ਪੂਰੀ ਵਿਆਖਿਆ ਨਹੀਂ, ਕੰਮ ਚਲਾਉਣ ਲਈ ਵਰਣਨ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Follow two timescales",
+            "body": [
+              "Invent a situation in which postponing an email feels easier today but creates more work tomorrow. Describe the immediate benefit and later cost separately. What information would help you decide whether changing the environment, the interpretation or the task itself would be useful?"
+            ]
+          },
+          {
+            "heading": "Use the sources critically",
+            "body": [
+              "Compare the NIH habit article with NIMH's psychotherapy overview. One explains automatic routines; the other explains a treatment family. Neither proves that a single habit trick treats addiction or a psychiatric condition. What question would require a treatment study?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦੋ ਸਮਿਆਂ ਦਾ ਅਸਰ ਵੇਖੋ",
+            "body": [
+              "ਇੱਕ ਮਿਸਾਲ ਬਣਾਓ ਜਿਸ ਵਿੱਚ ਈਮੇਲ ਟਾਲਣਾ ਅੱਜ ਆਸਾਨ ਲੱਗੇ ਪਰ ਕੱਲ੍ਹ ਕੰਮ ਵਧੇ। ਤੁਰੰਤ ਲਾਭ ਅਤੇ ਬਾਅਦ ਦਾ ਨੁਕਸਾਨ ਵੱਖ ਲਿਖੋ। ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਦੱਸੇਗੀ ਕਿ ਮਾਹੌਲ, ਸੋਚ ਜਾਂ ਕੰਮ ਦੇ ਢੰਗ ਵਿੱਚੋਂ ਕੀ ਬਦਲਣਾ ਲਾਭਕਾਰੀ ਹੋ ਸਕਦਾ ਹੈ?"
+            ]
+          },
+          {
+            "heading": "ਸਰੋਤਾਂ ਨੂੰ ਸੋਚ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "NIH ਦਾ ਆਦਤਾਂ ਵਾਲਾ ਲੇਖ ਅਤੇ NIMH ਦੀ ਮਨੋਚਿਕਿਤਸਾ ਜਾਣਕਾਰੀ ਮਿਲਾ ਕੇ ਪੜ੍ਹੋ। ਇੱਕ ਆਪਣੇ-ਆਪ ਚੱਲਦੀਆਂ ਆਦਤਾਂ ਸਮਝਾਉਂਦਾ ਹੈ; ਦੂਜਾ ਇਲਾਜ ਦੇ ਢੰਗ। ਕੋਈ ਵੀ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ ਕਿ ਇੱਕ ਛੋਟੀ ਤਰਕੀਬ ਨਸ਼ੇ ਦੀ ਲਤ ਜਾਂ ਮਾਨਸਿਕ ਬਿਮਾਰੀ ਦਾ ਇਲਾਜ ਹੈ। ਕਿਹੜੇ ਸਵਾਲ ਲਈ ਇਲਾਜ ਦੀ ਖੋਜ ਚਾਹੀਦੀ ਹੈ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A notification interrupts reading, followed by a long scroll. Turning off nonessential notifications for one reading session is a small experiment about attention, not a test of personal discipline.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਨੋਟੀਫਿਕੇਸ਼ਨ ਪੜ੍ਹਾਈ ਰੋਕਦਾ ਹੈ ਅਤੇ ਫਿਰ ਕਾਫ਼ੀ ਦੇਰ ਸਕ੍ਰੋਲ ਹੁੰਦਾ ਹੈ। ਇੱਕ ਪੜ੍ਹਨ ਦੇ ਸਮੇਂ ਗੈਰਜ਼ਰੂਰੀ ਨੋਟੀਫਿਕੇਸ਼ਨ ਬੰਦ ਕਰਨਾ ਧਿਆਨ ਬਾਰੇ ਛੋਟਾ ਅਜ਼ਮਾਇਸ਼ੀ ਕਦਮ ਹੈ, ਚਰਿੱਤਰ ਦੀ ਪਰਖ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a low-stakes routine. Note one cue, one action and one immediate result. Consider one small, reversible change; observe instead of judging."
+        ],
+        "pa": [
+          "ਘੱਟ ਜੋਖ਼ਮ ਵਾਲੀ ਆਦਤ ਚੁਣੋ। ਇੱਕ ਇਸ਼ਾਰਾ, ਇੱਕ ਕਿਰਿਆ ਅਤੇ ਤੁਰੰਤ ਨਤੀਜਾ ਲਿਖੋ। ਛੋਟਾ, ਵਾਪਸ ਬਦਲਿਆ ਜਾ ਸਕਣ ਵਾਲਾ ਕਦਮ ਸੋਚੋ; ਆਪਣੇ ਆਪ ਨੂੰ ਦੋਸ਼ ਦੇਣ ਦੀ ਥਾਂ ਵੇਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This original exercise is not a validated treatment or a substitute for care for compulsions, substance dependence or severe avoidance.",
+        "pa": "ਇਹ ਮੂਲ ਅਭਿਆਸ ਪ੍ਰਮਾਣਿਤ ਇਲਾਜ ਨਹੀਂ ਅਤੇ ਮਜਬੂਰੀ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ, ਪਦਾਰਥ-ਨਿਰਭਰਤਾ ਜਾਂ ਗੰਭੀਰ ਬਚਣ ਵਾਲੇ ਵਰਤਾਰੇ ਦੀ ਦੇਖਭਾਲ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ।"
+      },
+      "sources": [
+        "c-nih-habits",
+        "c-nimh-therapy",
+        "c-niaaa-care"
+      ],
+      "related": [
+        "emotions-regulation",
+        "theme-fear-avoidance",
+        "theme-craving-control"
+      ]
+    },
+    {
+      "id": "emotions-regulation",
+      "section": "mind",
+      "title": {
+        "en": "Understanding and regulating emotions",
+        "pa": "ਭਾਵਨਾਵਾਂ ਨੂੰ ਸਮਝਣਾ ਅਤੇ ਸੰਭਾਲਣਾ"
+      },
+      "summary": {
+        "en": "Notice a feeling, understand its context and choose a response.",
+        "pa": "ਭਾਵਨਾ ਪਛਾਣੋ, ਹਾਲਾਤ ਸਮਝੋ ਅਤੇ ਜਵਾਬ ਚੁਣੋ।"
+      },
+      "tags": [
+        "emotions",
+        "regulation",
+        "anger",
+        "skills"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Emotion regulation means working with emotions and their expression. It does not mean being calm at every moment. A feeling, an interpretation and an action are distinguishable: anger can be present while you choose not to insult someone."
+        ],
+        "pa": [
+          "ਭਾਵਨਾ ਸੰਭਾਲਣ ਦਾ ਮਤਲਬ ਉਸ ਨਾਲ ਅਤੇ ਉਸ ਦੇ ਪ੍ਰਗਟਾਵੇ ਨਾਲ ਕੰਮ ਕਰਨਾ ਹੈ। ਹਰ ਵੇਲੇ ਸ਼ਾਂਤ ਰਹਿਣਾ ਇਸ ਦੀ ਸ਼ਰਤ ਨਹੀਂ। ਭਾਵਨਾ, ਵਿਆਖਿਆ ਅਤੇ ਕਿਰਿਆ ਵੱਖ ਹਨ: ਗੁੱਸਾ ਹੁੰਦੇ ਹੋਏ ਵੀ ਤੁਸੀਂ ਬੇਇਜ਼ਤੀ ਨਾ ਕਰਨ ਦਾ ਫ਼ੈਸਲਾ ਕਰ ਸਕਦੇ ਹੋ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Name without issuing a verdict",
+            "body": [
+              "For an ordinary difficult moment, ask whether you notice disappointment, fear, anger, sadness or several feelings together. A name is a starting point, not proof of the cause. You can say that something hurts while remaining uncertain about another person's intention."
+            ]
+          },
+          {
+            "heading": "Different kinds of support",
+            "body": [
+              "Daily supports such as adequate sleep, manageable priorities and connection can help wellbeing. Formal treatments teach additional skills: DBT, for example, includes work on intense emotions, distress and relationships. Knowing one skill is different from receiving a full treatment program."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਾਮ ਦਿਓ, ਫ਼ੈਸਲਾ ਨਾ ਸੁਣਾਓ",
+            "body": [
+              "ਰੋਜ਼ਾਨਾ ਦੇ ਔਖੇ ਪਲ ਵਿੱਚ ਵੇਖੋ ਕਿ ਨਿਰਾਸ਼ਾ, ਡਰ, ਗੁੱਸਾ, ਉਦਾਸੀ ਜਾਂ ਕਈ ਭਾਵਨਾਵਾਂ ਇਕੱਠੀਆਂ ਹਨ। ਨਾਮ ਸ਼ੁਰੂਆਤ ਹੈ, ਕਾਰਨ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਤੁਸੀਂ ਕਹਿ ਸਕਦੇ ਹੋ ਕਿ ਗੱਲ ਦੁੱਖਦੀ ਹੈ ਅਤੇ ਫਿਰ ਵੀ ਦੂਜੇ ਦੀ ਨੀਅਤ ਬਾਰੇ ਪੱਕੇ ਨਾ ਹੋਵੋ।"
+            ]
+          },
+          {
+            "heading": "ਮਦਦ ਦੇ ਵੱਖ ਢੰਗ",
+            "body": [
+              "ਲੋੜ ਅਨੁਸਾਰ ਨੀਂਦ, ਸੰਭਾਲਣ ਯੋਗ ਤਰਜੀਹਾਂ ਅਤੇ ਆਪਣਿਆਂ ਨਾਲ ਸੰਪਰਕ ਵਰਗੀਆਂ ਗੱਲਾਂ ਤੰਦਰੁਸਤੀ ਨੂੰ ਸਹਾਰਾ ਦੇ ਸਕਦੀਆਂ ਹਨ। ਨਿਯਮਤ ਇਲਾਜ ਹੋਰ ਹੁਨਰ ਸਿਖਾਉਂਦੇ ਹਨ: ਮਿਸਾਲ ਵਜੋਂ DBT ਤਿੱਖੀਆਂ ਭਾਵਨਾਵਾਂ, ਤਕਲੀਫ਼ ਸਹਿਣ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਕੰਮ ਕਰਦੀ ਹੈ। ਇੱਕ ਹੁਨਰ ਜਾਣਨਾ ਪੂਰਾ ਇਲਾਜ ਲੈਣ ਦੇ ਬਰਾਬਰ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate signal and instruction",
+            "body": [
+              "Use a fictional disagreement. What might anger draw attention to? What actions might it urge? Which of those actions would fit the person's values and safety? This distinction lets you respect a feeling without making every impulse a rule."
+            ]
+          },
+          {
+            "heading": "Read beyond a technique",
+            "body": [
+              "Read the NIMH descriptions of self-care and BPD treatment. Identify one everyday support and one component of professional care. Ask what additional help would be needed if emotional distress repeatedly disrupted work, relationships or safety. Improvement should be judged by functioning as well as how a moment feels."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸੰਕੇਤ ਅਤੇ ਹੁਕਮ ਵਿੱਚ ਫ਼ਰਕ",
+            "body": [
+              "ਕੋਈ ਕਾਲਪਨਿਕ ਅਸਹਿਮਤੀ ਲਓ। ਗੁੱਸਾ ਕਿਸ ਗੱਲ ਵੱਲ ਧਿਆਨ ਦਿਵਾ ਸਕਦਾ ਹੈ? ਉਹ ਕਿਹੜੀਆਂ ਕਿਰਿਆਵਾਂ ਲਈ ਉਕਸਾ ਸਕਦਾ ਹੈ? ਕਿਹੜੀ ਕਿਰਿਆ ਵਿਅਕਤੀ ਦੀਆਂ ਕਦਰਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਨਾਲ ਮੇਲ ਖਾਏਗੀ? ਇਹ ਫ਼ਰਕ ਭਾਵਨਾ ਦੀ ਕਦਰ ਕਰਦਿਆਂ ਹਰ ਤੁਰੰਤ ਚਾਹ ਨੂੰ ਹੁਕਮ ਬਣਾਉਣ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਤਰਕੀਬ ਤੋਂ ਅੱਗੇ ਪੜ੍ਹੋ",
+            "body": [
+              "NIMH ਦੀ ਸਵੈ-ਸੰਭਾਲ ਅਤੇ BPD ਇਲਾਜ ਦੀ ਜਾਣਕਾਰੀ ਪੜ੍ਹੋ। ਰੋਜ਼ਾਨਾ ਦਾ ਇੱਕ ਸਹਾਰਾ ਅਤੇ ਪੇਸ਼ਾਵਰ ਦੇਖਭਾਲ ਦਾ ਇੱਕ ਹਿੱਸਾ ਪਛਾਣੋ। ਜੇ ਭਾਵਨਾਤਮਕ ਤਕਲੀਫ਼ ਵਾਰ-ਵਾਰ ਕੰਮ, ਰਿਸ਼ਤੇ ਜਾਂ ਸੁਰੱਖਿਆ ਖਰਾਬ ਕਰੇ ਤਾਂ ਹੋਰ ਕੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ? ਸੁਧਾਰ ਸਿਰਫ਼ ਪਲ ਦੀ ਭਾਵਨਾ ਨਹੀਂ, ਕੰਮਕਾਜ ਨਾਲ ਵੀ ਵੇਖਿਆ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: Before answering a sharp message, a person notices anger and an urge to retaliate. They put the phone down briefly, then ask one clear question about what was meant.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਤਿੱਖੇ ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਵਿਅਕਤੀ ਗੁੱਸਾ ਅਤੇ ਵਾਪਸ ਚੋਟ ਮਾਰਨ ਦੀ ਇੱਛਾ ਪਛਾਣਦਾ ਹੈ। ਕੁਝ ਵੇਲੇ ਫ਼ੋਨ ਰੱਖਦਾ ਹੈ ਅਤੇ ਫਿਰ ਮਤਲਬ ਸਮਝਣ ਲਈ ਇੱਕ ਸਪਸ਼ਟ ਸਵਾਲ ਪੁੱਛਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Optionally complete: I notice this feeling; I want to do this; the response I choose is this. A practical boundary or asking for help can be a chosen response."
+        ],
+        "pa": [
+          "ਚਾਹੋ ਤਾਂ ਪੂਰਾ ਕਰੋ: ਮੈਨੂੰ ਇਹ ਭਾਵਨਾ ਹੈ; ਮੇਰਾ ਜੀ ਇਹ ਕਰਨ ਨੂੰ ਕਰਦਾ ਹੈ; ਮੈਂ ਇਹ ਜਵਾਬ ਚੁਣਦਾ ਹਾਂ। ਹੱਦ ਦੱਸਣਾ ਜਾਂ ਮਦਦ ਮੰਗਣਾ ਵੀ ਚੁਣਿਆ ਜਵਾਬ ਹੋ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "This reflection does not treat severe dysregulation. Pause if inward attention increases distress; seek professional help for persistent disruption or safety concerns.",
+        "pa": "ਇਹ ਚਿੰਤਨ ਗੰਭੀਰ ਭਾਵਨਾਤਮਕ ਬੇਕਾਬੂਪਣ ਦਾ ਇਲਾਜ ਨਹੀਂ। ਅੰਦਰ ਧਿਆਨ ਦੇਣ ਨਾਲ ਤਕਲੀਫ਼ ਵਧੇ ਤਾਂ ਰੁਕੋ; ਲਗਾਤਾਰ ਰੁਕਾਵਟ ਜਾਂ ਸੁਰੱਖਿਆ ਦੀ ਚਿੰਤਾ ਲਈ ਪੇਸ਼ਾਵਰ ਮਦਦ ਲਵੋ।"
+      },
+      "sources": [
+        "c-nimh-selfcare",
+        "c-nimh-bpd"
+      ],
+      "related": [
+        "therapy-approaches",
+        "theme-anger-resentment",
+        "safety-grounding"
+      ]
+    },
+    {
+      "id": "ego-defenses",
+      "section": "mind",
+      "title": {
+        "en": "Ego, defenses and coping",
+        "pa": "ਈਗੋ, ਮਨ ਦੇ ਬਚਾਅ ਦੇ ਢੰਗ ਅਤੇ ਸਿੱਝਣਾ"
+      },
+      "summary": {
+        "en": "A vocabulary for reflection, with clear limits on interpreting hidden motives.",
+        "pa": "ਆਪਣੇ ਬਾਰੇ ਸੋਚਣ ਲਈ ਸ਼ਬਦਾਵਲੀ ਅਤੇ ਲੁਕੇ ਮਨੋਰਥਾਂ ਬਾਰੇ ਅਨੁਮਾਨ ਦੀਆਂ ਹੱਦਾਂ।"
+      },
+      "tags": [
+        "ego",
+        "defenses",
+        "denial",
+        "rationalization",
+        "projection"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "In psychoanalytic theory, ego includes functions such as dealing with reality and competing demands. Defenses describe ways of reducing inner conflict or painful feelings, often outside awareness. These are conceptual models; an everyday disagreement does not reveal someone's unconscious motives."
+        ],
+        "pa": [
+          "ਮਨੋਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਸਿਧਾਂਤ ਵਿੱਚ ਈਗੋ ਹਕੀਕਤ ਅਤੇ ਵੱਖ ਮੰਗਾਂ ਨਾਲ ਨਿਭਣ ਵਰਗੇ ਕੰਮ ਵੀ ਕਰਦਾ ਹੈ। ਬਚਾਅ ਦੇ ਢੰਗ ਅੰਦਰਲੀ ਖਿੱਚ ਜਾਂ ਦੁਖਦਾਈ ਭਾਵਨਾ ਘਟਾਉਣ ਦੇ ਤਰੀਕੇ ਦੱਸਦੇ ਹਨ, ਅਕਸਰ ਬਿਨਾਂ ਸੂਝ ਦੇ। ਇਹ ਧਾਰਨਾਤਮਕ ਮਾਡਲ ਹਨ; ਆਮ ਅਸਹਿਮਤੀ ਕਿਸੇ ਦੇ ਅਚੇਤ ਮਨੋਰਥ ਨਹੀਂ ਖੋਲ੍ਹਦੀ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Changing the account",
+            "body": [
+              "Denial rejects an unwelcome reality; minimization makes its significance smaller. Rationalization supplies a plausible justification that may hide a difficult motive. Intellectualization stays with abstract explanation while feeling remains distant. Projection attributes aspects of oneself to someone else. These descriptions invite cautious questions, not accusations."
+            ]
+          },
+          {
+            "heading": "Redirecting or dividing experience",
+            "body": [
+              "Displacement redirects an emotional reaction. Reaction formation expresses the opposite of an unacceptable impulse in psychoanalytic theory. Splitting describes difficulty holding mixed qualities together, producing all-good or all-bad views. Repression is a theoretical unconscious exclusion, distinct from consciously choosing to postpone a thought. It does not establish that a missing memory exists."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਗੱਲ ਦੀ ਵਿਆਖਿਆ ਬਦਲਣਾ",
+            "body": [
+              "ਇਨਕਾਰ ਅਣਚਾਹੀ ਹਕੀਕਤ ਨੂੰ ਰੱਦ ਕਰਦਾ ਹੈ; ਮਿਨਿਮਾਈਜ਼ੇਸ਼ਨ ਉਸ ਦੀ ਅਹਿਮੀਅਤ ਘੱਟ ਕਰਦੀ ਹੈ। ਰੈਸ਼ਨਲਾਈਜ਼ੇਸ਼ਨ ਠੀਕ ਲੱਗਦਾ ਕਾਰਨ ਦਿੰਦੀ ਹੈ ਜੋ ਔਖੇ ਮਨੋਰਥ ਨੂੰ ਓਹਲੇ ਕਰ ਸਕਦਾ ਹੈ। ਇੰਟੈਲੈਕਚੁਅਲਾਈਜ਼ੇਸ਼ਨ ਵਿੱਚ ਗੱਲ ਸਿਧਾਂਤਕ ਰਹਿੰਦੀ ਹੈ, ਭਾਵਨਾ ਦੂਰ। ਪ੍ਰੋਜੈਕਸ਼ਨ ਵਿੱਚ ਆਪਣੀ ਕੋਈ ਗੱਲ ਦੂਜੇ ਨਾਲ ਜੋੜੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਸਾਵਧਾਨ ਸਵਾਲਾਂ ਲਈ ਹਨ, ਦੋਸ਼ ਲਾਉਣ ਲਈ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਅਨੁਭਵ ਦਾ ਰੁਖ ਬਦਲਣਾ ਜਾਂ ਵੰਡਣਾ",
+            "body": [
+              "ਡਿਸਪਲੇਸਮੈਂਟ ਭਾਵਨਾਤਮਕ ਪ੍ਰਤੀਕਿਰਿਆ ਦਾ ਰੁਖ ਹੋਰ ਪਾਸੇ ਕਰਦੀ ਹੈ। ਸਿਧਾਂਤ ਅਨੁਸਾਰ ਰਿਐਕਸ਼ਨ ਫਾਰਮੇਸ਼ਨ ਅਣਮੰਨੀ ਇੱਛਾ ਦੇ ਉਲਟ ਪ੍ਰਗਟਾਵਾ ਹੈ। ਸਪਲਿਟਿੰਗ ਵਿੱਚ ਮਿਲੇ-ਜੁਲੇ ਗੁਣ ਇਕੱਠੇ ਰੱਖਣ ਔਖੇ ਹੋਣ ਕਾਰਨ ਸਭ ਚੰਗਾ ਜਾਂ ਸਭ ਮਾੜਾ ਦਿਸਦਾ ਹੈ। ਰਿਪ੍ਰੈਸ਼ਨ ਅਚੇਤ ਤੌਰ ਉੱਤੇ ਬਾਹਰ ਰੱਖਣ ਦੀ ਧਾਰਨਾ ਹੈ, ਜਾਣਬੁੱਝ ਕੇ ਗੱਲ ਟਾਲਣ ਤੋਂ ਵੱਖ। ਇਹ ਕਿਸੇ ਗੁੰਮ ਯਾਦ ਦੇ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Protection and cost",
+            "body": [
+              "Sublimation describes channeling impulses into acceptable activity; humor may provide distance from difficulty. Ask about a response's purpose, flexibility and consequences rather than ranking a person as mature or immature. Even a usually helpful response can prevent a needed conversation when it becomes the only option."
+            ]
+          },
+          {
+            "heading": "Keep frameworks distinct",
+            "body": [
+              "Compare the dictionary entries for ego, rationalization and repression. Which statements define a theory, and which would require evidence about an individual? Jung's ego and Gurbani's haumai require their own contexts. Shared vocabulary alone cannot make their meanings identical."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬਚਾਅ ਅਤੇ ਕੀਮਤ",
+            "body": [
+              "ਸਬਲੀਮੇਸ਼ਨ ਇੱਛਾਵਾਂ ਨੂੰ ਮੰਨਣਯੋਗ ਕੰਮ ਵੱਲ ਮੋੜਨ ਦੀ ਧਾਰਨਾ ਹੈ; ਹਾਸਾ ਔਖੀ ਗੱਲ ਤੋਂ ਕੁਝ ਫ਼ਾਸਲਾ ਦੇ ਸਕਦਾ ਹੈ। ਵਿਅਕਤੀ ਨੂੰ ਪੱਕਾ ਜਾਂ ਕੱਚਾ ਆਖਣ ਦੀ ਥਾਂ ਪ੍ਰਤੀਕਿਰਿਆ ਦਾ ਮਕਸਦ, ਲਚਕ ਅਤੇ ਨਤੀਜਾ ਵੇਖੋ। ਆਮ ਤੌਰ ਉੱਤੇ ਮਦਦਗਾਰ ਢੰਗ ਵੀ, ਜੇ ਇਕੱਲਾ ਰਸਤਾ ਬਣ ਜਾਵੇ, ਜ਼ਰੂਰੀ ਗੱਲਬਾਤ ਰੋਕ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਮਾਡਲਾਂ ਦਾ ਫ਼ਰਕ ਰੱਖੋ",
+            "body": [
+              "ਈਗੋ, ਰੈਸ਼ਨਲਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਰਿਪ੍ਰੈਸ਼ਨ ਦੇ ਕੋਸ਼ੀ ਅਰਥ ਮਿਲਾਓ। ਕਿਹੜੀ ਗੱਲ ਸਿਧਾਂਤ ਸਮਝਾਉਂਦੀ ਹੈ ਅਤੇ ਕਿਹੜੀ ਲਈ ਵਿਅਕਤੀ ਬਾਰੇ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ? ਯੁੰਗ ਦਾ ਈਗੋ ਅਤੇ ਗੁਰਬਾਣੀ ਦੀ ਹਉਮੈ ਆਪਣੇ ਸੰਦਰਭ ਮੰਗਦੇ ਹਨ। ਮਿਲਦਾ ਸ਼ਬਦ ਅਰਥਾਂ ਨੂੰ ਇਕੋ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: Someone explains a missed promise with a long discussion of human memory. The useful question may be, “What happened, and what repair is needed?” It is unnecessary to diagnose intellectualization.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਕੋਈ ਭੁੱਲੇ ਵਾਅਦੇ ਲਈ ਮਨੁੱਖੀ ਯਾਦ ਬਾਰੇ ਲੰਮੀ ਗੱਲ ਕਰਦਾ ਹੈ। ਲਾਭਕਾਰੀ ਸਵਾਲ ਹੋ ਸਕਦਾ ਹੈ, “ਕੀ ਹੋਇਆ ਅਤੇ ਹੁਣ ਕੀ ਠੀਕ ਕਰਨਾ ਹੈ?” ਇੰਟੈਲੈਕਚੁਅਲਾਈਜ਼ੇਸ਼ਨ ਦਾ ਨਿਦਾਨ ਲਾਉਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Reflect on one mild defensive moment: what feeling might have been difficult, and what honest response remains possible? Leave room for more than one explanation."
+        ],
+        "pa": [
+          "ਹਲਕੇ ਬਚਾਅ ਵਾਲੇ ਇੱਕ ਪਲ ਉੱਤੇ ਸੋਚੋ: ਕਿਹੜੀ ਭਾਵਨਾ ਔਖੀ ਹੋ ਸਕਦੀ ਸੀ ਅਤੇ ਹੁਣ ਕਿਹੜਾ ਸੱਚਾ ਜਵਾਬ ਸੰਭਵ ਹੈ? ਇੱਕ ਤੋਂ ਵੱਧ ਵਿਆਖਿਆ ਲਈ ਥਾਂ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is theoretical education, not a motive detector or memory-recovery method. No defense label establishes a diagnosis.",
+        "pa": "ਇਹ ਸਿਧਾਂਤਕ ਸਿੱਖਿਆ ਹੈ, ਮਨੋਰਥ ਪਛਾਣਨ ਜਾਂ ਯਾਦਾਂ ਖੋਜਣ ਦਾ ਢੰਗ ਨਹੀਂ। ਬਚਾਅ ਦਾ ਕੋਈ ਲੇਬਲ ਨਿਦਾਨ ਸਥਾਪਤ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "sources": [
+        "c-apa-ego",
+        "c-apa-defenses",
+        "c-apa-rationalization",
+        "c-apa-intellectualization",
+        "c-apa-projection",
+        "c-apa-reaction-formation",
+        "c-apa-repression",
+        "c-apa-splitting",
+        "c-apa-sublimation"
+      ],
+      "related": [
+        "theme-defensiveness",
+        "author-carl-jung",
+        "aa-04"
+      ]
+    },
+    {
+      "id": "therapy-approaches",
+      "section": "mind",
+      "title": {
+        "en": "A map of therapy approaches",
+        "pa": "ਥੈਰਪੀ ਦੇ ਵੱਖ ਢੰਗਾਂ ਦਾ ਨਕਸ਼ਾ"
+      },
+      "summary": {
+        "en": "What different therapies focus on, and how to ask about their fit.",
+        "pa": "ਵੱਖ ਥੈਰਪੀਆਂ ਕਿਸ ਉੱਤੇ ਕੰਮ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਢੁੱਕਵਾਂਪਣ ਕਿਵੇਂ ਪੁੱਛਣਾ ਹੈ।"
+      },
+      "tags": [
+        "therapy",
+        "CBT",
+        "DBT",
+        "ACT",
+        "mentalization",
+        "schema",
+        "psychodynamic"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A therapy name describes an approach, not a universal promise. The useful questions are: for which difficulty, with which evidence, delivered by whom and with what goal? Reading about a skill is different from receiving a complete course of treatment."
+        ],
+        "pa": [
+          "ਥੈਰਪੀ ਦਾ ਨਾਮ ਇੱਕ ਢੰਗ ਦੱਸਦਾ ਹੈ, ਹਰ ਕਿਸੇ ਲਈ ਵਾਅਦਾ ਨਹੀਂ। ਪੁੱਛੋ: ਕਿਹੜੀ ਮੁਸ਼ਕਲ ਲਈ, ਕਿਹੜੇ ਸਬੂਤ ਨਾਲ, ਕੌਣ ਦੇਵੇਗਾ ਅਤੇ ਟੀਚਾ ਕੀ ਹੈ? ਹੁਨਰ ਬਾਰੇ ਪੜ੍ਹਨਾ ਪੂਰਾ ਇਲਾਜ ਲੈਣ ਤੋਂ ਵੱਖ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Thoughts and actions",
+            "body": [
+              "CBT examines interactions among thoughts, emotions and behavior. Behavioral activation works on patterns of activity and withdrawal, particularly in depression. Exposure approaches involve planned learning around feared experiences; ERP for OCD includes response prevention. These are structured treatments, not instructions to overwhelm yourself."
+            ]
+          },
+          {
+            "heading": "Emotion, acceptance and change",
+            "body": [
+              "DBT combines acceptance and change with skills and a structured treatment relationship. ACT emphasizes psychological flexibility and action connected to chosen values. Motivational interviewing explores ambivalence collaboratively; motivational enhancement uses these principles in focused change work. Their purposes overlap without making them interchangeable."
+            ]
+          },
+          {
+            "heading": "Relationships and recurring patterns",
+            "body": [
+              "Interpersonal therapy addresses relational difficulties, losses and role changes. Psychodynamic approaches explore recurring emotional and relational patterns. Schema therapy works with enduring themes and coping patterns; mentalization-based treatment examines understanding of mental states; transference-focused psychotherapy uses patterns emerging within the therapeutic relationship. Evidence must be tied to the condition studied."
+            ]
+          },
+          {
+            "heading": "Trauma and the wider care setting",
+            "body": [
+              "CPT, prolonged exposure and EMDR are recommended trauma-focused PTSD treatments in VA/DoD guidance. Supportive therapy, group work, couples or family work can serve different goals. Medication and medical care may also be appropriate; choosing a talking therapy does not settle every care need."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਚਾਰ ਅਤੇ ਕਿਰਿਆਵਾਂ",
+            "body": [
+              "CBT ਵਿਚਾਰ, ਭਾਵਨਾ ਅਤੇ ਵਰਤਾਰੇ ਦੇ ਸੰਬੰਧ ਵੇਖਦੀ ਹੈ। ਬਿਹੇਵਿਅਰਲ ਐਕਟੀਵੇਸ਼ਨ ਸਰਗਰਮੀ ਅਤੇ ਪਿੱਛੇ ਹਟਣ ਉੱਤੇ ਕੰਮ ਕਰਦੀ ਹੈ, ਖਾਸ ਕਰਕੇ ਡਿਪ੍ਰੈਸ਼ਨ ਵਿੱਚ। ਐਕਸਪੋਜ਼ਰ ਵਿੱਚ ਡਰ ਨਾਲ ਜੁੜੇ ਅਨੁਭਵਾਂ ਬਾਰੇ ਯੋਜਨਾਬੱਧ ਸਿੱਖਣਾ ਹੁੰਦਾ ਹੈ; OCD ਦੀ ERP ਵਿੱਚ ਰਿਸਪਾਂਸ ਪ੍ਰਿਵੈਂਸ਼ਨ ਵੀ ਹੁੰਦੀ ਹੈ। ਇਹ ਵਿਵਸਥਿਤ ਇਲਾਜ ਹਨ, ਆਪਣੇ ਆਪ ਨੂੰ ਬਹੁਤ ਤਕਲੀਫ਼ ਦੇਣ ਦੀਆਂ ਹਦਾਇਤਾਂ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਭਾਵਨਾ, ਸਵੀਕਾਰਤਾ ਅਤੇ ਬਦਲਾਅ",
+            "body": [
+              "DBT ਸਵੀਕਾਰਤਾ ਅਤੇ ਬਦਲਾਅ ਨੂੰ ਹੁਨਰਾਂ ਅਤੇ ਵਿਵਸਥਿਤ ਇਲਾਜੀ ਰਿਸ਼ਤੇ ਨਾਲ ਜੋੜਦੀ ਹੈ। ACT ਲਚਕੀਲੇ ਮਨ ਅਤੇ ਚੁਣੀਆਂ ਕਦਰਾਂ ਅਨੁਸਾਰ ਕੰਮ ਉੱਤੇ ਧਿਆਨ ਦਿੰਦੀ ਹੈ। ਮੋਟੀਵੇਸ਼ਨਲ ਇੰਟਰਵਿਊਇੰਗ ਦੁਵਿਧਾ ਨੂੰ ਮਿਲ ਕੇ ਸਮਝਦੀ ਹੈ; ਮੋਟੀਵੇਸ਼ਨਲ ਐਨਹਾਂਸਮੈਂਟ ਇਹ ਅਸੂਲ ਕੇਂਦ੍ਰਿਤ ਬਦਲਾਅ ਲਈ ਵਰਤਦੀ ਹੈ। ਮਕਸਦ ਕੁਝ ਮਿਲ ਸਕਦੇ ਹਨ ਪਰ ਢੰਗ ਇੱਕੋ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਰਿਸ਼ਤੇ ਅਤੇ ਦੁਹਰਾਉਂਦੇ ਨਮੂਨੇ",
+            "body": [
+              "ਇੰਟਰਪਰਸਨਲ ਥੈਰਪੀ ਰਿਸ਼ਤਿਆਂ, ਵਿਛੋੜਿਆਂ ਅਤੇ ਭੂਮਿਕਾ ਬਦਲਣ ਨਾਲ ਜੁੜੀਆਂ ਮੁਸ਼ਕਲਾਂ ਉੱਤੇ ਕੰਮ ਕਰਦੀ ਹੈ। ਸਾਈਕੋਡਾਇਨੈਮਿਕ ਢੰਗ ਦੁਹਰਾਉਂਦੇ ਭਾਵਨਾਤਮਕ ਤੇ ਰਿਸ਼ਤਾਕਾਰ ਨਮੂਨੇ ਵੇਖਦੇ ਹਨ। ਸਕੀਮਾ ਥੈਰਪੀ ਪੁਰਾਣੇ ਵਿਸ਼ਿਆਂ ਅਤੇ ਸਿੱਝਣ ਦੇ ਢੰਗਾਂ ਨਾਲ ਕੰਮ ਕਰਦੀ ਹੈ; ਮੈਨਟਲਾਈਜ਼ੇਸ਼ਨ-ਅਧਾਰਿਤ ਇਲਾਜ ਮਨ ਦੀਆਂ ਹਾਲਤਾਂ ਨੂੰ ਸਮਝਣ ਨਾਲ; ਟ੍ਰਾਂਸਫਰੈਂਸ-ਫੋਕਸਡ ਥੈਰਪੀ ਇਲਾਜੀ ਰਿਸ਼ਤੇ ਵਿੱਚ ਉੱਭਰਦੇ ਨਮੂਨਿਆਂ ਨਾਲ। ਸਬੂਤ ਉਸ ਹਾਲਤ ਨਾਲ ਜੋੜੋ ਜਿਸ ਉੱਤੇ ਖੋਜ ਹੋਈ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਟਰਾਮਾ ਅਤੇ ਪੂਰੀ ਦੇਖਭਾਲ",
+            "body": [
+              "VA/DoD ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ CPT, ਪ੍ਰੋਲਾਂਗਡ ਐਕਸਪੋਜ਼ਰ ਅਤੇ EMDR ਨੂੰ PTSD ਦੇ ਟਰਾਮਾ-ਕੇਂਦ੍ਰਿਤ ਇਲਾਜਾਂ ਵਿੱਚ ਸਿਫ਼ਾਰਸ਼ ਕਰਦੇ ਹਨ। ਸਹਾਇਕ ਥੈਰਪੀ, ਸਮੂਹ, ਜੋੜੇ ਜਾਂ ਪਰਿਵਾਰ ਨਾਲ ਕੰਮ ਦੇ ਵੱਖ ਟੀਚੇ ਹੋ ਸਕਦੇ ਹਨ। ਦਵਾਈ ਅਤੇ ਸਰੀਰਕ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਵੀ ਢੁੱਕਵੀਂ ਹੋ ਸਕਦੀ ਹੈ; ਗੱਲਬਾਤ ਵਾਲੀ ਥੈਰਪੀ ਚੁਣਨ ਨਾਲ ਹਰ ਲੋੜ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ ਹੁੰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare a question, not a brand",
+            "body": [
+              "Take an invented problem such as avoiding necessary conversations. Ask how a therapist would explain the proposed method, establish a goal and check progress. A familiar label is less informative than a clear explanation of the work and its limits."
+            ]
+          },
+          {
+            "heading": "Read the indication",
+            "body": [
+              "Choose one linked source and identify the condition, intervention and outcome it actually discusses. Notice that describing a theory is different from showing a treatment benefit. Ask what training, adaptation and follow-up a real course would require."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਾਮ ਨਹੀਂ, ਸਵਾਲ ਦੀ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "ਜ਼ਰੂਰੀ ਗੱਲਾਂ ਟਾਲਣ ਦੀ ਕਾਲਪਨਿਕ ਮੁਸ਼ਕਲ ਲਓ। ਪੁੱਛੋ ਕਿ ਥੈਰਪਿਸਟ ਢੰਗ ਕਿਵੇਂ ਸਮਝਾਏਗਾ, ਟੀਚਾ ਕਿਵੇਂ ਬਣਾਏਗਾ ਅਤੇ ਤਰੱਕੀ ਕਿਵੇਂ ਵੇਖੇਗਾ। ਜਾਣਿਆ ਨਾਮ ਕੰਮ ਅਤੇ ਹੱਦਾਂ ਦੀ ਸਪਸ਼ਟ ਵਿਆਖਿਆ ਤੋਂ ਘੱਟ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਖਾਸ ਵਰਤੋਂ ਪੜ੍ਹੋ",
+            "body": [
+              "ਇੱਕ ਸਰੋਤ ਚੁਣ ਕੇ ਉਸ ਵਿੱਚ ਹਾਲਤ, ਇਲਾਜ ਅਤੇ ਨਤੀਜਾ ਪਛਾਣੋ। ਸਿਧਾਂਤ ਸਮਝਾਉਣਾ ਅਤੇ ਇਲਾਜ ਦਾ ਲਾਭ ਦਿਖਾਉਣਾ ਵੱਖ ਹਨ। ਪੁੱਛੋ ਕਿ ਅਸਲ ਇਲਾਜ ਲਈ ਕਿਹੜੀ ਤਾਲੀਮ, ਢਾਲ ਅਤੇ ਫਾਲੋ-ਅੱਪ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A reader asks a therapist, “Why does this approach fit my concern, and what would make us revise the plan?” That is a treatment conversation, not a demand for certainty.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਪਾਠਕ ਥੈਰਪਿਸਟ ਨੂੰ ਪੁੱਛਦਾ ਹੈ, “ਇਹ ਢੰਗ ਮੇਰੀ ਮੁਸ਼ਕਲ ਲਈ ਕਿਉਂ ਢੁੱਕਵਾਂ ਹੈ ਅਤੇ ਯੋਜਨਾ ਕਦੋਂ ਬਦਲਾਂਗੇ?” ਇਹ ਇਲਾਜ ਦੀ ਗੱਲਬਾਤ ਹੈ, ਪੂਰੀ ਯਕੀਨੀ ਗਾਰੰਟੀ ਦੀ ਮੰਗ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Write two questions you would want answered before starting therapy: one about the work and one about how progress will be reviewed."
+        ],
+        "pa": [
+          "ਥੈਰਪੀ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਸਵਾਲ ਲਿਖੋ: ਇੱਕ ਕੰਮ ਦੇ ਢੰਗ ਬਾਰੇ ਅਤੇ ਦੂਜਾ ਤਰੱਕੀ ਦੀ ਸਮੀਖਿਆ ਬਾਰੇ।"
+        ]
+      },
+      "limits": {
+        "en": "This map cannot recommend a treatment for an individual. It contains no exposure, EMDR, medication or full-therapy protocol.",
+        "pa": "ਇਹ ਨਕਸ਼ਾ ਵਿਅਕਤੀ ਲਈ ਇਲਾਜ ਨਹੀਂ ਚੁਣ ਸਕਦਾ। ਇਸ ਵਿੱਚ ਐਕਸਪੋਜ਼ਰ, EMDR, ਦਵਾਈ ਜਾਂ ਪੂਰੀ ਥੈਰਪੀ ਦਾ ਪ੍ਰੋਟੋਕੋਲ ਨਹੀਂ।"
+      },
+      "sources": [
+        "c-nimh-therapy",
+        "c-nice-depression",
+        "c-nimh-ocd",
+        "c-nimh-bpd",
+        "c-act",
+        "c-niaaa-care",
+        "c-apa-bpd-guideline",
+        "c-va-ptsd"
+      ],
+      "related": [
+        "clinical-psychology",
+        "mental-health-atlas",
+        "book-motivational-interviewing",
+        "author-marsha-linehan",
+        "trauma-treatment"
+      ]
+    },
+    {
+      "id": "mental-health-atlas",
+      "section": "mind",
+      "title": {
+        "en": "Mental health conditions: an orientation",
+        "pa": "ਮਾਨਸਿਕ ਸਿਹਤ ਦੀਆਂ ਹਾਲਤਾਂ ਨਾਲ ਜਾਣ-ਪਛਾਣ"
+      },
+      "summary": {
+        "en": "A broad guide to distinct conditions, their overlap and routes to care.",
+        "pa": "ਵੱਖ ਹਾਲਤਾਂ, ਆਪਸੀ ਮਿਲਾਪ ਅਤੇ ਮਦਦ ਦੇ ਰਸਤੇ ਦੀ ਮੁੱਢਲੀ ਜਾਣਕਾਰੀ।"
+      },
+      "tags": [
+        "conditions",
+        "depression",
+        "anxiety",
+        "OCD",
+        "bipolar",
+        "ADHD",
+        "autism",
+        "psychosis"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Mental health conditions describe different patterns of experience and functioning. Shared symptoms do not make conditions identical. This atlas gives starting points for learning; no reader needs to assign a label before asking for help."
+        ],
+        "pa": [
+          "ਮਾਨਸਿਕ ਸਿਹਤ ਦੀਆਂ ਹਾਲਤਾਂ ਅਨੁਭਵ ਅਤੇ ਕੰਮਕਾਜ ਦੇ ਵੱਖ ਨਮੂਨੇ ਦੱਸਦੀਆਂ ਹਨ। ਮਿਲਦੇ ਲੱਛਣ ਹਾਲਤਾਂ ਨੂੰ ਇੱਕੋ ਨਹੀਂ ਬਣਾਉਂਦੇ। ਇਹ ਨਕਸ਼ਾ ਸਿੱਖਣ ਦੀ ਸ਼ੁਰੂਆਤ ਹੈ; ਮਦਦ ਮੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ ਲਈ ਲੇਬਲ ਚੁਣਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Depression, anxiety and OCD",
+            "body": [
+              "Depression can involve persistent low mood or reduced interest with other changes in energy, sleep or thinking. Anxiety disorders involve fear or worry that causes substantial distress or limitation. OCD involves intrusive obsessions, compulsive responses or both; it is not simply enjoying tidiness or being conscientious."
+            ]
+          },
+          {
+            "heading": "Trauma-related conditions and bipolar disorder",
+            "body": [
+              "PTSD follows qualifying traumatic exposure and includes characteristic re-experiencing, avoidance and threat-related difficulties. ICD-11 complex PTSD includes additional persistent problems involving emotion regulation, self-concept and relationships. Bipolar disorder involves episodes with marked mood and energy changes, including mania or hypomania; everyday emotional shifts are insufficient to establish it."
+            ]
+          },
+          {
+            "heading": "Substance use and eating disorders",
+            "body": [
+              "Substance use disorders involve patterns such as impaired control and continued use despite harm; care may combine medical treatment, psychological work and support. Eating disorders include restrictive, binge-related and other patterns. They can occur across body sizes and need attention to physical as well as psychological health."
+            ]
+          },
+          {
+            "heading": "Psychosis and neurodevelopment",
+            "body": [
+              "Psychotic conditions may involve experiences such as hallucinations, delusions or disorganized thinking; assessment considers medical, substance-related and mood causes. ADHD and autism are neurodevelopmental conditions with differing strengths and support needs. Developmental history matters. They are not personality disorders, evidence of poor character or simple failures of effort."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਡਿਪ੍ਰੈਸ਼ਨ, ਐਂਜ਼ਾਇਟੀ ਅਤੇ OCD",
+            "body": [
+              "ਡਿਪ੍ਰੈਸ਼ਨ ਵਿੱਚ ਲਗਾਤਾਰ ਨੀਵੀਂ ਮਨੋਦਸ਼ਾ ਜਾਂ ਰੁਚੀ ਘਟਣ ਨਾਲ ਊਰਜਾ, ਨੀਂਦ ਜਾਂ ਸੋਚ ਬਦਲ ਸਕਦੀ ਹੈ। ਐਂਜ਼ਾਇਟੀ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਵਿੱਚ ਡਰ ਜਾਂ ਚਿੰਤਾ ਵੱਡੀ ਤਕਲੀਫ਼ ਜਾਂ ਰੁਕਾਵਟ ਪੈਦਾ ਕਰਦੀ ਹੈ। OCD ਵਿੱਚ ਘੁਸ ਆਉਂਦੇ ਅਣਚਾਹੇ ਵਿਚਾਰ, ਮਜਬੂਰੀ ਵਾਲੇ ਜਵਾਬ ਜਾਂ ਦੋਵੇਂ ਹੁੰਦੇ ਹਨ; ਇਹ ਸਿਰਫ਼ ਸਫ਼ਾਈ ਪਸੰਦ ਹੋਣਾ ਜਾਂ ਜ਼ਿੰਮੇਵਾਰ ਹੋਣਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਟਰਾਮਾ ਨਾਲ ਜੁੜੀਆਂ ਹਾਲਤਾਂ ਅਤੇ ਬਾਈਪੋਲਰ",
+            "body": [
+              "PTSD ਲਈ ਖਾਸ ਕਿਸਮ ਦੇ ਟਰਾਮੇ ਦਾ ਅਨੁਭਵ ਅਤੇ ਮੁੜ ਜੀਉਣ, ਬਚਣ ਤੇ ਖ਼ਤਰੇ ਨਾਲ ਜੁੜੀਆਂ ਮੁਸ਼ਕਲਾਂ ਦਾ ਨਮੂਨਾ ਹੁੰਦਾ ਹੈ। ICD-11 ਦੇ ਕੰਪਲੈਕਸ PTSD ਵਿੱਚ ਭਾਵਨਾ ਸੰਭਾਲਣ, ਆਪਣੇ ਬਾਰੇ ਧਾਰਨਾ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਹੋਰ ਲਗਾਤਾਰ ਮੁਸ਼ਕਲਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਬਾਈਪੋਲਰ ਵਿੱਚ ਮਨੋਦਸ਼ਾ ਅਤੇ ਊਰਜਾ ਦੇ ਵੱਡੇ ਦੌਰਵਾਰ ਬਦਲਾਅ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਮੇਨੀਆ ਜਾਂ ਹਾਈਪੋਮੇਨੀਆ ਸ਼ਾਮਲ ਹਨ, ਹੁੰਦੇ ਹਨ; ਰੋਜ਼ਾਨਾ ਦੀ ਭਾਵਨਾ ਬਦਲਣ ਨਾਲ ਇਹ ਨਿਦਾਨ ਨਹੀਂ ਬਣਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਪਦਾਰਥਾਂ ਦੀ ਵਰਤੋਂ ਅਤੇ ਖਾਣ-ਪੀਣ ਦੀਆਂ ਬਿਮਾਰੀਆਂ",
+            "body": [
+              "ਪਦਾਰਥ-ਵਰਤੋਂ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਵਿੱਚ ਕੰਟਰੋਲ ਘਟਣਾ ਅਤੇ ਨੁਕਸਾਨ ਦੇ ਬਾਵਜੂਦ ਵਰਤੋਂ ਜਾਰੀ ਰਹਿਣਾ ਵਰਗੇ ਨਮੂਨੇ ਹੋ ਸਕਦੇ ਹਨ; ਦੇਖਭਾਲ ਵਿੱਚ ਡਾਕਟਰੀ ਇਲਾਜ, ਮਨੋਵਿਗਿਆਨਕ ਕੰਮ ਅਤੇ ਸਹਾਰਾ ਮਿਲ ਸਕਦੇ ਹਨ। ਖਾਣ-ਪੀਣ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਵਿੱਚ ਬਹੁਤ ਰੋਕ, ਬਿੰਜ ਨਾਲ ਜੁੜੇ ਅਤੇ ਹੋਰ ਨਮੂਨੇ ਹਨ। ਇਹ ਵੱਖ ਸਰੀਰਕ ਆਕਾਰਾਂ ਵਾਲਿਆਂ ਨੂੰ ਹੋ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਸਰੀਰਕ ਤੇ ਮਾਨਸਿਕ ਦੋਹੀਂ ਸਿਹਤ ਵੱਲ ਧਿਆਨ ਮੰਗਦੀਆਂ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਈਕੋਸਿਸ ਅਤੇ ਨਿਊਰੋਡਿਵੈਲਪਮੈਂਟ",
+            "body": [
+              "ਸਾਈਕੋਟਿਕ ਹਾਲਤਾਂ ਵਿੱਚ ਹੋਰਾਂ ਨੂੰ ਨਾ ਸੁਣਾਈ ਜਾਂ ਨਾ ਦਿਸਣ ਵਾਲੇ ਅਨੁਭਵ, ਪੱਕੇ ਗਲਤ ਵਿਸ਼ਵਾਸ ਜਾਂ ਬੇਤਰਤੀਬ ਸੋਚ ਹੋ ਸਕਦੀ ਹੈ; ਮੁਲਾਂਕਣ ਸਰੀਰਕ, ਪਦਾਰਥ ਅਤੇ ਮਨੋਦਸ਼ਾ ਦੇ ਕਾਰਨ ਵੀ ਵੇਖਦਾ ਹੈ। ADHD ਅਤੇ ਔਟਿਜ਼ਮ ਦਿਮਾਗੀ ਵਿਕਾਸ ਨਾਲ ਜੁੜੀਆਂ ਹਾਲਤਾਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਤਾਕਤਾਂ ਅਤੇ ਮਦਦ ਦੀਆਂ ਲੋੜਾਂ ਵੱਖ ਹੁੰਦੀਆਂ ਹਨ। ਵਿਕਾਸ ਦਾ ਇਤਿਹਾਸ ਜ਼ਰੂਰੀ ਹੈ। ਇਹ ਸ਼ਖ਼ਸੀਅਤ ਦੀਆਂ ਬਿਮਾਰੀਆਂ, ਮਾੜੇ ਚਰਿੱਤਰ ਜਾਂ ਸਿਰਫ਼ ਘੱਟ ਕੋਸ਼ਿਸ਼ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read one difference deeply",
+            "body": [
+              "Choose two topics with an overlapping feature, such as concentration problems. In their official sources, compare onset, course and impact. Write what information is still missing rather than deciding which diagnosis fits a person you know."
+            ]
+          },
+          {
+            "heading": "Find the care question",
+            "body": [
+              "Ask what kind of assessment or support a topic suggests. Psychological learning can accompany medical treatment and practical accommodations. If there is immediate danger, severe confusion or inability to meet basic needs, urgent professional care takes priority over completing a lesson."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇੱਕ ਫ਼ਰਕ ਡੂੰਘਾ ਪੜ੍ਹੋ",
+            "body": [
+              "ਧਿਆਨ ਦੀ ਮੁਸ਼ਕਲ ਵਰਗਾ ਮਿਲਦਾ ਲੱਛਣ ਵਾਲੇ ਦੋ ਵਿਸ਼ੇ ਚੁਣੋ। ਅਧਿਕਾਰਤ ਸਰੋਤਾਂ ਵਿੱਚ ਸ਼ੁਰੂਆਤ, ਸਮੇਂ ਨਾਲ ਚਾਲ ਅਤੇ ਅਸਰ ਮਿਲਾਓ। ਜਾਣੇ ਵਿਅਕਤੀ ਲਈ ਨਿਦਾਨ ਚੁਣਨ ਦੀ ਥਾਂ ਲਿਖੋ ਕਿ ਹੋਰ ਕੀ ਜਾਣਨਾ ਬਾਕੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਦੇਖਭਾਲ ਦਾ ਸਵਾਲ ਲੱਭੋ",
+            "body": [
+              "ਪੁੱਛੋ ਕਿ ਵਿਸ਼ਾ ਕਿਹੜੇ ਮੁਲਾਂਕਣ ਜਾਂ ਸਹਾਰੇ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਮਨੋਵਿਗਿਆਨਕ ਸਿੱਖਿਆ ਨਾਲ ਡਾਕਟਰੀ ਇਲਾਜ ਅਤੇ ਕੰਮਕਾਜ ਲਈ ਢੁੱਕਵੇਂ ਪ੍ਰਬੰਧ ਚੱਲ ਸਕਦੇ ਹਨ। ਤੁਰੰਤ ਖ਼ਤਰਾ, ਗੰਭੀਰ ਉਲਝਣ ਜਾਂ ਮੁੱਢਲੀਆਂ ਲੋੜਾਂ ਨਾ ਸੰਭਾਲ ਸਕਣਾ ਹੋਵੇ ਤਾਂ ਪਾਠ ਪੂਰਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਫੌਰੀ ਪੇਸ਼ਾਵਰ ਦੇਖਭਾਲ ਚਾਹੀਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: Two people both avoid gatherings. One describes fear of scrutiny; another describes sensory overload. Similar visible behavior can invite different questions and different support.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਦੋ ਲੋਕ ਇਕੱਠਾਂ ਤੋਂ ਬਚਦੇ ਹਨ। ਇੱਕ ਹੋਰਾਂ ਦੀ ਪਰਖ ਦਾ ਡਰ ਦੱਸਦਾ ਹੈ; ਦੂਜਾ ਆਵਾਜ਼ਾਂ ਅਤੇ ਹੋਰ ਸੰਵੇਦਨਾਵਾਂ ਦਾ ਬਹੁਤ ਬੋਝ। ਇੱਕੋ ਦਿਸਦਾ ਵਰਤਾਰਾ ਵੱਖ ਸਵਾਲ ਅਤੇ ਮਦਦ ਮੰਗ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Pick one topic for further reading and one question to discuss with a qualified professional. Curiosity does not require a self-diagnosis."
+        ],
+        "pa": [
+          "ਹੋਰ ਪੜ੍ਹਨ ਲਈ ਇੱਕ ਵਿਸ਼ਾ ਅਤੇ ਯੋਗ ਪੇਸ਼ਾਵਰ ਨਾਲ ਗੱਲ ਕਰਨ ਲਈ ਇੱਕ ਸਵਾਲ ਚੁਣੋ। ਜਿਗਿਆਸਾ ਲਈ ਆਪਣੇ ਆਪ ਨਿਦਾਨ ਲਾਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This short atlas is not exhaustive and does not provide diagnostic thresholds, a screening score or a personal treatment plan.",
+        "pa": "ਇਹ ਛੋਟਾ ਨਕਸ਼ਾ ਪੂਰਾ ਵਿਸ਼ਵਕੋਸ਼ ਨਹੀਂ ਅਤੇ ਨਿਦਾਨ ਦੇ ਅੰਕ, ਸਕ੍ਰੀਨਿੰਗ ਸਕੋਰ ਜਾਂ ਨਿੱਜੀ ਇਲਾਜ ਯੋਜਨਾ ਨਹੀਂ ਦਿੰਦਾ।"
+      },
+      "sources": [
+        "c-who-disorders",
+        "c-who-cddr",
+        "c-nimh-ocd",
+        "c-nimh-bipolar",
+        "c-niaaa-care",
+        "c-nimh-eating",
+        "c-nimh-adhd",
+        "c-nimh-autism"
+      ],
+      "related": [
+        "assessment-and-diagnosis",
+        "therapy-approaches",
+        "understanding-trauma",
+        "clinical-recovery-care"
+      ]
+    },
+    {
+      "id": "personality-foundations",
+      "section": "personality",
+      "title": {
+        "en": "Personality: traits, patterns and two diagnostic models",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ: ਗੁਣ, ਨਮੂਨੇ ਅਤੇ ਨਿਦਾਨ ਦੇ ਦੋ ਮਾਡਲ"
+      },
+      "summary": {
+        "en": "Understand enduring patterns without turning people into labels.",
+        "pa": "ਲੰਮੇ ਸਮੇਂ ਦੇ ਨਮੂਨੇ ਸਮਝੋ, ਵਿਅਕਤੀ ਨੂੰ ਲੇਬਲ ਵਿੱਚ ਨਾ ਬੰਨ੍ਹੋ।"
+      },
+      "tags": [
+        "personality",
+        "DSM-5-TR",
+        "ICD-11",
+        "traits",
+        "assessment"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Personality describes recurring ways of experiencing oneself and relating to others. A trait becomes clinically concerning when an enduring pattern is inflexible and substantially disrupts life. One selfish act, a reserved style or a stressful month does not establish a personality disorder."
+        ],
+        "pa": [
+          "ਸ਼ਖ਼ਸੀਅਤ ਆਪਣੇ ਆਪ ਨੂੰ ਮਹਿਸੂਸ ਕਰਨ ਅਤੇ ਹੋਰਾਂ ਨਾਲ ਨਿਭਣ ਦੇ ਦੁਹਰਾਉਂਦੇ ਢੰਗ ਦੱਸਦੀ ਹੈ। ਲੰਮੇ ਸਮੇਂ ਦਾ ਨਮੂਨਾ ਅੜੀਅਲ ਹੋ ਕੇ ਜੀਵਨ ਵਿੱਚ ਵੱਡੀ ਰੁਕਾਵਟ ਪਾਏ ਤਾਂ ਕਲੀਨਿਕਲ ਚਿੰਤਾ ਬਣ ਸਕਦਾ ਹੈ। ਇੱਕ ਸਵਾਰਥੀ ਕੰਮ, ਚੁੱਪ ਸੁਭਾਅ ਜਾਂ ਤਣਾਅ ਵਾਲਾ ਮਹੀਨਾ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਬਿਮਾਰੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "DSM-5-TR categories",
+            "body": [
+              "DSM-5-TR retains ten named personality disorders. The traditional clusters group paranoid, schizoid and schizotypal; antisocial, borderline, histrionic and narcissistic; and avoidant, dependent and obsessive-compulsive personality disorders. These names organize clinical descriptions, not a hierarchy of human worth. Overlap between patterns can occur."
+            ]
+          },
+          {
+            "heading": "ICD-11 dimensions",
+            "body": [
+              "ICD-11 emphasizes severity and prominent traits: negative affectivity, detachment, dissociality, disinhibition and anankastia. These concern distressing emotionality, distance, disregard for others, impulsivity and rigid control respectively. Mild, moderate and severe describe impairment; an optional borderline-pattern qualifier remains. Trait domains are dimensions, not five extra diagnoses."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "DSM-5-TR ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ",
+            "body": [
+              "DSM-5-TR ਵਿੱਚ ਦਸ ਨਾਮ ਵਾਲੀਆਂ ਸ਼ਖ਼ਸੀਅਤ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਹਨ। ਰਵਾਇਤੀ ਸਮੂਹਾਂ ਵਿੱਚ ਪੈਰਾਨੌਇਡ, ਸਕਿਜ਼ੌਇਡ, ਸਕਿਜ਼ੋਟਾਈਪਲ; ਐਂਟੀਸੋਸ਼ਲ, ਬਾਰਡਰਲਾਈਨ, ਹਿਸਟ੍ਰਿਓਨਿਕ, ਨਾਰਸਿਸਿਸਟਿਕ; ਅਤੇ ਅਵੌਇਡੈਂਟ, ਡਿਪੈਂਡੈਂਟ, ਔਬਸੈਸਿਵ-ਕੰਪਲਸਿਵ ਸ਼ਖ਼ਸੀਅਤ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਆਉਂਦੀਆਂ ਹਨ। ਨਾਮ ਕਲੀਨਿਕਲ ਵਰਣਨ ਸਜਾਉਂਦੇ ਹਨ, ਮਨੁੱਖੀ ਕਦਰ ਦੀ ਦਰਜਾਬੰਦੀ ਨਹੀਂ। ਨਮੂਨੇ ਆਪਸ ਵਿੱਚ ਮਿਲ ਸਕਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ICD-11 ਦੇ ਪੱਖ",
+            "body": [
+              "ICD-11 ਗੰਭੀਰਤਾ ਅਤੇ ਮੁੱਖ ਗੁਣਾਂ ਉੱਤੇ ਧਿਆਨ ਦਿੰਦਾ ਹੈ: ਨੈਗੇਟਿਵ ਅਫੈਕਟਿਵਿਟੀ, ਡਿਟੈਚਮੈਂਟ, ਡਿਸੋਸ਼ਿਆਲਿਟੀ, ਡਿਸਇਨਹਿਬਿਸ਼ਨ ਅਤੇ ਐਨੈਂਕੈਸਟੀਆ। ਇਹ ਕ੍ਰਮਵਾਰ ਤਕਲੀਫ਼ਦਾਇਕ ਭਾਵਨਾਵਾਂ, ਦੂਰੀ, ਹੋਰਾਂ ਦੀ ਅਣਦੇਖੀ, ਉਤਾਵਲਾਪਣ ਅਤੇ ਸਖ਼ਤ ਕੰਟਰੋਲ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਹਲਕਾ, ਦਰਮਿਆਨਾ ਅਤੇ ਗੰਭੀਰ ਰੁਕਾਵਟ ਦੀ ਮਾਤਰਾ ਦੱਸਦੇ ਹਨ; ਬਾਰਡਰਲਾਈਨ ਨਮੂਨੇ ਦਾ ਵਾਧੂ ਵਰਣਨ ਵੀ ਹੈ। ਗੁਣ ਪੱਖ ਹਨ, ਪੰਜ ਹੋਰ ਨਿਦਾਨ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare what the models answer",
+            "body": [
+              "Read each model as a different organizing question: which recognizable pattern, or how much difficulty and in which dimensions? Consider what each makes easier to describe. Neither removes the need to understand the person's history, context, strengths and goals."
+            ]
+          },
+          {
+            "heading": "Notice the cost of a label",
+            "body": [
+              "Imagine describing a difficult interaction first with a diagnosis and then with observable actions and effects. Which account tells you what needs attention? Keep the clinical possibility open while choosing language that supports curiosity, accountability and change."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਾਡਲ ਕਿਹੜਾ ਸਵਾਲ ਪੁੱਛਦੇ ਹਨ",
+            "body": [
+              "ਹਰ ਮਾਡਲ ਨੂੰ ਵੱਖ ਸਵਾਲ ਵਾਂਗ ਪੜ੍ਹੋ: ਕਿਹੜਾ ਪਛਾਣਯੋਗ ਨਮੂਨਾ, ਜਾਂ ਕਿੰਨੀ ਮੁਸ਼ਕਲ ਅਤੇ ਕਿਹੜੇ ਪੱਖਾਂ ਵਿੱਚ? ਸੋਚੋ ਕਿ ਹਰ ਮਾਡਲ ਕੀ ਸਮਝਾਉਣਾ ਆਸਾਨ ਕਰਦਾ ਹੈ। ਕੋਈ ਵੀ ਵਿਅਕਤੀ ਦਾ ਇਤਿਹਾਸ, ਹਾਲਾਤ, ਤਾਕਤਾਂ ਅਤੇ ਟੀਚੇ ਜਾਣਨ ਦੀ ਲੋੜ ਖਤਮ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਲੇਬਲ ਦਾ ਅਸਰ ਵੇਖੋ",
+            "body": [
+              "ਔਖੀ ਗੱਲਬਾਤ ਨੂੰ ਪਹਿਲਾਂ ਨਿਦਾਨ ਦੇ ਨਾਮ ਨਾਲ ਅਤੇ ਫਿਰ ਵੇਖੀਆਂ ਕਿਰਿਆਵਾਂ ਤੇ ਅਸਰ ਨਾਲ ਦੱਸੋ। ਕਿਹੜਾ ਵਰਣਨ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਸੰਭਾਲਣਾ ਹੈ? ਕਲੀਨਿਕਲ ਸੰਭਾਵਨਾ ਖੁੱਲ੍ਹੀ ਰੱਖੋ ਅਤੇ ਅਜਿਹੀ ਬੋਲੀ ਚੁਣੋ ਜੋ ਜਿਗਿਆਸਾ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਬਦਲਾਅ ਨੂੰ ਸਹਾਰਾ ਦੇਵੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A careful organizer becomes distressed whenever others alter a plan. The next questions concern flexibility and impact, not whether enjoying lists proves a disorder.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਸੁਚੱਜਾ ਪ੍ਰਬੰਧ ਕਰਨ ਵਾਲਾ ਵਿਅਕਤੀ ਯੋਜਨਾ ਬਦਲਣ ਉੱਤੇ ਬਹੁਤ ਪਰੇਸ਼ਾਨ ਹੁੰਦਾ ਹੈ। ਅਗਲੇ ਸਵਾਲ ਲਚਕ ਅਤੇ ਅਸਰ ਬਾਰੇ ਹਨ, ਇਹ ਨਹੀਂ ਕਿ ਲਿਸਟਾਂ ਪਸੰਦ ਕਰਨ ਨਾਲ ਬਿਮਾਰੀ ਸਾਬਤ ਹੁੰਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose one trait you value. Where does it help, where might it become rigid, and what would flexibility look like in an ordinary situation?"
+        ],
+        "pa": [
+          "ਆਪਣਾ ਪਸੰਦੀਦਾ ਇੱਕ ਗੁਣ ਚੁਣੋ। ਇਹ ਕਿੱਥੇ ਮਦਦ ਕਰਦਾ ਹੈ, ਕਿੱਥੇ ਸਖ਼ਤ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਆਮ ਹਾਲਤ ਵਿੱਚ ਲਚਕ ਕਿਹੋ ਜਿਹੀ ਹੋਵੇਗੀ?"
+        ]
+      },
+      "limits": {
+        "en": "These models require professional assessment. The lesson is not a personality test and should not be used to diagnose someone else.",
+        "pa": "ਇਨ੍ਹਾਂ ਮਾਡਲਾਂ ਲਈ ਪੇਸ਼ਾਵਰ ਮੁਲਾਂਕਣ ਚਾਹੀਦਾ ਹੈ। ਪਾਠ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਜਾਂਚ ਨਹੀਂ ਅਤੇ ਦੂਜੇ ਦਾ ਨਿਦਾਨ ਕਰਨ ਲਈ ਨਹੀਂ ਵਰਤਣਾ।"
+      },
+      "sources": [
+        "c-apa-personality",
+        "c-who-cddr"
+      ],
+      "related": [
+        "assessment-and-diagnosis",
+        "pd-borderline",
+        "pd-narcissistic",
+        "pd-ocpd"
+      ]
+    },
+    {
+      "id": "pd-paranoid",
+      "section": "personality",
+      "title": {
+        "en": "Paranoid personality disorder",
+        "pa": "ਪੈਰਾਨੌਇਡ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Understanding persistent mistrust while taking real safety concerns seriously.",
+        "pa": "ਲਗਾਤਾਰ ਅਵਿਸ਼ਵਾਸ ਨੂੰ ਸਮਝਣਾ ਅਤੇ ਅਸਲ ਸੁਰੱਖਿਆ ਦੀ ਚਿੰਤਾ ਨੂੰ ਗੰਭੀਰਤਾ ਨਾਲ ਲੈਣਾ।"
+      },
+      "tags": [
+        "personality",
+        "mistrust",
+        "safety",
+        "paranoid"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "This pattern involves enduring distrust and interpretations of other people as harmful without sufficient support. It can make ordinary cooperation feel unsafe. The word paranoid should not be used to dismiss a person's account of actual mistreatment."
+        ],
+        "pa": [
+          "ਇਸ ਨਮੂਨੇ ਵਿੱਚ ਲੰਮੇ ਸਮੇਂ ਦਾ ਅਵਿਸ਼ਵਾਸ ਅਤੇ ਕਾਫ਼ੀ ਆਧਾਰ ਬਿਨਾਂ ਹੋਰਾਂ ਨੂੰ ਨੁਕਸਾਨ ਕਰਨ ਵਾਲਾ ਸਮਝਣਾ ਸ਼ਾਮਲ ਹੈ। ਆਮ ਸਹਿਯੋਗ ਵੀ ਅਸੁਰੱਖਿਅਤ ਲੱਗ ਸਕਦਾ ਹੈ। ਪੈਰਾਨੌਇਡ ਸ਼ਬਦ ਨਾਲ ਕਿਸੇ ਦੇ ਅਸਲ ਮਾੜੇ ਸਲੂਕ ਦੇ ਬਿਆਨ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Understanding the pattern",
+            "body": [
+              "Reluctance to confide, sensitivity to perceived insults and difficulty revising suspicions can strain relationships. Assessment considers whether mistrust fits the circumstances and whether other conditions better explain it. A clinician needs more than the opinions of people involved in a conflict."
+            ]
+          },
+          {
+            "heading": "Care and uncertainty",
+            "body": [
+              "Building a dependable treatment relationship can be difficult when trust itself is the concern. Clinical references discuss supportive and cognitive approaches, but disorder-specific treatment evidence is limited. A care plan can still address distress, functioning and co-occurring problems without promising a particular result."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਮੂਨਾ ਸਮਝਣਾ",
+            "body": [
+              "ਨਿੱਜੀ ਗੱਲ ਦੱਸਣ ਤੋਂ ਹਿਚਕ, ਬੇਇਜ਼ਤੀ ਮਹਿਸੂਸ ਹੋਣ ਉੱਤੇ ਤਿੱਖੀ ਪ੍ਰਤੀਕਿਰਿਆ ਅਤੇ ਸ਼ੱਕ ਬਦਲਣ ਦੀ ਮੁਸ਼ਕਲ ਰਿਸ਼ਤਿਆਂ ਨੂੰ ਔਖਾ ਕਰ ਸਕਦੇ ਹਨ। ਮੁਲਾਂਕਣ ਵੇਖਦਾ ਹੈ ਕਿ ਅਵਿਸ਼ਵਾਸ ਹਾਲਾਤ ਨਾਲ ਮਿਲਦਾ ਹੈ ਜਾਂ ਹੋਰ ਹਾਲਤ ਵਧੀਆ ਵਿਆਖਿਆ ਕਰਦੀ ਹੈ। ਝਗੜੇ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਦੀ ਰਾਇ ਤੋਂ ਵੱਧ ਜਾਣਕਾਰੀ ਚਾਹੀਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਦੇਖਭਾਲ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ",
+            "body": [
+              "ਜਦੋਂ ਭਰੋਸਾ ਹੀ ਮੁਸ਼ਕਲ ਹੋਵੇ ਤਾਂ ਭਰੋਸੇਯੋਗ ਇਲਾਜੀ ਰਿਸ਼ਤਾ ਬਣਾਉਣਾ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। ਕਲੀਨਿਕਲ ਸਰੋਤ ਸਹਾਇਕ ਅਤੇ ਕਾਗਨਿਟਿਵ ਢੰਗ ਦੱਸਦੇ ਹਨ, ਪਰ ਇਸ ਖਾਸ ਵਿਕਾਰ ਦੇ ਇਲਾਜ ਦੇ ਸਬੂਤ ਸੀਮਿਤ ਹਨ। ਫਿਰ ਵੀ ਯੋਜਨਾ ਤਕਲੀਫ਼, ਕੰਮਕਾਜ ਅਤੇ ਨਾਲ ਦੀਆਂ ਮੁਸ਼ਕਲਾਂ ਨੂੰ ਸੰਭਾਲ ਸਕਦੀ ਹੈ, ਕਿਸੇ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਕੀਤੇ ਬਿਨਾਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish observation from inference",
+            "body": [
+              "Use a neutral fictional event: a colleague closes a laptop when someone enters. List what is visible and several possible explanations. Which additional information could clarify the event? This exercise concerns uncertainty in a made-up situation; it does not ask you to ignore real threats or prove a personal fear wrong."
+            ]
+          },
+          {
+            "heading": "Read with two perspectives",
+            "body": [
+              "Compare how the source describes mistrust with how a person might describe wanting protection. What wording acknowledges distress while avoiding endorsement of an unverified allegation? What boundaries would both participants need for an honest conversation? Consider how an agreement can be clear without demanding immediate intimacy or disclosure."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੇਖੀ ਗੱਲ ਅਤੇ ਅਨੁਮਾਨ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਨਿਰਪੱਖ ਕਾਲਪਨਿਕ ਘਟਨਾ ਲਓ: ਕਿਸੇ ਦੇ ਆਉਣ ਉੱਤੇ ਸਹਿਕਰਮੀ ਲੈਪਟਾਪ ਬੰਦ ਕਰਦਾ ਹੈ। ਜੋ ਦਿਸਿਆ ਅਤੇ ਕਈ ਸੰਭਾਵੀ ਕਾਰਨ ਵੱਖ ਲਿਖੋ। ਹੋਰ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਗੱਲ ਸਾਫ਼ ਕਰ ਸਕਦੀ ਹੈ? ਅਭਿਆਸ ਬਣਾਈ ਮਿਸਾਲ ਦੀ ਅਣਸ਼ਚਿਤਤਾ ਬਾਰੇ ਹੈ; ਅਸਲ ਖ਼ਤਰਾ ਅਣਡਿੱਠਾ ਕਰਨ ਜਾਂ ਨਿੱਜੀ ਡਰ ਗਲਤ ਸਾਬਤ ਕਰਨ ਲਈ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਦੋ ਨਜ਼ਰੀਏ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਸਰੋਤ ਅਵਿਸ਼ਵਾਸ ਕਿਵੇਂ ਦੱਸਦਾ ਹੈ ਅਤੇ ਵਿਅਕਤੀ ਸੁਰੱਖਿਆ ਦੀ ਲੋੜ ਕਿਵੇਂ ਦੱਸ ਸਕਦਾ ਹੈ, ਇਹ ਮਿਲਾਓ। ਕਿਹੜੀ ਬੋਲੀ ਤਕਲੀਫ਼ ਮੰਨਦੀ ਹੈ ਪਰ ਅਣਪਰਖੇ ਦੋਸ਼ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੀ? ਸੱਚੀ ਗੱਲਬਾਤ ਲਈ ਦੋਹਾਂ ਨੂੰ ਕਿਹੜੀਆਂ ਹੱਦਾਂ ਚਾਹੀਦੀਆਂ ਹਨ? ਤੁਰੰਤ ਨੇੜਤਾ ਜਾਂ ਨਿੱਜੀ ਖੁਲਾਸਾ ਮੰਗੇ ਬਿਨਾਂ ਸਹਿਮਤੀ ਕਿਵੇਂ ਸਪਸ਼ਟ ਹੋਵੇ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A friend repeatedly seeks explanations for changed plans. A useful response describes what changed and what can be agreed next, rather than arguing about the friend's personality. The scene alone establishes no diagnosis.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਦੋਸਤ ਬਦਲੀਆਂ ਯੋਜਨਾਵਾਂ ਦਾ ਵਾਰ-ਵਾਰ ਕਾਰਨ ਪੁੱਛਦਾ ਹੈ। ਉਸ ਦੀ ਸ਼ਖ਼ਸੀਅਤ ਉੱਤੇ ਬਹਿਸ ਕਰਨ ਦੀ ਥਾਂ ਦੱਸਣਾ ਕਿ ਕੀ ਬਦਲਿਆ ਅਤੇ ਅੱਗੇ ਕੀ ਤੈਅ ਹੋ ਸਕਦਾ ਹੈ ਲਾਭਕਾਰੀ ਹੋ ਸਕਦਾ ਹੈ। ਇਸ ਦ੍ਰਿਸ਼ ਤੋਂ ਨਿਦਾਨ ਨਹੀਂ ਬਣਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "For the fictional scene, write one factual clarification and one respectful boundary. Avoid trying to identify anyone in your life from the lesson."
+        ],
+        "pa": [
+          "ਕਾਲਪਨਿਕ ਮਿਸਾਲ ਲਈ ਇੱਕ ਤੱਥੀ ਸਪਸ਼ਟੀਕਰਨ ਅਤੇ ਇੱਕ ਸਤਿਕਾਰਯੋਗ ਹੱਦ ਲਿਖੋ। ਪਾਠ ਤੋਂ ਆਪਣੇ ਜੀਵਨ ਦੇ ਕਿਸੇ ਵਿਅਕਤੀ ਨੂੰ ਪਛਾਣਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This page cannot judge whether a suspicion is justified or diagnose paranoia. Persistent fear or changing perception warrants professional assessment.",
+        "pa": "ਇਹ ਪੰਨਾ ਸ਼ੱਕ ਸਹੀ ਹੋਣ ਦਾ ਫ਼ੈਸਲਾ ਜਾਂ ਪੈਰਾਨੋਇਆ ਦਾ ਨਿਦਾਨ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਲਗਾਤਾਰ ਡਰ ਜਾਂ ਅਨੁਭਵ ਵਿੱਚ ਬਦਲਾਅ ਲਈ ਪੇਸ਼ਾਵਰ ਮੁਲਾਂਕਣ ਲਵੋ।"
+      },
+      "sources": [
+        "c-dictionary-paranoid",
+        "c-pd-paranoid"
+      ],
+      "related": [
+        "personality-foundations",
+        "assessment-and-diagnosis",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "pd-schizoid",
+      "section": "personality",
+      "title": {
+        "en": "Schizoid personality disorder",
+        "pa": "ਸਕਿਜ਼ੌਇਡ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Distinguishing persistent relational detachment from a preference for solitude.",
+        "pa": "ਲਗਾਤਾਰ ਰਿਸ਼ਤਾਕਾਰ ਦੂਰੀ ਅਤੇ ਇਕਾਂਤ ਪਸੰਦ ਹੋਣ ਵਿੱਚ ਫ਼ਰਕ।"
+      },
+      "tags": [
+        "personality",
+        "solitude",
+        "detachment",
+        "schizoid"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Schizoid personality disorder describes a pervasive pattern of limited interest in close relationships and restricted emotional expression with others. Enjoying time alone is not enough to establish it. The clinical question concerns the broader pattern and its effect on life."
+        ],
+        "pa": [
+          "ਸਕਿਜ਼ੌਇਡ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਵਿੱਚ ਨੇੜਲੇ ਰਿਸ਼ਤਿਆਂ ਵੱਲ ਘੱਟ ਰੁਚੀ ਅਤੇ ਹੋਰਾਂ ਨਾਲ ਭਾਵਨਾਵਾਂ ਘੱਟ ਜ਼ਾਹਰ ਕਰਨ ਦਾ ਵਿਆਪਕ ਨਮੂਨਾ ਹੁੰਦਾ ਹੈ। ਇਕੱਲਾ ਸਮਾਂ ਪਸੰਦ ਕਰਨਾ ਇਸ ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਕਲੀਨਿਕਲ ਸਵਾਲ ਪੂਰੇ ਨਮੂਨੇ ਅਤੇ ਜੀਵਨ ਉੱਤੇ ਉਸ ਦੇ ਅਸਰ ਬਾਰੇ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Similar appearance, different experience",
+            "body": [
+              "Social distance may look similar from the outside while meaning different things. Schizoid detachment differs from avoiding contact mainly because rejection is feared. Depression, autism and other explanations also require consideration. The person's own account matters more than guessing from how expressive they appear."
+            ]
+          },
+          {
+            "heading": "Goals chosen with the person",
+            "body": [
+              "Evidence for disorder-specific treatment is sparse. Clinicians may use supportive work and practical social skills according to the person's goals. Treatment should not assume that a busy social calendar is the desired outcome; a manageable work relationship or ability to seek needed help may matter more."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬਾਹਰੋਂ ਮਿਲਦਾ, ਅੰਦਰੋਂ ਵੱਖ",
+            "body": [
+              "ਬਾਹਰੋਂ ਦੂਰੀ ਇੱਕੋ ਜਿਹੀ ਲੱਗ ਸਕਦੀ ਹੈ ਪਰ ਅਰਥ ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ। ਸਕਿਜ਼ੌਇਡ ਦੂਰੀ ਅਤੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਰੱਦ ਹੋਣ ਦੇ ਡਰ ਨਾਲ ਮਿਲਣ ਤੋਂ ਬਚਣਾ ਵੱਖ ਹਨ। ਡਿਪ੍ਰੈਸ਼ਨ, ਔਟਿਜ਼ਮ ਅਤੇ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਵੀ ਵੇਖਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ। ਵਿਅਕਤੀ ਕਿੰਨਾ ਭਾਵ ਜ਼ਾਹਰ ਕਰਦਾ ਹੈ ਉਸ ਤੋਂ ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਦੀ ਥਾਂ ਉਸ ਦੀ ਆਪਣੀ ਗੱਲ ਸੁਣੋ।"
+            ]
+          },
+          {
+            "heading": "ਵਿਅਕਤੀ ਨਾਲ ਚੁਣੇ ਟੀਚੇ",
+            "body": [
+              "ਇਸ ਖਾਸ ਵਿਕਾਰ ਦੇ ਇਲਾਜ ਦੀ ਖੋਜ ਘੱਟ ਹੈ। ਕਲੀਨਿਸ਼ਨ ਵਿਅਕਤੀ ਦੇ ਟੀਚਿਆਂ ਅਨੁਸਾਰ ਸਹਾਇਕ ਕੰਮ ਅਤੇ ਸਮਾਜਿਕ ਹੁਨਰ ਵਰਤ ਸਕਦੇ ਹਨ। ਇਲਾਜ ਇਹ ਨਾ ਮੰਨੇ ਕਿ ਬਹੁਤ ਸਾਰੀਆਂ ਮਿਲਣੀਆਂ ਹੀ ਚਾਹੀਦਾ ਨਤੀਜਾ ਹਨ; ਸੰਭਾਲਣ ਯੋਗ ਕੰਮ ਦਾ ਰਿਸ਼ਤਾ ਜਾਂ ਲੋੜ ਵੇਲੇ ਮਦਦ ਮੰਗ ਸਕਣਾ ਵੱਧ ਮਾਇਨੇ ਰੱਖ ਸਕਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Examine your expectation",
+            "body": [
+              "Imagine a family that expects everyone to join every gathering. What would distinguish a freely chosen quiet life from difficulty meeting needs? List questions that respect the person's preferences. Do not substitute relatives' disappointment for evidence of a disorder. Think about autonomy and practical cooperation at the same time."
+            ]
+          },
+          {
+            "heading": "Notice what cannot be seen",
+            "body": [
+              "Read the source and separate descriptions of visible behavior from conclusions about inner experience. A quiet face does not tell you everything someone feels. What could you ask directly, and what might remain private? This is an exercise in careful observation, not a technique for uncovering hidden emotion."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਆਪਣੀ ਉਮੀਦ ਪਰਖੋ",
+            "body": [
+              "ਉਹ ਪਰਿਵਾਰ ਸੋਚੋ ਜੋ ਹਰ ਇਕੱਠ ਵਿੱਚ ਸਭ ਦੀ ਹਾਜ਼ਰੀ ਚਾਹੁੰਦਾ ਹੈ। ਆਪਣੀ ਮਰਜ਼ੀ ਦੀ ਸ਼ਾਂਤ ਜ਼ਿੰਦਗੀ ਅਤੇ ਲੋੜਾਂ ਨਾ ਪੂਰੀਆਂ ਕਰ ਸਕਣ ਵਿੱਚ ਫ਼ਰਕ ਕੀ ਹੋਵੇਗਾ? ਪਸੰਦ ਦਾ ਸਤਿਕਾਰ ਕਰਨ ਵਾਲੇ ਸਵਾਲ ਲਿਖੋ। ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੀ ਨਿਰਾਸ਼ਾ ਨੂੰ ਬਿਮਾਰੀ ਦਾ ਸਬੂਤ ਨਾ ਬਣਾਓ। ਖੁਦਮੁਖਤਿਆਰੀ ਅਤੇ ਲੋੜੀਂਦੇ ਸਹਿਯੋਗ ਦੋਹਾਂ ਨੂੰ ਵੇਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਜੋ ਨਹੀਂ ਦਿਸਦਾ ਉਸ ਦੀ ਥਾਂ ਰੱਖੋ",
+            "body": [
+              "ਸਰੋਤ ਵਿੱਚ ਦਿਸਦੇ ਵਰਤਾਰੇ ਅਤੇ ਅੰਦਰਲੇ ਅਨੁਭਵ ਬਾਰੇ ਨਤੀਜੇ ਵੱਖ ਕਰੋ। ਸ਼ਾਂਤ ਚਿਹਰਾ ਸਾਰੀ ਭਾਵਨਾ ਨਹੀਂ ਦੱਸਦਾ। ਸਿੱਧਾ ਕੀ ਪੁੱਛ ਸਕਦੇ ਹੋ ਅਤੇ ਕੀ ਨਿੱਜੀ ਰਹਿ ਸਕਦਾ ਹੈ? ਇਹ ਧਿਆਨ ਨਾਲ ਵੇਖਣ ਦਾ ਅਭਿਆਸ ਹੈ, ਲੁਕੀਆਂ ਭਾਵਨਾਵਾਂ ਕੱਢਣ ਦੀ ਤਰਕੀਬ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: An employee prefers lunch alone but wants smoother communication with a team. A mutually agreed written update may address the practical need without making sociability a test of worth or assuming a diagnosis.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਕਰਮਚਾਰੀ ਇਕੱਲਾ ਖਾਣਾ ਪਸੰਦ ਕਰਦਾ ਹੈ ਪਰ ਟੀਮ ਨਾਲ ਸੌਖਾ ਸੰਪਰਕ ਚਾਹੁੰਦਾ ਹੈ। ਮਿਲ ਕੇ ਤੈਅ ਲਿਖਤੀ ਅੱਪਡੇਟ ਅਮਲੀ ਲੋੜ ਪੂਰੀ ਕਰ ਸਕਦਾ ਹੈ, ਮਿਲਾਪੜੇਪਣ ਨੂੰ ਕਦਰ ਦੀ ਪਰਖ ਬਣਾਏ ਜਾਂ ਨਿਦਾਨ ਮੰਨੇ ਬਿਨਾਂ।"
+      },
+      "practice": {
+        "en": [
+          "Describe a respectful invitation that allows a genuine refusal. Then name one practical expectation that can be discussed independently of closeness."
+        ],
+        "pa": [
+          "ਸਤਿਕਾਰ ਵਾਲਾ ਸੱਦਾ ਲਿਖੋ ਜਿਸ ਵਿੱਚ ਸੱਚਮੁੱਚ ਮਨ੍ਹਾ ਕਰਨ ਦੀ ਥਾਂ ਹੋਵੇ। ਫਿਰ ਇੱਕ ਅਮਲੀ ਉਮੀਦ ਦੱਸੋ ਜਿਸ ਉੱਤੇ ਨੇੜਤਾ ਤੋਂ ਵੱਖ ਗੱਲ ਹੋ ਸਕਦੀ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "This lesson cannot distinguish introversion, depression, autism or a personality disorder. It offers no test of affection or empathy.",
+        "pa": "ਇਹ ਪਾਠ ਅੰਤਰਮੁਖੀ ਸੁਭਾਅ, ਡਿਪ੍ਰੈਸ਼ਨ, ਔਟਿਜ਼ਮ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਵਿੱਚ ਨਿਦਾਨੀ ਫ਼ਰਕ ਨਹੀਂ ਕਰਦਾ। ਇਹ ਪਿਆਰ ਜਾਂ ਹਮਦਰਦੀ ਦੀ ਪਰਖ ਨਹੀਂ।"
+      },
+      "sources": [
+        "c-dictionary-schizoid",
+        "c-pd-schizoid"
+      ],
+      "related": [
+        "pd-avoidant",
+        "mental-health-atlas",
+        "theme-loneliness-grief"
+      ]
+    },
+    {
+      "id": "pd-schizotypal",
+      "section": "personality",
+      "title": {
+        "en": "Schizotypal personality disorder",
+        "pa": "ਸਕਿਜ਼ੋਟਾਈਪਲ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Understanding unusual experiences without pathologizing creativity or faith.",
+        "pa": "ਰਚਨਾਤਮਕਤਾ ਜਾਂ ਆਸਥਾ ਨੂੰ ਬਿਮਾਰੀ ਬਣਾਏ ਬਿਨਾਂ ਅਜੀਬ ਅਨੁਭਵ ਸਮਝਣਾ।"
+      },
+      "tags": [
+        "personality",
+        "perception",
+        "culture",
+        "schizotypal"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "This diagnostic pattern combines difficulties with close relationships and unusual thinking, perceptions or communication. It is distinct from schizophrenia. Creativity, spiritual practice or an unfamiliar cultural belief alone cannot establish a disorder."
+        ],
+        "pa": [
+          "ਇਸ ਨਿਦਾਨੀ ਨਮੂਨੇ ਵਿੱਚ ਨੇੜਲੇ ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਮੁਸ਼ਕਲਾਂ ਨਾਲ ਅਸਧਾਰਨ ਸੋਚ, ਅਨੁਭਵ ਜਾਂ ਗੱਲਬਾਤ ਮਿਲਦੀ ਹੈ। ਇਹ ਸਕਿਜ਼ੋਫ੍ਰੀਨੀਆ ਤੋਂ ਵੱਖ ਹੈ। ਰਚਨਾਤਮਕਤਾ, ਆਤਮਕ ਅਭਿਆਸ ਜਾਂ ਅਣਜਾਣ ਸਭਿਆਚਾਰ ਦਾ ਵਿਸ਼ਵਾਸ ਇਕੱਲਾ ਬਿਮਾਰੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Context changes interpretation",
+            "body": [
+              "Clinicians examine the persistence, intensity and impact of experiences, alongside cultural context and other possible causes. They distinguish unusual interpretations from more sustained psychotic symptoms. Assessment also asks about mood, substances and everyday functioning rather than deciding from one striking statement."
+            ]
+          },
+          {
+            "heading": "Support that remains grounded",
+            "body": [
+              "Care may include supportive or cognitive therapy, work on anxiety and social functioning, and clinician-directed medication for selected symptoms. Responding to distress does not require either confirming an unusual explanation or ridiculing it. A practical conversation can focus on sleep, daily needs and what support feels acceptable."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸੰਦਰਭ ਅਰਥ ਬਦਲਦਾ ਹੈ",
+            "body": [
+              "ਕਲੀਨਿਸ਼ਨ ਅਨੁਭਵ ਦੀ ਮਿਆਦ, ਤੀਬਰਤਾ ਅਤੇ ਅਸਰ ਨੂੰ ਸਭਿਆਚਾਰ ਤੇ ਹੋਰ ਸੰਭਾਵੀ ਕਾਰਨਾਂ ਨਾਲ ਵੇਖਦਾ ਹੈ। ਅਸਧਾਰਨ ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਵੱਧ ਟਿਕੇ ਸਾਈਕੋਟਿਕ ਲੱਛਣਾਂ ਵਿੱਚ ਫ਼ਰਕ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਮੁਲਾਂਕਣ ਇੱਕ ਚੌਂਕਾਉਂਦੀ ਗੱਲ ਤੋਂ ਫ਼ੈਸਲਾ ਕਰਨ ਦੀ ਥਾਂ ਮਨੋਦਸ਼ਾ, ਪਦਾਰਥਾਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਕੰਮਕਾਜ ਬਾਰੇ ਵੀ ਪੁੱਛਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਰਾ ਅਤੇ ਹਕੀਕਤ ਨਾਲ ਜੁੜਾਅ",
+            "body": [
+              "ਦੇਖਭਾਲ ਵਿੱਚ ਸਹਾਇਕ ਜਾਂ ਕਾਗਨਿਟਿਵ ਥੈਰਪੀ, ਚਿੰਤਾ ਅਤੇ ਸਮਾਜਿਕ ਕੰਮਕਾਜ ਉੱਤੇ ਕੰਮ, ਅਤੇ ਚੁਣੇ ਲੱਛਣਾਂ ਲਈ ਕਲੀਨਿਸ਼ਨ ਦੀ ਦਵਾਈ ਹੋ ਸਕਦੀ ਹੈ। ਤਕਲੀਫ਼ ਨੂੰ ਮੰਨਣ ਲਈ ਅਸਧਾਰਨ ਵਿਆਖਿਆ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨੀ ਜਾਂ ਮਜ਼ਾਕ ਉਡਾਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਅਮਲੀ ਗੱਲ ਨੀਂਦ, ਰੋਜ਼ਾਨਾ ਲੋੜਾਂ ਅਤੇ ਮੰਨਣਯੋਗ ਮਦਦ ਉੱਤੇ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate meaning from evidence",
+            "body": [
+              "Consider a fictional person who finds a coincidence meaningful. Personal meaning and evidence of an external message are different questions. What can you acknowledge without claiming certainty about the cause? How would your response change if the person could no longer sleep or carry out daily responsibilities?"
+            ]
+          },
+          {
+            "heading": "Read with cultural humility",
+            "body": [
+              "Read the clinical reference together with the assessment lesson. List information missing when an observer merely calls a belief strange. What is shared within the person's community? What is new, distressing or disruptive? Leave spiritual interpretation to its own appropriate context while taking changes in functioning seriously."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅਰਥ ਅਤੇ ਸਬੂਤ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਵਿਅਕਤੀ ਲਓ ਜਿਸ ਨੂੰ ਇਤਫ਼ਾਕ ਮਾਇਨੇ ਵਾਲਾ ਲੱਗਦਾ ਹੈ। ਨਿੱਜੀ ਅਰਥ ਅਤੇ ਬਾਹਰੋਂ ਆਏ ਸੁਨੇਹੇ ਦਾ ਸਬੂਤ ਵੱਖ ਸਵਾਲ ਹਨ। ਕਾਰਨ ਬਾਰੇ ਯਕੀਨ ਜਤਾਏ ਬਿਨਾਂ ਕੀ ਮੰਨ ਸਕਦੇ ਹੋ? ਜੇ ਨੀਂਦ ਜਾਂ ਰੋਜ਼ਾਨਾ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਰੁਕ ਜਾਣ ਤਾਂ ਤੁਹਾਡਾ ਜਵਾਬ ਕਿਵੇਂ ਬਦਲੇਗਾ?"
+            ]
+          },
+          {
+            "heading": "ਸਭਿਆਚਾਰ ਦਾ ਸਤਿਕਾਰ ਕਰਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਸਰੋਤ ਨੂੰ ਮੁਲਾਂਕਣ ਵਾਲੇ ਪਾਠ ਨਾਲ ਪੜ੍ਹੋ। ਜਦੋਂ ਕੋਈ ਸਿਰਫ਼ ਵਿਸ਼ਵਾਸ ਨੂੰ ਅਜੀਬ ਆਖਦਾ ਹੈ ਤਾਂ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਛੁੱਟਦੀ ਹੈ? ਵਿਅਕਤੀ ਦੇ ਸਮੂਹ ਵਿੱਚ ਕੀ ਸਾਂਝਾ ਹੈ? ਕੀ ਨਵਾਂ, ਦੁਖਦਾਈ ਜਾਂ ਰੁਕਾਵਟ ਵਾਲਾ ਹੈ? ਆਤਮਕ ਵਿਆਖਿਆ ਆਪਣੇ ਸੰਦਰਭ ਵਿੱਚ ਰਹੇ ਅਤੇ ਕੰਮਕਾਜ ਦੇ ਬਦਲਾਅ ਨੂੰ ਗੰਭੀਰਤਾ ਨਾਲ ਲਵੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A reader describes a vivid symbolic dream. A companion can ask what it meant emotionally without treating the dream as a diagnosis, a prediction or proof of a hidden message.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਪਾਠਕ ਜੀਵੰਤ ਪ੍ਰਤੀਕਾਂ ਵਾਲਾ ਸੁਪਨਾ ਦੱਸਦਾ ਹੈ। ਸਾਥੀ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਭਾਵਨਾਤਮਕ ਅਰਥ ਕੀ ਸੀ, ਸੁਪਨੇ ਨੂੰ ਨਿਦਾਨ, ਭਵਿੱਖਬਾਣੀ ਜਾਂ ਲੁਕੇ ਸੁਨੇਹੇ ਦਾ ਸਬੂਤ ਬਣਾਏ ਬਿਨਾਂ।"
+      },
+      "practice": {
+        "en": [
+          "Write a supportive sentence that acknowledges an experience and asks about its practical impact, while leaving its explanation undecided. Use the fictional scene only."
+        ],
+        "pa": [
+          "ਮਿਸਾਲ ਲਈ ਸਹਾਇਕ ਵਾਕ ਲਿਖੋ ਜੋ ਅਨੁਭਵ ਮੰਨੇ ਅਤੇ ਅਮਲੀ ਅਸਰ ਪੁੱਛੇ, ਪਰ ਵਿਆਖਿਆ ਦਾ ਫ਼ੈਸਲਾ ਨਾ ਕਰੇ। ਸਿਰਫ਼ ਕਾਲਪਨਿਕ ਦ੍ਰਿਸ਼ ਵਰਤੋ।"
+        ]
+      },
+      "limits": {
+        "en": "The page cannot assess unusual perceptions. New, frightening or rapidly worsening experiences merit prompt professional assessment.",
+        "pa": "ਇਹ ਪੰਨਾ ਅਸਧਾਰਨ ਅਨੁਭਵਾਂ ਦਾ ਮੁਲਾਂਕਣ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਨਵੇਂ, ਡਰਾਉਣੇ ਜਾਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੇ ਅਨੁਭਵਾਂ ਲਈ ਜਲਦੀ ਪੇਸ਼ਾਵਰ ਮੁਲਾਂਕਣ ਲਵੋ।"
+      },
+      "sources": [
+        "c-dictionary-schizotypal",
+        "c-pd-schizotypal",
+        "c-who-cddr"
+      ],
+      "related": [
+        "assessment-and-diagnosis",
+        "mental-health-atlas",
+        "author-carl-jung"
+      ]
+    },
+    {
+      "id": "pd-antisocial",
+      "section": "personality",
+      "title": {
+        "en": "Antisocial personality disorder",
+        "pa": "ਐਂਟੀਸੋਸ਼ਲ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Rights, consequences and accountability without reducing a person to an insult.",
+        "pa": "ਹੱਕ, ਨਤੀਜੇ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ; ਵਿਅਕਤੀ ਨੂੰ ਗਾਲੀ ਵਰਗੇ ਲੇਬਲ ਵਿੱਚ ਨਾ ਘਟਾਉਣਾ।"
+      },
+      "tags": [
+        "personality",
+        "accountability",
+        "rights",
+        "antisocial"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "In clinical language, antisocial refers to a persistent pattern of disregarding other people's rights, not a preference to avoid parties. Deceit, reckless conduct and exploitation can be part of the pattern. A diagnosis requires a careful developmental and clinical assessment."
+        ],
+        "pa": [
+          "ਕਲੀਨਿਕਲ ਬੋਲੀ ਵਿੱਚ ਐਂਟੀਸੋਸ਼ਲ ਦਾ ਮਤਲਬ ਹੋਰਾਂ ਦੇ ਹੱਕਾਂ ਨੂੰ ਲਗਾਤਾਰ ਅਣਦੇਖਾ ਕਰਨ ਦਾ ਨਮੂਨਾ ਹੈ, ਪਾਰਟੀਆਂ ਤੋਂ ਦੂਰ ਰਹਿਣ ਦੀ ਪਸੰਦ ਨਹੀਂ। ਧੋਖਾ, ਲਾਪਰਵਾਹੀ ਅਤੇ ਹੋਰਾਂ ਦਾ ਫ਼ਾਇਦਾ ਚੁੱਕਣਾ ਇਸ ਵਿੱਚ ਹੋ ਸਕਦੇ ਹਨ। ਨਿਦਾਨ ਲਈ ਵਿਕਾਸ ਅਤੇ ਕਲੀਨਿਕਲ ਇਤਿਹਾਸ ਦਾ ਧਿਆਨ ਨਾਲ ਮੁਲਾਂਕਣ ਚਾਹੀਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Assess actions and context",
+            "body": [
+              "The assessment includes longstanding conduct, consequences and co-occurring difficulties, including substance use. A single offense, argument or account from an adversary does not provide a full diagnostic picture. Understanding contributing factors can inform care while responsibility for harmful actions remains important."
+            ]
+          },
+          {
+            "heading": "Structured care and boundaries",
+            "body": [
+              "NICE recommends considering structured cognitive and behavioral interventions for relevant difficulties. Co-occurring conditions also need treatment. For loved ones, a useful focus is observable safety, agreements and boundaries. Sympathy for someone's history does not require tolerating coercion, threats or repeated harm."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਿਰਿਆ ਅਤੇ ਹਾਲਾਤ ਵੇਖੋ",
+            "body": [
+              "ਮੁਲਾਂਕਣ ਪੁਰਾਣੇ ਵਰਤਾਰੇ, ਨਤੀਜਿਆਂ ਅਤੇ ਨਾਲ ਚੱਲਦੀਆਂ ਮੁਸ਼ਕਲਾਂ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਪਦਾਰਥਾਂ ਦੀ ਵਰਤੋਂ ਵੀ ਹੋ ਸਕਦੀ ਹੈ, ਨੂੰ ਵੇਖਦਾ ਹੈ। ਇੱਕ ਜੁਰਮ, ਬਹਿਸ ਜਾਂ ਵਿਰੋਧੀ ਦਾ ਬਿਆਨ ਪੂਰੀ ਨਿਦਾਨੀ ਤਸਵੀਰ ਨਹੀਂ ਦਿੰਦਾ। ਪ੍ਰਭਾਵ ਪਾਉਣ ਵਾਲੀਆਂ ਗੱਲਾਂ ਸਮਝਣਾ ਦੇਖਭਾਲ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਨੁਕਸਾਨਦਾਇਕ ਕੰਮ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵੀ ਰਹਿੰਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਵਿਵਸਥਿਤ ਦੇਖਭਾਲ ਅਤੇ ਹੱਦਾਂ",
+            "body": [
+              "NICE ਸੰਬੰਧਿਤ ਮੁਸ਼ਕਲਾਂ ਲਈ ਵਿਵਸਥਿਤ ਕਾਗਨਿਟਿਵ ਅਤੇ ਬਿਹੇਵਿਅਰਲ ਦਖ਼ਲਾਂ ਬਾਰੇ ਸੋਚਣ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦਾ ਹੈ। ਨਾਲ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਦੀ ਦੇਖਭਾਲ ਵੀ ਲੋੜੀਂਦੀ ਹੈ। ਆਪਣਿਆਂ ਲਈ ਸੁਰੱਖਿਆ, ਤੈਅ ਗੱਲਾਂ ਅਤੇ ਹੱਦਾਂ ਉੱਤੇ ਧਿਆਨ ਲਾਭਕਾਰੀ ਹੈ। ਕਿਸੇ ਦੇ ਇਤਿਹਾਸ ਲਈ ਹਮਦਰਦੀ ਦਾ ਮਤਲਬ ਜ਼ਬਰ, ਧਮਕੀ ਜਾਂ ਵਾਰ-ਵਾਰ ਨੁਕਸਾਨ ਸਹਿਣਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Explanation and excuse",
+            "body": [
+              "Imagine a fictional person who breaks an agreement and blames a difficult upbringing. What could be true about their history while still leaving a present responsibility? Write a response that names the actual harm and a concrete next step without making a claim about the person's entire moral identity."
+            ]
+          },
+          {
+            "heading": "Read outcomes precisely",
+            "body": [
+              "In the NICE source, identify which interventions are considered and what problems they target. Consider the difference between reducing a harmful behavior and proving that every aspect of personality has changed. What would a meaningful, observable improvement look like, and who would need protection while that work continues?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਆਖਿਆ ਅਤੇ ਬਹਾਨਾ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਵਿਅਕਤੀ ਸੋਚੋ ਜੋ ਸਮਝੌਤਾ ਤੋੜ ਕੇ ਔਖੇ ਬਚਪਨ ਨੂੰ ਕਾਰਨ ਦਿੰਦਾ ਹੈ। ਇਤਿਹਾਸ ਬਾਰੇ ਕੀ ਸੱਚ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਮੌਜੂਦਾ ਜ਼ਿੰਮੇਵਾਰੀ ਫਿਰ ਵੀ ਕਿਹੜੀ ਹੈ? ਅਸਲ ਨੁਕਸਾਨ ਅਤੇ ਸਪਸ਼ਟ ਅਗਲਾ ਕਦਮ ਦੱਸਣ ਵਾਲਾ ਜਵਾਬ ਲਿਖੋ, ਪੂਰੇ ਚਰਿੱਤਰ ਬਾਰੇ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ।"
+            ]
+          },
+          {
+            "heading": "ਨਤੀਜੇ ਸਪਸ਼ਟ ਪੜ੍ਹੋ",
+            "body": [
+              "NICE ਸਰੋਤ ਵਿੱਚ ਵੇਖੋ ਕਿਹੜੇ ਦਖ਼ਲ ਸੋਚੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਕਿਹੜੀ ਮੁਸ਼ਕਲ ਲਈ। ਨੁਕਸਾਨਦਾਇਕ ਵਰਤਾਰਾ ਘਟਣ ਅਤੇ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਹਰ ਪੱਖ ਬਦਲ ਜਾਣ ਵਿੱਚ ਫ਼ਰਕ ਸੋਚੋ। ਮਾਇਨੇ ਵਾਲਾ, ਦਿਸਦਾ ਸੁਧਾਰ ਕੀ ਹੋਵੇਗਾ ਅਤੇ ਇਸ ਕੰਮ ਦੌਰਾਨ ਕਿਸ ਦੀ ਸੁਰੱਖਿਆ ਚਾਹੀਦੀ ਹੈ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A shared expense is repeatedly unpaid despite agreements. The response can document the agreement and end further lending. Establishing a financial boundary does not depend on deciding whether the person has a disorder.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਤੈਅ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਸਾਂਝਾ ਖਰਚਾ ਵਾਰ-ਵਾਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾਂਦਾ। ਜਵਾਬ ਵਿੱਚ ਸਮਝੌਤਾ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ ਅਤੇ ਅੱਗੇ ਉਧਾਰ ਰੋਕਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਪੈਸੇ ਦੀ ਹੱਦ ਬਣਾਉਣ ਲਈ ਪਹਿਲਾਂ ਬਿਮਾਰੀ ਦਾ ਫ਼ੈਸਲਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "For the fictional agreement, identify the behavior, its consequence and one boundary you control. Avoid punitive confrontations or amateur personality testing."
+        ],
+        "pa": [
+          "ਮਿਸਾਲ ਦੇ ਸਮਝੌਤੇ ਵਿੱਚ ਵਰਤਾਰਾ, ਨਤੀਜਾ ਅਤੇ ਆਪਣੇ ਹੱਥ ਦੀ ਇੱਕ ਹੱਦ ਪਛਾਣੋ। ਸਜ਼ਾ ਦੇਣ ਵਾਲੀ ਟੱਕਰ ਜਾਂ ਆਪਣੇ ਆਪ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਜਾਂਚ ਤੋਂ ਬਚੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not a violence-risk assessment. Immediate threats call for appropriate emergency help, not an app exercise or an attempt to diagnose the person.",
+        "pa": "ਇਹ ਹਿੰਸਾ ਦੇ ਜੋਖ਼ਮ ਦਾ ਮੁਲਾਂਕਣ ਨਹੀਂ। ਤੁਰੰਤ ਧਮਕੀ ਲਈ ਢੁੱਕਵੀਂ ਐਮਰਜੈਂਸੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਐਪ ਦਾ ਅਭਿਆਸ ਜਾਂ ਨਿਦਾਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਹੀਂ।"
+      },
+      "sources": [
+        "c-dictionary-antisocial",
+        "c-pd-antisocial",
+        "c-nice-aspd"
+      ],
+      "related": [
+        "personality-foundations",
+        "theme-boundaries-repair",
+        "clinical-recovery-care"
+      ]
+    },
+    {
+      "id": "pd-borderline",
+      "section": "personality",
+      "title": {
+        "en": "Borderline personality disorder",
+        "pa": "ਬਾਰਡਰਲਾਈਨ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Intense emotion, relationship uncertainty and the possibility of effective care.",
+        "pa": "ਤਿੱਖੀਆਂ ਭਾਵਨਾਵਾਂ, ਰਿਸ਼ਤਿਆਂ ਦੀ ਅਣਸ਼ਚਿਤਤਾ ਅਤੇ ਲਾਭਕਾਰੀ ਦੇਖਭਾਲ ਦੀ ਸੰਭਾਵਨਾ।"
+      },
+      "tags": [
+        "personality",
+        "BPD",
+        "emotion-regulation",
+        "relationships"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "BPD can involve intense changing emotions, an unstable sense of self and painful relationship patterns. Fear of abandonment and impulsive responses may be prominent. The diagnosis describes clinical difficulties; it is not a synonym for being difficult, manipulative or beyond help."
+        ],
+        "pa": [
+          "BPD ਵਿੱਚ ਤਿੱਖੀਆਂ ਬਦਲਦੀਆਂ ਭਾਵਨਾਵਾਂ, ਆਪਣੇ ਬਾਰੇ ਅਸਥਿਰ ਪਛਾਣ ਅਤੇ ਦੁਖਦਾਈ ਰਿਸ਼ਤਾਕਾਰ ਨਮੂਨੇ ਹੋ ਸਕਦੇ ਹਨ। ਛੱਡੇ ਜਾਣ ਦਾ ਡਰ ਅਤੇ ਉਤਾਵਲੇ ਜਵਾਬ ਪ੍ਰਮੁੱਖ ਹੋ ਸਕਦੇ ਹਨ। ਨਿਦਾਨ ਕਲੀਨਿਕਲ ਮੁਸ਼ਕਲਾਂ ਦੱਸਦਾ ਹੈ; ਇਸ ਦਾ ਅਰਥ ਔਖਾ, ਚਾਲਾਕ ਜਾਂ ਮਦਦ ਤੋਂ ਪਰੇ ਵਿਅਕਤੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A careful distinction",
+            "body": [
+              "BPD and bipolar disorder are different conditions, although they can coexist. Clinicians examine the full course, including mood and energy episodes, interpersonal context and other symptoms. Intense reactions to a relationship event do not by themselves establish either diagnosis."
+            ]
+          },
+          {
+            "heading": "Treatment and hope",
+            "body": [
+              "Psychotherapy is central to treatment, and structured approaches such as DBT can help. Other specialized therapies may also be appropriate. Improvement is possible; a diagnosis is not a forecast of permanent incapacity. Co-occurring conditions and safety concerns need their own assessment and coordinated care."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਧਿਆਨ ਨਾਲ ਫ਼ਰਕ",
+            "body": [
+              "BPD ਅਤੇ ਬਾਈਪੋਲਰ ਵੱਖ ਹਾਲਤਾਂ ਹਨ, ਭਾਵੇਂ ਇਕੱਠੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਕਲੀਨਿਸ਼ਨ ਮਨੋਦਸ਼ਾ ਤੇ ਊਰਜਾ ਦੇ ਦੌਰ, ਰਿਸ਼ਤਿਆਂ ਦੇ ਸੰਦਰਭ ਅਤੇ ਹੋਰ ਲੱਛਣਾਂ ਸਮੇਤ ਪੂਰੀ ਚਾਲ ਵੇਖਦਾ ਹੈ। ਰਿਸ਼ਤੇ ਦੀ ਘਟਨਾ ਉੱਤੇ ਤਿੱਖੀ ਪ੍ਰਤੀਕਿਰਿਆ ਇਕੱਲੀ ਕਿਸੇ ਵੀ ਨਿਦਾਨ ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਇਲਾਜ ਅਤੇ ਉਮੀਦ",
+            "body": [
+              "ਮਨੋਚਿਕਿਤਸਾ ਇਲਾਜ ਦਾ ਮੁੱਖ ਹਿੱਸਾ ਹੈ ਅਤੇ DBT ਵਰਗੇ ਵਿਵਸਥਿਤ ਢੰਗ ਮਦਦ ਕਰ ਸਕਦੇ ਹਨ। ਹੋਰ ਖਾਸ ਥੈਰਪੀਆਂ ਵੀ ਢੁੱਕਵੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਸੁਧਾਰ ਸੰਭਵ ਹੈ; ਨਿਦਾਨ ਸਦੀਵੀ ਅਸਮਰੱਥਤਾ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ। ਨਾਲ ਦੀਆਂ ਹਾਲਤਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਦੀਆਂ ਚਿੰਤਾਵਾਂ ਲਈ ਆਪਣਾ ਮੁਲਾਂਕਣ ਅਤੇ ਮਿਲੀ ਦੇਖਭਾਲ ਚਾਹੀਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Validation without surrendering boundaries",
+            "body": [
+              "Consider a fictional person distressed by an unexpected cancellation. How could you acknowledge disappointment while keeping an unavoidable limit? Write a response that is clear about when contact will resume and avoids promises you cannot keep. Validation concerns the experience; it need not confirm every conclusion drawn from it."
+            ]
+          },
+          {
+            "heading": "Read what a complete treatment includes",
+            "body": [
+              "Use the NIMH and APA sources to distinguish a brief coping skill from organized treatment. Ask how goals, a working relationship, support and review fit together. Consider one change a person might value beyond symptom reduction, such as a more stable routine or a repaired friendship."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਭਾਵਨਾ ਮੰਨੋ ਅਤੇ ਹੱਦ ਰੱਖੋ",
+            "body": [
+              "ਅਚਾਨਕ ਮੁਲਾਕਾਤ ਰੱਦ ਹੋਣ ਨਾਲ ਪਰੇਸ਼ਾਨ ਕਾਲਪਨਿਕ ਵਿਅਕਤੀ ਲਓ। ਲਾਜ਼ਮੀ ਹੱਦ ਰੱਖਦਿਆਂ ਨਿਰਾਸ਼ਾ ਕਿਵੇਂ ਮੰਨ ਸਕਦੇ ਹੋ? ਅਜਿਹਾ ਜਵਾਬ ਲਿਖੋ ਜੋ ਅਗਲਾ ਸੰਪਰਕ ਸਪਸ਼ਟ ਕਰੇ ਅਤੇ ਨਾ ਨਿਭਣ ਵਾਲੇ ਵਾਅਦੇ ਨਾ ਕਰੇ। ਅਨੁਭਵ ਮੰਨਣ ਦਾ ਮਤਲਬ ਉਸ ਤੋਂ ਕੱਢਿਆ ਹਰ ਨਤੀਜਾ ਮੰਨਣਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਪੂਰਾ ਇਲਾਜ ਕੀ ਹੁੰਦਾ ਹੈ",
+            "body": [
+              "NIMH ਅਤੇ APA ਦੇ ਸਰੋਤਾਂ ਨਾਲ ਛੋਟੇ ਸਿੱਝਣ ਦੇ ਹੁਨਰ ਅਤੇ ਵਿਵਸਥਿਤ ਇਲਾਜ ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਟੀਚੇ, ਇਲਾਜੀ ਰਿਸ਼ਤਾ, ਸਹਾਰਾ ਅਤੇ ਸਮੀਖਿਆ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ? ਲੱਛਣ ਘਟਣ ਤੋਂ ਇਲਾਵਾ ਕੋਈ ਮਾਇਨੇ ਵਾਲਾ ਬਦਲਾਅ ਸੋਚੋ, ਜਿਵੇਂ ਸਥਿਰ ਰੁਟੀਨ ਜਾਂ ਸੁਧਰਿਆ ਦੋਸਤੀ ਦਾ ਰਿਸ਼ਤਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A friend reads silence as rejection and sends several upset messages. A later calm conversation can explore what happened and agree on realistic contact expectations. The example illustrates communication, not a diagnosis.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਦੋਸਤ ਚੁੱਪ ਨੂੰ ਰੱਦ ਕੀਤਾ ਜਾਣਾ ਸਮਝ ਕੇ ਕਈ ਪਰੇਸ਼ਾਨ ਸੁਨੇਹੇ ਭੇਜਦਾ ਹੈ। ਬਾਅਦ ਦੀ ਸ਼ਾਂਤ ਗੱਲਬਾਤ ਵਿੱਚ ਘਟਨਾ ਸਮਝੀ ਅਤੇ ਸੰਪਰਕ ਦੀਆਂ ਹਕੀਕਤੀ ਉਮੀਦਾਂ ਤੈਅ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ। ਇਹ ਸੰਚਾਰ ਦੀ ਮਿਸਾਲ ਹੈ, ਨਿਦਾਨ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "For that scene, write one validating sentence, one factual clarification and one workable agreement. Keep the tone respectful toward both people."
+        ],
+        "pa": [
+          "ਉਸ ਮਿਸਾਲ ਲਈ ਭਾਵਨਾ ਮੰਨਣ ਵਾਲਾ ਵਾਕ, ਤੱਥ ਸਪਸ਼ਟ ਕਰਨ ਵਾਲਾ ਵਾਕ ਅਤੇ ਨਿਭ ਸਕਣ ਵਾਲੀ ਸਹਿਮਤੀ ਲਿਖੋ। ਦੋਹਾਂ ਲਈ ਸਤਿਕਾਰ ਰੱਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "The lesson cannot assess BPD or individual safety. Self-harm or suicide concerns require prompt real-world professional help; immediate danger needs emergency help.",
+        "pa": "ਇਹ ਪਾਠ BPD ਜਾਂ ਨਿੱਜੀ ਸੁਰੱਖਿਆ ਦਾ ਮੁਲਾਂਕਣ ਨਹੀਂ ਕਰਦਾ। ਆਪਣੇ ਆਪ ਨੂੰ ਨੁਕਸਾਨ ਜਾਂ ਖੁਦਕੁਸ਼ੀ ਦੀ ਚਿੰਤਾ ਲਈ ਜਲਦੀ ਅਸਲੀ ਪੇਸ਼ਾਵਰ ਮਦਦ ਅਤੇ ਤੁਰੰਤ ਖ਼ਤਰੇ ਵਿੱਚ ਐਮਰਜੈਂਸੀ ਮਦਦ ਲੋੜੀਂਦੀ ਹੈ।"
+      },
+      "sources": [
+        "c-dictionary-borderline",
+        "c-nimh-bpd",
+        "c-apa-bpd-update",
+        "c-nimh-bipolar"
+      ],
+      "related": [
+        "emotions-regulation",
+        "therapy-approaches",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "pd-histrionic",
+      "section": "personality",
+      "title": {
+        "en": "Histrionic personality disorder",
+        "pa": "ਹਿਸਟ੍ਰਿਓਨਿਕ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Attention, emotional expression and relationships without stereotypes.",
+        "pa": "ਧਿਆਨ ਦੀ ਲੋੜ, ਭਾਵਨਾ ਦਾ ਪ੍ਰਗਟਾਵਾ ਅਤੇ ਰਿਸ਼ਤੇ; ਰੂੜ੍ਹੀਵਾਦੀ ਧਾਰਨਾਵਾਂ ਤੋਂ ਪਰੇ।"
+      },
+      "tags": [
+        "personality",
+        "attention",
+        "expression",
+        "histrionic"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "This pattern involves persistent attention-seeking and unusually intense or shifting emotional expression that affects functioning. Being expressive, sociable or interested in appearance does not establish a disorder. The term must not become an insult for someone whose style you dislike."
+        ],
+        "pa": [
+          "ਇਸ ਨਮੂਨੇ ਵਿੱਚ ਲਗਾਤਾਰ ਧਿਆਨ ਖਿੱਚਣਾ ਅਤੇ ਅਸਧਾਰਨ ਤਿੱਖਾ ਜਾਂ ਬਦਲਦਾ ਭਾਵਨਾਤਮਕ ਪ੍ਰਗਟਾਵਾ ਹੁੰਦਾ ਹੈ ਜੋ ਕੰਮਕਾਜ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦਾ ਹੈ। ਖੁੱਲ੍ਹ ਕੇ ਬੋਲਣਾ, ਮਿਲਾਪੜਾ ਹੋਣਾ ਜਾਂ ਦਿੱਖ ਵਿੱਚ ਰੁਚੀ ਵਿਕਾਰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। ਇਹ ਸ਼ਬਦ ਨਾਪਸੰਦ ਅੰਦਾਜ਼ ਵਾਲੇ ਵਿਅਕਤੀ ਲਈ ਗਾਲੀ ਨਹੀਂ ਬਣਨਾ ਚਾਹੀਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Looking beyond a public impression",
+            "body": [
+              "Clinical assessment explores the longstanding pattern, its consequences and other explanations. Reliance on others' reactions and difficulty sustaining satisfying closeness may be relevant. A lively interaction or a dramatic moment is not enough information; cultural expectations and gender stereotypes must not substitute for assessment."
+            ]
+          },
+          {
+            "heading": "Communication and care",
+            "body": [
+              "Psychodynamic therapy is discussed in clinical references, while disorder-specific treatment evidence remains limited. An educational focus can be direct communication about needs and feelings. Describing a behavior as attention-seeking should never become a reason to dismiss distress or assume a person's feelings are fabricated."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦਿਸਦੇ ਪ੍ਰਭਾਵ ਤੋਂ ਅੱਗੇ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਮੁਲਾਂਕਣ ਲੰਮੇ ਨਮੂਨੇ, ਨਤੀਜਿਆਂ ਅਤੇ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਨੂੰ ਵੇਖਦਾ ਹੈ। ਹੋਰਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਉੱਤੇ ਨਿਰਭਰਤਾ ਅਤੇ ਸੰਤੁਸ਼ਟ ਨੇੜਤਾ ਕਾਇਮ ਰੱਖਣ ਦੀ ਮੁਸ਼ਕਲ ਸੰਬੰਧਿਤ ਹੋ ਸਕਦੀ ਹੈ। ਚੁਸਤ ਗੱਲਬਾਤ ਜਾਂ ਨਾਟਕੀ ਪਲ ਕਾਫ਼ੀ ਜਾਣਕਾਰੀ ਨਹੀਂ; ਸਭਿਆਚਾਰਕ ਉਮੀਦਾਂ ਅਤੇ ਲਿੰਗ ਬਾਰੇ ਧਾਰਨਾਵਾਂ ਮੁਲਾਂਕਣ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦੀਆਂ।"
+            ]
+          },
+          {
+            "heading": "ਗੱਲਬਾਤ ਅਤੇ ਦੇਖਭਾਲ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਸਰੋਤ ਸਾਈਕੋਡਾਇਨੈਮਿਕ ਥੈਰਪੀ ਦੱਸਦੇ ਹਨ, ਪਰ ਇਸ ਖਾਸ ਵਿਕਾਰ ਦੇ ਇਲਾਜ ਦੇ ਸਬੂਤ ਸੀਮਿਤ ਹਨ। ਸਿੱਖਿਆ ਵਿੱਚ ਲੋੜਾਂ ਅਤੇ ਭਾਵਨਾਵਾਂ ਸਿੱਧੇ ਦੱਸਣ ਉੱਤੇ ਧਿਆਨ ਹੋ ਸਕਦਾ ਹੈ। ਵਰਤਾਰੇ ਨੂੰ ਧਿਆਨ ਖਿੱਚਣ ਵਾਲਾ ਕਹਿਣਾ ਤਕਲੀਫ਼ ਰੱਦ ਕਰਨ ਜਾਂ ਭਾਵਨਾਵਾਂ ਬਣਾਵਟੀ ਮੰਨਣ ਦਾ ਕਾਰਨ ਨਹੀਂ ਬਣਨਾ ਚਾਹੀਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate style from impact",
+            "body": [
+              "Imagine two people who both tell animated stories. One enjoys mutual conversation; the other repeatedly cannot remain in relationships unless attention stays on them. What questions about flexibility, reciprocity and consequences would be useful? This comparison demonstrates a question to investigate, not an informal way to diagnose either person."
+            ]
+          },
+          {
+            "heading": "Read the wording critically",
+            "body": [
+              "Notice where a reference describes behavior and where its language risks sounding like a judgment about a whole person. Rewrite one description in terms of observable action, context and effect. Keep accountability while removing contempt. Ask what the person would need in order to communicate a request more clearly."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅੰਦਾਜ਼ ਅਤੇ ਅਸਰ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਦੋ ਲੋਕ ਸੋਚੋ ਜੋ ਜੋਸ਼ ਨਾਲ ਕਹਾਣੀ ਦੱਸਦੇ ਹਨ। ਇੱਕ ਆਪਸੀ ਗੱਲਬਾਤ ਪਸੰਦ ਕਰਦਾ ਹੈ; ਦੂਜੇ ਲਈ ਜਦੋਂ ਧਿਆਨ ਉਸ ਉੱਤੇ ਨਾ ਰਹੇ ਤਾਂ ਰਿਸ਼ਤਾ ਚਲਾਉਣਾ ਵਾਰ-ਵਾਰ ਔਖਾ ਹੁੰਦਾ ਹੈ। ਲਚਕ, ਦੋਹਾਂ ਦੀ ਥਾਂ ਅਤੇ ਨਤੀਜਿਆਂ ਬਾਰੇ ਕੀ ਪੁੱਛੋਗੇ? ਇਹ ਜਾਂਚਣ ਵਾਲਾ ਸਵਾਲ ਦਿਖਾਉਂਦਾ ਹੈ, ਦੋਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦਾ ਨਿਦਾਨ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਬੋਲੀ ਨੂੰ ਸੋਚ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਵੇਖੋ ਕਿ ਸਰੋਤ ਕਿੱਥੇ ਵਰਤਾਰਾ ਦੱਸਦਾ ਹੈ ਅਤੇ ਕਿੱਥੇ ਬੋਲੀ ਪੂਰੇ ਵਿਅਕਤੀ ਉੱਤੇ ਫ਼ੈਸਲਾ ਲੱਗ ਸਕਦੀ ਹੈ। ਇੱਕ ਵਰਣਨ ਨੂੰ ਦਿਸਦੀ ਕਿਰਿਆ, ਹਾਲਾਤ ਅਤੇ ਅਸਰ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖੋ। ਜ਼ਿੰਮੇਵਾਰੀ ਰੱਖੋ ਪਰ ਹਿਕਾਰਤ ਹਟਾਓ। ਪੁੱਛੋ ਕਿ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣੀ ਬੇਨਤੀ ਸਪਸ਼ਟ ਕਹਿਣ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: Someone repeatedly interrupts a group discussion after feeling overlooked. An agreed turn to speak can address the immediate interaction. That practical response neither proves a disorder nor excuses preventing others from participating.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਅਣਗੌਲਿਆ ਮਹਿਸੂਸ ਕਰਕੇ ਕੋਈ ਸਮੂਹ ਦੀ ਗੱਲ ਵਾਰ-ਵਾਰ ਕੱਟਦਾ ਹੈ। ਬੋਲਣ ਦੀ ਤੈਅ ਵਾਰੀ ਉਸ ਵੇਲੇ ਦੀ ਗੱਲ ਸੰਭਾਲ ਸਕਦੀ ਹੈ। ਇਹ ਅਮਲੀ ਜਵਾਬ ਨਾ ਵਿਕਾਰ ਸਾਬਤ ਕਰਦਾ ਹੈ ਅਤੇ ਨਾ ਹੋਰਾਂ ਨੂੰ ਬੋਲਣ ਤੋਂ ਰੋਕਣਾ ਠੀਕ ਮੰਨਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "For the invented scene, replace an indirect bid for attention with one clear request. Then write a response that acknowledges the request and preserves everyone's turn."
+        ],
+        "pa": [
+          "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਧਿਆਨ ਲਈ ਅਸਿੱਧੇ ਇਸ਼ਾਰੇ ਦੀ ਥਾਂ ਸਿੱਧੀ ਬੇਨਤੀ ਲਿਖੋ। ਫਿਰ ਉਸ ਨੂੰ ਮੰਨਦਿਆਂ ਸਭ ਦੀ ਵਾਰੀ ਰੱਖਣ ਵਾਲਾ ਜਵਾਬ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This lesson is not a measure of sincerity or a gendered personality test. Distress requires attention regardless of a diagnostic label.",
+        "pa": "ਇਹ ਪਾਠ ਸੱਚਾਈ ਦੀ ਮਾਪ ਜਾਂ ਲਿੰਗ-ਅਧਾਰਿਤ ਸ਼ਖ਼ਸੀਅਤ ਜਾਂਚ ਨਹੀਂ। ਨਿਦਾਨ ਦਾ ਨਾਮ ਜੋ ਵੀ ਹੋਵੇ, ਤਕਲੀਫ਼ ਵੱਲ ਧਿਆਨ ਲੋੜੀਂਦਾ ਹੈ।"
+      },
+      "sources": [
+        "c-dictionary-histrionic",
+        "c-pd-histrionic"
+      ],
+      "related": [
+        "personality-foundations",
+        "emotions-regulation",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "pd-narcissistic",
+      "section": "personality",
+      "title": {
+        "en": "Narcissistic personality disorder",
+        "pa": "ਨਾਰਸਿਸਿਸਟਿਕ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Self-worth, admiration and empathy beyond the popular insult.",
+        "pa": "ਆਪਣੀ ਕਦਰ, ਪ੍ਰਸ਼ੰਸਾ ਅਤੇ ਹਮਦਰਦੀ; ਆਮ ਬੇਇਜ਼ਤੀ ਵਾਲੇ ਲੇਬਲ ਤੋਂ ਅੱਗੇ।"
+      },
+      "tags": [
+        "personality",
+        "self-worth",
+        "empathy",
+        "narcissistic"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "NPD concerns an enduring pattern involving exaggerated self-importance, a strong need for admiration and difficulties attending to others' experiences. Confidence or ambition alone is not a disorder. Calling someone a narcissist after an argument does not provide clinical understanding."
+        ],
+        "pa": [
+          "NPD ਲੰਮੇ ਨਮੂਨੇ ਨਾਲ ਜੁੜਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਆਪਣੇ ਆਪ ਨੂੰ ਬਹੁਤ ਅਹਿਮ ਮੰਨਣਾ, ਪ੍ਰਸ਼ੰਸਾ ਦੀ ਵੱਡੀ ਲੋੜ ਅਤੇ ਹੋਰਾਂ ਦੇ ਅਨੁਭਵ ਵੱਲ ਧਿਆਨ ਦੀ ਮੁਸ਼ਕਲ ਹੁੰਦੀ ਹੈ। ਭਰੋਸਾ ਜਾਂ ਉੱਚੀ ਇੱਛਾ ਇਕੱਲੀ ਵਿਕਾਰ ਨਹੀਂ। ਬਹਿਸ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਨੂੰ ਨਾਰਸਿਸਿਸਟ ਆਖਣਾ ਕਲੀਨਿਕਲ ਸਮਝ ਨਹੀਂ ਦਿੰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Behind the visible pattern",
+            "body": [
+              "Clinical descriptions also discuss unstable self-esteem and strong reactions to criticism, failure or loss of status. These possibilities do not reveal why a particular person behaved a certain way. Assessment needs history and context; an online description cannot identify a hidden motive or predict a relationship."
+            ]
+          },
+          {
+            "heading": "Care and responsibility",
+            "body": [
+              "Psychotherapeutic approaches include work on self-experience and relationships; psychodynamic, mentalization and transference-focused approaches are described in the clinical literature. Treatment decisions need individual assessment. Understanding vulnerability can coexist with clear responsibility for hurtful conduct. A diagnostic label neither proves abuse nor makes abusive behavior acceptable."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦਿਸਦੇ ਨਮੂਨੇ ਦੇ ਨਾਲ",
+            "body": [
+              "ਕਲੀਨਿਕਲ ਵਰਣਨ ਅਸਥਿਰ ਸਵੈ-ਕਦਰ ਅਤੇ ਆਲੋਚਨਾ, ਅਸਫਲਤਾ ਜਾਂ ਦਰਜੇ ਦੇ ਘਟਣ ਉੱਤੇ ਤਿੱਖੀ ਪ੍ਰਤੀਕਿਰਿਆ ਵੀ ਦੱਸਦੇ ਹਨ। ਇਹ ਸੰਭਾਵਨਾਵਾਂ ਕਿਸੇ ਖਾਸ ਵਿਅਕਤੀ ਦੇ ਵਰਤਾਰੇ ਦਾ ਕਾਰਨ ਨਹੀਂ ਖੋਲ੍ਹਦੀਆਂ। ਇਤਿਹਾਸ ਅਤੇ ਸੰਦਰਭ ਚਾਹੀਦਾ ਹੈ; ਔਨਲਾਈਨ ਵਰਣਨ ਲੁਕਿਆ ਮਨੋਰਥ ਜਾਂ ਰਿਸ਼ਤੇ ਦਾ ਭਵਿੱਖ ਨਹੀਂ ਦੱਸ ਸਕਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਦੇਖਭਾਲ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ",
+            "body": [
+              "ਥੈਰਪੀ ਵਿੱਚ ਆਪਣੇ ਅਨੁਭਵ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਕੰਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ; ਕਲੀਨਿਕਲ ਲਿਖਤ ਸਾਈਕੋਡਾਇਨੈਮਿਕ, ਮੈਨਟਲਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਟ੍ਰਾਂਸਫਰੈਂਸ-ਫੋਕਸਡ ਢੰਗ ਦੱਸਦੀ ਹੈ। ਚੋਣ ਲਈ ਨਿੱਜੀ ਮੁਲਾਂਕਣ ਚਾਹੀਦਾ ਹੈ। ਨਾਜ਼ੁਕਤਾ ਸਮਝਣ ਨਾਲ ਚੋਟ ਪਹੁੰਚਾਉਣ ਵਾਲੇ ਕੰਮ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵੀ ਰਹਿ ਸਕਦੀ ਹੈ। ਨਿਦਾਨ ਨਾ ਬਦਸਲੂਕੀ ਸਾਬਤ ਕਰਦਾ ਹੈ ਅਤੇ ਨਾ ਉਸ ਨੂੰ ਠੀਕ ਬਣਾਉਂਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate self-worth from being right",
+            "body": [
+              "Consider a fictional disagreement about a shared project. What would change if accepting a correction did not require accepting that you are worthless? Write a response that protects factual accuracy, acknowledges another contribution and leaves your dignity intact. This is an ordinary reflective question, not treatment for NPD."
+            ]
+          },
+          {
+            "heading": "Read without weaponizing",
+            "body": [
+              "Find the distinction between an enduring clinical pattern and an isolated act of boasting or selfishness. How could you describe a harmful interaction using what occurred, its effect and your boundary? The goal is to make a useful decision without pretending to know a person's whole personality."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਹੀ ਹੋਣ ਅਤੇ ਆਪਣੀ ਕਦਰ ਦਾ ਫ਼ਰਕ",
+            "body": [
+              "ਸਾਂਝੇ ਪ੍ਰੋਜੈਕਟ ਦੀ ਕਾਲਪਨਿਕ ਅਸਹਿਮਤੀ ਲਓ। ਜੇ ਸੁਧਾਰ ਮੰਨਣ ਦਾ ਮਤਲਬ ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਕਦਰ ਮੰਨਣਾ ਨਾ ਹੋਵੇ ਤਾਂ ਕੀ ਬਦਲੇਗਾ? ਤੱਥ ਠੀਕ ਰੱਖਣ, ਦੂਜੇ ਦਾ ਯੋਗਦਾਨ ਮੰਨਣ ਅਤੇ ਆਪਣਾ ਸਤਿਕਾਰ ਬਚਾਉਣ ਵਾਲਾ ਜਵਾਬ ਲਿਖੋ। ਇਹ ਆਮ ਚਿੰਤਨ ਹੈ, NPD ਦਾ ਇਲਾਜ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਪੜ੍ਹੋ, ਹਥਿਆਰ ਨਾ ਬਣਾਓ",
+            "body": [
+              "ਲੰਮੇ ਕਲੀਨਿਕਲ ਨਮੂਨੇ ਅਤੇ ਇੱਕ ਵਾਰ ਸ਼ੇਖੀ ਜਾਂ ਸਵਾਰਥ ਵਿੱਚ ਫ਼ਰਕ ਲੱਭੋ। ਨੁਕਸਾਨਦਾਇਕ ਗੱਲ ਨੂੰ ਘਟਨਾ, ਅਸਰ ਅਤੇ ਆਪਣੀ ਹੱਦ ਨਾਲ ਕਿਵੇਂ ਦੱਸੋਗੇ? ਮਕਸਦ ਵਿਅਕਤੀ ਦੀ ਪੂਰੀ ਸ਼ਖ਼ਸੀਅਤ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਕੀਤੇ ਬਿਨਾਂ ਲਾਭਕਾਰੀ ਫ਼ੈਸਲਾ ਕਰਨਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: In a meeting, someone claims all the credit. A colleague can say which work was shared and request accurate acknowledgment. That response addresses fairness without requiring an amateur diagnosis.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਮੀਟਿੰਗ ਵਿੱਚ ਕੋਈ ਸਾਰਾ ਸਿਹਰਾ ਆਪਣੇ ਸਿਰ ਲੈਂਦਾ ਹੈ। ਸਹਿਕਰਮੀ ਸਾਂਝਾ ਕੰਮ ਸਪਸ਼ਟ ਕਰਕੇ ਠੀਕ ਮਾਨਤਾ ਮੰਗ ਸਕਦਾ ਹੈ। ਇਹ ਇਨਸਾਫ਼ ਦੀ ਗੱਲ ਹੈ; ਆਪਣੇ ਆਪ ਨਿਦਾਨ ਦੀ ਲੋੜ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Think of a low-stakes correction you could accept. Write one sentence acknowledging the fact and one describing a repair or useful next step."
+        ],
+        "pa": [
+          "ਘੱਟ ਜੋਖ਼ਮ ਵਾਲਾ ਕੋਈ ਸੁਧਾਰ ਸੋਚੋ ਜੋ ਮੰਨ ਸਕਦੇ ਹੋ। ਇੱਕ ਵਾਕ ਤੱਥ ਮੰਨਣ ਲਈ ਅਤੇ ਇੱਕ ਠੀਕ ਕਰਨ ਜਾਂ ਅਗਲੇ ਕਦਮ ਲਈ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This page cannot identify an abusive person or determine whether someone has NPD. Set boundaries around behavior regardless of labels.",
+        "pa": "ਇਹ ਪੰਨਾ ਬਦਸਲੂਕੀ ਕਰਨ ਵਾਲੇ ਨੂੰ ਪਛਾਣਣ ਜਾਂ NPD ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਲਈ ਨਹੀਂ। ਲੇਬਲ ਤੋਂ ਬਿਨਾਂ ਵਰਤਾਰੇ ਅਨੁਸਾਰ ਹੱਦਾਂ ਰੱਖੋ।"
+      },
+      "sources": [
+        "c-dictionary-narcissistic",
+        "c-pd-narcissistic"
+      ],
+      "related": [
+        "ego-defenses",
+        "theme-shame-guilt",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "pd-avoidant",
+      "section": "personality",
+      "title": {
+        "en": "Avoidant personality disorder",
+        "pa": "ਅਵੌਇਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "When fear of rejection repeatedly narrows a life that still longs for connection.",
+        "pa": "ਜਦੋਂ ਰੱਦ ਹੋਣ ਦਾ ਡਰ ਮਿਲਾਪ ਦੀ ਇੱਛਾ ਦੇ ਬਾਵਜੂਦ ਜੀਵਨ ਨੂੰ ਵਾਰ-ਵਾਰ ਸੀਮਿਤ ਕਰਦਾ ਹੈ।"
+      },
+      "tags": [
+        "personality",
+        "rejection",
+        "avoidance",
+        "social-anxiety"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Avoidant personality disorder involves a longstanding pattern of social inhibition, feelings of inadequacy and strong sensitivity to criticism or rejection. A person may want connection but withdraw to avoid anticipated hurt. Ordinary shyness or one declined invitation is insufficient to establish it."
+        ],
+        "pa": [
+          "ਅਵੌਇਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਵਿੱਚ ਲੰਮੇ ਸਮੇਂ ਦੀ ਸਮਾਜਿਕ ਹਿਚਕ, ਆਪਣੇ ਆਪ ਨੂੰ ਘੱਟ ਸਮਝਣਾ ਅਤੇ ਆਲੋਚਨਾ ਜਾਂ ਰੱਦ ਹੋਣ ਲਈ ਤਿੱਖੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਹੁੰਦੀ ਹੈ। ਵਿਅਕਤੀ ਮਿਲਾਪ ਚਾਹ ਕੇ ਵੀ ਚੋਟ ਦੇ ਡਰ ਨਾਲ ਪਿੱਛੇ ਹਟ ਸਕਦਾ ਹੈ। ਆਮ ਸ਼ਰਮ ਜਾਂ ਇੱਕ ਸੱਦਾ ਮਨ੍ਹਾ ਕਰਨਾ ਕਾਫ਼ੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Understand what is being avoided",
+            "body": [
+              "The concern is the broad pattern and its costs, such as opportunities or relationships repeatedly lost to fear. Social anxiety can overlap. Assessment explores context and course rather than forcing a choice between two labels from a single example. A quiet exterior may hide a strong wish to belong."
+            ]
+          },
+          {
+            "heading": "A collaborative pace",
+            "body": [
+              "Clinical care can include psychotherapy addressing fear, self-beliefs and social functioning, with attention to co-occurring conditions. A learning page should not prescribe exposure or shame someone into socializing. Practical support can ask what kind of contact the person wants and what would make an agreed step manageable."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਿਸ ਗੱਲ ਤੋਂ ਬਚਿਆ ਜਾ ਰਿਹਾ ਹੈ",
+            "body": [
+              "ਮੁੱਖ ਗੱਲ ਵੱਡਾ ਨਮੂਨਾ ਅਤੇ ਉਸ ਦੀ ਕੀਮਤ ਹੈ, ਜਿਵੇਂ ਡਰ ਕਰਕੇ ਮੌਕੇ ਜਾਂ ਰਿਸ਼ਤੇ ਵਾਰ-ਵਾਰ ਛੁੱਟਣਾ। ਸੋਸ਼ਲ ਐਂਜ਼ਾਇਟੀ ਨਾਲ ਮਿਲਾਪ ਹੋ ਸਕਦਾ ਹੈ। ਮੁਲਾਂਕਣ ਇੱਕ ਮਿਸਾਲ ਤੋਂ ਦੋ ਲੇਬਲਾਂ ਵਿੱਚ ਚੋਣ ਕਰਵਾਉਣ ਦੀ ਥਾਂ ਹਾਲਾਤ ਅਤੇ ਸਮੇਂ ਦੀ ਚਾਲ ਵੇਖਦਾ ਹੈ। ਚੁੱਪ ਦੇ ਅੰਦਰ ਆਪਣਾਪਣ ਦੀ ਤਿੱਖੀ ਇੱਛਾ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਮਿਲ ਕੇ ਤੈਅ ਰਫ਼ਤਾਰ",
+            "body": [
+              "ਦੇਖਭਾਲ ਵਿੱਚ ਡਰ, ਆਪਣੇ ਬਾਰੇ ਧਾਰਨਾਵਾਂ ਅਤੇ ਸਮਾਜਿਕ ਕੰਮਕਾਜ ਉੱਤੇ ਥੈਰਪੀ, ਨਾਲ ਦੀਆਂ ਹਾਲਤਾਂ ਵੱਲ ਧਿਆਨ ਸਮੇਤ, ਹੋ ਸਕਦੀ ਹੈ। ਸਿੱਖਣ ਦਾ ਪੰਨਾ ਐਕਸਪੋਜ਼ਰ ਨਹੀਂ ਲਿਖਦਾ ਅਤੇ ਸ਼ਰਮਿੰਦਾ ਕਰਕੇ ਮਿਲਾਉਂਦਾ ਨਹੀਂ। ਅਮਲੀ ਸਹਾਰਾ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਵਿਅਕਤੀ ਕਿਹੜਾ ਸੰਪਰਕ ਚਾਹੁੰਦਾ ਹੈ ਅਤੇ ਤੈਅ ਕਦਮ ਕਿਵੇਂ ਸੰਭਾਲਣਯੋਗ ਹੋਵੇਗਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare preference and protection",
+            "body": [
+              "Imagine two people declining the same event. One prefers another activity; the other wants to attend but expects humiliation. What additional questions would reveal the difference without judging either choice? Include the person's desired life, not only what others expect them to do."
+            ]
+          },
+          {
+            "heading": "Study the prediction",
+            "body": [
+              "In a made-up situation, write the feared prediction and distinguish it from an observed event. What information is missing? A prediction can be understandable without being certain. Read the clinical source to see why repeated impairment and assessment matter; do not turn this comparison into a test of your own diagnosis."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਸੰਦ ਅਤੇ ਬਚਾਅ ਦਾ ਫ਼ਰਕ",
+            "body": [
+              "ਇੱਕੋ ਸਮਾਗਮ ਨੂੰ ਮਨ੍ਹਾ ਕਰਨ ਵਾਲੇ ਦੋ ਲੋਕ ਸੋਚੋ। ਇੱਕ ਹੋਰ ਕੰਮ ਚਾਹੁੰਦਾ ਹੈ; ਦੂਜਾ ਜਾਣਾ ਚਾਹ ਕੇ ਵੀ ਬੇਇਜ਼ਤੀ ਦੀ ਉਮੀਦ ਕਰਦਾ ਹੈ। ਕਿਸੇ ਚੋਣ ਨੂੰ ਮਾੜਾ ਕਹੇ ਬਿਨਾਂ ਕਿਹੜੇ ਸਵਾਲ ਫ਼ਰਕ ਦੱਸਣਗੇ? ਵਿਅਕਤੀ ਕਿਹੜੀ ਜ਼ਿੰਦਗੀ ਚਾਹੁੰਦਾ ਹੈ ਇਹ ਵੀ ਵੇਖੋ, ਸਿਰਫ਼ ਹੋਰਾਂ ਦੀ ਉਮੀਦ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਅਗਾਊਂ ਅੰਦਾਜ਼ਾ ਵੇਖੋ",
+            "body": [
+              "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਡਰ ਵਾਲੀ ਭਵਿੱਖੀ ਸੋਚ ਲਿਖੋ ਅਤੇ ਵੇਖੀ ਘਟਨਾ ਤੋਂ ਵੱਖ ਕਰੋ। ਕੀ ਜਾਣਕਾਰੀ ਘੱਟ ਹੈ? ਅੰਦਾਜ਼ਾ ਸਮਝ ਆਉਣਯੋਗ ਹੋ ਸਕਦਾ ਹੈ ਪਰ ਪੱਕਾ ਨਹੀਂ। ਸਰੋਤ ਪੜ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਵਾਰ-ਵਾਰ ਰੁਕਾਵਟ ਅਤੇ ਮੁਲਾਂਕਣ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹਨ; ਇਸ ਨੂੰ ਆਪਣੇ ਨਿਦਾਨ ਦੀ ਜਾਂਚ ਨਾ ਬਣਾਓ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A learner does not ask a question in class because they expect laughter, although they want to understand. Asking the instructor about a preferred way to raise questions could clarify support without forcing a public performance.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਸਿੱਖਣ ਵਾਲਾ ਸਮਝਣਾ ਚਾਹੁੰਦਾ ਹੈ ਪਰ ਹਾਸੇ ਦੇ ਡਰ ਨਾਲ ਕਲਾਸ ਵਿੱਚ ਸਵਾਲ ਨਹੀਂ ਪੁੱਛਦਾ। ਅਧਿਆਪਕ ਤੋਂ ਸਵਾਲ ਪੁੱਛਣ ਦਾ ਪਸੰਦੀਦਾ ਢੰਗ ਜਾਣਨਾ, ਸਭ ਅੱਗੇ ਬੋਲਣ ਲਈ ਮਜਬੂਰ ਕੀਤੇ ਬਿਨਾਂ, ਮਦਦ ਸਪਸ਼ਟ ਕਰ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Write one question you could ask a supportive person about making communication easier. You may keep it as a draft; the exercise does not require confronting a fear."
+        ],
+        "pa": [
+          "ਮਦਦਗਾਰ ਵਿਅਕਤੀ ਨੂੰ ਸੰਪਰਕ ਸੌਖਾ ਬਣਾਉਣ ਬਾਰੇ ਇੱਕ ਸਵਾਲ ਲਿਖੋ। ਡਰ ਨਾਲ ਟੱਕਰ ਲੈਣੀ ਲਾਜ਼ਮੀ ਨਹੀਂ; ਇਸ ਨੂੰ ਖਰੜਾ ਹੀ ਰੱਖ ਸਕਦੇ ਹੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is not exposure therapy or a diagnostic tool. Persistent avoidance that limits life deserves individualized support.",
+        "pa": "ਇਹ ਐਕਸਪੋਜ਼ਰ ਥੈਰਪੀ ਜਾਂ ਨਿਦਾਨੀ ਸਾਧਨ ਨਹੀਂ। ਜੀਵਨ ਰੋਕਣ ਵਾਲੇ ਲਗਾਤਾਰ ਬਚਾਅ ਲਈ ਵਿਅਕਤੀਗਤ ਸਹਾਰਾ ਲੋੜੀਂਦਾ ਹੈ।"
+      },
+      "sources": [
+        "c-dictionary-avoidant",
+        "c-pd-avoidant"
+      ],
+      "related": [
+        "pd-schizoid",
+        "theme-fear-avoidance",
+        "therapy-approaches"
+      ]
+    },
+    {
+      "id": "pd-dependent",
+      "section": "personality",
+      "title": {
+        "en": "Dependent personality disorder",
+        "pa": "ਡਿਪੈਂਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "Support, autonomy and fear of losing care.",
+        "pa": "ਸਹਾਰਾ, ਖੁਦਮੁਖਤਿਆਰੀ ਅਤੇ ਦੇਖਭਾਲ ਖੋਹਣ ਦਾ ਡਰ।"
+      },
+      "tags": [
+        "personality",
+        "dependence",
+        "autonomy",
+        "support"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Dependent personality disorder involves an enduring excessive reliance on others to manage decisions or care, often with fear of separation. Human interdependence is normal. Needing assistance because of illness, disability or circumstances is not by itself a personality disorder."
+        ],
+        "pa": [
+          "ਡਿਪੈਂਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਵਿੱਚ ਫ਼ੈਸਲਿਆਂ ਜਾਂ ਦੇਖਭਾਲ ਲਈ ਹੋਰਾਂ ਉੱਤੇ ਲੰਮੇ ਸਮੇਂ ਦੀ ਬਹੁਤ ਵੱਧ ਨਿਰਭਰਤਾ ਅਤੇ ਅਕਸਰ ਵਿਛੋੜੇ ਦਾ ਡਰ ਹੁੰਦਾ ਹੈ। ਮਨੁੱਖਾਂ ਦਾ ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਨਿਰਭਰ ਹੋਣਾ ਆਮ ਹੈ। ਬਿਮਾਰੀ, ਅਪਾਹਜਤਾ ਜਾਂ ਹਾਲਾਤ ਕਾਰਨ ਮਦਦ ਚਾਹੀਦੀ ਹੋਣ ਨਾਲ ਇਕੱਲਾ ਵਿਕਾਰ ਨਹੀਂ ਬਣਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "When reassurance reduces choice",
+            "body": [
+              "The pattern may include difficulty disagreeing or acting independently because support feels at risk. Assessment considers culture, actual care needs and other conditions. The important distinction is not how many people help, but how fear and inflexibility affect autonomy and functioning."
+            ]
+          },
+          {
+            "heading": "Support that expands agency",
+            "body": [
+              "Psychotherapy can address confidence, relationships and patterns of dependence. A useful support conversation asks which decisions belong to the person and what assistance they want. Increasing agency need not mean abruptly withdrawing care. Coercion or abuse should not be reframed as the dependent person's responsibility."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਜਦੋਂ ਹੌਸਲੇ ਦੀ ਲੋੜ ਚੋਣ ਘਟਾਏ",
+            "body": [
+              "ਸਹਾਰਾ ਖੋਹ ਜਾਣ ਦੇ ਡਰ ਨਾਲ ਅਸਹਿਮਤ ਹੋਣਾ ਜਾਂ ਆਪਣੇ ਆਪ ਕੰਮ ਕਰਨਾ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। ਮੁਲਾਂਕਣ ਸਭਿਆਚਾਰ, ਅਸਲ ਦੇਖਭਾਲ ਦੀ ਲੋੜ ਅਤੇ ਹੋਰ ਹਾਲਤਾਂ ਵੇਖਦਾ ਹੈ। ਫ਼ਰਕ ਇਹ ਨਹੀਂ ਕਿ ਕਿੰਨੇ ਲੋਕ ਮਦਦ ਕਰਦੇ ਹਨ, ਸਗੋਂ ਡਰ ਅਤੇ ਅੜੀਅਲਪਣ ਚੋਣ ਅਤੇ ਕੰਮਕਾਜ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਚੋਣ ਵਧਾਉਣ ਵਾਲਾ ਸਹਾਰਾ",
+            "body": [
+              "ਥੈਰਪੀ ਭਰੋਸੇ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਨਿਰਭਰਤਾ ਦੇ ਨਮੂਨਿਆਂ ਉੱਤੇ ਕੰਮ ਕਰ ਸਕਦੀ ਹੈ। ਲਾਭਕਾਰੀ ਗੱਲਬਾਤ ਪੁੱਛਦੀ ਹੈ ਕਿ ਕਿਹੜੇ ਫ਼ੈਸਲੇ ਵਿਅਕਤੀ ਦੇ ਹਨ ਅਤੇ ਕਿਹੜੀ ਮਦਦ ਚਾਹੁੰਦਾ ਹੈ। ਚੋਣ ਵਧਾਉਣ ਦਾ ਮਤਲਬ ਅਚਾਨਕ ਦੇਖਭਾਲ ਰੋਕਣਾ ਨਹੀਂ। ਜ਼ਬਰ ਜਾਂ ਬਦਸਲੂਕੀ ਨੂੰ ਨਿਰਭਰ ਵਿਅਕਤੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਹੀਂ ਬਣਾਉਣਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate help from control",
+            "body": [
+              "Imagine a relative helping with an appointment. Compare asking what assistance is wanted with making every decision without consultation. What preserves the person's voice? How could the helper remain available while leaving a real choice? The distinction concerns the quality of support, not a demand for total self-sufficiency."
+            ]
+          },
+          {
+            "heading": "Read within the life context",
+            "body": [
+              "Use the clinical reference to identify what makes a pattern excessive and impairing. Then list situations where assistance is appropriate and freely chosen. Consider whether a proposed change would increase the person's options or merely satisfy someone else's idea of independence. A care plan should be discussed rather than imposed."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਦਦ ਅਤੇ ਕੰਟਰੋਲ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਮੁਲਾਕਾਤ ਲਈ ਮਦਦ ਕਰਦਾ ਰਿਸ਼ਤੇਦਾਰ ਸੋਚੋ। ਲੋੜੀਂਦੀ ਮਦਦ ਪੁੱਛਣ ਅਤੇ ਬਿਨਾਂ ਪੁੱਛੇ ਹਰ ਫ਼ੈਸਲਾ ਕਰਨ ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਵਿਅਕਤੀ ਦੀ ਆਵਾਜ਼ ਕਿਵੇਂ ਰਹੇਗੀ? ਮਦਦਗਾਰ ਉਪਲਬਧ ਰਹਿ ਕੇ ਅਸਲ ਚੋਣ ਕਿਵੇਂ ਛੱਡ ਸਕਦਾ ਹੈ? ਗੱਲ ਸਹਾਰੇ ਦੀ ਗੁਣਵੱਤਾ ਦੀ ਹੈ, ਪੂਰੀ ਤਰ੍ਹਾਂ ਇਕੱਲੇ ਨਿਭਣ ਦੀ ਮੰਗ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਜੀਵਨ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਪੜ੍ਹੋ",
+            "body": [
+              "ਸਰੋਤ ਵਿੱਚ ਵੇਖੋ ਕਿ ਨਮੂਨਾ ਬੇਹੱਦ ਅਤੇ ਰੁਕਾਵਟ ਵਾਲਾ ਕਿਵੇਂ ਬਣਦਾ ਹੈ। ਫਿਰ ਉਹ ਹਾਲਤਾਂ ਲਿਖੋ ਜਿੱਥੇ ਮਦਦ ਢੁੱਕਵੀਂ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਹੈ। ਕੀ ਬਦਲਾਅ ਚੋਣਾਂ ਵਧਾਏਗਾ ਜਾਂ ਸਿਰਫ਼ ਦੂਜੇ ਦੀ ਖੁਦਮੁਖਤਿਆਰੀ ਵਾਲੀ ਸੋਚ ਪੂਰੀ ਕਰੇਗਾ? ਯੋਜਨਾ ਗੱਲ ਕਰਕੇ ਬਣੇ, ਥੋਪੀ ਨਾ ਜਾਵੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: A person repeatedly asks a friend to choose a restaurant because disagreement feels risky. Naming their own preference while remaining open to the friend's choice is an ordinary communication experiment, not proof of or treatment for a disorder.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਅਸਹਿਮਤੀ ਦਾ ਡਰ ਹੋਣ ਕਰਕੇ ਵਿਅਕਤੀ ਹਰ ਵਾਰ ਰੈਸਟੋਰੈਂਟ ਦੋਸਤ ਤੋਂ ਚੁਣਵਾਉਂਦਾ ਹੈ। ਆਪਣੀ ਪਸੰਦ ਦੱਸ ਕੇ ਦੋਸਤ ਦੀ ਸੁਣਨਾ ਆਮ ਗੱਲਬਾਤ ਦੀ ਅਜ਼ਮਾਇਸ਼ ਹੈ, ਵਿਕਾਰ ਦਾ ਸਬੂਤ ਜਾਂ ਇਲਾਜ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "For one low-stakes choice, write what you prefer and what help, if any, you want. Do not withdraw essential support or make high-stakes decisions to prove independence."
+        ],
+        "pa": [
+          "ਛੋਟੀ ਚੋਣ ਲਈ ਆਪਣੀ ਪਸੰਦ ਅਤੇ ਚਾਹੀਦੀ ਮਦਦ ਲਿਖੋ। ਖੁਦਮੁਖਤਿਆਰੀ ਸਾਬਤ ਕਰਨ ਲਈ ਜ਼ਰੂਰੀ ਸਹਾਰਾ ਨਾ ਹਟਾਓ ਅਤੇ ਵੱਡੇ ਜੋਖ਼ਮ ਵਾਲੇ ਫ਼ੈਸਲੇ ਨਾ ਕਰੋ।"
+        ]
+      },
+      "limits": {
+        "en": "The lesson cannot assess dependence or an unsafe relationship. Practical assistance and cultural interdependence must be considered respectfully.",
+        "pa": "ਇਹ ਪਾਠ ਨਿਰਭਰਤਾ ਜਾਂ ਅਸੁਰੱਖਿਅਤ ਰਿਸ਼ਤੇ ਦਾ ਮੁਲਾਂਕਣ ਨਹੀਂ ਕਰਦਾ। ਅਮਲੀ ਸਹਾਇਤਾ ਅਤੇ ਸਭਿਆਚਾਰਕ ਆਪਸੀ ਸਹਾਰੇ ਨੂੰ ਸਤਿਕਾਰ ਨਾਲ ਸਮਝਣਾ ਚਾਹੀਦਾ ਹੈ।"
+      },
+      "sources": [
+        "c-dictionary-dependent",
+        "c-pd-dependent"
+      ],
+      "related": [
+        "theme-boundaries-repair",
+        "theme-acceptance-help",
+        "personality-foundations"
+      ]
+    },
+    {
+      "id": "pd-ocpd",
+      "section": "personality",
+      "title": {
+        "en": "Obsessive-compulsive personality disorder",
+        "pa": "ਔਬਸੈਸਿਵ-ਕੰਪਲਸਿਵ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "summary": {
+        "en": "When perfection, order and control interfere with completing or sharing life.",
+        "pa": "ਜਦੋਂ ਪੂਰਨਤਾ, ਤਰਤੀਬ ਅਤੇ ਕੰਟਰੋਲ ਕੰਮ ਪੂਰਾ ਕਰਨ ਜਾਂ ਸਾਂਝੇ ਜੀਵਨ ਵਿੱਚ ਰੁਕਾਵਟ ਬਣਣ।"
+      },
+      "tags": [
+        "personality",
+        "perfectionism",
+        "control",
+        "OCPD",
+        "OCD"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "OCPD describes a persistent pattern of perfectionism, order and control that restricts flexibility and functioning. High standards alone are not a disorder. The key question is whether the way standards are pursued repeatedly defeats the purpose of the activity or strains relationships."
+        ],
+        "pa": [
+          "OCPD ਵਿੱਚ ਪੂਰਨਤਾ, ਤਰਤੀਬ ਅਤੇ ਕੰਟਰੋਲ ਦਾ ਲਗਾਤਾਰ ਨਮੂਨਾ ਲਚਕ ਅਤੇ ਕੰਮਕਾਜ ਨੂੰ ਸੀਮਿਤ ਕਰਦਾ ਹੈ। ਉੱਚੇ ਮਿਆਰ ਇਕੱਲੇ ਵਿਕਾਰ ਨਹੀਂ। ਸਵਾਲ ਹੈ ਕਿ ਮਿਆਰ ਪੂਰੇ ਕਰਨ ਦਾ ਢੰਗ ਵਾਰ-ਵਾਰ ਕੰਮ ਦਾ ਮਕਸਦ ਰੋਕਦਾ ਜਾਂ ਰਿਸ਼ਤੇ ਔਖੇ ਕਰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "OCPD and OCD are different",
+            "body": [
+              "OCD involves obsessions, compulsions or both. OCPD concerns a broader personality pattern of rigid standards and control. The two can coexist, and the distinction cannot be made simply by asking whether someone likes order. A clinician examines the actual experiences and their course."
+            ]
+          },
+          {
+            "heading": "Function and cooperation",
+            "body": [
+              "Difficulty delegating, excessive attention to detail or inflexibility may become costly. Psychotherapy can examine the beliefs and relationship patterns involved. Helpful goals can concern finishing work, negotiating standards or making room for rest. The appropriate standard still depends on the task; safety-critical work is not an occasion to abandon accuracy."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "OCPD ਅਤੇ OCD ਵੱਖ ਹਨ",
+            "body": [
+              "OCD ਵਿੱਚ ਔਬਸੈਸ਼ਨ, ਕੰਪਲਸ਼ਨ ਜਾਂ ਦੋਵੇਂ ਹੁੰਦੇ ਹਨ। OCPD ਸਖ਼ਤ ਮਿਆਰਾਂ ਅਤੇ ਕੰਟਰੋਲ ਦੇ ਵੱਡੇ ਸ਼ਖ਼ਸੀਅਤ ਨਮੂਨੇ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਦੋਵੇਂ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ; ਸਿਰਫ਼ ਤਰਤੀਬ ਪਸੰਦ ਹੋਣ ਦਾ ਸਵਾਲ ਫ਼ਰਕ ਨਹੀਂ ਕਰਦਾ। ਕਲੀਨਿਸ਼ਨ ਅਸਲ ਅਨੁਭਵ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਚਾਲ ਵੇਖਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਕੰਮਕਾਜ ਅਤੇ ਸਹਿਯੋਗ",
+            "body": [
+              "ਕੰਮ ਵੰਡਣ ਦੀ ਮੁਸ਼ਕਲ, ਬਹੁਤ ਬਾਰੀਕੀਆਂ ਵਿੱਚ ਫਸਣਾ ਜਾਂ ਲਚਕ ਦੀ ਘਾਟ ਦੀ ਕੀਮਤ ਪੈ ਸਕਦੀ ਹੈ। ਥੈਰਪੀ ਸੰਬੰਧਿਤ ਧਾਰਨਾਵਾਂ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਨਮੂਨੇ ਵੇਖ ਸਕਦੀ ਹੈ। ਟੀਚਾ ਕੰਮ ਪੂਰਾ ਕਰਨਾ, ਮਿਆਰ ਮਿਲ ਕੇ ਤੈਅ ਕਰਨਾ ਜਾਂ ਆਰਾਮ ਲਈ ਥਾਂ ਬਣਾਉਣਾ ਹੋ ਸਕਦਾ ਹੈ। ਮਿਆਰ ਕੰਮ ਅਨੁਸਾਰ ਹੀ ਹੁੰਦਾ ਹੈ; ਸੁਰੱਖਿਆ ਵਾਲੇ ਕੰਮ ਵਿੱਚ ਸਹੀਪਣ ਛੱਡਣਾ ਇਸ ਦਾ ਮਤਲਬ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare the standard and its purpose",
+            "body": [
+              "Imagine editing a casual invitation long after it is clear and accurate. What is the remaining revision intended to achieve? Compare necessary correction with polishing that delays sending. Ask who benefits, what the cost is and whether the intended recipient would need that additional change."
+            ]
+          },
+          {
+            "heading": "Read for flexibility",
+            "body": [
+              "In the clinical reference, notice where a useful strength becomes inflexible or interferes with functioning. Describe how the same care for detail might help one task and obstruct another. A flexible standard changes with purpose and consequence; the exercise is about judgment rather than being careless or uniformly less conscientious."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਿਆਰ ਅਤੇ ਮਕਸਦ ਮਿਲਾਓ",
+            "body": [
+              "ਆਮ ਸੱਦਾ ਸਪਸ਼ਟ ਅਤੇ ਸਹੀ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵੀ ਦੇਰ ਤੱਕ ਸੰਵਾਰਨਾ ਸੋਚੋ। ਬਾਕੀ ਸੋਧ ਦਾ ਮਕਸਦ ਕੀ ਹੈ? ਜ਼ਰੂਰੀ ਸੁਧਾਰ ਅਤੇ ਭੇਜਣ ਨੂੰ ਟਾਲਦੀ ਸਜਾਵਟ ਵਿੱਚ ਫ਼ਰਕ ਵੇਖੋ। ਕਿਸ ਨੂੰ ਲਾਭ, ਕੀ ਕੀਮਤ ਅਤੇ ਲੈਣ ਵਾਲੇ ਨੂੰ ਉਸ ਵਾਧੂ ਬਦਲਾਅ ਦੀ ਲੋੜ ਹੈ ਜਾਂ ਨਹੀਂ?"
+            ]
+          },
+          {
+            "heading": "ਲਚਕ ਵੱਲ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਸਰੋਤ ਵਿੱਚ ਵੇਖੋ ਕਿ ਲਾਭਕਾਰੀ ਤਾਕਤ ਕਦੋਂ ਅੜੀਅਲ ਹੋ ਕੇ ਕੰਮਕਾਜ ਰੋਕਦੀ ਹੈ। ਉਹੀ ਬਾਰੀਕੀ ਇੱਕ ਕੰਮ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਅਤੇ ਦੂਜੇ ਵਿੱਚ ਰੁਕਾਵਟ ਕਰ ਸਕਦੀ ਹੈ? ਲਚਕੀਲਾ ਮਿਆਰ ਮਕਸਦ ਅਤੇ ਨਤੀਜੇ ਨਾਲ ਬਦਲਦਾ ਹੈ; ਅਭਿਆਸ ਸਮਝਦਾਰੀ ਦਾ ਹੈ, ਲਾਪਰਵਾਹੀ ਜਾਂ ਹਰ ਕੰਮ ਵਿੱਚ ਘੱਟ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Invented example: Friends cannot finalize a picnic because one person repeatedly revises a minor packing list. Agreeing on essential items and a decision time can move the plan forward without declaring that anyone has OCPD.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਇੱਕ ਵਿਅਕਤੀ ਛੋਟੀ ਸਮਾਨ-ਲਿਸਟ ਵਾਰ-ਵਾਰ ਬਦਲਦਾ ਹੈ ਅਤੇ ਦੋਸਤ ਪਿਕਨਿਕ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਜ਼ਰੂਰੀ ਚੀਜ਼ਾਂ ਅਤੇ ਫ਼ੈਸਲੇ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਨਾ, ਕਿਸੇ ਨੂੰ OCPD ਆਖੇ ਬਿਨਾਂ, ਯੋਜਨਾ ਅੱਗੇ ਲੈ ਜਾ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a harmless personal task. Define what complete means before starting, and note one sign that further polishing would add little. Do not use this exercise for clinical or safety-critical decisions."
+        ],
+        "pa": [
+          "ਬੇਨੁਕਸਾਨ ਨਿੱਜੀ ਕੰਮ ਚੁਣੋ। ਪਹਿਲਾਂ ਤੈਅ ਕਰੋ ਕਿ ਪੂਰਾ ਹੋਣਾ ਕੀ ਹੈ ਅਤੇ ਉਹ ਸੰਕੇਤ ਲਿਖੋ ਜਦੋਂ ਹੋਰ ਸੰਵਾਰਨ ਦਾ ਲਾਭ ਘੱਟ ਰਹੇ। ਇਹ ਕਲੀਨਿਕਲ ਜਾਂ ਸੁਰੱਖਿਆ-ਜ਼ਰੂਰੀ ਫ਼ੈਸਲਿਆਂ ਲਈ ਨਾ ਵਰਤੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This exercise neither diagnoses nor treats OCPD or OCD. Persistent distress, compulsions or functional problems deserve professional assessment.",
+        "pa": "ਇਹ ਅਭਿਆਸ OCPD ਜਾਂ OCD ਦਾ ਨਿਦਾਨ ਜਾਂ ਇਲਾਜ ਨਹੀਂ ਕਰਦਾ। ਲਗਾਤਾਰ ਤਕਲੀਫ਼, ਮਜਬੂਰੀਆਂ ਜਾਂ ਕੰਮਕਾਜ ਦੀ ਰੁਕਾਵਟ ਲਈ ਪੇਸ਼ਾਵਰ ਮੁਲਾਂਕਣ ਚਾਹੀਦਾ ਹੈ।"
+      },
+      "sources": [
+        "c-dictionary-ocpd",
+        "c-pd-ocpd",
+        "c-nimh-ocd"
+      ],
+      "related": [
+        "theme-perfectionism",
+        "thoughts-learning-habits",
+        "mental-health-atlas"
+      ]
+    }
+  ]
+}

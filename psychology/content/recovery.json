@@ -1,0 +1,2854 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "recovery",
+  "sources": [
+    {
+      "id": "r-aa-about",
+      "title": "Alcoholics Anonymous: What is A.A.?",
+      "url": "https://www.aa.org/what-is-aa",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official description of fellowship, spiritual principles and lack of religious affiliation inspected."
+    },
+    {
+      "id": "r-aa-info",
+      "title": "Information on Alcoholics Anonymous",
+      "url": "https://www.aa.org/sites/default/files/literature/F-2_0125.pdf",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed information sheet inspected for meetings, membership and limits of AA services."
+    },
+    {
+      "id": "r-aa-steps",
+      "title": "The Twelve Steps",
+      "url": "https://www.aa.org/the-twelve-steps",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official numbered Steps inspected. Lessons provide original commentary and links, not replacement wording or reproductions."
+    },
+    {
+      "id": "r-aa-01",
+      "title": "Twelve Steps and Twelve Traditions: Step One",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step1.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-02",
+      "title": "Twelve Steps and Twelve Traditions: Step Two",
+      "url": "https://www.aa.org/twelve-steps-twelve-traditions-audio-Step-Two",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official chapter description inspected alongside the official Step; audio was not listened to."
+    },
+    {
+      "id": "r-aa-03",
+      "title": "Twelve Steps and Twelve Traditions: Step Three",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step3.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-04",
+      "title": "Twelve Steps and Twelve Traditions: Step Four",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step4.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-05",
+      "title": "Twelve Steps and Twelve Traditions: Step Five",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step5.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-06",
+      "title": "Twelve Steps and Twelve Traditions: Step Six",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step6.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-07",
+      "title": "Twelve Steps and Twelve Traditions: Step Seven",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step7.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-08",
+      "title": "Twelve Steps and Twelve Traditions: Step Eight",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step8.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected; full direct PDF retrieval was not available."
+    },
+    {
+      "id": "r-aa-09",
+      "title": "Twelve Steps and Twelve Traditions: Step Nine",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step9.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected, including timing, indirect possibilities and avoiding injury."
+    },
+    {
+      "id": "r-aa-10",
+      "title": "Twelve Steps and Twelve Traditions: Step Ten",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step10.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected for ongoing personal inventory."
+    },
+    {
+      "id": "r-aa-11",
+      "title": "Twelve Steps and Twelve Traditions: Step Eleven",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step11.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected for prayer, meditation and spiritual context."
+    },
+    {
+      "id": "r-aa-12",
+      "title": "Twelve Steps and Twelve Traditions: Step Twelve",
+      "url": "https://www.aa.org/sites/default/files/2022-01/en_step12.pdf",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official indexed chapter excerpt inspected alongside the official Step; full chapter not retrieved."
+    },
+    {
+      "id": "r-aa-belief",
+      "title": "The God Word: Agnostic and Atheist Members in A.A.",
+      "url": "https://www.aa.org/god-word-agnostic-and-atheist-members-aa",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official description inspected; members describe participation across belief and nonbelief."
+    },
+    {
+      "id": "r-aa-sponsor",
+      "title": "Questions and Answers on Sponsorship",
+      "url": "https://www.aa.org/questions-and-answers-sponsorship",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official pamphlet description inspected for scope of sponsorship; not a clinical treatment source."
+    },
+    {
+      "id": "r-aa-medicine",
+      "title": "The A.A. Member: Medications and Other Drugs",
+      "url": "https://www.aa.org/sites/default/files/literature/p-11_0324.pdf",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed pamphlet guidance inspected: members should not act as doctors; medication advice belongs to qualified physicians."
+    },
+    {
+      "id": "r-aa-traditions",
+      "title": "The Twelve Traditions",
+      "url": "https://www.aa.org/the-twelve-traditions",
+      "kind": "primary-recovery-text",
+      "checked": "2026-11-28",
+      "note": "Official descriptions and Traditions inspected; original explanations are used here."
+    },
+    {
+      "id": "r-aa-anonymity",
+      "title": "A.A. and Anonymity",
+      "url": "https://www.aa.org/aa-and-anonymity",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official personal and public anonymity guidance inspected, including online responsibility."
+    },
+    {
+      "id": "r-aa-safety",
+      "title": "A.A. Guidelines: Safety and A.A. Groups",
+      "url": "https://www.aa.org/sites/default/files/literature/MG-25_0625.pdf",
+      "kind": "official-recovery-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed safety guidance inspected, including emergencies and the limits of anonymity."
+    },
+    {
+      "id": "r-aa-rights",
+      "title": "Alcoholics Anonymous: Terms of Use",
+      "url": "https://www.aa.org/terms-of-use",
+      "kind": "rights-policy",
+      "checked": "2026-11-28",
+      "note": "Current app excerpt and reproduction conditions inspected; source is linked rather than reproduced."
+    },
+    {
+      "id": "r-cochrane-aa",
+      "title": "Alcoholics Anonymous and other 12-step programs for alcohol use disorder",
+      "url": "https://doi.org/10.1002/14651858.CD012880.pub2",
+      "kind": "systematic-review",
+      "checked": "2026-11-28",
+      "note": "2020 Cochrane review results inspected, including manualized AA/TSF, continuous abstinence and outcome-specific certainty."
+    },
+    {
+      "id": "r-niaaa-treatment",
+      "title": "Treatment for Alcohol Problems: Finding and Getting Help",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "NIAAA overview inspected for treatment settings, care choices and potentially dangerous withdrawal."
+    },
+    {
+      "id": "r-niaaa-options",
+      "title": "Recommend Evidence-Based Treatment: Know the Options",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/recommend-evidence-based-treatment-know-options",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "NIAAA professional overview inspected for behavioral treatment, medications, mutual support and individualized care."
+    },
+    {
+      "id": "r-niaaa-return",
+      "title": "Understanding Relapse",
+      "url": "https://alcoholtreatment.niaaa.nih.gov/support-through-the-process/understanding-relapse",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "NIAAA guidance inspected for recurrence, triggers, treatment adjustment and maintaining hope."
+    },
+    {
+      "id": "r-niaaa-support",
+      "title": "Long-Term Recovery Support",
+      "url": "https://alcoholtreatment.niaaa.nih.gov/support-through-the-process/long-term-recovery-support",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "NIAAA descriptions of mutual support and continuing treatment inspected."
+    },
+    {
+      "id": "r-nimh-ptsd",
+      "title": "NIMH: Post-Traumatic Stress Disorder",
+      "url": "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Symptoms, assessment, ongoing trauma and treatment overview inspected."
+    },
+    {
+      "id": "r-who-ptsd",
+      "title": "WHO: Post-traumatic stress disorder",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "WHO fact sheet dated 11 September 2026 inspected for natural recovery, symptom patterns, support and effective treatment."
+    },
+    {
+      "id": "r-va-complex",
+      "title": "Complex PTSD: Assessment and Treatment",
+      "url": "https://www.ptsd.va.gov/professional/treat/txessentials/complex_ptsd_assessment.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Current VA account of ICD-11 complex PTSD inspected; diagnostic questionnaires are not reproduced."
+    },
+    {
+      "id": "r-va-triggers",
+      "title": "Trauma Reminders: Triggers",
+      "url": "https://www.ptsd.va.gov/understand/what/trauma_triggers.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA explanation of reminders, cues and varied responses inspected."
+    },
+    {
+      "id": "r-nih-trauma",
+      "title": "NIH News in Health: Dealing With Trauma",
+      "url": "https://newsinhealth.nih.gov/2018/06/dealing-trauma",
+      "kind": "clinical-education",
+      "checked": "2026-11-28",
+      "note": "NIH explanation of stress responses, bodily reactions and recovery inspected."
+    },
+    {
+      "id": "r-apa-memory",
+      "title": "Questions and answers about memories of childhood abuse",
+      "url": "https://www.apa.org/topics/trauma/memories",
+      "kind": "professional-guidance",
+      "checked": "2026-11-28",
+      "note": "Historical APA guidance dated 1995 inspected for memory uncertainty and the danger of suggested certainty; not treated as a current treatment guideline."
+    },
+    {
+      "id": "r-va-therapy",
+      "title": "Overview of Psychotherapy for PTSD",
+      "url": "https://ptsd.va.gov/professional/treat/txessentials/overview_therapy.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA summary of 2023 VA/DoD recommendations inspected for CPT, PE, EMDR and shared treatment choices."
+    },
+    {
+      "id": "r-va-coping",
+      "title": "Coping with Traumatic Stress Reactions",
+      "url": "https://www.ptsd.va.gov/gethelp/coping_stress_reactions.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA practical coping guidance inspected, including present orientation and possible distress during relaxation."
+    },
+    {
+      "id": "r-va-grounding",
+      "title": "Strategies: PTSD in Others",
+      "url": "https://www.ptsd.va.gov/professional/treat/care/toolkits/police/managingStrategies.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA explanation of simple present-orientation grounding and stopping if it worsens distress inspected; police-specific procedures are not imported."
+    },
+    {
+      "id": "r-va-family",
+      "title": "PTSD and the Family",
+      "url": "https://www.ptsd.va.gov/professional/treat/specific/ptsd_family.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA discussion of bidirectional relationship effects, family involvement and research-population limits inspected."
+    },
+    {
+      "id": "r-va-cpt",
+      "title": "Cognitive Processing Therapy for PTSD",
+      "url": "https://ptsd.va.gov/understand_tx/cognitive_processing.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA patient-facing CPT description inspected, including focus on trauma-related beliefs and collaborative treatment."
+    },
+    {
+      "id": "r-va-pe",
+      "title": "Prolonged Exposure for PTSD",
+      "url": "https://www.ptsd.va.gov/apps/decisionaid/prolonged-exposure/",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA patient decision-aid description inspected for clinician-supported, gradual work with memories and safe avoided situations."
+    },
+    {
+      "id": "r-va-emdr",
+      "title": "Eye Movement Desensitization and Reprocessing for PTSD",
+      "url": "https://www.ptsd.va.gov/understand_tx/emdr.asp",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "VA patient-facing EMDR description inspected; lesson describes the treatment without instructing its use."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "aa-overview",
+      "section": "recovery",
+      "title": {
+        "en": "AA and the recovery pathway",
+        "pa": "AA ਅਤੇ ਮੁੜ ਸੰਭਲਣ ਦਾ ਰਾਹ"
+      },
+      "summary": {
+        "en": "Understand fellowship, spiritual practice, clinical evidence and the choices that remain yours.",
+        "pa": "ਸੰਗਤ, ਰੂਹਾਨੀ ਅਭਿਆਸ, ਇਲਾਜ ਦੇ ਸਬੂਤ ਅਤੇ ਆਪਣੀ ਚੋਣ ਨੂੰ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AA",
+        "recovery",
+        "fellowship",
+        "evidence"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "AA is a fellowship for people who want help with their drinking. It offers shared experience, meetings and a spiritual program of recovery. This room begins with its questions about honesty, help, repair and service, while keeping clinical treatment and other approaches available."
+        ],
+        "pa": [
+          "AA ਉਹਨਾਂ ਲੋਕਾਂ ਦੀ ਸੰਗਤ ਹੈ ਜੋ ਆਪਣੀ ਸ਼ਰਾਬ ਦੀ ਸਮੱਸਿਆ ਲਈ ਮਦਦ ਚਾਹੁੰਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਸਾਂਝੇ ਤਜਰਬੇ, ਮੀਟਿੰਗਾਂ ਅਤੇ ਸੁਧਾਰ ਦਾ ਰੂਹਾਨੀ ਪ੍ਰੋਗਰਾਮ ਹਨ। ਇਹ ਕਮਰਾ ਇਮਾਨਦਾਰੀ, ਮਦਦ, ਭਰਪਾਈ ਅਤੇ ਸੇਵਾ ਦੇ ਸਵਾਲਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ; ਨਾਲ ਹੀ ਇਲਾਜ ਅਤੇ ਹੋਰ ਰਾਹ ਵੀ ਖੁੱਲ੍ਹੇ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Three kinds of support",
+            "body": [
+              "Peer AA, clinician-delivered Twelve-Step Facilitation and medical care have different roles. AA does not diagnose, prescribe or provide withdrawal treatment. A person can attend meetings while receiving medication or therapy. The app teaches about these resources; reading its lessons is not equivalent to participation or treatment."
+            ]
+          },
+          {
+            "heading": "What research can say",
+            "body": [
+              "A 2020 Cochrane review found better continuous abstinence at twelve months with manualized AA/TSF than with other established clinical interventions: relative risk 1.21, with high-certainty evidence for that comparison. This does not mean every meeting is superior, or that AA performs best on every outcome."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਹਾਇਤਾ ਦੇ ਤਿੰਨ ਰੂਪ",
+            "body": [
+              "AA ਦੀ ਸਾਥੀ ਸਹਾਇਤਾ, ਮਾਹਿਰ ਵੱਲੋਂ ਦਿੱਤੀ Twelve-Step Facilitation ਅਤੇ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦੇ ਕੰਮ ਵੱਖ ਹਨ। AA ਤਸ਼ਖੀਸ, ਦਵਾਈ ਜਾਂ ਸ਼ਰਾਬ ਛੱਡਣ ਦੇ ਸਰੀਰਕ ਲੱਛਣਾਂ ਦਾ ਇਲਾਜ ਨਹੀਂ ਕਰਦਾ। ਮੀਟਿੰਗਾਂ ਦੇ ਨਾਲ ਦਵਾਈ ਅਤੇ ਥੈਰੇਪੀ ਚੱਲ ਸਕਦੀਆਂ ਹਨ। ਇਹ ਪਾਠ ਸਰੋਤ ਸਮਝਾਉਂਦੇ ਹਨ; ਇਹਨਾਂ ਨੂੰ ਪੜ੍ਹਨਾ ਮੀਟਿੰਗ ਜਾਂ ਇਲਾਜ ਲੈਣ ਦੇ ਬਰਾਬਰ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਖੋਜ ਕੀ ਦੱਸ ਸਕਦੀ ਹੈ",
+            "body": [
+              "2020 ਦੀ Cochrane ਸਮੀਖਿਆ ਵਿੱਚ ਨਿਰਧਾਰਿਤ AA/TSF ਪ੍ਰੋਗਰਾਮਾਂ ਨਾਲ ਬਾਰ੍ਹਾਂ ਮਹੀਨੇ ਲਗਾਤਾਰ ਸ਼ਰਾਬ ਤੋਂ ਦੂਰ ਰਹਿਣ ਦੀ ਸੰਭਾਵਨਾ ਹੋਰ ਸਥਾਪਿਤ ਇਲਾਜਾਂ ਨਾਲੋਂ ਵੱਧ ਸੀ: relative risk 1.21। ਇਸ ਖ਼ਾਸ ਤੁਲਨਾ ਲਈ ਸਬੂਤ ਮਜ਼ਬੂਤ ਸਨ। ਇਸ ਦਾ ਮਤਲਬ ਹਰ ਮੀਟਿੰਗ ਜਾਂ ਹਰ ਨਤੀਜੇ ਵਿੱਚ AA ਸਭ ਤੋਂ ਵਧੀਆ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the sources as different kinds of knowledge",
+            "body": [
+              "Compare AA’s account of its purpose with the research review. The first describes a tradition from within; the second examines measured outcomes. Ask what each can answer, which question remains open, and whether a personal story is being mistaken for a guarantee."
+            ]
+          },
+          {
+            "heading": "Build a personally useful route",
+            "body": [
+              "Choose a starting question rather than trying to finish the whole room: What happens before an urge? How can I ask for help? What needs repair? Follow that question across recovery, psychology and author lessons. Similar language can invite comparison without making the frameworks identical."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੱਖ ਸਰੋਤਾਂ ਨੂੰ ਵੱਖ ਤਰੀਕੇ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "AA ਆਪਣੇ ਮਕਸਦ ਬਾਰੇ ਕੀ ਕਹਿੰਦਾ ਹੈ ਅਤੇ ਖੋਜ ਨੇ ਕੀ ਮਾਪਿਆ ਹੈ, ਦੋਵੇਂ ਵੇਖੋ। ਪਹਿਲਾ ਪਰੰਪਰਾ ਦਾ ਆਪਣਾ ਵੇਰਵਾ ਹੈ; ਦੂਜਾ ਨਤੀਜਿਆਂ ਦੀ ਜਾਂਚ ਹੈ। ਹਰੇਕ ਕਿਹੜੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ? ਕਿਹੜੀ ਗੱਲ ਅਜੇ ਅਣਜਾਣ ਹੈ? ਕਿਸੇ ਨਿੱਜੀ ਕਹਾਣੀ ਨੂੰ ਪੱਕੀ ਗਾਰੰਟੀ ਤਾਂ ਨਹੀਂ ਸਮਝ ਰਹੇ?"
+            ]
+          },
+          {
+            "heading": "ਆਪਣੇ ਲਈ ਲਾਭਦਾਇਕ ਰਾਹ ਬਣਾਓ",
+            "body": [
+              "ਸਾਰਾ ਕਮਰਾ ਇਕੱਠੇ ਮੁਕਾਉਣ ਦੀ ਥਾਂ ਇੱਕ ਸਵਾਲ ਚੁਣੋ: ਤਾਂਘ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਹੁੰਦਾ ਹੈ? ਮੈਂ ਮਦਦ ਕਿਵੇਂ ਮੰਗਾਂ? ਕਿਹੜੀ ਭਰਪਾਈ ਦੀ ਲੋੜ ਹੈ? ਉਸ ਸਵਾਲ ਨੂੰ ਰਿਕਵਰੀ, ਮਨੋਵਿਗਿਆਨ ਅਤੇ ਲੇਖਕਾਂ ਦੇ ਪਾਠਾਂ ਵਿੱਚ ਵੇਖੋ। ਮਿਲਦੇ ਸ਼ਬਦਾਂ ਦਾ ਮਤਲਬ ਇੱਕੋ ਸਿਧਾਂਤ ਨਹੀਂ ਹੁੰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Dev values the companionship of a meeting, asks a clinician about treatment, and reads a lesson on shame. These can support the same goal without requiring one explanation for everything.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਦੇਵ ਨੂੰ ਮੀਟਿੰਗ ਦੀ ਸੰਗਤ ਚੰਗੀ ਲੱਗਦੀ ਹੈ, ਉਹ ਡਾਕਟਰ ਨਾਲ ਇਲਾਜ ਬਾਰੇ ਗੱਲ ਕਰਦਾ ਹੈ ਅਤੇ ਸ਼ਰਮ ਬਾਰੇ ਪਾਠ ਪੜ੍ਹਦਾ ਹੈ। ਇਹ ਇੱਕੋ ਮਕਸਦ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੇ ਹਨ, ਬਿਨਾਂ ਹਰ ਗੱਲ ਦੀ ਇੱਕੋ ਵਿਆਖਿਆ ਬਣਾਏ।"
+      },
+      "practice": {
+        "en": [
+          "Which form of support do you want to understand first, and what question would you bring to it?"
+        ],
+        "pa": [
+          "ਤੁਸੀਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਸਹਾਇਤਾ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਉਸ ਬਾਰੇ ਤੁਹਾਡਾ ਸਵਾਲ ਕੀ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "Educational commentary, independent of AA. Evidence for studied programs does not validate these original reflection prompts.",
+        "pa": "ਇਹ AA ਤੋਂ ਸੁਤੰਤਰ ਸਿੱਖਿਆਤਮਕ ਵਿਆਖਿਆ ਹੈ। ਖੋਜੇ ਗਏ ਪ੍ਰੋਗਰਾਮਾਂ ਦੇ ਸਬੂਤ ਇਹਨਾਂ ਨਵੇਂ ਚਿੰਤਨ-ਸਵਾਲਾਂ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੇ।"
+      },
+      "sources": [
+        "r-aa-about",
+        "r-aa-info",
+        "r-cochrane-aa"
+      ],
+      "related": [
+        "aa-01",
+        "clinical-recovery-care",
+        "meetings-sponsorship"
+      ]
+    },
+    {
+      "id": "aa-01",
+      "section": "recovery",
+      "title": {
+        "en": "Step 1: Seeing the pattern honestly",
+        "pa": "ਕਦਮ 1: ਆਪਣੇ ਰੁਝਾਨ ਨੂੰ ਇਮਾਨਦਾਰੀ ਨਾਲ ਵੇਖਣਾ"
+      },
+      "summary": {
+        "en": "Recognize what alcohol has been doing without turning the observation into a verdict on your worth.",
+        "pa": "ਸ਼ਰਾਬ ਦੇ ਅਸਰ ਵੇਖੋ, ਪਰ ਉਹਨਾਂ ਨੂੰ ਆਪਣੀ ਮਨੁੱਖੀ ਕਦਰ ਦਾ ਫ਼ੈਸਲਾ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "AA",
+        "acceptance",
+        "control",
+        "denial"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The first Step asks an AA participant to recognize loss of control around alcohol and the disruption in life that follows. Its spiritual language of surrender opens a path toward help. A useful question is what actually happens after drinking begins, rather than what was sincerely intended beforehand."
+        ],
+        "pa": [
+          "ਪਹਿਲਾ ਕਦਮ AA ਦੇ ਸਾਥੀ ਨੂੰ ਸ਼ਰਾਬ ਉੱਤੇ ਕਾਬੂ ਦੀ ਮੁਸ਼ਕਲ ਅਤੇ ਉਸ ਨਾਲ ਜੀਵਨ ਵਿੱਚ ਪੈਂਦੇ ਵਿਘਨ ਨੂੰ ਮੰਨਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਸਮਰਪਣ ਦੀ ਰੂਹਾਨੀ ਭਾਸ਼ਾ ਮਦਦ ਵੱਲ ਰਾਹ ਖੋਲ੍ਹਦੀ ਹੈ। ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਪੀਣ ਤੋਂ ਬਾਅਦ ਅਸਲ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ, ਸਿਰਫ਼ ਪਹਿਲਾਂ ਨੀਅਤ ਕੀ ਸੀ ਇਹ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Describe events before explanations",
+            "body": [
+              "The official chapter treats this recognition as foundational to AA. For an original everyday reflection, compare an intention, an observable event and a consequence. Keeping these separate makes room for accuracy: a broken promise is a specific event, while “I ruin everything” is a sweeping judgment."
+            ]
+          },
+          {
+            "heading": "Recognizing limits can support action",
+            "body": [
+              "Use this lesson’s distinction between controlling drinking through determination and choosing the next support action. Asking for help, attending an appointment or arranging safer company are actions a person may still take. Do not turn the word powerlessness into permission for someone else to control your life."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਆਖਿਆ ਤੋਂ ਪਹਿਲਾਂ ਘਟਨਾ ਵੇਖੋ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਇਸ ਸਵੀਕਾਰ ਨੂੰ AA ਦੀ ਬੁਨਿਆਦ ਮੰਨਦਾ ਹੈ। ਇੱਥੇ ਦਿੱਤੇ ਨਵੇਂ ਚਿੰਤਨ ਲਈ ਨੀਅਤ, ਅਸਲ ਘਟਨਾ ਅਤੇ ਨਤੀਜੇ ਨੂੰ ਵੱਖ ਲਿਖੋ। ਇਸ ਨਾਲ ਸਹੀ ਗੱਲ ਸਾਹਮਣੇ ਆਉਂਦੀ ਹੈ: ਵਾਅਦਾ ਟੁੱਟਣਾ ਇੱਕ ਘਟਨਾ ਹੈ; ਮੈਂ ਹਰ ਚੀਜ਼ ਖ਼ਰਾਬ ਕਰਦਾ ਹਾਂ ਇੱਕ ਵੱਡਾ ਫ਼ੈਸਲਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਹੱਦ ਮੰਨ ਕੇ ਵੀ ਕਦਮ ਚੁੱਕ ਸਕਦੇ ਹਾਂ",
+            "body": [
+              "ਕੇਵਲ ਜ਼ੋਰ ਨਾਲ ਪੀਣ ਨੂੰ ਕਾਬੂ ਕਰਨ ਅਤੇ ਅਗਲੀ ਮਦਦ ਚੁਣਨ ਵਿੱਚ ਫ਼ਰਕ ਵੇਖੋ। ਮਦਦ ਮੰਗਣੀ, ਮੁਲਾਕਾਤ ਉੱਤੇ ਜਾਣਾ ਜਾਂ ਸੁਰੱਖਿਅਤ ਸਾਥ ਬਣਾਉਣਾ ਅਜੇ ਵੀ ਸੰਭਵ ਕਦਮ ਹਨ। ਬੇਵੱਸੀ ਦੇ ਸ਼ਬਦ ਨੂੰ ਕਿਸੇ ਹੋਰ ਲਈ ਤੁਹਾਡੀ ਸਾਰੀ ਜ਼ਿੰਦਗੀ ਕਾਬੂ ਕਰਨ ਦੀ ਛੂਟ ਨਾ ਬਣਨ ਦਿਓ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read without borrowing a diagnosis",
+            "body": [
+              "Read the official first Step and its chapter. Notice its historical and spiritual vocabulary. Which wording helps you describe experience? Which needs discussion with a knowledgeable AA member? Agreement with a sentence is not a clinical assessment of alcohol use disorder."
+            ]
+          },
+          {
+            "heading": "Test a distinction",
+            "body": [
+              "Consider two statements: “I need a different plan around alcohol” and “I cannot make any useful decision.” What different next actions follow? This comparison is the room’s educational exercise, not a substitute Step or a test of whether someone has surrendered correctly."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਆਪ ਤਸ਼ਖੀਸ ਨਾ ਬਣਾਓ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਪਹਿਲਾ ਕਦਮ ਅਤੇ ਉਸ ਦਾ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਇਤਿਹਾਸਕ ਅਤੇ ਰੂਹਾਨੀ ਸ਼ਬਦ ਧਿਆਨ ਨਾਲ ਵੇਖੋ। ਕਿਹੜੀ ਭਾਸ਼ਾ ਤਜਰਬਾ ਦੱਸਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ? ਕਿਸ ਬਾਰੇ ਤਜਰਬੇਕਾਰ AA ਸਾਥੀ ਨਾਲ ਗੱਲ ਚਾਹੀਦੀ ਹੈ? ਇੱਕ ਵਾਕ ਨਾਲ ਸਹਿਮਤੀ ਸ਼ਰਾਬ ਸੰਬੰਧੀ ਰੋਗ ਦੀ ਡਾਕਟਰੀ ਜਾਂਚ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਇੱਕ ਫ਼ਰਕ ਪਰਖੋ",
+            "body": [
+              "ਇਹ ਦੋ ਗੱਲਾਂ ਵੇਖੋ: ਸ਼ਰਾਬ ਬਾਰੇ ਮੈਨੂੰ ਵੱਖ ਯੋਜਨਾ ਚਾਹੀਦੀ ਹੈ; ਅਤੇ ਮੈਂ ਕੋਈ ਲਾਭਦਾਇਕ ਫ਼ੈਸਲਾ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਦੋਹਾਂ ਤੋਂ ਅਗਲੇ ਕਦਮ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ? ਇਹ ਕਮਰੇ ਦਾ ਸਿੱਖਣ ਵਾਲਾ ਅਭਿਆਸ ਹੈ, ਬਦਲਵਾਂ Step ਜਾਂ ਸਹੀ ਸਮਰਪਣ ਦੀ ਪ੍ਰੀਖਿਆ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Aman plans one drink, misses a family commitment and later minimizes it. Instead of comparing himself with someone who drinks more, he names the missed commitment and asks what support would change the next evening.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਅਮਨ ਇੱਕ ਪੈਗ ਦੀ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਹੈ, ਪਰਿਵਾਰ ਦਾ ਕੰਮ ਛੱਡ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਛੋਟੀ ਕਰਦਾ ਹੈ। ਵੱਧ ਪੀਣ ਵਾਲੇ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਦੀ ਥਾਂ ਉਹ ਛੁੱਟੀ ਜ਼ਿੰਮੇਵਾਰੀ ਮੰਨ ਕੇ ਅਗਲੀ ਸ਼ਾਮ ਲਈ ਮਦਦ ਸੋਚਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name one pattern you would like to understand; leave out names and private details.",
+          "What is one support action that remains within your choice?"
+        ],
+        "pa": [
+          "ਇੱਕ ਰੁਝਾਨ ਦੱਸੋ ਜਿਸ ਨੂੰ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ; ਨਾਂ ਅਤੇ ਨਿੱਜੀ ਵੇਰਵੇ ਛੱਡ ਦਿਓ।",
+          "ਮਦਦ ਲੈਣ ਦਾ ਕਿਹੜਾ ਇੱਕ ਕਦਮ ਤੁਹਾਡੀ ਚੋਣ ਵਿੱਚ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "This lesson neither diagnoses alcohol use disorder nor gives instructions for stopping alcohol safely. Medical withdrawal needs belong with clinical care.",
+        "pa": "ਇਹ ਪਾਠ ਸ਼ਰਾਬ ਸੰਬੰਧੀ ਰੋਗ ਦੀ ਤਸ਼ਖੀਸ ਜਾਂ ਸੁਰੱਖਿਅਤ ਤਰੀਕੇ ਨਾਲ ਸ਼ਰਾਬ ਛੱਡਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ ਦਿੰਦਾ। ਵਿਡਰਾਅਲ ਦੀ ਲੋੜ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਨਾਲ ਜੁੜਦੀ ਹੈ।"
+      },
+      "sources": [
+        "r-aa-01",
+        "r-niaaa-treatment"
+      ],
+      "related": [
+        "aa-02",
+        "theme-craving-control",
+        "clinical-recovery-care"
+      ],
+      "step": 1
+    },
+    {
+      "id": "aa-02",
+      "section": "recovery",
+      "title": {
+        "en": "Step 2: Making room for hope and help",
+        "pa": "ਕਦਮ 2: ਆਸ ਅਤੇ ਮਦਦ ਲਈ ਥਾਂ ਬਣਾਉਣਾ"
+      },
+      "summary": {
+        "en": "Explore AA’s Higher Power language while respecting sincere belief, uncertainty and nonbelief.",
+        "pa": "AA ਦੀ ਉੱਚ ਸ਼ਕਤੀ ਵਾਲੀ ਭਾਸ਼ਾ ਨੂੰ ਸਮਝੋ, ਵਿਸ਼ਵਾਸ, ਅਣਸ਼ਚਿਤਤਾ ਅਤੇ ਅਵਿਸ਼ਵਾਸ ਦੀ ਇੱਜ਼ਤ ਨਾਲ।"
+      },
+      "tags": [
+        "AA",
+        "hope",
+        "belief",
+        "support"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The second Step introduces trust in a power beyond one’s unaided effort as a source of recovery. AA expresses this spiritually. Its official literature also includes agnostic and atheist members. You can study the actual tradition while remaining honest about what you believe, doubt or do not yet understand."
+        ],
+        "pa": [
+          "ਦੂਜਾ ਕਦਮ ਇਕੱਲੇ ਆਪਣੇ ਜਤਨ ਤੋਂ ਵੱਡੀ ਸ਼ਕਤੀ ਉੱਤੇ ਭਰੋਸੇ ਨੂੰ ਸੁਧਾਰ ਦਾ ਸਰੋਤ ਬਣਾਉਂਦਾ ਹੈ। AA ਇਹ ਗੱਲ ਰੂਹਾਨੀ ਭਾਸ਼ਾ ਵਿੱਚ ਕਰਦਾ ਹੈ। ਅਧਿਕਾਰਤ ਸਾਹਿਤ ਵਿੱਚ ਨਾਸਤਿਕ ਅਤੇ ਰੱਬ ਬਾਰੇ ਅਣਸ਼ਚਿਤ ਮੈਂਬਰਾਂ ਦੇ ਤਜਰਬੇ ਵੀ ਹਨ। ਪਰੰਪਰਾ ਨੂੰ ਸਮਝਦੇ ਹੋਏ ਆਪਣੇ ਵਿਸ਼ਵਾਸ ਅਤੇ ਸਵਾਲਾਂ ਬਾਰੇ ਸੱਚੇ ਰਹਿ ਸਕਦੇ ਹੋ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Hope does not require a guarantee",
+            "body": [
+              "Hope can begin as willingness to investigate something that might help. In this room’s practical example, a person can attend a meeting and listen before making claims about faith or recovery. Curiosity leaves room to evaluate the experience rather than promising that a particular outcome must follow."
+            ]
+          },
+          {
+            "heading": "Respect the original context and personal boundaries",
+            "body": [
+              "AA’s language about restored sanity belongs to its recovery tradition; it is not a psychiatric diagnosis. Do not use it to label a person as irrational in every area. Neither the app nor a peer should dictate a reader’s religious identity or demand that doubt be concealed."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਆਸ ਦਾ ਮਤਲਬ ਗਾਰੰਟੀ ਨਹੀਂ",
+            "body": [
+              "ਆਸ ਕਈ ਵਾਰ ਇੰਨੀ ਹੀ ਹੁੰਦੀ ਹੈ ਕਿ ਕੋਈ ਮਦਦਗਾਰ ਰਾਹ ਪਰਖਣ ਲਈ ਤਿਆਰ ਹਾਂ। ਇਸ ਕਮਰੇ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਮਨੁੱਖ ਪਹਿਲਾਂ ਮੀਟਿੰਗ ਸੁਣ ਸਕਦਾ ਹੈ, ਬਿਨਾਂ ਵਿਸ਼ਵਾਸ ਜਾਂ ਨਤੀਜੇ ਬਾਰੇ ਵੱਡਾ ਦਾਅਵਾ ਕੀਤੇ। ਜਿਗਿਆਸਾ ਤਜਰਬਾ ਵੇਖਣ ਦਿੰਦੀ ਹੈ; ਕਿਸੇ ਖ਼ਾਸ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਅਸਲੀ ਸੰਦਰਭ ਅਤੇ ਆਪਣੀਆਂ ਹੱਦਾਂ",
+            "body": [
+              "AA ਵਿੱਚ ਸਿਆਣੀ ਸਮਝ ਵੱਲ ਮੁੜਨ ਦੀ ਭਾਸ਼ਾ ਉਸ ਦੀ ਰਿਕਵਰੀ ਪਰੰਪਰਾ ਦਾ ਹਿੱਸਾ ਹੈ, ਮਨੋਰੋਗ ਦੀ ਤਸ਼ਖੀਸ ਨਹੀਂ। ਇਸ ਤੋਂ ਕਿਸੇ ਨੂੰ ਹਰ ਖੇਤਰ ਵਿੱਚ ਬੇਸਮਝ ਨਾ ਕਹੋ। ਐਪ ਜਾਂ ਸਾਥੀ ਤੁਹਾਡੀ ਧਾਰਮਿਕ ਪਛਾਣ ਤੈਅ ਨਾ ਕਰੇ ਅਤੇ ਨਾ ਹੀ ਸਵਾਲ ਲੁਕਾਉਣ ਦੀ ਮੰਗ ਕਰੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read two voices",
+            "body": [
+              "Read the official Step and the introduction to The God Word. Compare a person’s account of faith with a nonbeliever’s account of belonging. What questions could you ask respectfully without requiring either person to defend an entire worldview?"
+            ]
+          },
+          {
+            "heading": "Separate participation from certainty",
+            "body": [
+              "List what you would need to know before trying a resource: its purpose, expectations, accessibility and freedom to leave. Then list which larger philosophical questions can remain unanswered. This is a decision-making exercise, not an official secular replacement for AA’s Step."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦੋ ਆਵਾਜ਼ਾਂ ਸੁਣੋ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਕਦਮ ਅਤੇ The God Word ਦੀ ਜਾਣ-ਪਛਾਣ ਪੜ੍ਹੋ। ਵਿਸ਼ਵਾਸ ਵਾਲੇ ਦੇ ਤਜਰਬੇ ਅਤੇ ਅਵਿਸ਼ਵਾਸੀ ਦੇ ਸੰਗਤ ਵਿੱਚ ਜੁੜਨ ਦੀ ਗੱਲ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਕਿਹੜਾ ਸਵਾਲ ਇੱਜ਼ਤ ਨਾਲ ਪੁੱਛ ਸਕਦੇ ਹੋ, ਬਿਨਾਂ ਉਸ ਤੋਂ ਪੂਰੀ ਦੁਨੀਆ ਦੀ ਸੋਚ ਸਾਬਤ ਕਰਵਾਏ?"
+            ]
+          },
+          {
+            "heading": "ਹਿੱਸਾ ਲੈਣਾ ਅਤੇ ਪੂਰਾ ਯਕੀਨ",
+            "body": [
+              "ਕਿਸੇ ਸਰੋਤ ਨੂੰ ਪਰਖਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਜਾਣਨਾ ਹੈ: ਮਕਸਦ, ਉਮੀਦਾਂ, ਪਹੁੰਚ ਅਤੇ ਛੱਡਣ ਦੀ ਆਜ਼ਾਦੀ? ਫਿਰ ਵੇਖੋ ਕਿਹੜੇ ਵੱਡੇ ਦਾਰਸ਼ਨਿਕ ਸਵਾਲ ਫ਼ਿਲਹਾਲ ਅਣਸੁਲਝੇ ਰਹਿ ਸਕਦੇ ਹਨ। ਇਹ ਫ਼ੈਸਲਾ ਸੋਚਣ ਦਾ ਅਭਿਆਸ ਹੈ, AA ਦੇ ਕਦਮ ਦਾ ਅਧਿਕਾਰਤ ਧਰਮ-ਰਹਿਤ ਬਦਲ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Nisha is unsure about religious language but hears a member describe honest support. She asks how newcomers with doubts participate and decides whether the group feels respectful, without pretending to share someone else’s belief.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਨਿਸ਼ਾ ਧਾਰਮਿਕ ਸ਼ਬਦਾਂ ਬਾਰੇ ਅਣਸ਼ਚਿਤ ਹੈ, ਪਰ ਇੱਕ ਮੈਂਬਰ ਦੀ ਸੱਚੀ ਸਹਾਇਤਾ ਵਾਲੀ ਗੱਲ ਸੁਣਦੀ ਹੈ। ਉਹ ਪੁੱਛਦੀ ਹੈ ਕਿ ਸਵਾਲਾਂ ਵਾਲੇ ਨਵੇਂ ਲੋਕ ਕਿਵੇਂ ਜੁੜਦੇ ਹਨ ਅਤੇ ਆਪਣਾ ਵਿਸ਼ਵਾਸ ਬਣਾਵਟੀ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਬਦਲਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "What would respectful help look like to you?",
+          "What question could you ask without first resolving every belief?"
+        ],
+        "pa": [
+          "ਤੁਹਾਡੇ ਲਈ ਇੱਜ਼ਤ ਵਾਲੀ ਮਦਦ ਕਿਹੋ ਜਿਹੀ ਹੋਵੇਗੀ?",
+          "ਸਾਰੇ ਵਿਸ਼ਵਾਸ ਸੁਲਝਾਏ ਬਿਨਾਂ ਤੁਸੀਂ ਕਿਹੜਾ ਸਵਾਲ ਪੁੱਛ ਸਕਦੇ ਹੋ?"
+        ]
+      },
+      "limits": {
+        "en": "Spiritual belief is neither a diagnostic test nor proof that a treatment will work. No belief is assigned by this lesson.",
+        "pa": "ਰੂਹਾਨੀ ਵਿਸ਼ਵਾਸ ਨਾ ਤਸ਼ਖੀਸ ਦੀ ਪ੍ਰੀਖਿਆ ਹੈ, ਨਾ ਇਲਾਜ ਸਫਲ ਹੋਣ ਦਾ ਸਬੂਤ। ਇਹ ਪਾਠ ਕੋਈ ਵਿਸ਼ਵਾਸ ਨਹੀਂ ਥੋਪਦਾ।"
+      },
+      "sources": [
+        "r-aa-02",
+        "r-aa-steps",
+        "r-aa-belief"
+      ],
+      "related": [
+        "aa-03",
+        "theme-acceptance-help",
+        "author-viktor-frankl"
+      ],
+      "step": 2
+    },
+    {
+      "id": "aa-03",
+      "section": "recovery",
+      "title": {
+        "en": "Step 3: Turning willingness into a decision",
+        "pa": "ਕਦਮ 3: ਤਿਆਰੀ ਨੂੰ ਫ਼ੈਸਲੇ ਵਿੱਚ ਬਦਲਣਾ"
+      },
+      "summary": {
+        "en": "Understand spiritual surrender alongside concrete action and responsible choice.",
+        "pa": "ਰੂਹਾਨੀ ਸਮਰਪਣ ਨੂੰ ਠੋਸ ਕੰਮ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਚੋਣ ਨਾਲ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AA",
+        "willingness",
+        "action",
+        "control"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The third Step expresses a decision to entrust one’s will and life to God as personally understood. It follows the openness of Step 2. AA’s chapter emphasizes willingness and action. Studying that spiritual commitment does not require surrendering your judgment, consent or access to professional care."
+        ],
+        "pa": [
+          "ਤੀਜਾ ਕਦਮ ਆਪਣੀ ਸਮਝ ਅਨੁਸਾਰ ਰੱਬ ਦੀ ਸੰਭਾਲ ਵਿੱਚ ਆਪਣੀ ਇੱਛਾ ਅਤੇ ਜੀਵਨ ਸੌਂਪਣ ਦਾ ਫ਼ੈਸਲਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਦੂਜੇ ਕਦਮ ਦੀ ਖੁੱਲ੍ਹੀ ਸੋਚ ਤੋਂ ਅੱਗੇ ਵਧਦਾ ਹੈ। AA ਦਾ ਅਧਿਆਇ ਤਿਆਰੀ ਅਤੇ ਕਰਮ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਇਸ ਰੂਹਾਨੀ ਵਚਨ ਨੂੰ ਸਮਝਣ ਦਾ ਮਤਲਬ ਆਪਣਾ ਵਿਵੇਕ, ਸਹਿਮਤੀ ਜਾਂ ਇਲਾਜ ਦਾ ਹੱਕ ਛੱਡਣਾ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A decision becomes visible in conduct",
+            "body": [
+              "In an original practical interpretation, ask what tomorrow would look like if the decision mattered. A calendar entry, an honest conversation or accepting a reasonable offer of help is more observable than a promise to become completely different. Choose a manageable action and decide when to reconsider it."
+            ]
+          },
+          {
+            "heading": "Letting go of outcomes is not abandoning responsibility",
+            "body": [
+              "You may choose how to speak, prepare or seek help while another person chooses their response. A spiritual practice can accompany that uncertainty. It should not become a reason to ignore consequences, remain in danger or hand unquestioned authority to a sponsor, teacher or app."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਫ਼ੈਸਲਾ ਵਰਤਾਓ ਵਿੱਚ ਦਿੱਸਦਾ ਹੈ",
+            "body": [
+              "ਇਸ ਪਾਠ ਦੀ ਵਰਤੋਂਯੋਗ ਵਿਆਖਿਆ ਵਿੱਚ ਪੁੱਛੋ: ਜੇ ਇਹ ਫ਼ੈਸਲਾ ਅਹਿਮ ਹੋਵੇ ਤਾਂ ਕੱਲ੍ਹ ਕੀ ਬਦਲੇਗਾ? ਸਮਾਂ ਤੈਅ ਕਰਨਾ, ਸੱਚੀ ਗੱਲ ਕਰਨੀ ਜਾਂ ਢੁੱਕਵੀਂ ਮਦਦ ਲੈਣੀ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਦਲ ਜਾਣ ਦੇ ਵਾਅਦੇ ਨਾਲੋਂ ਵੇਖੀ ਜਾ ਸਕਦੀ ਹੈ। ਛੋਟਾ ਕੰਮ ਚੁਣੋ ਅਤੇ ਮੁੜ ਸੋਚਣ ਦਾ ਸਮਾਂ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਨਤੀਜਾ ਛੱਡਣਾ ਜ਼ਿੰਮੇਵਾਰੀ ਛੱਡਣਾ ਨਹੀਂ",
+            "body": [
+              "ਤੁਸੀਂ ਆਪਣੀ ਗੱਲ, ਤਿਆਰੀ ਅਤੇ ਮਦਦ ਦੀ ਚੋਣ ਕਰ ਸਕਦੇ ਹੋ; ਦੂਜਾ ਆਪਣਾ ਜਵਾਬ ਚੁਣੇਗਾ। ਰੂਹਾਨੀ ਅਭਿਆਸ ਇਸ ਅਣਸ਼ਚਿਤਤਾ ਵਿੱਚ ਸਾਥ ਦੇ ਸਕਦਾ ਹੈ। ਇਹ ਨਤੀਜੇ ਅਣਡਿੱਠੇ ਕਰਨ, ਖ਼ਤਰੇ ਵਿੱਚ ਰਹਿਣ ਜਾਂ ਸਪਾਂਸਰ, ਅਧਿਆਪਕ ਜਾਂ ਐਪ ਨੂੰ ਬਿਨਾਂ ਸਵਾਲ ਸਾਰੀ ਤਾਕਤ ਦੇਣ ਦਾ ਕਾਰਨ ਨਾ ਬਣੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the commitment in its setting",
+            "body": [
+              "Read the official Step 3 chapter and identify how it connects willingness, faith and action. Which claims belong to spiritual belief? Which actions could someone describe without making a spiritual claim? Holding that distinction preserves the tradition and allows careful comparison."
+            ]
+          },
+          {
+            "heading": "Examine an all-or-nothing promise",
+            "body": [
+              "Imagine someone saying, “If I still feel an urge, I must have made the decision incorrectly.” What does that conclusion assume? Draft a more useful question about support and the next action. An uncomfortable feeling does not by itself tell you the sincerity of a person’s faith."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਚਨ ਨੂੰ ਉਸ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਪੜ੍ਹੋ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਤੀਜੇ ਕਦਮ ਦਾ ਅਧਿਆਇ ਪੜ੍ਹ ਕੇ ਵੇਖੋ ਤਿਆਰੀ, ਵਿਸ਼ਵਾਸ ਅਤੇ ਕਰਮ ਕਿਵੇਂ ਜੁੜਦੇ ਹਨ। ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਰੂਹਾਨੀ ਵਿਸ਼ਵਾਸ ਹਨ? ਕਿਹੜੇ ਕੰਮ ਰੂਹਾਨੀ ਦਾਅਵੇ ਤੋਂ ਬਿਨਾਂ ਵੀ ਦੱਸੇ ਜਾ ਸਕਦੇ ਹਨ? ਇਹ ਫ਼ਰਕ ਪਰੰਪਰਾ ਦੀ ਇੱਜ਼ਤ ਅਤੇ ਸੋਚ-ਸਮਝ ਵਾਲੀ ਤੁਲਨਾ ਦੋਵੇਂ ਰੱਖਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸਭ ਜਾਂ ਕੁਝ ਨਹੀਂ ਵਾਲੀ ਸੋਚ ਵੇਖੋ",
+            "body": [
+              "ਕੋਈ ਕਹਿੰਦਾ ਹੈ: ਜੇ ਅਜੇ ਤਾਂਘ ਆਉਂਦੀ ਹੈ, ਮੈਂ ਫ਼ੈਸਲਾ ਠੀਕ ਨਹੀਂ ਕੀਤਾ। ਇਸ ਨਤੀਜੇ ਵਿੱਚ ਕਿਹੜੀ ਧਾਰਨਾ ਲੁਕੀ ਹੈ? ਮਦਦ ਅਤੇ ਅਗਲੇ ਕੰਮ ਬਾਰੇ ਵਧੀਆ ਸਵਾਲ ਬਣਾਓ। ਬੇਚੈਨੀ ਆਪਣੇ ਆਪ ਕਿਸੇ ਦੇ ਵਿਸ਼ਵਾਸ ਦੀ ਸੱਚਾਈ ਨਹੀਂ ਦੱਸਦੀ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Raj cannot make his family immediately trust a promise. He chooses to keep a treatment appointment and arrive when agreed. He treats spiritual reflection as support for these actions, while accepting that trust may take time.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਰਾਜ ਆਪਣੇ ਪਰਿਵਾਰ ਤੋਂ ਵਾਅਦੇ ਉੱਤੇ ਤੁਰੰਤ ਭਰੋਸਾ ਨਹੀਂ ਕਰਵਾ ਸਕਦਾ। ਉਹ ਇਲਾਜ ਦੀ ਮੁਲਾਕਾਤ ਅਤੇ ਤੈਅ ਸਮੇਂ ਉੱਤੇ ਪਹੁੰਚਣ ਦੀ ਚੋਣ ਕਰਦਾ ਹੈ। ਰੂਹਾਨੀ ਚਿੰਤਨ ਇਹਨਾਂ ਕੰਮਾਂ ਦਾ ਸਹਾਰਾ ਹੈ; ਭਰੋਸੇ ਨੂੰ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "What is one observable action that would express your chosen commitment?",
+          "Whose response or decision remains outside your control?"
+        ],
+        "pa": [
+          "ਤੁਹਾਡੇ ਵਚਨ ਨੂੰ ਕਿਹੜਾ ਇੱਕ ਦਿੱਸਣ ਵਾਲਾ ਕੰਮ ਦਰਸਾਏਗਾ?",
+          "ਕਿਸ ਦਾ ਜਵਾਬ ਜਾਂ ਫ਼ੈਸਲਾ ਤੁਹਾਡੇ ਕਾਬੂ ਤੋਂ ਬਾਹਰ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "This is original educational commentary on AA’s spiritual Step. It cannot determine whether someone has surrendered correctly.",
+        "pa": "ਇਹ AA ਦੇ ਰੂਹਾਨੀ ਕਦਮ ਬਾਰੇ ਨਵੀਂ ਸਿੱਖਿਆਤਮਕ ਵਿਆਖਿਆ ਹੈ। ਇਹ ਕਿਸੇ ਦੇ ਸਮਰਪਣ ਨੂੰ ਸਹੀ ਜਾਂ ਗ਼ਲਤ ਨਹੀਂ ਮਾਪ ਸਕਦੀ।"
+      },
+      "sources": [
+        "r-aa-03"
+      ],
+      "related": [
+        "aa-04",
+        "theme-acceptance-help",
+        "theme-boundaries-repair"
+      ],
+      "step": 3
+    },
+    {
+      "id": "aa-04",
+      "section": "recovery",
+      "title": {
+        "en": "Step 4: Looking at patterns with accuracy",
+        "pa": "ਕਦਮ 4: ਆਪਣੇ ਰੁਝਾਨ ਸਹੀ ਢੰਗ ਨਾਲ ਵੇਖਣਾ"
+      },
+      "summary": {
+        "en": "Explore moral inventory without confusing responsibility with shame or responsibility for being harmed.",
+        "pa": "ਆਪਣਾ ਲੇਖਾ ਵੇਖੋ, ਪਰ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਸ਼ਰਮ ਜਾਂ ਆਪਣੇ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਦੇ ਦੋਸ਼ ਨਾਲ ਨਾ ਮਿਲਾਓ।"
+      },
+      "tags": [
+        "AA",
+        "inventory",
+        "resentment",
+        "responsibility"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The fourth Step invites a searching moral inventory. AA examines recurring patterns that harm oneself or others. This room’s reflection adds a careful distinction: describe what you did, what you felt and what was outside your control. Being harmed by another person does not make that harm your wrongdoing."
+        ],
+        "pa": [
+          "ਚੌਥਾ ਕਦਮ ਆਪਣੇ ਵਰਤਾਓ ਅਤੇ ਨੈਤਿਕ ਜ਼ਿੰਮੇਵਾਰੀ ਦਾ ਧਿਆਨ ਨਾਲ ਲੇਖਾ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ। AA ਆਪਣੇ ਅਤੇ ਹੋਰਾਂ ਨੂੰ ਨੁਕਸਾਨ ਦੇਣ ਵਾਲੇ ਰੁਝਾਨ ਵੇਖਦਾ ਹੈ। ਇਸ ਕਮਰੇ ਦਾ ਚਿੰਤਨ ਵੱਖ ਕਰਦਾ ਹੈ: ਤੁਸੀਂ ਕੀ ਕੀਤਾ, ਕੀ ਮਹਿਸੂਸ ਕੀਤਾ ਅਤੇ ਕੀ ਤੁਹਾਡੇ ਕਾਬੂ ਤੋਂ ਬਾਹਰ ਸੀ। ਕਿਸੇ ਹੋਰ ਦਾ ਤੁਹਾਨੂੰ ਨੁਕਸਾਨ ਦੇਣਾ ਤੁਹਾਡੀ ਗ਼ਲਤੀ ਨਹੀਂ ਬਣਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Use specific observations",
+            "body": [
+              "An inventory can examine a repeated response without declaring an entire identity defective. Compare “I interrupted and dismissed her concern” with “I am a terrible person.” The first statement identifies something that could change. Include context and uncertainty, and avoid interpreting every fear or need as a moral failure."
+            ]
+          },
+          {
+            "heading": "Resentment can be examined without erasing injustice",
+            "body": [
+              "Ask separately what happened, how you interpreted it, what you did afterward and what protection or repair is needed now. Understanding your later conduct does not excuse another person’s abuse. The exercise here concerns ordinary examples; it does not ask for detailed trauma narratives or forgotten memories."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਖ਼ਾਸ ਘਟਨਾਵਾਂ ਲਵੋ",
+            "body": [
+              "ਲੇਖਾ ਕਿਸੇ ਦੁਹਰਾਏ ਜਵਾਬ ਨੂੰ ਵੇਖ ਸਕਦਾ ਹੈ, ਬਿਨਾਂ ਪੂਰੀ ਪਛਾਣ ਨੂੰ ਮਾੜਾ ਕਹੇ। ਮੈਂ ਉਸ ਦੀ ਗੱਲ ਕੱਟੀ ਅਤੇ ਚਿੰਤਾ ਰੱਦ ਕੀਤੀ, ਅਤੇ ਮੈਂ ਬਹੁਤ ਮਾੜਾ ਮਨੁੱਖ ਹਾਂ, ਵਿੱਚ ਫ਼ਰਕ ਵੇਖੋ। ਪਹਿਲੀ ਗੱਲ ਬਦਲਣਯੋਗ ਕੰਮ ਦੱਸਦੀ ਹੈ। ਸੰਦਰਭ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ ਵੀ ਲਵੋ; ਹਰ ਡਰ ਜਾਂ ਲੋੜ ਨੂੰ ਨੈਤਿਕ ਗ਼ਲਤੀ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਰੰਜਿਸ਼ ਵੇਖਣ ਨਾਲ ਅਨਿਆਂ ਮਿਟਦਾ ਨਹੀਂ",
+            "body": [
+              "ਵੱਖ ਪੁੱਛੋ: ਕੀ ਹੋਇਆ, ਮੈਂ ਕੀ ਅਰਥ ਲਾਇਆ, ਫਿਰ ਕੀ ਕੀਤਾ ਅਤੇ ਹੁਣ ਕਿਹੜੀ ਸੁਰੱਖਿਆ ਜਾਂ ਭਰਪਾਈ ਚਾਹੀਦੀ ਹੈ? ਆਪਣਾ ਬਾਅਦਲਾ ਵਰਤਾਓ ਸਮਝਣ ਨਾਲ ਦੂਜੇ ਦਾ ਜ਼ੁਲਮ ਠੀਕ ਨਹੀਂ ਬਣਦਾ। ਇੱਥੇ ਆਮ ਮਿਸਾਲਾਂ ਲਈ ਅਭਿਆਸ ਹੈ; ਸਦਮੇ ਦੇ ਵੇਰਵੇ ਜਾਂ ਭੁੱਲੀਆਂ ਯਾਦਾਂ ਨਹੀਂ ਮੰਗੀਆਂ ਜਾਂਦੀਆਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read with attention to historical language",
+            "body": [
+              "Read the official Step 4 chapter. Identify its account of desires, resentment and conduct. Some expressions reflect its era and religious framework. Ask how you can understand the source accurately while using respectful language about yourself and avoiding diagnostic labels for other people."
+            ]
+          },
+          {
+            "heading": "Distinguish explanation and excuse",
+            "body": [
+              "Choose a fictional minor disagreement. Explain why the person became defensive, then name any action for which they remain responsible. Finally identify what cannot be known from the story. This allows compassion, accountability and uncertainty to exist together rather than choosing just one."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਤਿਹਾਸਕ ਭਾਸ਼ਾ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਚੌਥੇ ਕਦਮ ਦਾ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਇੱਛਾਵਾਂ, ਰੰਜਿਸ਼ ਅਤੇ ਕੰਮਾਂ ਦੀ ਵਿਆਖਿਆ ਵੇਖੋ। ਕੁਝ ਸ਼ਬਦ ਉਸ ਸਮੇਂ ਅਤੇ ਧਾਰਮਿਕ ਸੋਚ ਨੂੰ ਦਰਸਾਉਂਦੇ ਹਨ। ਸਰੋਤ ਨੂੰ ਸਹੀ ਸਮਝਦਿਆਂ ਆਪਣੇ ਲਈ ਇੱਜ਼ਤ ਵਾਲੀ ਭਾਸ਼ਾ ਕਿਵੇਂ ਵਰਤੋਗੇ ਅਤੇ ਹੋਰਾਂ ਨੂੰ ਰੋਗਾਂ ਦੇ ਲੇਬਲ ਲਗਾਉਣ ਤੋਂ ਕਿਵੇਂ ਬਚੋਗੇ?"
+            ]
+          },
+          {
+            "heading": "ਸਮਝਾਉਣਾ ਅਤੇ ਬਹਾਨਾ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਇੱਕ ਛੋਟੀ ਕਾਲਪਨਿਕ ਤਕਰਾਰ ਲਵੋ। ਮਨੁੱਖ ਬਚਾਅ ਵਿੱਚ ਕਿਉਂ ਗਿਆ, ਸਮਝਾਓ; ਫਿਰ ਕਿਹੜੇ ਕੰਮ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਉਸ ਦੀ ਰਹਿੰਦੀ ਹੈ, ਦੱਸੋ। ਅੰਤ ਵਿੱਚ ਕਹਾਣੀ ਤੋਂ ਕੀ ਨਹੀਂ ਪਤਾ ਲੱਗਦਾ? ਇਸ ਨਾਲ ਦਇਆ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Leena feels overlooked at work and makes a cutting remark. Her note separates the disappointment, her assumption that nobody values her, and the remark she can repair. It does not require concluding that her original concern was invalid.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਲੀਨਾ ਨੂੰ ਕੰਮ ਉੱਤੇ ਅਣਡਿੱਠੀ ਮਹਿਸੂਸ ਹੁੰਦੀ ਹੈ ਅਤੇ ਉਹ ਚੁਭਵੀਂ ਗੱਲ ਕਰਦੀ ਹੈ। ਉਹ ਨਿਰਾਸ਼ਾ, ਕੋਈ ਮੇਰੀ ਕਦਰ ਨਹੀਂ ਕਰਦਾ ਵਾਲੀ ਧਾਰਨਾ ਅਤੇ ਆਪਣੀ ਸੁਧਾਰਯੋਗ ਗੱਲ ਵੱਖ ਕਰਦੀ ਹੈ। ਇਸ ਦਾ ਮਤਲਬ ਉਸ ਦੀ ਮੂਲ ਚਿੰਤਾ ਗ਼ਲਤ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Use a made-up low-stakes example: event, feeling, response, possible repair.",
+          "Which responsibility belongs to the person, and which does not?"
+        ],
+        "pa": [
+          "ਬਣਾਈ ਹੋਈ ਛੋਟੀ ਮਿਸਾਲ ਲਵੋ: ਘਟਨਾ, ਭਾਵਨਾ, ਜਵਾਬ, ਸੰਭਵ ਸੁਧਾਰ।",
+          "ਕਿਹੜੀ ਜ਼ਿੰਮੇਵਾਰੀ ਉਸ ਦੀ ਹੈ ਅਤੇ ਕਿਹੜੀ ਨਹੀਂ?"
+        ]
+      },
+      "limits": {
+        "en": "Original reflection, not an official inventory worksheet or trauma therapy. You can read without recording personal details.",
+        "pa": "ਇਹ ਨਵਾਂ ਚਿੰਤਨ ਹੈ, ਅਧਿਕਾਰਤ ਲੇਖਾ-ਫਾਰਮ ਜਾਂ ਸਦਮੇ ਦੀ ਥੈਰੇਪੀ ਨਹੀਂ। ਨਿੱਜੀ ਵੇਰਵੇ ਲਿਖੇ ਬਿਨਾਂ ਵੀ ਪੜ੍ਹ ਸਕਦੇ ਹੋ।"
+      },
+      "sources": [
+        "r-aa-04"
+      ],
+      "related": [
+        "aa-05",
+        "ego-defenses",
+        "theme-shame-guilt"
+      ],
+      "step": 4
+    },
+    {
+      "id": "aa-05",
+      "section": "recovery",
+      "title": {
+        "en": "Step 5: Honest sharing with a trusted person",
+        "pa": "ਕਦਮ 5: ਭਰੋਸੇਯੋਗ ਮਨੁੱਖ ਨਾਲ ਸੱਚੀ ਗੱਲ"
+      },
+      "summary": {
+        "en": "Understand acknowledgement and connection while choosing carefully what, when and with whom to share.",
+        "pa": "ਸਵੀਕਾਰ ਅਤੇ ਜੁੜਾਅ ਸਮਝੋ; ਕੀ, ਕਦੋਂ ਅਤੇ ਕਿਸ ਨਾਲ ਸਾਂਝਾ ਕਰਨਾ ਹੈ, ਸੋਚ ਕੇ ਚੁਣੋ।"
+      },
+      "tags": [
+        "AA",
+        "honesty",
+        "trust",
+        "disclosure"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The fifth Step moves from private inventory toward acknowledging wrongdoing to oneself, God and another person. AA gives this a spiritual and relational meaning. This lesson explores honest connection while preserving choice about the setting and listener. Sharing is not a public performance or a requirement to disclose personal information to this app."
+        ],
+        "pa": [
+          "ਪੰਜਵਾਂ ਕਦਮ ਨਿੱਜੀ ਲੇਖੇ ਤੋਂ ਅੱਗੇ ਆਪਣੇ ਆਪ, ਰੱਬ ਅਤੇ ਦੂਜੇ ਮਨੁੱਖ ਅੱਗੇ ਗ਼ਲਤੀ ਮੰਨਣ ਵੱਲ ਜਾਂਦਾ ਹੈ। AA ਇਸ ਨੂੰ ਰੂਹਾਨੀ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਵਾਲਾ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਇਹ ਪਾਠ ਸੱਚੇ ਜੁੜਾਅ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ ਅਤੇ ਥਾਂ ਤੇ ਸੁਣਨ ਵਾਲੇ ਦੀ ਚੋਣ ਰੱਖਦਾ ਹੈ। ਸਾਂਝ ਪਾਉਣਾ ਜਨਤਕ ਪ੍ਰਦਰਸ਼ਨ ਜਾਂ ਐਪ ਨੂੰ ਨਿੱਜੀ ਗੱਲ ਦੱਸਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "The listener and setting matter",
+            "body": [
+              "For this room’s original reflection, consider whether a person listens respectfully, accepts boundaries and understands the purpose of the conversation. Ask about privacy before sharing. Peer support is different from a professional therapeutic relationship; do not assume a sponsor has clinical training or legally protected confidentiality."
+            ]
+          },
+          {
+            "heading": "Specific honesty can coexist with dignity",
+            "body": [
+              "Acknowledge a concrete action and its impact without creating a total identity of shame. “I avoided telling you the truth about that bill” gives something to examine. “I am beyond help” closes the discussion. A listener should not demand graphic trauma details or treat experiences of being harmed as confessions."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸੁਣਨ ਵਾਲਾ ਅਤੇ ਮਾਹੌਲ ਅਹਿਮ ਹਨ",
+            "body": [
+              "ਇਸ ਕਮਰੇ ਦੇ ਚਿੰਤਨ ਲਈ ਵੇਖੋ ਕਿ ਮਨੁੱਖ ਇੱਜ਼ਤ ਨਾਲ ਸੁਣਦਾ ਹੈ, ਹੱਦਾਂ ਮੰਨਦਾ ਹੈ ਅਤੇ ਗੱਲਬਾਤ ਦਾ ਮਕਸਦ ਸਮਝਦਾ ਹੈ। ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਨਿੱਜਤਾ ਬਾਰੇ ਪੁੱਛੋ। ਸਾਥੀ ਸਹਾਇਤਾ ਮਾਹਿਰ ਥੈਰੇਪੀ ਤੋਂ ਵੱਖ ਹੈ; ਸਪਾਂਸਰ ਕੋਲ ਡਾਕਟਰੀ ਤਾਲੀਮ ਜਾਂ ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਸੁਰੱਖਿਅਤ ਗੁਪਤਤਾ ਹੋਣਾ ਨਾ ਮੰਨ ਲਵੋ।"
+            ]
+          },
+          {
+            "heading": "ਸੱਚਾਈ ਅਤੇ ਇੱਜ਼ਤ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ",
+            "body": [
+              "ਖ਼ਾਸ ਕੰਮ ਅਤੇ ਉਸ ਦਾ ਅਸਰ ਮੰਨੋ, ਪੂਰੀ ਪਛਾਣ ਨੂੰ ਸ਼ਰਮ ਨਾ ਬਣਾਓ। ਮੈਂ ਉਸ ਬਿੱਲ ਬਾਰੇ ਸੱਚ ਦੱਸਣ ਤੋਂ ਬਚਿਆ, ਸਮਝਣਯੋਗ ਗੱਲ ਹੈ। ਮੇਰੀ ਮਦਦ ਹੋ ਹੀ ਨਹੀਂ ਸਕਦੀ, ਗੱਲਬਾਤ ਬੰਦ ਕਰ ਦਿੰਦੀ ਹੈ। ਸੁਣਨ ਵਾਲਾ ਸਦਮੇ ਦੇ ਡੂੰਘੇ ਵੇਰਵੇ ਨਾ ਮੰਗੇ ਅਤੇ ਤੁਹਾਡੇ ਨਾਲ ਹੋਏ ਜ਼ੁਲਮ ਨੂੰ ਤੁਹਾਡਾ ਇਕਬਾਲ ਨਾ ਬਣਾਏ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the purpose of disclosure",
+            "body": [
+              "Read the official Step 5 chapter and note how it links honesty and leaving isolation. Then ask what the source claims within the recovery tradition and what it does not establish about every individual. Reading a chapter does not determine the right person or timing for your situation."
+            ]
+          },
+          {
+            "heading": "Design a bounded conversation",
+            "body": [
+              "Using a fictional example, choose one topic, one purpose and a way to pause. A possible purpose is understanding a repeated behavior, rather than obtaining instant forgiveness. What would signal that the conversation is becoming coercive, unsafe or beyond the listener’s competence?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਾਂਝ ਪਾਉਣ ਦਾ ਮਕਸਦ ਪੜ੍ਹੋ",
+            "body": [
+              "ਪੰਜਵੇਂ ਕਦਮ ਦਾ ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹ ਕੇ ਵੇਖੋ ਇਮਾਨਦਾਰੀ ਅਤੇ ਇਕੱਲੇਪਨ ਤੋਂ ਬਾਹਰ ਆਉਣਾ ਕਿਵੇਂ ਜੁੜਦੇ ਹਨ। ਸਰੋਤ ਰਿਕਵਰੀ ਪਰੰਪਰਾ ਅੰਦਰ ਕੀ ਕਹਿੰਦਾ ਹੈ ਅਤੇ ਹਰੇਕ ਮਨੁੱਖ ਲਈ ਕੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ? ਅਧਿਆਇ ਪੜ੍ਹਨਾ ਤੁਹਾਡੀ ਹਾਲਤ ਲਈ ਠੀਕ ਮਨੁੱਖ ਜਾਂ ਸਮਾਂ ਆਪਣੇ ਆਪ ਨਹੀਂ ਚੁਣਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਹੱਦਾਂ ਵਾਲੀ ਗੱਲਬਾਤ ਸੋਚੋ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਮਿਸਾਲ ਵਿੱਚ ਇੱਕ ਵਿਸ਼ਾ, ਇੱਕ ਮਕਸਦ ਅਤੇ ਰੁਕਣ ਦਾ ਤਰੀਕਾ ਚੁਣੋ। ਮਕਸਦ ਦੁਹਰਾਇਆ ਵਰਤਾਓ ਸਮਝਣਾ ਹੋ ਸਕਦਾ ਹੈ, ਤੁਰੰਤ ਮਾਫ਼ੀ ਲੈਣਾ ਨਹੀਂ। ਕੀ ਸੰਕੇਤ ਦੱਸੇਗਾ ਕਿ ਗੱਲਬਾਤ ਜ਼ਬਰਦਸਤੀ ਵਾਲੀ, ਅਸੁਰੱਖਿਅਤ ਜਾਂ ਸੁਣਨ ਵਾਲੇ ਦੀ ਸਮਰੱਥਾ ਤੋਂ ਬਾਹਰ ਹੋ ਰਹੀ ਹੈ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Harpreet wants to discuss a pattern of hiding expenses. Before talking, he asks whether the listener has time and agrees on the purpose. He names the behavior without sharing account numbers or other people’s private details.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਹਰਪ੍ਰੀਤ ਖ਼ਰਚ ਲੁਕਾਉਣ ਦੇ ਰੁਝਾਨ ਬਾਰੇ ਗੱਲ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹੈ। ਪਹਿਲਾਂ ਸਮਾਂ ਅਤੇ ਮਕਸਦ ਤੈਅ ਕਰਦਾ ਹੈ। ਉਹ ਵਰਤਾਓ ਦੱਸਦਾ ਹੈ, ਖਾਤੇ ਦੇ ਨੰਬਰ ਜਾਂ ਹੋਰਾਂ ਦੇ ਨਿੱਜੀ ਵੇਰਵੇ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "What qualities would make a listener appropriate for a difficult conversation?",
+          "What could you say to pause without defending that choice?"
+        ],
+        "pa": [
+          "ਮੁਸ਼ਕਲ ਗੱਲ ਲਈ ਸੁਣਨ ਵਾਲੇ ਵਿੱਚ ਕਿਹੜੇ ਗੁਣ ਚਾਹੀਦੇ ਹਨ?",
+          "ਰੁਕਣ ਦੀ ਚੋਣ ਨੂੰ ਸਾਬਤ ਕੀਤੇ ਬਿਨਾਂ ਕੀ ਕਹਿ ਸਕਦੇ ਹੋ?"
+        ]
+      },
+      "limits": {
+        "en": "This is not a confidential disclosure service or instruction to reveal trauma, illegal acts or third-party information online.",
+        "pa": "ਇਹ ਗੁਪਤ ਗੱਲਾਂ ਸੰਭਾਲਣ ਦੀ ਸੇਵਾ ਜਾਂ ਸਦਮਾ, ਗ਼ੈਰਕਾਨੂੰਨੀ ਕੰਮ ਜਾਂ ਹੋਰਾਂ ਦੀ ਜਾਣਕਾਰੀ ਆਨਲਾਈਨ ਦੱਸਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-05",
+        "r-aa-sponsor",
+        "r-aa-safety"
+      ],
+      "related": [
+        "aa-06",
+        "theme-shame-guilt",
+        "theme-boundaries-repair"
+      ],
+      "step": 5
+    },
+    {
+      "id": "aa-06",
+      "section": "recovery",
+      "title": {
+        "en": "Step 6: Becoming willing to change a pattern",
+        "pa": "ਕਦਮ 6: ਰੁਝਾਨ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋਣਾ"
+      },
+      "summary": {
+        "en": "Notice both the cost of a behavior and the reason part of you wants to keep it.",
+        "pa": "ਵਰਤਾਓ ਦਾ ਨੁਕਸਾਨ ਵੀ ਵੇਖੋ ਅਤੇ ਉਹ ਕਾਰਨ ਵੀ ਜਿਸ ਕਰਕੇ ਮਨ ਦਾ ਹਿੱਸਾ ਉਸ ਨੂੰ ਰੱਖਣਾ ਚਾਹੁੰਦਾ ਹੈ।"
+      },
+      "tags": [
+        "AA",
+        "ambivalence",
+        "willingness",
+        "habits"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The sixth Step concerns readiness for God to remove character shortcomings. AA frames this as spiritual growth. An educational bridge is the experience of wanting change while also wanting the comfort or advantage of an old response. Naming that conflict is more useful than pretending it has already disappeared."
+        ],
+        "pa": [
+          "ਛੇਵਾਂ ਕਦਮ ਚਰਿੱਤਰ ਦੀਆਂ ਕਮੀਆਂ ਰੱਬ ਰਾਹੀਂ ਦੂਰ ਹੋਣ ਲਈ ਤਿਆਰੀ ਬਾਰੇ ਹੈ। AA ਇਸ ਨੂੰ ਰੂਹਾਨੀ ਵਿਕਾਸ ਮੰਨਦਾ ਹੈ। ਸਿੱਖਣ ਲਈ ਇਸ ਨਾਲ ਜੁੜਦੀ ਗੱਲ ਹੈ: ਬਦਲਾਅ ਵੀ ਚਾਹੁੰਦੇ ਹਾਂ ਅਤੇ ਪੁਰਾਣੇ ਜਵਾਬ ਦਾ ਸੁਖ ਜਾਂ ਲਾਭ ਵੀ। ਇਸ ਖਿੱਚ ਨੂੰ ਮੰਨਣਾ ਉਸ ਦੇ ਮਿਟ ਚੁੱਕੇ ਹੋਣ ਦਾ ਦਿਖਾਵਾ ਕਰਨ ਨਾਲੋਂ ਲਾਭਦਾਇਕ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A pattern may have a short-term payoff",
+            "body": [
+              "In this room’s original example, always having the last word can briefly protect a person from embarrassment. It can also damage a conversation. Describing both sides does not approve the behavior; it clarifies why willingness may be uneven and what a different response would need to offer."
+            ]
+          },
+          {
+            "heading": "Use moral language carefully",
+            "body": [
+              "AA’s terms about character belong to its tradition. They are not diagnostic names for depression, anxiety, trauma reactions or personality disorders. A symptom is not evidence of a moral defect. Focus reflection on a chosen behavior, its consequences and a possible alternative, rather than demanding a flawless personality."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਿਸੇ ਰੁਝਾਨ ਦਾ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦਾ ਲਾਭ ਹੋ ਸਕਦਾ ਹੈ",
+            "body": [
+              "ਇਸ ਕਮਰੇ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਹਮੇਸ਼ਾ ਅਖੀਰਲੀ ਗੱਲ ਕਰਨਾ ਕੁਝ ਪਲਾਂ ਲਈ ਸ਼ਰਮ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ, ਪਰ ਗੱਲਬਾਤ ਖ਼ਰਾਬ ਵੀ ਕਰ ਸਕਦਾ ਹੈ। ਦੋਵੇਂ ਪਾਸੇ ਵੇਖਣ ਦਾ ਮਤਲਬ ਵਰਤਾਓ ਨੂੰ ਠੀਕ ਕਹਿਣਾ ਨਹੀਂ। ਇਸ ਨਾਲ ਸਮਝ ਆਉਂਦੀ ਹੈ ਕਿ ਤਿਆਰੀ ਇਕਸਾਰ ਕਿਉਂ ਨਹੀਂ ਅਤੇ ਵੱਖ ਜਵਾਬ ਤੋਂ ਕੀ ਲੋੜ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਨੈਤਿਕ ਸ਼ਬਦ ਸੋਚ ਕੇ ਵਰਤੋ",
+            "body": [
+              "ਚਰਿੱਤਰ ਬਾਰੇ AA ਦੇ ਸ਼ਬਦ ਉਸ ਦੀ ਪਰੰਪਰਾ ਦੇ ਹਨ। ਇਹ ਡਿਪ੍ਰੈਸ਼ਨ, ਚਿੰਤਾ, ਸਦਮੇ ਦੇ ਜਵਾਬ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਰੋਗਾਂ ਦੇ ਤਸ਼ਖੀਸੀ ਨਾਂ ਨਹੀਂ। ਲੱਛਣ ਨੈਤਿਕ ਕਮੀ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਚਿੰਤਨ ਇੱਕ ਚੁਣੇ ਕੰਮ, ਉਸ ਦੇ ਨਤੀਜੇ ਅਤੇ ਬਦਲਵੇਂ ਜਵਾਬ ਉੱਤੇ ਰੱਖੋ, ਬੇਦਾਗ਼ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਮੰਗ ਉੱਤੇ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read for willingness rather than instant completion",
+            "body": [
+              "Read the Step 6 chapter and consider its distinction between wanting relief from consequences and becoming willing to change. Where might those differ in a fictional situation? Keep the spiritual claim attributed to AA rather than presenting it as a measured psychological mechanism."
+            ]
+          },
+          {
+            "heading": "Explore ambivalence without a score",
+            "body": [
+              "Choose an ordinary pattern such as interrupting. What does it seem to protect? What does it cost? What value would a new response serve? There is no readiness grade. Mixed feelings can be discussed with an appropriate support person instead of hidden to satisfy the app."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤੁਰੰਤ ਪੂਰਨਤਾ ਦੀ ਥਾਂ ਤਿਆਰੀ ਪੜ੍ਹੋ",
+            "body": [
+              "ਛੇਵੇਂ ਕਦਮ ਵਿੱਚ ਨਤੀਜਿਆਂ ਤੋਂ ਰਾਹਤ ਚਾਹੁਣ ਅਤੇ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋਣ ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਕਾਲਪਨਿਕ ਹਾਲਤ ਵਿੱਚ ਇਹ ਕਿਵੇਂ ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ? ਰੂਹਾਨੀ ਗੱਲ ਨੂੰ AA ਦੀ ਗੱਲ ਵਜੋਂ ਰੱਖੋ; ਉਸ ਨੂੰ ਮਾਪਿਆ ਹੋਇਆ ਮਨੋਵਿਗਿਆਨਕ ਢੰਗ ਨਾ ਕਹੋ।"
+            ]
+          },
+          {
+            "heading": "ਬਿਨਾਂ ਨੰਬਰਾਂ ਦੇ ਦੁਚਿੱਤੀ ਵੇਖੋ",
+            "body": [
+              "ਗੱਲ ਕੱਟਣ ਵਰਗਾ ਆਮ ਰੁਝਾਨ ਚੁਣੋ। ਇਹ ਕੀ ਬਚਾਉਂਦਾ ਲੱਗਦਾ ਹੈ? ਕੀ ਨੁਕਸਾਨ ਕਰਦਾ ਹੈ? ਨਵਾਂ ਜਵਾਬ ਕਿਹੜੀ ਕਦਰ ਦੀ ਸੇਵਾ ਕਰੇਗਾ? ਇੱਥੇ ਤਿਆਰੀ ਦਾ ਕੋਈ ਗਰੇਡ ਨਹੀਂ। ਮਿਲੀਆਂ-ਜੁਲੀਆਂ ਭਾਵਨਾਵਾਂ ਐਪ ਨੂੰ ਖੁਸ਼ ਕਰਨ ਲਈ ਲੁਕਾਉਣ ਦੀ ਥਾਂ ਢੁੱਕਵੇਂ ਸਾਥੀ ਨਾਲ ਸਾਂਝੀਆਂ ਕਰ ਸਕਦੇ ਹੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Meena dislikes the distance caused by sarcasm but enjoys winning an argument. She names both honestly and tries asking one direct question before replying. This is a modest experiment, not proof that her whole character has changed.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਮੀਨਾ ਨੂੰ ਤਨਜ਼ ਨਾਲ ਬਣਦੀ ਦੂਰੀ ਚੰਗੀ ਨਹੀਂ ਲੱਗਦੀ, ਪਰ ਬਹਿਸ ਜਿੱਤਣਾ ਚੰਗਾ ਲੱਗਦਾ ਹੈ। ਉਹ ਦੋਵੇਂ ਗੱਲਾਂ ਮੰਨ ਕੇ ਜਵਾਬ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਸਿੱਧਾ ਸਵਾਲ ਪੁੱਛਦੀ ਹੈ। ਇਹ ਛੋਟੀ ਕੋਸ਼ਿਸ਼ ਹੈ, ਪੂਰਾ ਚਰਿੱਤਰ ਬਦਲ ਜਾਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "What short-term benefit makes a low-stakes habit difficult to give up?",
+          "What alternative could protect the same legitimate need with less harm?"
+        ],
+        "pa": [
+          "ਕਿਹੜਾ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦਾ ਲਾਭ ਛੋਟੀ ਆਦਤ ਛੱਡਣੀ ਔਖੀ ਬਣਾਉਂਦਾ ਹੈ?",
+          "ਉਹੀ ਜਾਇਜ਼ ਲੋੜ ਘੱਟ ਨੁਕਸਾਨ ਨਾਲ ਕਿਹੜਾ ਹੋਰ ਜਵਾਬ ਪੂਰੀ ਕਰ ਸਕਦਾ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "Original educational reflection on willingness. It is not a personality assessment or a claim that illness reflects bad character.",
+        "pa": "ਤਿਆਰੀ ਬਾਰੇ ਨਵਾਂ ਸਿੱਖਿਆਤਮਕ ਚਿੰਤਨ। ਇਹ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਜਾਂਚ ਜਾਂ ਬਿਮਾਰੀ ਨੂੰ ਮਾੜੇ ਚਰਿੱਤਰ ਦਾ ਨਤੀਜਾ ਕਹਿਣਾ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-06"
+      ],
+      "related": [
+        "aa-07",
+        "book-motivational-interviewing",
+        "thoughts-learning-habits"
+      ],
+      "step": 6
+    },
+    {
+      "id": "aa-07",
+      "section": "recovery",
+      "title": {
+        "en": "Step 7: Humility with dignity",
+        "pa": "ਕਦਮ 7: ਇੱਜ਼ਤ ਨਾਲ ਨਿਮਰਤਾ"
+      },
+      "summary": {
+        "en": "Explore asking for spiritual help without self-contempt or obedience to another person.",
+        "pa": "ਆਪਣੇ ਨਾਲ ਨਫ਼ਰਤ ਜਾਂ ਕਿਸੇ ਮਨੁੱਖ ਦੀ ਅੰਨ੍ਹੀ ਆਗਿਆਕਾਰੀ ਤੋਂ ਬਿਨਾਂ ਰੂਹਾਨੀ ਮਦਦ ਮੰਗਣਾ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AA",
+        "humility",
+        "help",
+        "self-compassion"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The seventh Step expresses a humble request for God’s help with shortcomings. Its context is spiritual, not a clinical technique. In this room, humility is explored as making room for learning and help while retaining human dignity. It does not require calling yourself worthless, minimizing strengths or accepting mistreatment."
+        ],
+        "pa": [
+          "ਸੱਤਵਾਂ ਕਦਮ ਆਪਣੀਆਂ ਕਮੀਆਂ ਲਈ ਨਿਮਰ ਹੋ ਕੇ ਰੱਬ ਤੋਂ ਮਦਦ ਮੰਗਣ ਬਾਰੇ ਹੈ। ਇਸ ਦਾ ਸੰਦਰਭ ਰੂਹਾਨੀ ਹੈ, ਡਾਕਟਰੀ ਤਕਨੀਕ ਨਹੀਂ। ਇਸ ਕਮਰੇ ਵਿੱਚ ਨਿਮਰਤਾ ਦਾ ਮਤਲਬ ਮਨੁੱਖੀ ਇੱਜ਼ਤ ਕਾਇਮ ਰੱਖ ਕੇ ਸਿੱਖਣ ਅਤੇ ਮਦਦ ਲਈ ਥਾਂ ਬਣਾਉਣਾ ਹੈ। ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਕਦਰ ਕਹਿਣਾ, ਗੁਣ ਘਟਾਉਣਾ ਜਾਂ ਬਦਸਲੂਕੀ ਸਹਿਣਾ ਇਸ ਦੀ ਸ਼ਰਤ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Admit a limit without deleting your strengths",
+            "body": [
+              "An original comparison: “I know my work well, and I need help handling this conflict.” Both parts can be true. The statement neither claims superiority nor denies competence. A balanced description makes it possible to receive advice and evaluate whether that advice fits the actual situation."
+            ]
+          },
+          {
+            "heading": "Asking for help is different from submitting to control",
+            "body": [
+              "A request can specify its purpose: listening, feedback, practical support or professional assessment. The helper’s role has limits. Spiritual authority does not authorize intimidation, medical instructions from an unqualified person or disregard for consent. The app must not grade the sincerity of anyone’s humility."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹੱਦ ਮੰਨੋ, ਗੁਣ ਨਾ ਮਿਟਾਓ",
+            "body": [
+              "ਇੱਕ ਨਵੀਂ ਤੁਲਨਾ ਵੇਖੋ: ਮੈਨੂੰ ਆਪਣਾ ਕੰਮ ਚੰਗਾ ਆਉਂਦਾ ਹੈ ਅਤੇ ਇਸ ਝਗੜੇ ਨੂੰ ਸੰਭਾਲਣ ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਹੈ। ਦੋਵੇਂ ਸੱਚ ਹੋ ਸਕਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਨਾ ਵੱਡੇਪਨ ਦਾ ਦਾਅਵਾ ਹੈ ਨਾ ਯੋਗਤਾ ਤੋਂ ਇਨਕਾਰ। ਸੰਤੁਲਿਤ ਗੱਲ ਨਾਲ ਸਲਾਹ ਲੈ ਕੇ ਵੇਖ ਸਕਦੇ ਹੋ ਕਿ ਉਹ ਹਾਲਤ ਲਈ ਠੀਕ ਹੈ ਕਿ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਮਦਦ ਮੰਗਣਾ ਕਾਬੂ ਦੇਣਾ ਨਹੀਂ",
+            "body": [
+              "ਮਦਦ ਦਾ ਮਕਸਦ ਦੱਸ ਸਕਦੇ ਹੋ: ਸੁਣਨਾ, ਰਾਇ, ਕੰਮ ਵਿੱਚ ਸਹਾਇਤਾ ਜਾਂ ਮਾਹਿਰ ਜਾਂਚ। ਮਦਦਗਾਰ ਦੀ ਭੂਮਿਕਾ ਦੀ ਹੱਦ ਹੈ। ਰੂਹਾਨੀ ਤਾਕਤ ਧਮਕੀ, ਅਣਸਿੱਖੇ ਮਨੁੱਖ ਦੀ ਡਾਕਟਰੀ ਹਦਾਇਤ ਜਾਂ ਸਹਿਮਤੀ ਅਣਡਿੱਠੀ ਕਰਨ ਦੀ ਛੂਟ ਨਹੀਂ। ਐਪ ਕਿਸੇ ਦੀ ਨਿਮਰਤਾ ਦੀ ਸੱਚਾਈ ਨੂੰ ਗਰੇਡ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read humility within AA",
+            "body": [
+              "Read the Step 7 chapter and notice how it discusses spiritual values and the limits of self-sufficiency. Then distinguish the source’s religious account from this room’s everyday comparison about asking for feedback. A useful parallel does not establish that the two explanations are identical."
+            ]
+          },
+          {
+            "heading": "Compare humility and humiliation",
+            "body": [
+              "Imagine receiving corrective feedback from two people. One names a behavior and allows questions; the other attacks your worth. How would you respond to each? Consider a respectful boundary that permits learning without granting another person the power to define your entire identity."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "AA ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਨਿਮਰਤਾ ਪੜ੍ਹੋ",
+            "body": [
+              "ਸੱਤਵੇਂ ਕਦਮ ਵਿੱਚ ਰੂਹਾਨੀ ਕਦਰਾਂ ਅਤੇ ਇਕੱਲੇ ਆਪਣੇ ਉੱਤੇ ਨਿਰਭਰ ਰਹਿਣ ਦੀਆਂ ਹੱਦਾਂ ਵੇਖੋ। ਫਿਰ ਸਰੋਤ ਦੀ ਧਾਰਮਿਕ ਗੱਲ ਅਤੇ ਇਸ ਕਮਰੇ ਦੀ ਫੀਡਬੈਕ ਮੰਗਣ ਵਾਲੀ ਆਮ ਤੁਲਨਾ ਵੱਖ ਕਰੋ। ਮਿਲਦੀ ਲਾਭਦਾਇਕ ਗੱਲ ਦੋਹਾਂ ਵਿਆਖਿਆਵਾਂ ਨੂੰ ਇੱਕੋ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਨਿਮਰਤਾ ਅਤੇ ਅਪਮਾਨ ਦੀ ਤੁਲਨਾ",
+            "body": [
+              "ਸੋਚੋ ਦੋ ਮਨੁੱਖ ਸੁਧਾਰ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ। ਇੱਕ ਖ਼ਾਸ ਕੰਮ ਦੱਸਦਾ ਅਤੇ ਸਵਾਲ ਸੁਣਦਾ ਹੈ; ਦੂਜਾ ਤੁਹਾਡੀ ਕਦਰ ਉੱਤੇ ਹਮਲਾ ਕਰਦਾ ਹੈ। ਦੋਹਾਂ ਨੂੰ ਕੀ ਜਵਾਬ ਦੇਵੋਗੇ? ਅਜਿਹੀ ਇੱਜ਼ਤ ਵਾਲੀ ਹੱਦ ਸੋਚੋ ਜੋ ਸਿੱਖਣ ਦੇਵੇ, ਪਰ ਪੂਰੀ ਪਛਾਣ ਤੈਅ ਕਰਨ ਦੀ ਤਾਕਤ ਦੂਜੇ ਨੂੰ ਨਾ ਦੇਵੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Kiran apologizes for interrupting and asks how to make the next discussion fairer. When someone responds with personal insults, Kiran ends that exchange and returns to the issue later with a more appropriate person.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਕਿਰਨ ਗੱਲ ਕੱਟਣ ਲਈ ਮਾਫ਼ੀ ਮੰਗ ਕੇ ਅਗਲੀ ਚਰਚਾ ਠੀਕ ਬਣਾਉਣ ਦਾ ਸਵਾਲ ਕਰਦੀ ਹੈ। ਜਦੋਂ ਕੋਈ ਨਿੱਜੀ ਬੇਇੱਜ਼ਤੀ ਕਰਦਾ ਹੈ, ਕਿਰਨ ਉਹ ਗੱਲਬਾਤ ਰੋਕ ਕੇ ਬਾਅਦ ਵਿੱਚ ਢੁੱਕਵੇਂ ਮਨੁੱਖ ਨਾਲ ਮੁੱਦੇ ਉੱਤੇ ਵਾਪਸ ਆਉਂਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "What can you acknowledge needing help with while also naming a real strength?",
+          "What would make feedback respectful and usable?"
+        ],
+        "pa": [
+          "ਕਿਹੜੀ ਮਦਦ ਦੀ ਲੋੜ ਮੰਨ ਸਕਦੇ ਹੋ ਅਤੇ ਨਾਲ ਇੱਕ ਅਸਲੀ ਗੁਣ ਵੀ ਦੱਸ ਸਕਦੇ ਹੋ?",
+          "ਫੀਡਬੈਕ ਨੂੰ ਇੱਜ਼ਤ ਵਾਲਾ ਅਤੇ ਵਰਤਣਯੋਗ ਕੀ ਬਣਾਏਗਾ?"
+        ]
+      },
+      "limits": {
+        "en": "Humility is discussed as a recovery value. It is not a prescription to suppress needs, accept abuse or abandon clinical care.",
+        "pa": "ਨਿਮਰਤਾ ਰਿਕਵਰੀ ਦੀ ਕਦਰ ਵਜੋਂ ਸਮਝਾਈ ਗਈ ਹੈ। ਇਹ ਲੋੜਾਂ ਦਬਾਉਣ, ਜ਼ੁਲਮ ਸਹਿਣ ਜਾਂ ਇਲਾਜ ਛੱਡਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-07",
+        "r-aa-medicine"
+      ],
+      "related": [
+        "aa-08",
+        "theme-self-compassion",
+        "theme-boundaries-repair"
+      ],
+      "step": 7
+    },
+    {
+      "id": "aa-08",
+      "section": "recovery",
+      "title": {
+        "en": "Step 8: Preparing for responsible repair",
+        "pa": "ਕਦਮ 8: ਜ਼ਿੰਮੇਵਾਰ ਭਰਪਾਈ ਦੀ ਤਿਆਰੀ"
+      },
+      "summary": {
+        "en": "Identify harm and willingness before deciding whether or how to contact anyone.",
+        "pa": "ਕਿਸੇ ਨਾਲ ਸੰਪਰਕ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਨੁਕਸਾਨ ਅਤੇ ਆਪਣੀ ਤਿਆਰੀ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AA",
+        "harm",
+        "repair",
+        "relationships"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The eighth Step asks a participant to identify people they have harmed and become willing to make amends. It is a preparation step. Acknowledging harm does not automatically mean contacting someone immediately. This room keeps understanding, willingness, planning and action separate so that the other person’s safety and choice remain visible."
+        ],
+        "pa": [
+          "ਅੱਠਵਾਂ ਕਦਮ ਉਹਨਾਂ ਲੋਕਾਂ ਨੂੰ ਪਛਾਣਣ ਲਈ ਕਹਿੰਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਆਪਣੇ ਕੰਮ ਨਾਲ ਨੁਕਸਾਨ ਹੋਇਆ ਅਤੇ ਭਰਪਾਈ ਲਈ ਤਿਆਰ ਹੋਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਇਹ ਤਿਆਰੀ ਦਾ ਕਦਮ ਹੈ। ਨੁਕਸਾਨ ਮੰਨਣ ਦਾ ਮਤਲਬ ਤੁਰੰਤ ਸੰਪਰਕ ਨਹੀਂ। ਇੱਥੇ ਸਮਝ, ਤਿਆਰੀ, ਯੋਜਨਾ ਅਤੇ ਕਰਮ ਵੱਖ ਰੱਖਦੇ ਹਾਂ ਤਾਂ ਜੋ ਦੂਜੇ ਦੀ ਸੁਰੱਖਿਆ ਅਤੇ ਚੋਣ ਵੀ ਦਿੱਸੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Name the impact rather than defending the intention",
+            "body": [
+              "For an original reflection, separate what you meant from what happened to someone else. A missed commitment might create extra work, worry or a lost opportunity. Do not invent the other person’s feelings; distinguish known consequences from things you would need to ask or may never know."
+            ]
+          },
+          {
+            "heading": "Willingness is not a demand for forgiveness",
+            "body": [
+              "Preparing to repair includes being willing to hear an unwelcome response. The harmed person does not owe reassurance, renewed closeness or access. Avoid placing someone on a list merely because they are upset with you; disagreement and wrongdoing are not automatically the same."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨੀਅਤ ਦੇ ਬਚਾਅ ਤੋਂ ਪਹਿਲਾਂ ਅਸਰ ਵੇਖੋ",
+            "body": [
+              "ਇਸ ਚਿੰਤਨ ਵਿੱਚ ਆਪਣੀ ਨੀਅਤ ਅਤੇ ਦੂਜੇ ਨਾਲ ਵਾਪਰੀ ਗੱਲ ਵੱਖ ਕਰੋ। ਵਾਅਦਾ ਨਾ ਨਿਭਾਉਣ ਨਾਲ ਵੱਧ ਕੰਮ, ਚਿੰਤਾ ਜਾਂ ਮੌਕਾ ਗੁਆਉਣਾ ਹੋ ਸਕਦਾ ਹੈ। ਦੂਜੇ ਦੀਆਂ ਭਾਵਨਾਵਾਂ ਨਾ ਘੜੋ; ਜੋ ਨਤੀਜਾ ਪਤਾ ਹੈ ਅਤੇ ਜੋ ਪੁੱਛਣਾ ਪਵੇਗਾ ਜਾਂ ਕਦੇ ਪਤਾ ਨਹੀਂ ਲੱਗੇਗਾ, ਵੱਖ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਤਿਆਰੀ ਮਾਫ਼ੀ ਦੀ ਮੰਗ ਨਹੀਂ",
+            "body": [
+              "ਭਰਪਾਈ ਲਈ ਤਿਆਰੀ ਵਿੱਚ ਅਣਚਾਹਿਆ ਜਵਾਬ ਸੁਣਨ ਦੀ ਤਿਆਰੀ ਵੀ ਹੈ। ਨੁਕਸਾਨ ਝੱਲਣ ਵਾਲੇ ਨੂੰ ਤਸੱਲੀ, ਨੇੜਤਾ ਜਾਂ ਸੰਪਰਕ ਦੇਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਕੋਈ ਤੁਹਾਡੇ ਨਾਲ ਨਾਰਾਜ਼ ਹੈ, ਸਿਰਫ਼ ਇਸ ਲਈ ਉਸ ਨੂੰ ਨੁਕਸਾਨ ਦੀ ਸੂਚੀ ਵਿੱਚ ਨਾ ਰੱਖੋ; ਅਸਹਿਮਤੀ ਅਤੇ ਗ਼ਲਤੀ ਹਮੇਸ਼ਾ ਇੱਕੋ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the relationship emphasis",
+            "body": [
+              "Read the official Step 8 chapter and notice its move from self-examination toward relationships. What is gained by preparing before acting? Consider why a hurried apology designed mainly to relieve personal discomfort might fail to address the other person’s actual loss."
+            ]
+          },
+          {
+            "heading": "Make a fictional repair map",
+            "body": [
+              "Use a made-up example and record only categories: action, known impact, uncertainty and possible repair. Add a question about consent or safety. Do not enter real names, addresses, account details or sensitive histories here; the educational task can be completed entirely with invented material."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਰਿਸ਼ਤਿਆਂ ਉੱਤੇ ਜ਼ੋਰ ਵੇਖੋ",
+            "body": [
+              "ਅੱਠਵੇਂ ਕਦਮ ਦਾ ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਲੇਖੇ ਤੋਂ ਰਿਸ਼ਤਿਆਂ ਵੱਲ ਜਾਣਾ ਵੇਖੋ। ਕਰਮ ਤੋਂ ਪਹਿਲਾਂ ਤਿਆਰੀ ਦਾ ਕੀ ਲਾਭ ਹੈ? ਆਪਣੀ ਬੇਚੈਨੀ ਜਲਦੀ ਹਟਾਉਣ ਲਈ ਕੀਤੀ ਮਾਫ਼ੀ ਦੂਜੇ ਦੇ ਅਸਲੀ ਨੁਕਸਾਨ ਨੂੰ ਕਿਉਂ ਨਹੀਂ ਸੰਭਾਲ ਸਕਦੀ?"
+            ]
+          },
+          {
+            "heading": "ਕਾਲਪਨਿਕ ਭਰਪਾਈ ਦਾ ਨਕਸ਼ਾ",
+            "body": [
+              "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਸਿਰਫ਼ ਸ਼੍ਰੇਣੀਆਂ ਲਿਖੋ: ਕੰਮ, ਪਤਾ ਲੱਗਿਆ ਅਸਰ, ਅਣਸ਼ਚਿਤਤਾ ਅਤੇ ਸੰਭਵ ਭਰਪਾਈ। ਸਹਿਮਤੀ ਜਾਂ ਸੁਰੱਖਿਆ ਦਾ ਸਵਾਲ ਜੋੜੋ। ਇੱਥੇ ਅਸਲੀ ਨਾਂ, ਪਤੇ, ਖਾਤੇ ਜਾਂ ਸੰਵੇਦਨਸ਼ੀਲ ਇਤਿਹਾਸ ਨਾ ਦਿਓ; ਸਿੱਖਣ ਦਾ ਕੰਮ ਪੂਰਾ ਕਾਲਪਨਿਕ ਹੋ ਸਕਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Sam repeatedly fails to cover an agreed shift. Instead of assuming an apology will settle it, Sam identifies the extra work others carried and considers a reliable future arrangement. Any conversation still requires appropriate timing and consent.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਸੈਮ ਵਾਰ-ਵਾਰ ਤੈਅ ਸ਼ਿਫ਼ਟ ਨਹੀਂ ਲੈਂਦਾ। ਮਾਫ਼ੀ ਨਾਲ ਸਭ ਠੀਕ ਮੰਨਣ ਦੀ ਥਾਂ ਉਹ ਹੋਰਾਂ ਦਾ ਵੱਧ ਕੰਮ ਪਛਾਣਦਾ ਅਤੇ ਅੱਗੇ ਭਰੋਸੇਯੋਗ ਪ੍ਰਬੰਧ ਸੋਚਦਾ ਹੈ। ਗੱਲਬਾਤ ਲਈ ਫਿਰ ਵੀ ਠੀਕ ਸਮਾਂ ਅਤੇ ਸਹਿਮਤੀ ਚਾਹੀਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "In a fictional example, what harm is known and what is merely assumed?",
+          "What would repair require beyond obtaining reassurance?"
+        ],
+        "pa": [
+          "ਕਾਲਪਨਿਕ ਮਿਸਾਲ ਵਿੱਚ ਕਿਹੜਾ ਨੁਕਸਾਨ ਪਤਾ ਹੈ ਅਤੇ ਕਿਹੜਾ ਅੰਦਾਜ਼ਾ ਹੈ?",
+          "ਤਸੱਲੀ ਲੈਣ ਤੋਂ ਇਲਾਵਾ ਭਰਪਾਈ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੋਵੇਗਾ?"
+        ]
+      },
+      "limits": {
+        "en": "Preparation is not authorization to contact anyone. Complex, unsafe or legally sensitive situations need appropriate human guidance.",
+        "pa": "ਤਿਆਰੀ ਕਿਸੇ ਨਾਲ ਸੰਪਰਕ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ। ਪੇਚੀਦਾ, ਅਸੁਰੱਖਿਅਤ ਜਾਂ ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਸੰਵੇਦਨਸ਼ੀਲ ਹਾਲਤ ਲਈ ਢੁੱਕਵੀਂ ਮਨੁੱਖੀ ਸਲਾਹ ਲੋੜੀਂਦੀ ਹੈ।"
+      },
+      "sources": [
+        "r-aa-08"
+      ],
+      "related": [
+        "aa-09",
+        "theme-boundaries-repair",
+        "theme-shame-guilt"
+      ],
+      "step": 8
+    },
+    {
+      "id": "aa-09",
+      "section": "recovery",
+      "title": {
+        "en": "Step 9: Making amends without causing new harm",
+        "pa": "ਕਦਮ 9: ਨਵਾਂ ਨੁਕਸਾਨ ਕੀਤੇ ਬਿਨਾਂ ਭਰਪਾਈ"
+      },
+      "summary": {
+        "en": "Connect accountability with consent, timing, safety and sustained changes in behavior.",
+        "pa": "ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਸਹਿਮਤੀ, ਸਮੇਂ, ਸੁਰੱਖਿਆ ਅਤੇ ਲਗਾਤਾਰ ਬਦਲੇ ਵਰਤਾਓ ਨਾਲ ਜੋੜੋ।"
+      },
+      "tags": [
+        "AA",
+        "amends",
+        "consent",
+        "boundaries"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The ninth Step concerns making amends and explicitly limits action that would injure another person. The official chapter discusses timing, caution and situations where direct contact is unsuitable. Repair should take the affected person’s interests seriously; your wish for relief does not create a right to their attention or forgiveness."
+        ],
+        "pa": [
+          "ਨੌਵਾਂ ਕਦਮ ਭਰਪਾਈ ਬਾਰੇ ਹੈ ਅਤੇ ਅਜਿਹੇ ਕੰਮ ਨੂੰ ਸਪਸ਼ਟ ਹੱਦ ਦਿੰਦਾ ਹੈ ਜਿਸ ਨਾਲ ਹੋਰ ਨੂੰ ਨੁਕਸਾਨ ਹੋਵੇ। ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਸਮਾਂ, ਸਾਵਧਾਨੀ ਅਤੇ ਸਿੱਧਾ ਸੰਪਰਕ ਨਾ ਬਣਨ ਵਾਲੀਆਂ ਹਾਲਤਾਂ ਦੱਸਦਾ ਹੈ। ਭਰਪਾਈ ਵਿੱਚ ਪ੍ਰਭਾਵਿਤ ਮਨੁੱਖ ਦੇ ਹਿੱਤ ਅਹਿਮ ਹਨ; ਤੁਹਾਡੀ ਰਾਹਤ ਦੀ ਇੱਛਾ ਉਸ ਦਾ ਧਿਆਨ ਜਾਂ ਮਾਫ਼ੀ ਲੈਣ ਦਾ ਹੱਕ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Repair includes what happens afterward",
+            "body": [
+              "An original everyday model is to acknowledge the specific action, recognize its impact, offer a realistic corrective action and follow through. Avoid adding a defense that cancels the acknowledgement. The person may decline a conversation or remain unconvinced; reliable behavior over time is still available to you."
+            ]
+          },
+          {
+            "heading": "Respect a refusal and protect safety",
+            "body": [
+              "Do not bypass a no-contact request, legal restriction or boundary to deliver an apology. This app does not direct contact with an abusive person or require a survivor to apologize for being harmed. Discuss difficult situations with appropriate human support; different situations may call for delayed or indirect repair."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬਾਅਦਲਾ ਵਰਤਾਓ ਵੀ ਭਰਪਾਈ ਹੈ",
+            "body": [
+              "ਇੱਕ ਆਮ ਢੰਗ ਹੈ ਖ਼ਾਸ ਕੰਮ ਮੰਨਣਾ, ਅਸਰ ਪਛਾਣਨਾ, ਹਕੀਕਤੀ ਸੁਧਾਰ ਦੀ ਪੇਸ਼ਕਸ਼ ਅਤੇ ਉਸ ਨੂੰ ਨਿਭਾਉਣਾ। ਅਜਿਹਾ ਬਚਾਅ ਨਾ ਜੋੜੋ ਜੋ ਸਵੀਕਾਰ ਨੂੰ ਰੱਦ ਕਰ ਦੇਵੇ। ਦੂਜਾ ਗੱਲ ਕਰਨ ਤੋਂ ਮਨ੍ਹਾ ਕਰ ਸਕਦਾ ਜਾਂ ਅਜੇ ਯਕੀਨ ਨਾ ਕਰੇ; ਸਮੇਂ ਨਾਲ ਭਰੋਸੇਯੋਗ ਵਰਤਾਓ ਫਿਰ ਵੀ ਤੁਹਾਡੇ ਹੱਥ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਇਨਕਾਰ ਅਤੇ ਸੁਰੱਖਿਆ ਦੀ ਇੱਜ਼ਤ",
+            "body": [
+              "ਮਾਫ਼ੀ ਦੇਣ ਲਈ ਸੰਪਰਕ ਨਾ ਕਰਨ ਦੀ ਮੰਗ, ਕਾਨੂੰਨੀ ਰੋਕ ਜਾਂ ਹੱਦ ਨਾ ਤੋੜੋ। ਐਪ ਜ਼ੁਲਮ ਕਰਨ ਵਾਲੇ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਕਰਵਾਉਂਦਾ ਅਤੇ ਪੀੜਤ ਤੋਂ ਆਪਣੇ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਦੀ ਮਾਫ਼ੀ ਨਹੀਂ ਮੰਗਵਾਉਂਦਾ। ਔਖੀ ਹਾਲਤ ਢੁੱਕਵੇਂ ਮਨੁੱਖ ਨਾਲ ਵਿਚਾਰੋ; ਕਈ ਵਾਰ ਦੇਰੀ ਜਾਂ ਅਸਿੱਧੀ ਭਰਪਾਈ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the injury exception carefully",
+            "body": [
+              "Read Step 9 and the chapter’s discussion of prudence. Ask whose wellbeing is being considered and whether an action could expose private information or reopen unwanted contact. Safety is part of responsible repair, not an obstacle to completing a task on a checklist."
+            ]
+          },
+          {
+            "heading": "Compare apology, restitution and reconciliation",
+            "body": [
+              "An apology acknowledges wrongdoing; restitution addresses a loss; reconciliation involves a renewed relationship and requires mutual choice. These may overlap but are not interchangeable. Use a fictional case to identify which is possible, which is requested and which cannot be promised by the person making amends."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨੁਕਸਾਨ ਵਾਲੀ ਹੱਦ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਨੌਵਾਂ ਕਦਮ ਅਤੇ ਸਾਵਧਾਨੀ ਬਾਰੇ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਪੁੱਛੋ ਕਿਸ ਦੀ ਭਲਾਈ ਵੇਖੀ ਜਾ ਰਹੀ ਹੈ ਅਤੇ ਕੀ ਕੰਮ ਨਿੱਜੀ ਗੱਲ ਖੋਲ੍ਹੇਗਾ ਜਾਂ ਅਣਚਾਹਿਆ ਸੰਪਰਕ ਮੁੜ ਬਣਾਏਗਾ? ਸੁਰੱਖਿਆ ਜ਼ਿੰਮੇਵਾਰ ਭਰਪਾਈ ਦਾ ਹਿੱਸਾ ਹੈ, ਚੈੱਕਲਿਸਟ ਮੁਕਾਉਣ ਦੀ ਰੁਕਾਵਟ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਮਾਫ਼ੀ, ਨੁਕਸਾਨ ਦੀ ਪੂਰਤੀ ਅਤੇ ਮੁੜ ਮਿਲਾਪ",
+            "body": [
+              "ਮਾਫ਼ੀ ਗ਼ਲਤੀ ਮੰਨਦੀ ਹੈ; ਨੁਕਸਾਨ ਦੀ ਪੂਰਤੀ ਘਾਟ ਨੂੰ ਸੰਭਾਲਦੀ ਹੈ; ਮੁੜ ਮਿਲਾਪ ਰਿਸ਼ਤਾ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਦੋਹਾਂ ਦੀ ਚੋਣ ਮੰਗਦਾ ਹੈ। ਇਹ ਜੁੜ ਸਕਦੇ ਹਨ ਪਰ ਇੱਕੋ ਨਹੀਂ। ਕਾਲਪਨਿਕ ਹਾਲਤ ਵਿੱਚ ਵੇਖੋ ਕਿਹੜਾ ਸੰਭਵ ਹੈ, ਕਿਹੜਾ ਮੰਗਿਆ ਗਿਆ ਹੈ ਅਤੇ ਕਿਹੜੇ ਦਾ ਵਾਅਦਾ ਇਕੱਲਾ ਮਨੁੱਖ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: An ex-friend has asked for no contact. Rather than sending repeated apologies, Noor respects the boundary and seeks guidance about any appropriate practical obligation. Changing future behavior does not require forcing a reply from the ex-friend.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਪੁਰਾਣੇ ਦੋਸਤ ਨੇ ਸੰਪਰਕ ਨਾ ਕਰਨ ਲਈ ਕਿਹਾ ਹੈ। ਨੂਰ ਵਾਰ-ਵਾਰ ਮਾਫ਼ੀਆਂ ਭੇਜਣ ਦੀ ਥਾਂ ਹੱਦ ਮੰਨ ਕੇ ਕਿਸੇ ਲੋੜੀਂਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਬਾਰੇ ਸਲਾਹ ਲੈਂਦਾ ਹੈ। ਅੱਗੇ ਵਰਤਾਓ ਬਦਲਣ ਲਈ ਉਸ ਦੋਸਤ ਤੋਂ ਜਵਾਬ ਮਜਬੂਰ ਕਰਵਾਉਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "What would respect for the other person’s choice look like in a fictional repair?",
+          "Which change could continue even if forgiveness is not offered?"
+        ],
+        "pa": [
+          "ਕਾਲਪਨਿਕ ਭਰਪਾਈ ਵਿੱਚ ਦੂਜੇ ਦੀ ਚੋਣ ਦੀ ਇੱਜ਼ਤ ਕਿਵੇਂ ਦਿੱਸੇਗੀ?",
+          "ਮਾਫ਼ੀ ਨਾ ਮਿਲੇ ਤਾਂ ਵੀ ਕਿਹੜਾ ਬਦਲਾਅ ਜਾਰੀ ਰਹਿ ਸਕਦਾ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "This lesson does not authorize contact, disclosure, repayment agreements or legal decisions. Its examples are educational and made up.",
+        "pa": "ਇਹ ਪਾਠ ਸੰਪਰਕ, ਜਾਣਕਾਰੀ ਖੋਲ੍ਹਣ, ਭੁਗਤਾਨ ਦੇ ਸਮਝੌਤੇ ਜਾਂ ਕਾਨੂੰਨੀ ਫ਼ੈਸਲੇ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ। ਮਿਸਾਲਾਂ ਬਣਾਈਆਂ ਅਤੇ ਸਿੱਖਣ ਲਈ ਹਨ।"
+      },
+      "sources": [
+        "r-aa-09",
+        "r-aa-safety"
+      ],
+      "related": [
+        "aa-10",
+        "theme-boundaries-repair",
+        "trauma-relationships"
+      ],
+      "step": 9
+    },
+    {
+      "id": "aa-10",
+      "section": "recovery",
+      "title": {
+        "en": "Step 10: Review, correct and continue",
+        "pa": "ਕਦਮ 10: ਵੇਖੋ, ਸੁਧਾਰੋ ਅਤੇ ਅੱਗੇ ਚੱਲੋ"
+      },
+      "summary": {
+        "en": "Use an ongoing inventory to support learning without turning the day into a trial of your worth.",
+        "pa": "ਰੋਜ਼ਮਰ੍ਹਾ ਲੇਖੇ ਨੂੰ ਸਿੱਖਣ ਲਈ ਵਰਤੋ, ਆਪਣੀ ਕਦਰ ਦਾ ਮੁਕੱਦਮਾ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "AA",
+        "inventory",
+        "repair",
+        "daily-life"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The tenth Step carries personal inventory and acknowledgement of mistakes into ordinary life. AA presents it as an ongoing practice. The aim of this lesson’s original reflection is to notice something accurately, choose a correction and continue living. It does not require constant self-surveillance or a perfect emotional state."
+        ],
+        "pa": [
+          "ਦਸਵਾਂ ਕਦਮ ਆਪਣਾ ਲੇਖਾ ਅਤੇ ਗ਼ਲਤੀ ਮੰਨਣਾ ਆਮ ਜੀਵਨ ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ। AA ਇਸ ਨੂੰ ਜਾਰੀ ਅਭਿਆਸ ਮੰਨਦਾ ਹੈ। ਇੱਥੇ ਦਿੱਤੇ ਚਿੰਤਨ ਦਾ ਮਕਸਦ ਇੱਕ ਗੱਲ ਸਹੀ ਵੇਖਣੀ, ਸੁਧਾਰ ਚੁਣਨਾ ਅਤੇ ਜੀਵਨ ਜਾਰੀ ਰੱਖਣਾ ਹੈ। ਇਸ ਲਈ ਹਰ ਵੇਲੇ ਆਪਣੇ ਉੱਤੇ ਨਿਗਰਾਨੀ ਜਾਂ ਬਿਲਕੁਲ ਠੀਕ ਭਾਵਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "A brief review can end with a next action",
+            "body": [
+              "For an original example, consider what happened, what helped and what needs attention. Choose a repair small enough to describe clearly. A review that only repeats accusations against yourself has lost the practical purpose of learning. You can stop writing after identifying the next reasonable step."
+            ]
+          },
+          {
+            "heading": "Prompt does not mean impulsive",
+            "body": [
+              "Acknowledging an ordinary mistake soon can prevent unnecessary avoidance. It does not mean sending a message immediately while distressed or disregarding another person’s boundary. The safety and consent considerations in Step 9 still apply. Not every uncomfortable interaction proves you were wrong."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਛੋਟਾ ਲੇਖਾ ਅਗਲੇ ਕੰਮ ਨਾਲ ਮੁੱਕ ਸਕਦਾ ਹੈ",
+            "body": [
+              "ਇੱਕ ਨਵੇਂ ਅਭਿਆਸ ਵਿੱਚ ਵੇਖੋ ਕੀ ਹੋਇਆ, ਕੀ ਮਦਦਗਾਰ ਸੀ ਅਤੇ ਕਿਸ ਉੱਤੇ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ। ਸੁਧਾਰ ਇੰਨਾ ਛੋਟਾ ਚੁਣੋ ਕਿ ਸਾਫ਼ ਦੱਸ ਸਕੋ। ਸਿਰਫ਼ ਆਪਣੇ ਉੱਤੇ ਦੋਸ਼ ਦੁਹਰਾਉਣਾ ਸਿੱਖਣ ਦਾ ਮਕਸਦ ਗੁਆ ਦਿੰਦਾ ਹੈ। ਅਗਲਾ ਢੁੱਕਵਾਂ ਕਦਮ ਪਛਾਣ ਕੇ ਲਿਖਣਾ ਰੋਕ ਸਕਦੇ ਹੋ।"
+            ]
+          },
+          {
+            "heading": "ਜਲਦੀ ਦਾ ਮਤਲਬ ਬੇਸੋਚ ਨਹੀਂ",
+            "body": [
+              "ਆਮ ਗ਼ਲਤੀ ਛੇਤੀ ਮੰਨਣ ਨਾਲ ਬਚਣ ਦੀ ਲੋੜ ਘੱਟ ਹੋ ਸਕਦੀ ਹੈ। ਇਸ ਦਾ ਮਤਲਬ ਘਬਰਾਹਟ ਵਿੱਚ ਤੁਰੰਤ ਸੁਨੇਹਾ ਭੇਜਣਾ ਜਾਂ ਦੂਜੇ ਦੀ ਹੱਦ ਤੋੜਣਾ ਨਹੀਂ। ਨੌਵੇਂ ਕਦਮ ਦੀ ਸੁਰੱਖਿਆ ਅਤੇ ਸਹਿਮਤੀ ਇੱਥੇ ਵੀ ਲਾਗੂ ਹਨ। ਹਰ ਅਸੁਖਾਵੀਂ ਗੱਲਬਾਤ ਤੁਹਾਡੀ ਗ਼ਲਤੀ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the daily-life emphasis",
+            "body": [
+              "Read the official Step 10 chapter. Notice its attention to continuing growth rather than treating the earlier Steps as a finished project. Which part concerns spiritual practice, and which ordinary action could you observe? Keep both clear when comparing this with psychological self-monitoring."
+            ]
+          },
+          {
+            "heading": "Compare learning with rumination",
+            "body": [
+              "Consider two fictional evening reviews. One identifies an interruption and plans to listen more carefully tomorrow. The other replays the conversation repeatedly without new information. What makes the first review useful? What would be a reasonable stopping point for the second, without claiming that all thinking is harmful?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਾਲਾ ਪੱਖ ਪੜ੍ਹੋ",
+            "body": [
+              "ਦਸਵੇਂ ਕਦਮ ਦਾ ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਪਹਿਲੇ ਕਦਮਾਂ ਨੂੰ ਮੁਕੰਮਲ ਪ੍ਰੋਜੈਕਟ ਮੰਨਣ ਦੀ ਥਾਂ ਲਗਾਤਾਰ ਵਿਕਾਸ ਉੱਤੇ ਧਿਆਨ ਵੇਖੋ। ਕਿਹੜਾ ਹਿੱਸਾ ਰੂਹਾਨੀ ਅਭਿਆਸ ਹੈ ਅਤੇ ਕਿਹੜਾ ਆਮ ਕੰਮ ਦਿੱਸ ਸਕਦਾ ਹੈ? ਮਨੋਵਿਗਿਆਨਕ ਆਪਣੇ ਵਰਤਾਓ ਦੀ ਨਿਗਰਾਨੀ ਨਾਲ ਤੁਲਨਾ ਕਰਦਿਆਂ ਦੋਵੇਂ ਸਾਫ਼ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਸਿੱਖਣਾ ਅਤੇ ਇੱਕੋ ਗੱਲ ਘੁਮਾਉਣਾ",
+            "body": [
+              "ਦੋ ਕਾਲਪਨਿਕ ਸ਼ਾਮ ਦੇ ਲੇਖੇ ਵੇਖੋ। ਪਹਿਲਾ ਗੱਲ ਕੱਟਣਾ ਪਛਾਣ ਕੇ ਕੱਲ੍ਹ ਸੁਣਨ ਦੀ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਹੈ। ਦੂਜਾ ਬਿਨਾਂ ਨਵੀਂ ਜਾਣਕਾਰੀ ਉਹੀ ਗੱਲ ਮੁੜ-ਮੁੜ ਚਲਾਉਂਦਾ ਹੈ। ਪਹਿਲਾ ਲਾਭਦਾਇਕ ਕਿਉਂ ਹੈ? ਦੂਜੇ ਨੂੰ ਕਿੱਥੇ ਰੋਕ ਸਕਦੇ ਹੋ, ਬਿਨਾਂ ਹਰ ਸੋਚ ਨੂੰ ਨੁਕਸਾਨਦਾਇਕ ਕਹੇ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Dev notices he made an assumption during a discussion. He plans to ask one clarifying question the next day and also notes that he kept an important appointment. The review includes correction and useful effort, then ends.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਦੇਵ ਵੇਖਦਾ ਹੈ ਕਿ ਚਰਚਾ ਦੌਰਾਨ ਉਸ ਨੇ ਅੰਦਾਜ਼ਾ ਲਾਇਆ। ਉਹ ਅਗਲੇ ਦਿਨ ਇੱਕ ਸਪਸ਼ਟਤਾ ਵਾਲਾ ਸਵਾਲ ਪੁੱਛਣ ਦੀ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਨਿਭਾਈ ਮੁਲਾਕਾਤ ਵੀ ਯਾਦ ਕਰਦਾ ਹੈ। ਲੇਖੇ ਵਿੱਚ ਸੁਧਾਰ ਅਤੇ ਚੰਗਾ ਜਤਨ ਦੋਵੇਂ ਹਨ; ਫਿਰ ਉਹ ਮੁੱਕ ਜਾਂਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "What helped today, and what one action needs attention?",
+          "What would be a sufficient stopping point for this reflection?"
+        ],
+        "pa": [
+          "ਅੱਜ ਕੀ ਮਦਦਗਾਰ ਸੀ ਅਤੇ ਕਿਹੜੇ ਇੱਕ ਕੰਮ ਉੱਤੇ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ?",
+          "ਇਹ ਚਿੰਤਨ ਕਿੱਥੇ ਕਾਫ਼ੀ ਸਮਝ ਕੇ ਰੋਕ ਸਕਦੇ ਹੋ?"
+        ]
+      },
+      "limits": {
+        "en": "No streak, score or moral rating is attached to this exercise. Persistent distress or compulsive reviewing deserves appropriate support.",
+        "pa": "ਇਸ ਅਭਿਆਸ ਨਾਲ ਲੜੀ, ਸਕੋਰ ਜਾਂ ਨੈਤਿਕ ਗਰੇਡ ਨਹੀਂ। ਲਗਾਤਾਰ ਤਕਲੀਫ਼ ਜਾਂ ਮਜਬੂਰੀ ਵਾਲੇ ਮੁੜ-ਮੁੜ ਲੇਖੇ ਲਈ ਢੁੱਕਵੀਂ ਮਦਦ ਲਵੋ।"
+      },
+      "sources": [
+        "r-aa-10"
+      ],
+      "related": [
+        "aa-11",
+        "theme-perfectionism",
+        "theme-self-compassion"
+      ],
+      "step": 10
+    },
+    {
+      "id": "aa-11",
+      "section": "recovery",
+      "title": {
+        "en": "Step 11: Prayer, meditation and reflection",
+        "pa": "ਕਦਮ 11: ਪ੍ਰਾਰਥਨਾ, ਧਿਆਨ ਅਤੇ ਚਿੰਤਨ"
+      },
+      "summary": {
+        "en": "Study the spiritual purpose of this Step and choose reflective practices without forcing an experience.",
+        "pa": "ਇਸ ਕਦਮ ਦਾ ਰੂਹਾਨੀ ਮਕਸਦ ਸਮਝੋ ਅਤੇ ਕੋਈ ਅਨੁਭਵ ਮਜਬੂਰ ਕੀਤੇ ਬਿਨਾਂ ਚਿੰਤਨ ਚੁਣੋ।"
+      },
+      "tags": [
+        "AA",
+        "spirituality",
+        "meditation",
+        "reflection"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The eleventh Step concerns prayer and meditation in a relationship with God as personally understood, seeking guidance and the ability to act on it. AA’s purpose here is spiritual. A quiet pause may be one way to explore reflection, but it should not be presented as a scientific equivalent of this religious commitment."
+        ],
+        "pa": [
+          "ਗਿਆਰਵਾਂ ਕਦਮ ਆਪਣੀ ਸਮਝ ਅਨੁਸਾਰ ਰੱਬ ਨਾਲ ਸੰਬੰਧ ਵਿੱਚ ਪ੍ਰਾਰਥਨਾ ਅਤੇ ਧਿਆਨ ਰਾਹੀਂ ਦਿਸ਼ਾ ਅਤੇ ਉਸ ਉੱਤੇ ਚੱਲਣ ਦੀ ਸਮਰੱਥਾ ਮੰਗਦਾ ਹੈ। AA ਦਾ ਮਕਸਦ ਇੱਥੇ ਰੂਹਾਨੀ ਹੈ। ਸ਼ਾਂਤ ਠਹਿਰਾਅ ਚਿੰਤਨ ਦਾ ਇੱਕ ਰਾਹ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਇਸ ਧਾਰਮਿਕ ਵਚਨ ਦੇ ਬਰਾਬਰ ਵਿਗਿਆਨਕ ਚੀਜ਼ ਨਾ ਕਹੋ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Reflection should connect with conduct",
+            "body": [
+              "For an original everyday exercise, ask what matters in an upcoming interaction and how you hope to behave. A person may use prayer consistent with their faith, quiet thinking or another appropriate practice. These are different choices; the app does not appoint itself to define someone’s understanding of God."
+            ]
+          },
+          {
+            "heading": "No special state is required",
+            "body": [
+              "Do not make unusual sensations, complete calm or a dramatic insight the goal of this lesson. If inward attention is uncomfortable, you can keep your eyes open, look at your surroundings, read or stop. This room does not prescribe breath retention, intensive meditation or a treatment for trauma."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਚਿੰਤਨ ਕੰਮ ਨਾਲ ਜੁੜੇ",
+            "body": [
+              "ਇੱਕ ਨਵੇਂ ਆਮ ਅਭਿਆਸ ਵਿੱਚ ਪੁੱਛੋ ਅਗਲੀ ਗੱਲਬਾਤ ਵਿੱਚ ਕੀ ਅਹਿਮ ਹੈ ਅਤੇ ਤੁਸੀਂ ਕਿਵੇਂ ਵਰਤਣਾ ਚਾਹੁੰਦੇ ਹੋ। ਕੋਈ ਆਪਣੀ ਆਸਥਾ ਅਨੁਸਾਰ ਪ੍ਰਾਰਥਨਾ, ਸ਼ਾਂਤ ਸੋਚ ਜਾਂ ਹੋਰ ਢੁੱਕਵਾਂ ਅਭਿਆਸ ਚੁਣ ਸਕਦਾ ਹੈ। ਇਹ ਵੱਖ ਚੋਣਾਂ ਹਨ; ਐਪ ਕਿਸੇ ਦੀ ਰੱਬ ਬਾਰੇ ਸਮਝ ਤੈਅ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਖ਼ਾਸ ਅਵਸਥਾ ਲਾਜ਼ਮੀ ਨਹੀਂ",
+            "body": [
+              "ਅਜੀਬ ਅਹਿਸਾਸ, ਪੂਰੀ ਸ਼ਾਂਤੀ ਜਾਂ ਵੱਡੀ ਸੂਝ ਨੂੰ ਪਾਠ ਦਾ ਟੀਚਾ ਨਾ ਬਣਾਓ। ਅੰਦਰ ਵੱਲ ਧਿਆਨ ਔਖਾ ਹੋਵੇ ਤਾਂ ਅੱਖਾਂ ਖੁੱਲ੍ਹੀਆਂ ਰੱਖੋ, ਆਲੇ-ਦੁਆਲੇ ਵੇਖੋ, ਪੜ੍ਹੋ ਜਾਂ ਰੁਕੋ। ਇਹ ਕਮਰਾ ਸਾਹ ਰੋਕਣਾ, ਲੰਮਾ ਤੀਬਰ ਧਿਆਨ ਜਾਂ ਸਦਮੇ ਦਾ ਇਲਾਜ ਨਹੀਂ ਦਿੰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read without erasing differences",
+            "body": [
+              "Read the official Step 11 chapter. If comparing it with another religious tradition, first understand each in its own setting. Shared words such as meditation, surrender or service do not establish identical beliefs. Follow reviewed spiritual material rather than inventing equivalences from a similar phrase."
+            ]
+          },
+          {
+            "heading": "Distinguish experience from evidence",
+            "body": [
+              "A meaningful experience can matter deeply without proving a medical claim. Ask what changed in your chosen action, what remains uncertain and whether you are interpreting a feeling as a guarantee. This question respects spiritual meaning while leaving clinical evidence to appropriate studies and guidance."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਫ਼ਰਕ ਮਿਟਾਏ ਬਿਨਾਂ ਪੜ੍ਹੋ",
+            "body": [
+              "ਗਿਆਰਵੇਂ ਕਦਮ ਦਾ ਅਧਿਕਾਰਤ ਅਧਿਆਇ ਪੜ੍ਹੋ। ਹੋਰ ਧਰਮ ਨਾਲ ਤੁਲਨਾ ਕਰਦਿਆਂ ਪਹਿਲਾਂ ਹਰੇਕ ਨੂੰ ਆਪਣੇ ਸੰਦਰਭ ਵਿੱਚ ਸਮਝੋ। ਧਿਆਨ, ਸਮਰਪਣ ਜਾਂ ਸੇਵਾ ਵਰਗੇ ਮਿਲਦੇ ਸ਼ਬਦ ਇੱਕੋ ਵਿਸ਼ਵਾਸ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ। ਇੱਕੋ ਜਿਹੇ ਵਾਕ ਤੋਂ ਸਮਾਨਤਾ ਘੜਨ ਦੀ ਥਾਂ ਜਾਂਚੀ ਰੂਹਾਨੀ ਸਮੱਗਰੀ ਵਰਤੋ।"
+            ]
+          },
+          {
+            "heading": "ਅਨੁਭਵ ਅਤੇ ਸਬੂਤ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਅਰਥਪੂਰਨ ਅਨੁਭਵ ਡੂੰਘਾ ਅਹਿਮ ਹੋ ਸਕਦਾ ਹੈ, ਬਿਨਾਂ ਡਾਕਟਰੀ ਦਾਅਵਾ ਸਾਬਤ ਕੀਤੇ। ਪੁੱਛੋ ਆਪਣੇ ਚੁਣੇ ਕੰਮ ਵਿੱਚ ਕੀ ਬਦਲਿਆ, ਕੀ ਅਜੇ ਅਣਜਾਣ ਹੈ ਅਤੇ ਕੀ ਕਿਸੇ ਭਾਵਨਾ ਨੂੰ ਗਾਰੰਟੀ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ? ਇਹ ਰੂਹਾਨੀ ਅਰਥ ਦੀ ਇੱਜ਼ਤ ਰੱਖਦਾ ਅਤੇ ਇਲਾਜ ਦੇ ਸਬੂਤ ਖੋਜ ਲਈ ਛੱਡਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Before a difficult call, Sana spends a quiet moment considering patience and honesty. The call is still uncomfortable. She evaluates whether she listened and spoke clearly, rather than concluding that discomfort means the reflection failed.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਔਖੀ ਕਾਲ ਤੋਂ ਪਹਿਲਾਂ ਸਨਾ ਧੀਰਜ ਅਤੇ ਸੱਚਾਈ ਬਾਰੇ ਸ਼ਾਂਤ ਪਲ ਲੈਂਦੀ ਹੈ। ਕਾਲ ਫਿਰ ਵੀ ਅਸੁਖਾਵੀਂ ਹੈ। ਉਹ ਵੇਖਦੀ ਹੈ ਕਿ ਸੁਣਿਆ ਅਤੇ ਸਾਫ਼ ਬੋਲਿਆ ਕਿ ਨਹੀਂ; ਬੇਚੈਨੀ ਤੋਂ ਚਿੰਤਨ ਅਸਫਲ ਨਹੀਂ ਮੰਨਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "What value would you like to carry into one ordinary interaction?",
+          "Which form of reflection feels voluntary and appropriate today?"
+        ],
+        "pa": [
+          "ਇੱਕ ਆਮ ਗੱਲਬਾਤ ਵਿੱਚ ਕਿਹੜੀ ਕਦਰ ਨਾਲ ਜਾਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+          "ਅੱਜ ਕਿਹੜਾ ਚਿੰਤਨ ਆਪਣੀ ਮਰਜ਼ੀ ਅਤੇ ਢੁੱਕਵਾਂ ਲੱਗਦਾ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "This is spiritual education and original reflection, not a meditation prescription or a claim that prayer replaces treatment.",
+        "pa": "ਇਹ ਰੂਹਾਨੀ ਸਿੱਖਿਆ ਅਤੇ ਨਵਾਂ ਚਿੰਤਨ ਹੈ; ਧਿਆਨ ਦਾ ਨੁਸਖ਼ਾ ਜਾਂ ਪ੍ਰਾਰਥਨਾ ਨੂੰ ਇਲਾਜ ਦਾ ਬਦਲ ਕਹਿਣਾ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-11",
+        "r-va-coping"
+      ],
+      "related": [
+        "aa-12",
+        "theme-meaning-service",
+        "safety-grounding"
+      ],
+      "step": 11
+    },
+    {
+      "id": "aa-12",
+      "section": "recovery",
+      "title": {
+        "en": "Step 12: Service and living the principles",
+        "pa": "ਕਦਮ 12: ਸੇਵਾ ਅਤੇ ਅਸੂਲਾਂ ਨਾਲ ਜੀਉਣਾ"
+      },
+      "summary": {
+        "en": "Explore helping others and carrying recovery values into everyday conduct with appropriate limits.",
+        "pa": "ਢੁੱਕਵੀਆਂ ਹੱਦਾਂ ਨਾਲ ਹੋਰਾਂ ਦੀ ਮਦਦ ਅਤੇ ਰਿਕਵਰੀ ਦੀਆਂ ਕਦਰਾਂ ਨੂੰ ਰੋਜ਼ਾਨਾ ਵਰਤਾਓ ਵਿੱਚ ਲਿਆਉਣਾ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AA",
+        "service",
+        "meaning",
+        "community"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The twelfth Step links spiritual awakening, sharing recovery with others who have alcohol problems and applying the program’s principles throughout life. AA frames this as continuing practice. This room explores service as a chosen contribution, not a demand to rescue everyone or prove recovery through constant availability."
+        ],
+        "pa": [
+          "ਬਾਰ੍ਹਵਾਂ ਕਦਮ ਰੂਹਾਨੀ ਜਾਗਰੂਕਤਾ, ਸ਼ਰਾਬ ਦੀ ਮੁਸ਼ਕਲ ਵਾਲੇ ਹੋਰਾਂ ਨਾਲ ਰਿਕਵਰੀ ਸਾਂਝੀ ਕਰਨਾ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਅਸੂਲ ਲਾਗੂ ਕਰਨਾ ਜੋੜਦਾ ਹੈ। AA ਇਸ ਨੂੰ ਜਾਰੀ ਅਭਿਆਸ ਮੰਨਦਾ ਹੈ। ਇੱਥੇ ਸੇਵਾ ਆਪਣੀ ਚੁਣੀ ਹਿੱਸੇਦਾਰੀ ਹੈ, ਹਰ ਕਿਸੇ ਨੂੰ ਬਚਾਉਣ ਜਾਂ ਹਰ ਵੇਲੇ ਉਪਲਬਧ ਰਹਿ ਕੇ ਸੁਧਾਰ ਸਾਬਤ ਕਰਨ ਦੀ ਮੰਗ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Share experience without claiming authority",
+            "body": [
+              "A peer can describe what helped them and invite someone to explore support. That is different from diagnosing, directing medication or promising the same result. A person’s willingness to listen is also a choice. Respecting a refusal protects the difference between offering help and trying to control another person."
+            ]
+          },
+          {
+            "heading": "Carry values into ordinary roles",
+            "body": [
+              "An original application is to choose one behavior in family, work or community life: arrive when agreed, give someone time to speak, or complete a modest responsibility. Large declarations are not necessary. Keep obligations and rest in view so helping does not become another way to avoid your own needs."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤਜਰਬਾ ਸਾਂਝਾ ਕਰੋ, ਮਾਹਿਰ ਹੋਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ",
+            "body": [
+              "ਸਾਥੀ ਦੱਸ ਸਕਦਾ ਹੈ ਕਿ ਉਸ ਨੂੰ ਕੀ ਮਦਦ ਮਿਲੀ ਅਤੇ ਦੂਜੇ ਨੂੰ ਸਹਾਇਤਾ ਵੇਖਣ ਦਾ ਸੱਦਾ ਦੇ ਸਕਦਾ ਹੈ। ਇਹ ਤਸ਼ਖੀਸ, ਦਵਾਈ ਦੀ ਹਦਾਇਤ ਜਾਂ ਇੱਕੋ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ। ਸੁਣਨਾ ਵੀ ਦੂਜੇ ਦੀ ਚੋਣ ਹੈ। ਇਨਕਾਰ ਦੀ ਇੱਜ਼ਤ ਮਦਦ ਦੀ ਪੇਸ਼ਕਸ਼ ਅਤੇ ਕਾਬੂ ਕਰਨ ਦੇ ਫ਼ਰਕ ਨੂੰ ਬਚਾਉਂਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਆਮ ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ ਕਦਰਾਂ ਲਿਆਓ",
+            "body": [
+              "ਪਰਿਵਾਰ, ਕੰਮ ਜਾਂ ਭਾਈਚਾਰੇ ਵਿੱਚ ਇੱਕ ਵਰਤਾਓ ਚੁਣੋ: ਤੈਅ ਸਮੇਂ ਆਉਣਾ, ਦੂਜੇ ਨੂੰ ਗੱਲ ਕਰਨ ਦੇਣਾ ਜਾਂ ਛੋਟੀ ਜ਼ਿੰਮੇਵਾਰੀ ਪੂਰੀ ਕਰਨੀ। ਵੱਡੇ ਐਲਾਨ ਲੋੜੀਂਦੇ ਨਹੀਂ। ਆਪਣੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਅਤੇ ਆਰਾਮ ਵੀ ਵੇਖੋ ਤਾਂ ਜੋ ਮਦਦ ਕਰਨਾ ਆਪਣੀਆਂ ਲੋੜਾਂ ਤੋਂ ਬਚਣ ਦਾ ਨਵਾਂ ਤਰੀਕਾ ਨਾ ਬਣੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read the wider scope of the Step",
+            "body": [
+              "Read the official Step 12 chapter and the wording of the Step. Notice that service and daily living extend beyond the meeting itself. Which values can you express in a concrete action? Keep the source’s spiritual account clear without making a particular experience a badge of superiority."
+            ]
+          },
+          {
+            "heading": "Distinguish service from rescuing",
+            "body": [
+              "Imagine a friend repeatedly calling at a time you cannot be available. How could you express care, state a limit and identify another appropriate source of help? A sustainable contribution includes honest limits; it does not require guaranteeing someone else’s choices or recovery."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਦਮ ਦਾ ਵੱਡਾ ਦਾਇਰਾ ਪੜ੍ਹੋ",
+            "body": [
+              "ਬਾਰ੍ਹਵੇਂ ਕਦਮ ਦਾ ਅਧਿਆਇ ਅਤੇ ਅਸਲੀ ਸ਼ਬਦ ਪੜ੍ਹੋ। ਵੇਖੋ ਸੇਵਾ ਅਤੇ ਜੀਵਨ ਮੀਟਿੰਗ ਤੋਂ ਬਾਹਰ ਵੀ ਜਾਂਦੇ ਹਨ। ਕਿਹੜੀ ਕਦਰ ਨੂੰ ਠੋਸ ਕੰਮ ਨਾਲ ਦਰਸਾ ਸਕਦੇ ਹੋ? ਸਰੋਤ ਦਾ ਰੂਹਾਨੀ ਸੰਦਰਭ ਸਾਫ਼ ਰੱਖੋ, ਪਰ ਕਿਸੇ ਖ਼ਾਸ ਅਨੁਭਵ ਨੂੰ ਵੱਡੇਪਨ ਦਾ ਨਿਸ਼ਾਨ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਸੇਵਾ ਅਤੇ ਹਰ ਕਿਸੇ ਨੂੰ ਬਚਾਉਣਾ",
+            "body": [
+              "ਸੋਚੋ ਦੋਸਤ ਵਾਰ-ਵਾਰ ਅਜਿਹੇ ਸਮੇਂ ਫ਼ੋਨ ਕਰਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਉਪਲਬਧ ਨਹੀਂ। ਪਰਵਾਹ, ਆਪਣੀ ਹੱਦ ਅਤੇ ਹੋਰ ਢੁੱਕਵੀ ਮਦਦ ਕਿਵੇਂ ਦੱਸੋਗੇ? ਟਿਕਾਊ ਹਿੱਸੇਦਾਰੀ ਵਿੱਚ ਸੱਚੀਆਂ ਹੱਦਾਂ ਹੁੰਦੀਆਂ ਹਨ; ਦੂਜੇ ਦੀਆਂ ਚੋਣਾਂ ਜਾਂ ਰਿਕਵਰੀ ਦੀ ਗਾਰੰਟੀ ਲੈਣੀ ਨਹੀਂ ਪੈਂਦੀ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Vik offers to welcome newcomers at one meeting each week. He keeps his own appointments and tells the group when he is unavailable. His service is useful because it is reliable, not because he never says no.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਵਿਕ ਹਫ਼ਤੇ ਦੀ ਇੱਕ ਮੀਟਿੰਗ ਵਿੱਚ ਨਵੇਂ ਲੋਕਾਂ ਦਾ ਸਵਾਗਤ ਕਰਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਂਦਾ ਹੈ। ਆਪਣੀਆਂ ਮੁਲਾਕਾਤਾਂ ਨਿਭਾਉਂਦਾ ਅਤੇ ਨਾ ਆ ਸਕਣ ਬਾਰੇ ਦੱਸਦਾ ਹੈ। ਉਸ ਦੀ ਸੇਵਾ ਭਰੋਸੇਯੋਗ ਹੋਣ ਕਰਕੇ ਲਾਭਦਾਇਕ ਹੈ, ਕਦੇ ਨਾਂਹ ਨਾ ਕਰਨ ਕਰਕੇ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "What modest contribution would fit your current capacity?",
+          "What boundary would make that contribution honest and sustainable?"
+        ],
+        "pa": [
+          "ਤੁਹਾਡੀ ਮੌਜੂਦਾ ਸਮਰੱਥਾ ਅਨੁਸਾਰ ਕਿਹੜੀ ਛੋਟੀ ਸੇਵਾ ਠੀਕ ਹੈ?",
+          "ਕਿਹੜੀ ਹੱਦ ਇਸ ਨੂੰ ਸੱਚਾ ਅਤੇ ਜਾਰੀ ਰੱਖਣਯੋਗ ਬਣਾਏਗੀ?"
+        ]
+      },
+      "limits": {
+        "en": "The app cannot act as an AA sponsor or judge spiritual awakening. Service does not replace professional care or personal boundaries.",
+        "pa": "ਐਪ AA ਸਪਾਂਸਰ ਜਾਂ ਰੂਹਾਨੀ ਜਾਗਰੂਕਤਾ ਦਾ ਜੱਜ ਨਹੀਂ। ਸੇਵਾ ਮਾਹਿਰ ਦੇਖਭਾਲ ਜਾਂ ਆਪਣੀਆਂ ਹੱਦਾਂ ਦਾ ਬਦਲ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-12",
+        "r-aa-medicine"
+      ],
+      "related": [
+        "meetings-sponsorship",
+        "theme-meaning-service",
+        "traditions-anonymity"
+      ],
+      "step": 12
+    },
+    {
+      "id": "meetings-sponsorship",
+      "section": "recovery",
+      "title": {
+        "en": "Meetings, sponsorship and choosing support",
+        "pa": "ਮੀਟਿੰਗਾਂ, ਸਪਾਂਸਰਸ਼ਿਪ ਅਤੇ ਸਹਾਇਤਾ ਦੀ ਚੋਣ"
+      },
+      "summary": {
+        "en": "Learn what to expect and how to ask practical questions before sharing personal experience.",
+        "pa": "ਕੀ ਉਮੀਦ ਰੱਖਣੀ ਹੈ ਅਤੇ ਨਿੱਜੀ ਤਜਰਬਾ ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਪੁੱਛਣਾ ਹੈ, ਜਾਣੋ।"
+      },
+      "tags": [
+        "AA",
+        "meetings",
+        "sponsor",
+        "support"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "AA meetings allow people to hear and share recovery experience. Open meetings can include interested visitors; closed meetings are for people with a drinking problem or who think they may have one. Sponsorship is individual peer support from an AA member. It is different from psychotherapy, medical care or supervision of your life."
+        ],
+        "pa": [
+          "AA ਮੀਟਿੰਗਾਂ ਵਿੱਚ ਲੋਕ ਰਿਕਵਰੀ ਦੇ ਤਜਰਬੇ ਸੁਣਦੇ ਅਤੇ ਸਾਂਝੇ ਕਰਦੇ ਹਨ। ਖੁੱਲ੍ਹੀ ਮੀਟਿੰਗ ਵਿੱਚ ਜਾਣਕਾਰੀ ਚਾਹੁਣ ਵਾਲੇ ਮਹਿਮਾਨ ਵੀ ਆ ਸਕਦੇ ਹਨ; ਬੰਦ ਮੀਟਿੰਗ ਉਹਨਾਂ ਲਈ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਸ਼ਰਾਬ ਦੀ ਮੁਸ਼ਕਲ ਹੈ ਜਾਂ ਹੋ ਸਕਦੀ ਹੈ। ਸਪਾਂਸਰਸ਼ਿਪ AA ਮੈਂਬਰ ਦੀ ਨਿੱਜੀ ਸਾਥੀ ਸਹਾਇਤਾ ਹੈ। ਇਹ ਮਨੋਥੈਰੇਪੀ, ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਜਾਂ ਜੀਵਨ ਦੀ ਨਿਗਰਾਨੀ ਤੋਂ ਵੱਖ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Practical questions before a first visit",
+            "body": [
+              "Check the meeting description for format, location or online access, language and accessibility. Ask what a newcomer needs to know. You do not need to supply a full history to this app. For the first visit, a reasonable personal aim might be learning how the group works and whether respectful support is available."
+            ]
+          },
+          {
+            "heading": "A sponsor has a bounded role",
+            "body": [
+              "The official sponsorship pamphlet addresses choosing and working with a sponsor. Consider communication expectations, experience and respect for boundaries. AA’s medication guidance places medical advice with physicians. A peer’s personal view does not decide whether your prescribed treatment is legitimate or whether you may seek other help."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਹਿਲੀ ਵਾਰ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਸਵਾਲ",
+            "body": [
+              "ਮੀਟਿੰਗ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਢੰਗ, ਥਾਂ ਜਾਂ ਆਨਲਾਈਨ ਪਹੁੰਚ, ਭਾਸ਼ਾ ਅਤੇ ਪਹੁੰਚਯੋਗਤਾ ਵੇਖੋ। ਪੁੱਛੋ ਨਵੇਂ ਮਨੁੱਖ ਨੂੰ ਕੀ ਜਾਣਨਾ ਚਾਹੀਦਾ ਹੈ। ਇਸ ਐਪ ਨੂੰ ਪੂਰਾ ਇਤਿਹਾਸ ਦੇਣਾ ਲੋੜੀਂਦਾ ਨਹੀਂ। ਪਹਿਲੀ ਵਾਰ ਦਾ ਢੁੱਕਵਾਂ ਮਕਸਦ ਹੋ ਸਕਦਾ ਹੈ ਗਰੁੱਪ ਦਾ ਢੰਗ ਅਤੇ ਇੱਜ਼ਤ ਵਾਲੀ ਸਹਾਇਤਾ ਸਮਝਣਾ।"
+            ]
+          },
+          {
+            "heading": "ਸਪਾਂਸਰ ਦੀ ਭੂਮਿਕਾ ਦੀ ਹੱਦ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਸਪਾਂਸਰਸ਼ਿਪ ਪੁਸਤਿਕਾ ਸਪਾਂਸਰ ਚੁਣਨ ਅਤੇ ਨਾਲ ਕੰਮ ਕਰਨ ਬਾਰੇ ਹੈ। ਸੰਪਰਕ ਦੀਆਂ ਉਮੀਦਾਂ, ਤਜਰਬਾ ਅਤੇ ਹੱਦਾਂ ਦੀ ਇੱਜ਼ਤ ਵੇਖੋ। AA ਦੀ ਦਵਾਈ ਬਾਰੇ ਰਹਿਨੁਮਾਈ ਡਾਕਟਰੀ ਸਲਾਹ ਡਾਕਟਰ ਕੋਲ ਰੱਖਦੀ ਹੈ। ਸਾਥੀ ਦੀ ਨਿੱਜੀ ਰਾਇ ਤੁਹਾਡੇ ਦਿੱਤੇ ਇਲਾਜ ਜਾਂ ਹੋਰ ਮਦਦ ਲੈਣ ਦੀ ਜਾਇਜ਼ਤਾ ਤੈਅ ਨਹੀਂ ਕਰਦੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read beyond one person’s account",
+            "body": [
+              "Compare the official meeting information with the sponsorship pamphlet. Notice which questions concern the fellowship and which concern one relationship. One welcoming or disappointing encounter does not tell you everything about every group. You can ask about another format without judging your own worth or motivation."
+            ]
+          },
+          {
+            "heading": "Evaluate the interaction, not a diagnosis",
+            "body": [
+              "Use observable questions: Can I ask for clarification? Is a refusal respected? Are medical questions referred appropriately? Is privacy discussed honestly? These are practical criteria for a relationship, not a psychological test or a method for diagnosing a sponsor’s personality."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇੱਕ ਮਨੁੱਖ ਤੋਂ ਪਰੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਮੀਟਿੰਗ ਦੀ ਅਧਿਕਾਰਤ ਜਾਣਕਾਰੀ ਅਤੇ ਸਪਾਂਸਰਸ਼ਿਪ ਪੁਸਤਿਕਾ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਕਿਹੜਾ ਸਵਾਲ ਸੰਗਤ ਦਾ ਅਤੇ ਕਿਹੜਾ ਨਿੱਜੀ ਰਿਸ਼ਤੇ ਦਾ ਹੈ? ਇੱਕ ਚੰਗਾ ਜਾਂ ਨਿਰਾਸ਼ਾਜਨਕ ਤਜਰਬਾ ਹਰ ਗਰੁੱਪ ਬਾਰੇ ਸਭ ਨਹੀਂ ਦੱਸਦਾ। ਆਪਣੀ ਕਦਰ ਜਾਂ ਇੱਛਾ ਨੂੰ ਦੋਸ਼ ਦਿੱਤੇ ਬਿਨਾਂ ਹੋਰ ਢੰਗ ਪੁੱਛ ਸਕਦੇ ਹੋ।"
+            ]
+          },
+          {
+            "heading": "ਵਰਤਾਓ ਵੇਖੋ, ਤਸ਼ਖੀਸ ਨਹੀਂ",
+            "body": [
+              "ਦਿੱਸਦੇ ਸਵਾਲ ਲਵੋ: ਕੀ ਸਪਸ਼ਟਤਾ ਮੰਗ ਸਕਦਾ ਹਾਂ? ਨਾਂਹ ਦੀ ਇੱਜ਼ਤ ਹੁੰਦੀ ਹੈ? ਡਾਕਟਰੀ ਸਵਾਲ ਠੀਕ ਥਾਂ ਭੇਜੇ ਜਾਂਦੇ ਹਨ? ਨਿੱਜਤਾ ਬਾਰੇ ਸੱਚੀ ਗੱਲ ਹੁੰਦੀ ਹੈ? ਇਹ ਰਿਸ਼ਤੇ ਲਈ ਆਮ ਮਾਪਦੰਡ ਹਨ, ਮਨੋਵਿਗਿਆਨਕ ਪ੍ਰੀਖਿਆ ਜਾਂ ਸਪਾਂਸਰ ਦੀ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਤਸ਼ਖੀਸ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A newcomer asks whether listening without sharing is acceptable and how people usually find sponsors. When one arrangement does not suit her schedule, she asks about alternatives rather than assuming she must abandon support entirely.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਨਵੀਂ ਮੈਂਬਰ ਪੁੱਛਦੀ ਹੈ ਕਿ ਬਿਨਾਂ ਬੋਲੇ ਸੁਣਨਾ ਠੀਕ ਹੈ ਅਤੇ ਸਪਾਂਸਰ ਕਿਵੇਂ ਲੱਭਦੇ ਹਨ। ਇੱਕ ਪ੍ਰਬੰਧ ਸਮੇਂ ਨਾਲ ਨਾ ਮਿਲੇ ਤਾਂ ਉਹ ਹੋਰ ਚੋਣ ਪੁੱਛਦੀ ਹੈ, ਸਾਰੀ ਸਹਾਇਤਾ ਛੱਡਣ ਦਾ ਨਤੀਜਾ ਨਹੀਂ ਕੱਢਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "What practical question would make a first meeting easier to approach?",
+          "Which expectations would you clarify before a regular support relationship?"
+        ],
+        "pa": [
+          "ਕਿਹੜਾ ਵਰਤੋਂਯੋਗ ਸਵਾਲ ਪਹਿਲੀ ਮੀਟਿੰਗ ਆਸਾਨ ਬਣਾਏਗਾ?",
+          "ਨਿਯਮਿਤ ਸਹਾਇਤਾ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀਆਂ ਉਮੀਦਾਂ ਸਪਸ਼ਟ ਕਰੋਗੇ?"
+        ]
+      },
+      "limits": {
+        "en": "Meeting details change; verify directly with the organizer. This lesson does not endorse an individual group or guarantee confidentiality.",
+        "pa": "ਮੀਟਿੰਗ ਦੇ ਵੇਰਵੇ ਬਦਲ ਸਕਦੇ ਹਨ; ਪ੍ਰਬੰਧਕ ਨਾਲ ਪੱਕਾ ਕਰੋ। ਇਹ ਪਾਠ ਕਿਸੇ ਖ਼ਾਸ ਗਰੁੱਪ ਦੀ ਪੁਸ਼ਟੀ ਜਾਂ ਗੁਪਤਤਾ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-info",
+        "r-aa-sponsor",
+        "r-aa-medicine"
+      ],
+      "related": [
+        "aa-overview",
+        "traditions-anonymity",
+        "clinical-recovery-care"
+      ]
+    },
+    {
+      "id": "traditions-anonymity",
+      "section": "recovery",
+      "title": {
+        "en": "Traditions, anonymity and shared responsibility",
+        "pa": "ਪਰੰਪਰਾਵਾਂ, ਅਣਪਛਾਤਾਪਣ ਅਤੇ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "summary": {
+        "en": "Understand how AA’s group principles differ from its personal recovery Steps.",
+        "pa": "ਸਮਝੋ ਕਿ AA ਦੇ ਗਰੁੱਪ ਵਾਲੇ ਅਸੂਲ ਨਿੱਜੀ ਰਿਕਵਰੀ ਦੇ ਕਦਮਾਂ ਤੋਂ ਕਿਵੇਂ ਵੱਖ ਹਨ।"
+      },
+      "tags": [
+        "AA",
+        "traditions",
+        "anonymity",
+        "privacy"
+      ],
+      "kind": "recovery-tradition",
+      "simple": {
+        "en": [
+          "The Twelve Steps address personal recovery; the Twelve Traditions guide AA’s shared life and relationships with the wider world. Anonymity has both a privacy function and a spiritual meaning connected with equality. This independent learning room explains those ideas without claiming to be an AA group or speaking for the fellowship."
+        ],
+        "pa": [
+          "ਬਾਰ੍ਹਾਂ ਕਦਮ ਨਿੱਜੀ ਰਿਕਵਰੀ ਲਈ ਹਨ; ਬਾਰ੍ਹਾਂ ਪਰੰਪਰਾਵਾਂ AA ਦੀ ਸਾਂਝੀ ਜ਼ਿੰਦਗੀ ਅਤੇ ਬਾਹਰਲੀ ਦੁਨੀਆ ਨਾਲ ਰਿਸ਼ਤੇ ਦੀ ਰਹਿਨੁਮਾਈ ਹਨ। ਅਣਪਛਾਤਾਪਣ ਨਿੱਜਤਾ ਵੀ ਬਚਾਉਂਦਾ ਅਤੇ ਬਰਾਬਰੀ ਨਾਲ ਜੁੜਿਆ ਰੂਹਾਨੀ ਅਰਥ ਵੀ ਰੱਖਦਾ ਹੈ। ਇਹ ਸੁਤੰਤਰ ਕਮਰਾ ਵਿਚਾਰ ਸਮਝਾਉਂਦਾ ਹੈ, AA ਗਰੁੱਪ ਹੋਣ ਜਾਂ ਸੰਗਤ ਵੱਲੋਂ ਬੋਲਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "The twelve themes in the group’s life",
+            "body": [
+              "The Traditions cover unity; spiritual group conscience; membership; group autonomy; primary purpose; avoiding endorsement; self-support; nonprofessional help; limited service organization; neutrality on outside disputes; public anonymity; and principles above personalities. Read the official versions for their full meaning. A short thematic map cannot replace the original context."
+            ]
+          },
+          {
+            "heading": "Privacy also requires concrete choices",
+            "body": [
+              "AA asks members to protect others’ identities online. For this room’s original application, do not post another person’s meeting attendance, photograph or recovery story without their consent. Privacy is not the same as hiding dangerous conduct: AA’s safety guidance explicitly rejects using anonymity to shield criminal or inappropriate behavior."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਗਰੁੱਪ ਦੀ ਜ਼ਿੰਦਗੀ ਦੇ ਬਾਰ੍ਹਾਂ ਵਿਸ਼ੇ",
+            "body": [
+              "ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਏਕਤਾ; ਰੂਹਾਨੀ ਸਾਂਝੀ ਸਮਝ; ਮੈਂਬਰਸ਼ਿਪ; ਗਰੁੱਪ ਦੀ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ; ਮੁੱਖ ਮਕਸਦ; ਬਾਹਰਲੀ ਹਮਾਇਤ ਤੋਂ ਬਚਾਅ; ਆਪਣਾ ਖ਼ਰਚ; ਗ਼ੈਰਪੇਸ਼ੇਵਰ ਸਹਾਇਤਾ; ਸੀਮਿਤ ਸੇਵਾ-ਪ੍ਰਬੰਧ; ਬਾਹਰਲੇ ਵਿਵਾਦਾਂ ਵਿੱਚ ਨਿਰਪੱਖਤਾ; ਜਨਤਕ ਅਣਪਛਾਤਾਪਣ; ਅਤੇ ਸ਼ਖ਼ਸਾਂ ਤੋਂ ਉੱਪਰ ਅਸੂਲ ਹਨ। ਪੂਰੇ ਅਰਥ ਲਈ ਅਧਿਕਾਰਤ ਰੂਪ ਪੜ੍ਹੋ; ਛੋਟਾ ਨਕਸ਼ਾ ਸੰਦਰਭ ਦਾ ਬਦਲ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਨਿੱਜਤਾ ਲਈ ਠੋਸ ਚੋਣਾਂ ਵੀ",
+            "body": [
+              "AA ਮੈਂਬਰਾਂ ਨੂੰ ਹੋਰਾਂ ਦੀ ਆਨਲਾਈਨ ਪਛਾਣ ਬਚਾਉਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਇੱਥੇ ਵਰਤੋਂ ਇਹ ਹੈ ਕਿ ਦੂਜੇ ਦੀ ਮੀਟਿੰਗ ਵਿੱਚ ਹਾਜ਼ਰੀ, ਫ਼ੋਟੋ ਜਾਂ ਰਿਕਵਰੀ ਦੀ ਕਹਾਣੀ ਉਸ ਦੀ ਸਹਿਮਤੀ ਤੋਂ ਬਿਨਾਂ ਨਾ ਪਾਓ। ਨਿੱਜਤਾ ਖ਼ਤਰਨਾਕ ਕੰਮ ਲੁਕਾਉਣਾ ਨਹੀਂ: AA ਦੀ ਸੁਰੱਖਿਆ ਰਹਿਨੁਮਾਈ ਅਣਪਛਾਤਾਪਣ ਨੂੰ ਗ਼ੈਰਕਾਨੂੰਨੀ ਜਾਂ ਗ਼ਲਤ ਵਰਤਾਓ ਦੀ ਢਾਲ ਬਣਾਉਣਾ ਰੱਦ ਕਰਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Study one group dilemma",
+            "body": [
+              "Imagine a fictional group offered funding in exchange for publicly promoting a product. Which Traditions become relevant? How could the group preserve its purpose without attacking the person offering support? This is an educational discussion, not a ruling about a real AA group."
+            ]
+          },
+          {
+            "heading": "Separate source, commentary and endorsement",
+            "body": [
+              "Read AA’s official Traditions and content-use policy. This app provides original explanations and links; a citation does not mean AA has approved the app. Likewise, an author’s mention of recovery does not make that author an AA spokesperson or establish clinical evidence."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਗਰੁੱਪ ਦੀ ਇੱਕ ਦੁਚਿੱਤੀ ਪੜ੍ਹੋ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਗਰੁੱਪ ਨੂੰ ਕਿਸੇ ਉਤਪਾਦ ਦੀ ਜਨਤਕ ਹਮਾਇਤ ਦੇ ਬਦਲੇ ਪੈਸੇ ਦੀ ਪੇਸ਼ਕਸ਼ ਮਿਲਦੀ ਹੈ। ਕਿਹੜੀਆਂ ਪਰੰਪਰਾਵਾਂ ਜੁੜਦੀਆਂ ਹਨ? ਪੇਸ਼ਕਸ਼ ਕਰਨ ਵਾਲੇ ਉੱਤੇ ਹਮਲਾ ਕੀਤੇ ਬਿਨਾਂ ਮਕਸਦ ਕਿਵੇਂ ਰੱਖ ਸਕਦੇ ਹਨ? ਇਹ ਸਿੱਖਿਆਤਮਕ ਚਰਚਾ ਹੈ, ਅਸਲੀ AA ਗਰੁੱਪ ਲਈ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਸਰੋਤ, ਵਿਆਖਿਆ ਅਤੇ ਮਨਜ਼ੂਰੀ ਵੱਖ",
+            "body": [
+              "AA ਦੀਆਂ ਅਧਿਕਾਰਤ ਪਰੰਪਰਾਵਾਂ ਅਤੇ ਸਮੱਗਰੀ ਵਰਤਣ ਦੀ ਨੀਤੀ ਪੜ੍ਹੋ। ਐਪ ਨਵੀਆਂ ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਲਿੰਕ ਦਿੰਦਾ ਹੈ; ਹਵਾਲੇ ਦਾ ਮਤਲਬ AA ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ। ਇਸੇ ਤਰ੍ਹਾਂ ਲੇਖਕ ਦਾ ਰਿਕਵਰੀ ਜ਼ਿਕਰ ਉਸ ਨੂੰ AA ਬੁਲਾਰਾ ਜਾਂ ਇਲਾਜ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A participant wants to celebrate a helpful meeting online. She describes her own appreciation without naming other attendees or posting a group photograph. She keeps another person’s story out of her public message.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਇੱਕ ਮੈਂਬਰ ਮਦਦਗਾਰ ਮੀਟਿੰਗ ਦੀ ਖ਼ੁਸ਼ੀ ਆਨਲਾਈਨ ਦੱਸਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਉਹ ਆਪਣੀ ਕਦਰ ਦੱਸਦੀ ਹੈ, ਹੋਰਾਂ ਦੇ ਨਾਂ ਜਾਂ ਗਰੁੱਪ ਦੀ ਫ਼ੋਟੋ ਨਹੀਂ ਪਾਂਦੀ। ਦੂਜੇ ਦੀ ਕਹਾਣੀ ਆਪਣੇ ਜਨਤਕ ਸੁਨੇਹੇ ਤੋਂ ਬਾਹਰ ਰੱਖਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "What information belongs to you to share, and what belongs to someone else?",
+          "Which group principle would help resolve the fictional dilemma?"
+        ],
+        "pa": [
+          "ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਸਾਂਝੀ ਕਰਨੀ ਤੁਹਾਡੀ ਚੋਣ ਹੈ ਅਤੇ ਕਿਹੜੀ ਦੂਜੇ ਦੀ ਹੈ?",
+          "ਕਿਹੜਾ ਗਰੁੱਪ ਅਸੂਲ ਕਾਲਪਨਿਕ ਦੁਚਿੱਤੀ ਸੁਲਝਾਏਗਾ?"
+        ]
+      },
+      "limits": {
+        "en": "Original commentary, not official AA interpretation. Anonymity is not a guarantee of secrecy or a reason to conceal danger.",
+        "pa": "ਨਵੀਂ ਵਿਆਖਿਆ, AA ਦੀ ਅਧਿਕਾਰਤ ਵਿਆਖਿਆ ਨਹੀਂ। ਅਣਪਛਾਤਾਪਣ ਗੁਪਤਤਾ ਦੀ ਗਾਰੰਟੀ ਜਾਂ ਖ਼ਤਰਾ ਲੁਕਾਉਣ ਦਾ ਕਾਰਨ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-aa-traditions",
+        "r-aa-anonymity",
+        "r-aa-safety",
+        "r-aa-rights"
+      ],
+      "related": [
+        "aa-overview",
+        "meetings-sponsorship",
+        "aa-12"
+      ]
+    },
+    {
+      "id": "returning-to-support",
+      "section": "recovery",
+      "title": {
+        "en": "Returning to support after drinking again",
+        "pa": "ਮੁੜ ਪੀਣ ਤੋਂ ਬਾਅਦ ਸਹਾਇਤਾ ਵੱਲ ਵਾਪਸੀ"
+      },
+      "summary": {
+        "en": "Respond to a setback with safety, contact and a useful review rather than shame.",
+        "pa": "ਝਟਕੇ ਤੋਂ ਬਾਅਦ ਸ਼ਰਮ ਦੀ ਥਾਂ ਸੁਰੱਖਿਆ, ਸੰਪਰਕ ਅਤੇ ਲਾਭਦਾਇਕ ਸਮੀਖਿਆ ਚੁਣੋ।"
+      },
+      "tags": [
+        "recovery",
+        "return",
+        "relapse",
+        "shame"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A return to drinking can be serious and still be something to respond to constructively. NIAAA describes recurrence as a reason to review and adjust support, not proof that recovery is impossible. You do not have to wait until you can explain everything before contacting an existing treatment provider or trusted support person."
+        ],
+        "pa": [
+          "ਮੁੜ ਪੀਣਾ ਗੰਭੀਰ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਫਿਰ ਵੀ ਉਸ ਦਾ ਜਵਾਬ ਸੁਧਾਰ ਵਾਲਾ ਹੋ ਸਕਦਾ ਹੈ। NIAAA ਮੁੜ ਪੀਣ ਨੂੰ ਸਹਾਇਤਾ ਦੀ ਸਮੀਖਿਆ ਅਤੇ ਬਦਲਾਅ ਦਾ ਕਾਰਨ ਮੰਨਦਾ ਹੈ, ਇਹ ਸਬੂਤ ਨਹੀਂ ਕਿ ਸੁਧਾਰ ਅਸੰਭਵ ਹੈ। ਮੌਜੂਦਾ ਮਾਹਿਰ ਜਾਂ ਭਰੋਸੇਯੋਗ ਸਾਥੀ ਨੂੰ ਸੰਪਰਕ ਕਰਨ ਲਈ ਸਭ ਕੁਝ ਸਮਝਾ ਸਕਣ ਦੀ ਉਡੀਕ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Start with the immediate situation",
+            "body": [
+              "Before a long reflection, consider whether you need medical attention, safe transport or someone to stay in contact. Do not drive while impaired. Stopping after prolonged heavy drinking can cause dangerous withdrawal; an app cannot assess that risk or provide a home detox plan. Seek medical help for a safe plan."
+            ]
+          },
+          {
+            "heading": "Review the sequence without a moral verdict",
+            "body": [
+              "When the immediate situation is settled, describe what changed before drinking: context, access, support, sleep or an upsetting event. These are questions to investigate, not proof of a single cause. A clinician may adjust treatment intensity, therapy or medication; mutual support can also be re-established."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਹਾਲਤ",
+            "body": [
+              "ਲੰਮੇ ਚਿੰਤਨ ਤੋਂ ਪਹਿਲਾਂ ਵੇਖੋ ਡਾਕਟਰੀ ਮਦਦ, ਸੁਰੱਖਿਅਤ ਸਵਾਰੀ ਜਾਂ ਸੰਪਰਕ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ ਮਨੁੱਖ ਚਾਹੀਦਾ ਹੈ ਕਿ ਨਹੀਂ। ਨਸ਼ੇ ਵਿੱਚ ਗੱਡੀ ਨਾ ਚਲਾਓ। ਲੰਮੇ ਸਮੇਂ ਵੱਧ ਪੀਣ ਤੋਂ ਬਾਅਦ ਛੱਡਣ ਨਾਲ ਖ਼ਤਰਨਾਕ ਵਿਡਰਾਅਲ ਹੋ ਸਕਦਾ ਹੈ; ਐਪ ਇਹ ਖ਼ਤਰਾ ਨਹੀਂ ਮਾਪ ਸਕਦਾ ਅਤੇ ਘਰੇਲੂ ਡੀਟਾਕਸ ਨਹੀਂ ਦਿੰਦਾ। ਸੁਰੱਖਿਅਤ ਯੋਜਨਾ ਲਈ ਡਾਕਟਰੀ ਮਦਦ ਲਵੋ।"
+            ]
+          },
+          {
+            "heading": "ਨੈਤਿਕ ਫ਼ੈਸਲੇ ਤੋਂ ਬਿਨਾਂ ਕ੍ਰਮ ਵੇਖੋ",
+            "body": [
+              "ਤੁਰੰਤ ਹਾਲਤ ਸੰਭਲਣ ਤੋਂ ਬਾਅਦ ਵੇਖੋ ਪੀਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਬਦਲਿਆ: ਮਾਹੌਲ, ਸ਼ਰਾਬ ਦੀ ਪਹੁੰਚ, ਸਹਾਇਤਾ, ਨੀਂਦ ਜਾਂ ਔਖੀ ਘਟਨਾ। ਇਹ ਜਾਂਚਣ ਦੇ ਸਵਾਲ ਹਨ, ਇੱਕੋ ਕਾਰਨ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਮਾਹਿਰ ਇਲਾਜ ਦੀ ਮਾਤਰਾ, ਥੈਰੇਪੀ ਜਾਂ ਦਵਾਈ ਬਦਲ ਸਕਦਾ ਹੈ; ਸਾਥੀ ਸਹਾਇਤਾ ਵੀ ਮੁੜ ਜੋੜੀ ਜਾ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read recurrence as information",
+            "body": [
+              "Read NIAAA’s explanation of relapse. Identify the difference between acknowledging risk and declaring personal failure. Which part of a fictional plan would need more support? Avoid the opposite error of treating recurrence as harmless or inevitable for everyone. Both seriousness and hope can be present."
+            ]
+          },
+          {
+            "heading": "Prepare a short contact message",
+            "body": [
+              "For a made-up situation, write a simple request that states what happened and what help is needed now. You do not need an apology essay before asking for care. Decide which details belong with a clinician and which you choose to share with a peer."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮੁੜ ਪੀਣ ਨੂੰ ਜਾਣਕਾਰੀ ਵਜੋਂ ਪੜ੍ਹੋ",
+            "body": [
+              "NIAAA ਦੀ relapse ਬਾਰੇ ਵਿਆਖਿਆ ਪੜ੍ਹੋ। ਖ਼ਤਰਾ ਮੰਨਣ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਅਸਫਲ ਕਹਿਣ ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਕਾਲਪਨਿਕ ਯੋਜਨਾ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਨੂੰ ਵੱਧ ਸਹਾਇਤਾ ਚਾਹੀਦੀ ਹੈ? ਇਸ ਨੂੰ ਬੇਨੁਕਸਾਨ ਜਾਂ ਹਰੇਕ ਲਈ ਲਾਜ਼ਮੀ ਸਮਝਣ ਦੀ ਉਲਟੀ ਗ਼ਲਤੀ ਵੀ ਨਾ ਕਰੋ। ਗੰਭੀਰਤਾ ਅਤੇ ਆਸ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਛੋਟਾ ਸੰਪਰਕ-ਸੁਨੇਹਾ ਸੋਚੋ",
+            "body": [
+              "ਬਣਾਈ ਹਾਲਤ ਲਈ ਸਧਾਰਨ ਬੇਨਤੀ ਲਿਖੋ: ਕੀ ਹੋਇਆ ਅਤੇ ਹੁਣ ਕਿਹੜੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ। ਦੇਖਭਾਲ ਮੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਲੰਮੀ ਮਾਫ਼ੀ ਲੋੜੀਂਦੀ ਨਹੀਂ। ਕਿਹੜੇ ਵੇਰਵੇ ਮਾਹਿਰ ਲਈ ਹਨ ਅਤੇ ਕਿਹੜੇ ਸਾਥੀ ਨਾਲ ਸਾਂਝੇ ਕਰਨੇ ਚਾਹੁੰਦੇ ਹੋ, ਚੁਣੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: After drinking again, a person says to an existing provider, “I returned to drinking and need to review my plan.” Later, they identify an evening when support was missing. The plan changes without erasing earlier learning.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਮੁੜ ਪੀਣ ਤੋਂ ਬਾਅਦ ਮਨੁੱਖ ਆਪਣੇ ਮਾਹਿਰ ਨੂੰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਮੁੜ ਪੀ ਲਿਆ ਹੈ ਅਤੇ ਯੋਜਨਾ ਵੇਖਣੀ ਹੈ। ਬਾਅਦ ਵਿੱਚ ਉਹ ਸਹਾਇਤਾ ਤੋਂ ਖਾਲੀ ਸ਼ਾਮ ਪਛਾਣਦਾ ਹੈ। ਪਹਿਲਾਂ ਸਿੱਖਿਆ ਮਿਟਾਏ ਬਿਨਾਂ ਯੋਜਨਾ ਬਦਲਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Who is an appropriate existing contact for practical support or treatment review?",
+          "What one change could make support easier to reach next time?"
+        ],
+        "pa": [
+          "ਵਰਤੋਂਯੋਗ ਮਦਦ ਜਾਂ ਇਲਾਜ ਦੀ ਸਮੀਖਿਆ ਲਈ ਮੌਜੂਦਾ ਢੁੱਕਵਾਂ ਸੰਪਰਕ ਕੌਣ ਹੈ?",
+          "ਅਗਲੀ ਵਾਰ ਮਦਦ ਆਸਾਨ ਬਣਾਉਣ ਲਈ ਇੱਕ ਬਦਲਾਅ ਕੀ ਹੋਵੇ?"
+        ]
+      },
+      "limits": {
+        "en": "This is education about returning to care, not withdrawal triage, a sobriety score or a personalized treatment plan.",
+        "pa": "ਇਹ ਦੇਖਭਾਲ ਵੱਲ ਵਾਪਸੀ ਦੀ ਸਿੱਖਿਆ ਹੈ, ਵਿਡਰਾਅਲ ਦੀ ਜਾਂਚ, ਸੰਜਮ ਦਾ ਸਕੋਰ ਜਾਂ ਨਿੱਜੀ ਇਲਾਜ ਯੋਜਨਾ ਨਹੀਂ।"
+      },
+      "sources": [
+        "r-niaaa-return",
+        "r-niaaa-treatment"
+      ],
+      "related": [
+        "clinical-recovery-care",
+        "meetings-sponsorship",
+        "theme-craving-control"
+      ]
+    },
+    {
+      "id": "clinical-recovery-care",
+      "section": "recovery",
+      "title": {
+        "en": "Clinical care alongside recovery support",
+        "pa": "ਰਿਕਵਰੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ ਡਾਕਟਰੀ ਦੇਖਭਾਲ"
+      },
+      "summary": {
+        "en": "Understand assessment, therapy, medication and continuing support as options that can work together.",
+        "pa": "ਜਾਂਚ, ਥੈਰੇਪੀ, ਦਵਾਈ ਅਤੇ ਜਾਰੀ ਸਹਾਇਤਾ ਨੂੰ ਇਕੱਠੇ ਚੱਲ ਸਕਣ ਵਾਲੀਆਂ ਚੋਣਾਂ ਵਜੋਂ ਸਮਝੋ।"
+      },
+      "tags": [
+        "AUD",
+        "treatment",
+        "medication",
+        "therapy"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Alcohol use disorder has evidence-based treatment options. NIAAA describes behavioral treatments, medications and mutual-support groups, alone or in combinations suited to the person. Assessment helps determine what is needed. Care is not a contest between spirituality and medicine; a person can choose meaningful recovery support while also receiving clinical treatment."
+        ],
+        "pa": [
+          "ਸ਼ਰਾਬ ਸੰਬੰਧੀ ਰੋਗ ਲਈ ਸਬੂਤਾਂ ਵਾਲੇ ਇਲਾਜ ਮੌਜੂਦ ਹਨ। NIAAA ਵਰਤਾਓ ਦੇ ਇਲਾਜ, ਦਵਾਈਆਂ ਅਤੇ ਸਾਥੀ ਗਰੁੱਪ ਦੱਸਦਾ ਹੈ, ਇਕੱਲੇ ਜਾਂ ਮਨੁੱਖ ਮੁਤਾਬਕ ਇਕੱਠੇ। ਜਾਂਚ ਲੋੜ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ। ਦੇਖਭਾਲ ਰੂਹਾਨੀਅਤ ਅਤੇ ਦਵਾਈ ਦਾ ਮੁਕਾਬਲਾ ਨਹੀਂ; ਅਰਥਪੂਰਨ ਰਿਕਵਰੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ ਮਾਹਿਰ ਇਲਾਜ ਵੀ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What a clinical conversation can cover",
+            "body": [
+              "A clinician may ask about drinking patterns, previous withdrawal, physical health, medicines, other substance use, mood and available support. Treatment setting should fit the person’s needs. A useful appointment question is what each proposed part of care is intended to help, and how progress or adverse effects will be reviewed."
+            ]
+          },
+          {
+            "heading": "Treatment options have different functions",
+            "body": [
+              "Psychological approaches include work on motivation, coping and behavior. FDA-approved AUD medicines include naltrexone, acamprosate and disulfiram; suitability depends on clinical circumstances. Mutual support offers ongoing human connection. This room gives no dosing or medication-selection instructions, and a sponsor should not replace the prescribing clinician."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਾਹਿਰ ਨਾਲ ਗੱਲ ਵਿੱਚ ਕੀ ਆ ਸਕਦਾ ਹੈ",
+            "body": [
+              "ਮਾਹਿਰ ਪੀਣ ਦਾ ਰੁਝਾਨ, ਪਹਿਲਾਂ ਦਾ ਵਿਡਰਾਅਲ, ਸਰੀਰਕ ਸਿਹਤ, ਦਵਾਈਆਂ, ਹੋਰ ਨਸ਼ੇ, ਮਨੋਦਸ਼ਾ ਅਤੇ ਸਹਾਇਤਾ ਬਾਰੇ ਪੁੱਛ ਸਕਦਾ ਹੈ। ਇਲਾਜ ਦੀ ਥਾਂ ਮਨੁੱਖ ਦੀ ਲੋੜ ਨਾਲ ਮਿਲੇ। ਪੁੱਛਣਯੋਗ ਸਵਾਲ ਹੈ: ਯੋਜਨਾ ਦਾ ਹਰੇਕ ਹਿੱਸਾ ਕਿਸ ਲਈ ਹੈ ਅਤੇ ਲਾਭ ਜਾਂ ਮਾੜੇ ਅਸਰ ਕਿਵੇਂ ਵੇਖੇ ਜਾਣਗੇ?"
+            ]
+          },
+          {
+            "heading": "ਵੱਖ ਇਲਾਜਾਂ ਦੇ ਵੱਖ ਕੰਮ",
+            "body": [
+              "ਮਨੋਵਿਗਿਆਨਕ ਤਰੀਕੇ ਇੱਛਾ, ਔਖੀ ਹਾਲਤ ਨਾਲ ਨਜਿੱਠਣ ਅਤੇ ਵਰਤਾਓ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ। FDA-ਮਨਜ਼ੂਰ AUD ਦਵਾਈਆਂ ਵਿੱਚ naltrexone, acamprosate ਅਤੇ disulfiram ਹਨ; ਢੁੱਕਵੀਂ ਚੋਣ ਡਾਕਟਰੀ ਹਾਲਤ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਸਾਥੀ ਸਹਾਇਤਾ ਮਨੁੱਖੀ ਜੁੜਾਅ ਦਿੰਦੀ ਹੈ। ਇੱਥੇ ਖੁਰਾਕ ਜਾਂ ਦਵਾਈ ਚੁਣਨ ਦੀ ਹਦਾਇਤ ਨਹੀਂ; ਸਪਾਂਸਰ ਦਵਾਈ ਲਿਖਣ ਵਾਲੇ ਮਾਹਿਰ ਦਾ ਬਦਲ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Evaluate the plan by its purpose",
+            "body": [
+              "Read NIAAA’s treatment options and continuing-support guidance. Compare three questions: What is the immediate safety need? What helps change drinking behavior? What helps sustain daily life? The answers may involve different people. Ask how communication between them would occur with appropriate consent."
+            ]
+          },
+          {
+            "heading": "Prepare for shared decisions",
+            "body": [
+              "Use a fictional case to list goals, practical barriers and questions. Someone may need evening appointments, language access or help involving family. These circumstances matter to whether care can be used. A plan should be reviewable rather than a one-time judgment about motivation or character."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਕਸਦ ਦੇ ਅਧਾਰ ਉੱਤੇ ਯੋਜਨਾ ਵੇਖੋ",
+            "body": [
+              "NIAAA ਦੇ ਇਲਾਜ ਅਤੇ ਜਾਰੀ ਸਹਾਇਤਾ ਵਾਲੇ ਸਰੋਤ ਪੜ੍ਹੋ। ਤਿੰਨ ਸਵਾਲ ਵੱਖ ਕਰੋ: ਹੁਣ ਸੁਰੱਖਿਆ ਦੀ ਕੀ ਲੋੜ ਹੈ? ਪੀਣ ਦਾ ਵਰਤਾਓ ਬਦਲਣ ਵਿੱਚ ਕੀ ਮਦਦ ਕਰੇਗਾ? ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਕਿਹੜਾ ਸਹਾਰਾ ਚਾਹੁੰਦਾ ਹੈ? ਵੱਖ ਮਨੁੱਖ ਜੁੜ ਸਕਦੇ ਹਨ। ਢੁੱਕਵੀਂ ਸਹਿਮਤੀ ਨਾਲ ਉਹਨਾਂ ਵਿਚਾਲੇ ਗੱਲ ਕਿਵੇਂ ਹੋਵੇਗੀ, ਪੁੱਛੋ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਂਝੇ ਫ਼ੈਸਲੇ ਲਈ ਤਿਆਰੀ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਹਾਲਤ ਵਿੱਚ ਟੀਚੇ, ਅਸਲੀ ਰੁਕਾਵਟਾਂ ਅਤੇ ਸਵਾਲ ਲਿਖੋ। ਕਿਸੇ ਨੂੰ ਸ਼ਾਮ ਦੀ ਮੁਲਾਕਾਤ, ਆਪਣੀ ਭਾਸ਼ਾ ਜਾਂ ਪਰਿਵਾਰ ਜੋੜਨ ਵਿੱਚ ਮਦਦ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਇਲਾਜ ਵਰਤ ਸਕਣ ਲਈ ਇਹ ਹਾਲਾਤ ਅਹਿਮ ਹਨ। ਯੋਜਨਾ ਮੁੜ ਵੇਖਣਯੋਗ ਹੋਵੇ, ਇੱਛਾ ਜਾਂ ਚਰਿੱਤਰ ਦਾ ਇੱਕ ਵਾਰੀ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A person finds meetings helpful but continues to have strong urges. At a clinical visit they discuss treatment choices and follow-up, while retaining peer support. Adding care does not invalidate the value of the meetings.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਮਨੁੱਖ ਨੂੰ ਮੀਟਿੰਗਾਂ ਮਦਦਗਾਰ ਹਨ ਪਰ ਤਾਂਘ ਅਜੇ ਤੀਬਰ ਹੈ। ਮਾਹਿਰ ਨਾਲ ਇਲਾਜ ਦੀਆਂ ਚੋਣਾਂ ਅਤੇ ਫਾਲੋਅੱਪ ਵੇਖਦਾ ਹੈ, ਸਾਥੀ ਸਹਾਇਤਾ ਰੱਖਦਾ ਹੈ। ਹੋਰ ਦੇਖਭਾਲ ਜੋੜਨ ਨਾਲ ਮੀਟਿੰਗਾਂ ਦੀ ਕਦਰ ਰੱਦ ਨਹੀਂ ਹੁੰਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "What would you want a clinician to explain about the purpose and review of a proposed treatment?",
+          "What practical barrier would a usable plan need to address?"
+        ],
+        "pa": [
+          "ਮਾਹਿਰ ਤੋਂ ਇਲਾਜ ਦੇ ਮਕਸਦ ਅਤੇ ਸਮੀਖਿਆ ਬਾਰੇ ਕੀ ਸਮਝਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+          "ਵਰਤਣਯੋਗ ਯੋਜਨਾ ਨੂੰ ਕਿਹੜੀ ਅਸਲੀ ਰੁਕਾਵਟ ਸੰਭਾਲਣੀ ਪਵੇਗੀ?"
+        ]
+      },
+      "limits": {
+        "en": "General education only; medication choice, withdrawal assessment and level of care require an individual clinical evaluation.",
+        "pa": "ਆਮ ਸਿੱਖਿਆ; ਦਵਾਈ ਦੀ ਚੋਣ, ਵਿਡਰਾਅਲ ਦੀ ਜਾਂਚ ਅਤੇ ਦੇਖਭਾਲ ਦਾ ਪੱਧਰ ਨਿੱਜੀ ਡਾਕਟਰੀ ਮੁਲਾਂਕਣ ਮੰਗਦੇ ਹਨ।"
+      },
+      "sources": [
+        "r-niaaa-options",
+        "r-niaaa-treatment",
+        "r-niaaa-support"
+      ],
+      "related": [
+        "aa-overview",
+        "returning-to-support",
+        "therapy-approaches"
+      ]
+    },
+    {
+      "id": "understanding-trauma",
+      "section": "trauma",
+      "title": {
+        "en": "Understanding trauma and PTSD",
+        "pa": "ਸਦਮੇ ਅਤੇ PTSD ਨੂੰ ਸਮਝਣਾ"
+      },
+      "summary": {
+        "en": "Distinguish a frightening experience, a stress response and a clinical disorder.",
+        "pa": "ਡਰਾਉਣੀ ਘਟਨਾ, ਤਣਾਅ ਦੇ ਜਵਾਬ ਅਤੇ ਡਾਕਟਰੀ ਰੋਗ ਵਿੱਚ ਫ਼ਰਕ ਸਮਝੋ।"
+      },
+      "tags": [
+        "trauma",
+        "PTSD",
+        "complex-PTSD",
+        "assessment"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A frightening or harmful experience can affect feelings, sleep, attention and a sense of safety. Distress after trauma does not automatically mean PTSD. Many people recover without developing that disorder; others need treatment. The clinical question concerns the pattern, persistence and impact of symptoms, not whether someone is strong enough."
+        ],
+        "pa": [
+          "ਡਰਾਉਣੀ ਜਾਂ ਨੁਕਸਾਨਦਾਇਕ ਘਟਨਾ ਭਾਵਨਾਵਾਂ, ਨੀਂਦ, ਧਿਆਨ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਅਹਿਸਾਸ ਉੱਤੇ ਅਸਰ ਕਰ ਸਕਦੀ ਹੈ। ਸਦਮੇ ਤੋਂ ਬਾਅਦ ਤਕਲੀਫ਼ ਆਪਣੇ ਆਪ PTSD ਨਹੀਂ। ਕਈ ਲੋਕ ਇਹ ਰੋਗ ਬਣੇ ਬਿਨਾਂ ਸੰਭਲਦੇ ਹਨ; ਹੋਰਾਂ ਨੂੰ ਇਲਾਜ ਚਾਹੀਦਾ ਹੈ। ਡਾਕਟਰੀ ਸਵਾਲ ਲੱਛਣਾਂ ਦੇ ਢੰਗ, ਮਿਆਦ ਅਤੇ ਅਸਰ ਦਾ ਹੈ, ਮਨੁੱਖ ਕਿੰਨਾ ਤਕੜਾ ਹੈ ਇਸ ਦਾ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "What PTSD describes",
+            "body": [
+              "PTSD can involve unwanted re-experiencing, avoidance and a continuing sense of threat; diagnostic systems differ in their detailed organization. A professional assessment considers impairment and other explanations. Reading a familiar symptom here does not establish the diagnosis, and an unfamiliar response does not make someone’s suffering unreal."
+            ]
+          },
+          {
+            "heading": "Complex PTSD has a specific meaning",
+            "body": [
+              "ICD-11 complex PTSD includes PTSD symptoms together with difficulties in emotion regulation, self-concept and relationships. It is not simply a synonym for a painful childhood or many difficult experiences. The label is used within a clinical assessment; this room neither applies it nor supplies a screening score."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "PTSD ਕੀ ਦੱਸਦਾ ਹੈ",
+            "body": [
+              "PTSD ਵਿੱਚ ਅਣਚਾਹੀ ਮੁੜ ਯਾਦ, ਬਚਣ ਵਾਲਾ ਵਰਤਾਓ ਅਤੇ ਲਗਾਤਾਰ ਖ਼ਤਰੇ ਦਾ ਅਹਿਸਾਸ ਹੋ ਸਕਦਾ ਹੈ; ਤਸ਼ਖੀਸੀ ਪ੍ਰਣਾਲੀਆਂ ਦੇ ਵੇਰਵੇ ਵੱਖ ਹਨ। ਮਾਹਿਰ ਰੋਜ਼ਾਨਾ ਕੰਮ ਦੇ ਵਿਘਨ ਅਤੇ ਹੋਰ ਕਾਰਨ ਵੀ ਵੇਖਦਾ ਹੈ। ਇੱਥੇ ਜਾਣਿਆ ਲੱਛਣ ਮਿਲਣਾ ਤਸ਼ਖੀਸ ਨਹੀਂ, ਅਤੇ ਅਣਜਾਣ ਜਵਾਬ ਹੋਣਾ ਕਿਸੇ ਦੀ ਤਕਲੀਫ਼ ਝੂਠੀ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "Complex PTSD ਦਾ ਖ਼ਾਸ ਅਰਥ",
+            "body": [
+              "ICD-11 ਵਿੱਚ complex PTSD ਨਾਲ PTSD ਦੇ ਲੱਛਣਾਂ ਦੇ ਨਾਲ ਭਾਵਨਾਵਾਂ ਸੰਭਾਲਣ, ਆਪਣੀ ਪਛਾਣ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੀਆਂ ਔਖਿਆਈਆਂ ਹਨ। ਇਹ ਦੁੱਖਦਾਇਕ ਬਚਪਨ ਜਾਂ ਕਈ ਔਖੇ ਤਜਰਬਿਆਂ ਦਾ ਸਿਰਫ਼ ਦੂਜਾ ਨਾਂ ਨਹੀਂ। ਇਹ ਡਾਕਟਰੀ ਮੁਲਾਂਕਣ ਅੰਦਰ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ; ਕਮਰਾ ਨਾ ਲੇਬਲ ਲਾਉਂਦਾ ਹੈ, ਨਾ ਸਕ੍ਰੀਨਿੰਗ ਸਕੋਰ ਦਿੰਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read event and response separately",
+            "body": [
+              "Use the WHO overview and the VA complex PTSD explanation to identify what each discusses: exposure, symptoms, functioning or diagnosis. Then ask what cannot be inferred from a short personal story. Avoid ranking whose trauma is worst or requiring disclosure as proof that help is deserved."
+            ]
+          },
+          {
+            "heading": "Consider context without forcing a single cause",
+            "body": [
+              "In a fictional example, sleep difficulty could have several contributors alongside a frightening experience. What information would a clinician need? How would current danger change the priorities? A trauma-aware approach allows these questions without assuming that every mental or physical symptom comes from trauma."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਘਟਨਾ ਅਤੇ ਜਵਾਬ ਵੱਖ ਪੜ੍ਹੋ",
+            "body": [
+              "WHO ਦੀ ਜਾਣਕਾਰੀ ਅਤੇ VA ਦੀ complex PTSD ਵਿਆਖਿਆ ਵੇਖੋ: ਕਿੱਥੇ ਘਟਨਾ, ਕਿੱਥੇ ਲੱਛਣ, ਕੰਮਕਾਜ ਜਾਂ ਤਸ਼ਖੀਸ ਦੀ ਗੱਲ ਹੈ? ਛੋਟੀ ਨਿੱਜੀ ਕਹਾਣੀ ਤੋਂ ਕੀ ਨਹੀਂ ਜਾਣ ਸਕਦੇ? ਕਿਸ ਦਾ ਸਦਮਾ ਵੱਡਾ ਹੈ ਨਾ ਮਾਪੋ ਅਤੇ ਮਦਦ ਦੇ ਹੱਕ ਲਈ ਵੇਰਵੇ ਸੁਣਾਉਣ ਦੀ ਸ਼ਰਤ ਨਾ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਇੱਕੋ ਕਾਰਨ ਥੋਪੇ ਬਿਨਾਂ ਸੰਦਰਭ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਮਿਸਾਲ ਵਿੱਚ ਨੀਂਦ ਦੀ ਔਖਿਆਈ ਦੇ ਡਰਾਉਣੀ ਘਟਨਾ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਕਾਰਨ ਵੀ ਹੋ ਸਕਦੇ ਹਨ। ਮਾਹਿਰ ਨੂੰ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਚਾਹੀਦੀ ਹੈ? ਮੌਜੂਦਾ ਖ਼ਤਰਾ ਤਰਜੀਹ ਕਿਵੇਂ ਬਦਲੇਗਾ? ਸਦਮੇ ਨੂੰ ਸਮਝਣ ਵਾਲਾ ਰਾਹ ਇਹ ਸਵਾਲ ਪੁੱਛਦਾ ਹੈ, ਹਰ ਮਾਨਸਿਕ ਜਾਂ ਸਰੀਰਕ ਲੱਛਣ ਨੂੰ ਸਦਮੇ ਤੋਂ ਨਹੀਂ ਮੰਨਦਾ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: After an accident, a person is startled by traffic noise and sleeps poorly. The lesson helps them describe timing and impact to a professional. It does not decide from those two details whether they have PTSD.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਹਾਦਸੇ ਤੋਂ ਬਾਅਦ ਮਨੁੱਖ ਟ੍ਰੈਫ਼ਿਕ ਦੀ ਆਵਾਜ਼ ਤੋਂ ਚੌਂਕਦਾ ਅਤੇ ਘੱਟ ਸੌਂਦਾ ਹੈ। ਪਾਠ ਮਿਆਦ ਅਤੇ ਅਸਰ ਮਾਹਿਰ ਨੂੰ ਦੱਸਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਸਿਰਫ਼ ਇਹਨਾਂ ਦੋ ਗੱਲਾਂ ਤੋਂ PTSD ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Using an invented example, separate the event, response and effect on daily life.",
+          "What question would clarify the situation without demanding traumatic details?"
+        ],
+        "pa": [
+          "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਘਟਨਾ, ਜਵਾਬ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਦਾ ਅਸਰ ਵੱਖ ਕਰੋ।",
+          "ਸਦਮੇ ਦੇ ਵੇਰਵੇ ਮੰਗੇ ਬਿਨਾਂ ਕਿਹੜਾ ਸਵਾਲ ਹਾਲਤ ਸਪਸ਼ਟ ਕਰੇਗਾ?"
+        ]
+      },
+      "limits": {
+        "en": "Educational orientation, not a diagnostic checklist. You may skip any topic or example that feels too close to personal experience.",
+        "pa": "ਸਿੱਖਣ ਦੀ ਜਾਣ-ਪਛਾਣ, ਤਸ਼ਖੀਸੀ ਚੈੱਕਲਿਸਟ ਨਹੀਂ। ਨਿੱਜੀ ਤਜਰਬੇ ਦੇ ਬਹੁਤ ਨੇੜੇ ਲੱਗਦਾ ਵਿਸ਼ਾ ਜਾਂ ਮਿਸਾਲ ਛੱਡ ਸਕਦੇ ਹੋ।"
+      },
+      "sources": [
+        "r-who-ptsd",
+        "r-va-complex",
+        "r-nimh-ptsd"
+      ],
+      "related": [
+        "body-and-memory",
+        "trauma-treatment",
+        "mental-health-atlas"
+      ]
+    },
+    {
+      "id": "body-and-memory",
+      "section": "trauma",
+      "title": {
+        "en": "The body, reminders and memory",
+        "pa": "ਸਰੀਰ, ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਅਤੇ ਯਾਦ"
+      },
+      "summary": {
+        "en": "Understand real bodily reactions without treating every sensation as evidence of a hidden event.",
+        "pa": "ਅਸਲੀ ਸਰੀਰਕ ਜਵਾਬ ਸਮਝੋ, ਪਰ ਹਰ ਅਹਿਸਾਸ ਨੂੰ ਲੁਕੀ ਘਟਨਾ ਦਾ ਸਬੂਤ ਨਾ ਬਣਾਓ।"
+      },
+      "tags": [
+        "trauma",
+        "memory",
+        "body",
+        "triggers"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Reminders of danger can bring strong bodily reactions, including tension, alertness or a racing heart. A sound, smell or place may connect with earlier experience. These reactions are real. They do not, by themselves, reveal a precise history or prove that a forgotten traumatic event occurred."
+        ],
+        "pa": [
+          "ਖ਼ਤਰੇ ਦੀ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀ ਚੀਜ਼ ਨਾਲ ਤਣਾਅ, ਚੌਕਸੀ ਜਾਂ ਤੇਜ਼ ਧੜਕਣ ਵਰਗਾ ਸਰੀਰਕ ਜਵਾਬ ਆ ਸਕਦਾ ਹੈ। ਆਵਾਜ਼, ਸੁਗੰਧ ਜਾਂ ਥਾਂ ਪੁਰਾਣੇ ਤਜਰਬੇ ਨਾਲ ਜੁੜ ਸਕਦੀ ਹੈ। ਇਹ ਜਵਾਬ ਅਸਲੀ ਹਨ। ਪਰ ਆਪਣੇ ਆਪ ਇਹ ਸਹੀ ਇਤਿਹਾਸ ਨਹੀਂ ਦੱਸਦੇ ਅਤੇ ਭੁੱਲੇ ਸਦਮੇ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਦੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "An alarm response can outlast the original danger",
+            "body": [
+              "NIH describes the body’s stress response as part of protection during danger. VA guidance explains how reminders can evoke distress afterward. A useful educational distinction is between the sensation, the meaning you give it and the current surroundings. These can be examined without declaring that the body contains a literal recording of events."
+            ]
+          },
+          {
+            "heading": "Memory deserves care and uncertainty",
+            "body": [
+              "Memory can be incomplete and influenced by suggestion. Historical APA guidance emphasizes the difficulty of establishing the accuracy of an uncorroborated recovered memory. Neither vividness nor a bodily feeling settles that question. This room does not attempt memory recovery, hypnotic exploration or interpretation of sensations as proof of abuse."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਖ਼ਤਰਾ ਲੰਘਣ ਤੋਂ ਬਾਅਦ ਵੀ ਅਲਾਰਮ",
+            "body": [
+              "NIH ਤਣਾਅ ਦੇ ਸਰੀਰਕ ਜਵਾਬ ਨੂੰ ਖ਼ਤਰੇ ਵੇਲੇ ਬਚਾਅ ਦਾ ਹਿੱਸਾ ਦੱਸਦਾ ਹੈ। VA ਸਮਝਾਉਂਦਾ ਹੈ ਕਿ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਬਾਅਦ ਵਿੱਚ ਤਕਲੀਫ਼ ਜਗਾ ਸਕਦੀਆਂ ਹਨ। ਅਹਿਸਾਸ, ਉਸ ਨੂੰ ਦਿੱਤਾ ਅਰਥ ਅਤੇ ਮੌਜੂਦਾ ਆਲਾ-ਦੁਆਲਾ ਵੱਖ ਵੇਖਣਾ ਲਾਭਦਾਇਕ ਹੈ। ਇਸ ਲਈ ਸਰੀਰ ਵਿੱਚ ਘਟਨਾ ਦੀ ਪੂਰੀ ਰਿਕਾਰਡਿੰਗ ਹੋਣ ਦਾ ਦਾਅਵਾ ਲੋੜੀਂਦਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਯਾਦ ਲਈ ਸਾਵਧਾਨੀ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ",
+            "body": [
+              "ਯਾਦ ਅਧੂਰੀ ਅਤੇ ਸੁਝਾਅ ਨਾਲ ਪ੍ਰਭਾਵਿਤ ਹੋ ਸਕਦੀ ਹੈ। APA ਦੀ ਇਤਿਹਾਸਕ ਰਹਿਨੁਮਾਈ ਬਿਨਾਂ ਹੋਰ ਪੁਸ਼ਟੀ ਮੁੜ ਆਈ ਯਾਦ ਦੀ ਸੱਚਾਈ ਤੈਅ ਕਰਨ ਦੀ ਔਖਿਆਈ ਦੱਸਦੀ ਹੈ। ਯਾਦ ਦੀ ਤੀਬਰਤਾ ਜਾਂ ਸਰੀਰਕ ਅਹਿਸਾਸ ਇਕੱਲਾ ਫ਼ੈਸਲਾ ਨਹੀਂ ਕਰਦਾ। ਇਹ ਕਮਰਾ ਯਾਦ ਖੋਦਣਾ, ਹਿਪਨੋਸਿਸ ਜਾਂ ਅਹਿਸਾਸ ਨੂੰ ਜ਼ੁਲਮ ਦਾ ਸਬੂਤ ਬਣਾਉਣਾ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read a metaphor as a metaphor",
+            "body": [
+              "When a book says the body remembers, ask which claim is intended: learned threat response, physical symptoms, remembered experience or an unsupported literal storage theory. Check the cited research for that exact claim. A compelling title can introduce a topic without validating every interpretation of its language."
+            ]
+          },
+          {
+            "heading": "Keep description separate from explanation",
+            "body": [
+              "For an invented example, write “my shoulders tightened when the door slammed” before adding an explanation. What is observed? What is inferred? What else could contribute? This method protects curiosity and does not require dismissing a person’s distress or constructing a missing story."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਰੂਪਕ ਨੂੰ ਰੂਪਕ ਵਜੋਂ ਪੜ੍ਹੋ",
+            "body": [
+              "ਕਿਤਾਬ ਕਹਿੰਦੀ ਹੈ ਸਰੀਰ ਯਾਦ ਰੱਖਦਾ ਹੈ ਤਾਂ ਪੁੱਛੋ ਕੀ ਅਰਥ ਹੈ: ਸਿੱਖਿਆ ਖ਼ਤਰੇ ਦਾ ਜਵਾਬ, ਸਰੀਰਕ ਲੱਛਣ, ਯਾਦ ਤਜਰਬਾ ਜਾਂ ਬਿਨਾਂ ਸਬੂਤ ਸਰੀਰ ਵਿੱਚ ਅਸਲੀ ਸੰਗ੍ਰਹਿ ਦਾ ਸਿਧਾਂਤ? ਉਸ ਖ਼ਾਸ ਗੱਲ ਦੀ ਖੋਜ ਵੇਖੋ। ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਸਿਰਲੇਖ ਵਿਸ਼ਾ ਖੋਲ੍ਹ ਸਕਦਾ ਹੈ, ਹਰੇਕ ਵਿਆਖਿਆ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਵੇਰਵਾ ਅਤੇ ਕਾਰਨ ਵੱਖ ਰੱਖੋ",
+            "body": [
+              "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਪਹਿਲਾਂ ਲਿਖੋ: ਦਰਵਾਜ਼ਾ ਜ਼ੋਰ ਨਾਲ ਬੰਦ ਹੋਇਆ ਤਾਂ ਮੋਢੇ ਤਣੇ। ਫਿਰ ਵਿਆਖਿਆ ਜੋੜੋ। ਕੀ ਵੇਖਿਆ, ਕੀ ਅੰਦਾਜ਼ਾ ਹੈ ਅਤੇ ਹੋਰ ਕੀ ਕਾਰਨ ਹੋ ਸਕਦਾ ਹੈ? ਇਹ ਜਿਗਿਆਸਾ ਰੱਖਦਾ ਹੈ; ਤਕਲੀਫ਼ ਰੱਦ ਕਰਨ ਜਾਂ ਗੁੰਮ ਕਹਾਣੀ ਘੜਨ ਦੀ ਲੋੜ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: A smell in a lift makes Arjun uneasy. He notices the feeling and checks his surroundings. He does not decide that the sensation proves an event he cannot remember; if the pattern persists, he can describe it to a professional.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਲਿਫ਼ਟ ਦੀ ਸੁਗੰਧ ਨਾਲ ਅਰਜੁਨ ਬੇਚੈਨ ਹੁੰਦਾ ਹੈ। ਉਹ ਅਹਿਸਾਸ ਅਤੇ ਆਲਾ-ਦੁਆਲਾ ਵੇਖਦਾ ਹੈ। ਇਹ ਕਿਸੇ ਨਾ ਯਾਦ ਘਟਨਾ ਦਾ ਸਬੂਤ ਨਹੀਂ ਮੰਨਦਾ; ਰੁਝਾਨ ਜਾਰੀ ਹੋਵੇ ਤਾਂ ਮਾਹਿਰ ਨੂੰ ਦੱਸ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "In a fictional situation, identify one observation and one interpretation.",
+          "What additional information would help without prompting someone to invent a memory?"
+        ],
+        "pa": [
+          "ਕਾਲਪਨਿਕ ਹਾਲਤ ਵਿੱਚ ਇੱਕ ਵੇਖੀ ਗੱਲ ਅਤੇ ਇੱਕ ਵਿਆਖਿਆ ਵੱਖ ਕਰੋ।",
+          "ਯਾਦ ਘੜਨ ਲਈ ਉਕਸਾਏ ਬਿਨਾਂ ਕਿਹੜੀ ਹੋਰ ਜਾਣਕਾਰੀ ਮਦਦ ਕਰੇਗੀ?"
+        ]
+      },
+      "limits": {
+        "en": "Body awareness is not a memory-verification method. New or concerning physical symptoms also deserve appropriate medical assessment.",
+        "pa": "ਸਰੀਰ ਵੱਲ ਧਿਆਨ ਯਾਦ ਦੀ ਸੱਚਾਈ ਜਾਂਚਣ ਦਾ ਢੰਗ ਨਹੀਂ। ਨਵੇਂ ਜਾਂ ਚਿੰਤਾਜਨਕ ਸਰੀਰਕ ਲੱਛਣਾਂ ਲਈ ਢੁੱਕਵੀਂ ਡਾਕਟਰੀ ਜਾਂਚ ਵੀ ਚਾਹੀਦੀ ਹੈ।"
+      },
+      "sources": [
+        "r-nih-trauma",
+        "r-va-triggers",
+        "r-apa-memory"
+      ],
+      "related": [
+        "book-body-keeps-score",
+        "safety-grounding",
+        "trauma-treatment"
+      ]
+    },
+    {
+      "id": "trauma-treatment",
+      "section": "trauma",
+      "title": {
+        "en": "What effective trauma treatment involves",
+        "pa": "ਅਸਰਦਾਰ ਸਦਮੇ ਦਾ ਇਲਾਜ ਕੀ ਕਰਦਾ ਹੈ"
+      },
+      "summary": {
+        "en": "Compare established PTSD treatments and the questions that support an informed clinical choice.",
+        "pa": "ਸਥਾਪਿਤ PTSD ਇਲਾਜ ਅਤੇ ਜਾਣਕਾਰੀ ਵਾਲੀ ਚੋਣ ਲਈ ਮਦਦਗਾਰ ਸਵਾਲ ਸਮਝੋ।"
+      },
+      "tags": [
+        "trauma",
+        "PTSD",
+        "CPT",
+        "PE",
+        "EMDR"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "PTSD can improve with treatment. The VA/DoD guideline summarized by the National Center for PTSD recommends individual trauma-focused psychotherapy, particularly Cognitive Processing Therapy, Prolonged Exposure and EMDR. Choosing treatment involves an assessment, preferences and access. Learning the names here prepares questions; it does not turn the room into a trauma-treatment session."
+        ],
+        "pa": [
+          "ਇਲਾਜ ਨਾਲ PTSD ਵਿੱਚ ਸੁਧਾਰ ਹੋ ਸਕਦਾ ਹੈ। National Center for PTSD ਵਿੱਚ ਦਿੱਤੀ VA/DoD ਰਹਿਨੁਮਾਈ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ Cognitive Processing Therapy, Prolonged Exposure ਅਤੇ EMDR ਵਰਗੀ ਨਿੱਜੀ ਸਦਮੇ-ਕੇਂਦਰਿਤ ਥੈਰੇਪੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦੀ ਹੈ। ਚੋਣ ਲਈ ਜਾਂਚ, ਪਸੰਦ ਅਤੇ ਪਹੁੰਚ ਅਹਿਮ ਹਨ। ਇੱਥੇ ਨਾਂ ਸਿੱਖਣਾ ਸਵਾਲਾਂ ਲਈ ਹੈ, ਕਮਰੇ ਨੂੰ ਸਦਮੇ ਦੇ ਇਲਾਜ ਦਾ ਸੈਸ਼ਨ ਬਣਾਉਣ ਲਈ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "How the approaches differ",
+            "body": [
+              "CPT examines beliefs and meanings connected with trauma. PE uses clinician-guided, gradual engagement with memories and safe situations that have been avoided. EMDR combines attention to a traumatic memory with an additional attention task within a structured therapy. These brief descriptions do not contain the assessment, pacing and support needed to deliver them."
+            ]
+          },
+          {
+            "heading": "A plan should address the person’s situation",
+            "body": [
+              "Ongoing danger, sleep, substance use and other difficulties may also need attention. Treatment can involve psychotherapy, medication or both, according to clinical needs. Ask what the recommended option involves, what discomfort to expect, how consent and pace are handled, and how the plan will change if it is not helping."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਤਰੀਕਿਆਂ ਵਿੱਚ ਫ਼ਰਕ",
+            "body": [
+              "CPT ਸਦਮੇ ਨਾਲ ਜੁੜੇ ਵਿਸ਼ਵਾਸ ਅਤੇ ਅਰਥ ਵੇਖਦੀ ਹੈ। PE ਵਿੱਚ ਮਾਹਿਰ ਨਾਲ ਹੌਲੀ-ਹੌਲੀ ਯਾਦਾਂ ਅਤੇ ਅਸਲ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਪਰ ਟਾਲੀਆਂ ਹਾਲਤਾਂ ਵੱਲ ਕੰਮ ਹੁੰਦਾ ਹੈ। EMDR ਬਣੀ ਹੋਈ ਥੈਰੇਪੀ ਅੰਦਰ ਸਦਮੇ ਦੀ ਯਾਦ ਨਾਲ ਧਿਆਨ ਦਾ ਹੋਰ ਕੰਮ ਜੋੜਦੀ ਹੈ। ਇਹ ਛੋਟੇ ਵੇਰਵੇ ਇਲਾਜ ਦੇਣ ਲਈ ਲੋੜੀਂਦੀ ਜਾਂਚ, ਰਫ਼ਤਾਰ ਅਤੇ ਸਹਾਇਤਾ ਨਹੀਂ ਦਿੰਦੇ।"
+            ]
+          },
+          {
+            "heading": "ਯੋਜਨਾ ਮਨੁੱਖ ਦੀ ਹਾਲਤ ਵੇਖੇ",
+            "body": [
+              "ਮੌਜੂਦਾ ਖ਼ਤਰਾ, ਨੀਂਦ, ਨਸ਼ਾ ਅਤੇ ਹੋਰ ਔਖਿਆਈਆਂ ਵੀ ਧਿਆਨ ਮੰਗ ਸਕਦੀਆਂ ਹਨ। ਡਾਕਟਰੀ ਲੋੜ ਮੁਤਾਬਕ ਥੈਰੇਪੀ, ਦਵਾਈ ਜਾਂ ਦੋਵੇਂ ਹੋ ਸਕਦੇ ਹਨ। ਪੁੱਛੋ ਚੁਣੇ ਇਲਾਜ ਵਿੱਚ ਕੀ ਹੋਵੇਗਾ, ਕਿਹੜੀ ਬੇਚੈਨੀ ਆ ਸਕਦੀ ਹੈ, ਸਹਿਮਤੀ ਅਤੇ ਰਫ਼ਤਾਰ ਕਿਵੇਂ ਰੱਖਦੇ ਹਨ ਅਤੇ ਲਾਭ ਨਾ ਹੋਵੇ ਤਾਂ ਯੋਜਨਾ ਕਿਵੇਂ ਬਦਲੇਗੀ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read guidance and treatment descriptions together",
+            "body": [
+              "Begin with the VA overview, then read a patient-facing page for one approach. Distinguish a guideline recommendation from a description of what sessions involve. A recommended treatment can still be unsuitable or unavailable in a particular situation; discuss alternatives with a qualified professional rather than making the choice from a book alone."
+            ]
+          },
+          {
+            "heading": "Make a useful consultation question",
+            "body": [
+              "Using a fictional person, identify one concern about therapy and turn it into a question. For example, ask how the clinician explains readiness, monitors progress or adapts care. Do not use the exercise to rehearse traumatic memories, construct exposure tasks or imitate EMDR."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਰਹਿਨੁਮਾਈ ਅਤੇ ਇਲਾਜ ਦਾ ਵੇਰਵਾ ਇਕੱਠੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਪਹਿਲਾਂ VA ਦਾ ਸਾਰ ਅਤੇ ਫਿਰ ਇੱਕ ਤਰੀਕੇ ਦਾ ਮਰੀਜ਼ਾਂ ਲਈ ਪੰਨਾ ਪੜ੍ਹੋ। ਸਿਫ਼ਾਰਸ਼ ਅਤੇ ਸੈਸ਼ਨ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ, ਦਾ ਵੇਰਵਾ ਵੱਖ ਕਰੋ। ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ ਇਲਾਜ ਵੀ ਕਿਸੇ ਹਾਲਤ ਵਿੱਚ ਢੁੱਕਵਾਂ ਜਾਂ ਉਪਲਬਧ ਨਾ ਹੋਵੇ; ਸਿਰਫ਼ ਕਿਤਾਬ ਤੋਂ ਚੋਣ ਦੀ ਥਾਂ ਮਾਹਿਰ ਨਾਲ ਹੋਰ ਰਾਹ ਵੇਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਮੁਲਾਕਾਤ ਲਈ ਲਾਭਦਾਇਕ ਸਵਾਲ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਮਨੁੱਖ ਦੀ ਥੈਰੇਪੀ ਬਾਰੇ ਇੱਕ ਚਿੰਤਾ ਨੂੰ ਸਵਾਲ ਬਣਾਓ। ਜਿਵੇਂ ਮਾਹਿਰ ਤਿਆਰੀ ਕਿਵੇਂ ਸਮਝਾਉਂਦਾ, ਸੁਧਾਰ ਕਿਵੇਂ ਵੇਖਦਾ ਜਾਂ ਇਲਾਜ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ? ਅਭਿਆਸ ਵਿੱਚ ਸਦਮੇ ਦੀ ਯਾਦ ਦੁਹਰਾਉਣੀ, exposure ਕੰਮ ਬਣਾਉਣੇ ਜਾਂ EMDR ਦੀ ਨਕਲ ਨਹੀਂ ਕਰਨੀ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: Mira has read a popular trauma book and asks a therapist which proposed method has evidence for her assessed problem. She asks about the actual sessions and follow-up rather than assuming every method mentioned in the book has equal support.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਮੀਰਾ ਨੇ ਮਸ਼ਹੂਰ ਸਦਮੇ ਦੀ ਕਿਤਾਬ ਪੜ੍ਹੀ ਅਤੇ ਥੈਰੇਪਿਸਟ ਨੂੰ ਪੁੱਛਿਆ ਕਿ ਜਾਂਚੀ ਸਮੱਸਿਆ ਲਈ ਕਿਹੜੇ ਤਰੀਕੇ ਦਾ ਸਬੂਤ ਹੈ। ਉਹ ਅਸਲੀ ਸੈਸ਼ਨ ਅਤੇ ਫਾਲੋਅੱਪ ਪੁੱਛਦੀ ਹੈ, ਕਿਤਾਬ ਦੇ ਹਰ ਤਰੀਕੇ ਨੂੰ ਇੱਕੋ ਸਬੂਤ ਵਾਲਾ ਨਹੀਂ ਮੰਨਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "Which question would help you understand a treatment’s purpose and process?",
+          "What practical need would you want a clinician to include in planning?"
+        ],
+        "pa": [
+          "ਇਲਾਜ ਦਾ ਮਕਸਦ ਅਤੇ ਢੰਗ ਸਮਝਣ ਲਈ ਕਿਹੜਾ ਸਵਾਲ ਮਦਦ ਕਰੇਗਾ?",
+          "ਯੋਜਨਾ ਵਿੱਚ ਮਾਹਿਰ ਤੋਂ ਕਿਹੜੀ ਅਸਲੀ ਲੋੜ ਸ਼ਾਮਲ ਕਰਵਾਉਣਾ ਚਾਹੋਗੇ?"
+        ]
+      },
+      "limits": {
+        "en": "No self-directed exposure, memory processing or EMDR instructions are provided. Individual treatment decisions belong with a qualified clinician.",
+        "pa": "ਖ਼ੁਦ exposure, ਯਾਦਾਂ ਦੀ ਪ੍ਰਕਿਰਿਆ ਜਾਂ EMDR ਦੀਆਂ ਹਦਾਇਤਾਂ ਨਹੀਂ ਦਿੱਤੀਆਂ। ਨਿੱਜੀ ਇਲਾਜ ਦੀ ਚੋਣ ਯੋਗ ਮਾਹਿਰ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+      },
+      "sources": [
+        "r-va-therapy",
+        "r-va-cpt",
+        "r-va-pe",
+        "r-va-emdr",
+        "r-nimh-ptsd"
+      ],
+      "related": [
+        "understanding-trauma",
+        "book-body-keeps-score",
+        "therapy-approaches"
+      ]
+    },
+    {
+      "id": "safety-grounding",
+      "section": "trauma",
+      "title": {
+        "en": "Safety and finding the present moment",
+        "pa": "ਸੁਰੱਖਿਆ ਅਤੇ ਮੌਜੂਦਾ ਪਲ ਨਾਲ ਜੁੜਨਾ"
+      },
+      "summary": {
+        "en": "Explore a gentle optional way to orient to your surroundings, with permission to stop.",
+        "pa": "ਆਲੇ-ਦੁਆਲੇ ਨਾਲ ਹੌਲੇ ਜੁੜਨ ਦਾ ਆਪਣੀ ਮਰਜ਼ੀ ਵਾਲਾ ਤਰੀਕਾ ਸਮਝੋ, ਰੁਕਣ ਦੀ ਪੂਰੀ ਛੂਟ ਨਾਲ।"
+      },
+      "tags": [
+        "trauma",
+        "grounding",
+        "safety",
+        "present"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Grounding means directing attention toward the current surroundings when someone feels overwhelmed or pulled into a distressing memory. It may help some people orient to the present. It is not proof that the environment is safe, a cure for trauma or a task you must finish despite discomfort."
+        ],
+        "pa": [
+          "ਗ੍ਰਾਊਂਡਿੰਗ ਦਾ ਮਤਲਬ ਘਬਰਾਹਟ ਜਾਂ ਤਕਲੀਫ਼ ਵਾਲੀ ਯਾਦ ਵਿੱਚ ਖਿੱਚੇ ਜਾਣ ਵੇਲੇ ਧਿਆਨ ਮੌਜੂਦਾ ਆਲੇ-ਦੁਆਲੇ ਵੱਲ ਲਿਆਉਣਾ ਹੈ। ਕੁਝ ਲੋਕਾਂ ਨੂੰ ਹੁਣ ਨਾਲ ਜੁੜਨ ਵਿੱਚ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ। ਇਹ ਮਾਹੌਲ ਸੁਰੱਖਿਅਤ ਹੋਣ ਦਾ ਸਬੂਤ, ਸਦਮੇ ਦਾ ਇਲਾਜ ਜਾਂ ਬੇਚੈਨੀ ਦੇ ਬਾਵਜੂਦ ਮੁਕਾਉਣ ਵਾਲਾ ਕੰਮ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Begin with actual safety and choice",
+            "body": [
+              "If there is a real threat, focus on getting appropriate help and reaching safety rather than persuading yourself that everything is fine. If the surroundings are reasonably safe and you wish to try, keep your eyes open and notice a neutral object. Simply name its color or shape; no special breathing is required."
+            ]
+          },
+          {
+            "heading": "Keep the exercise small and optional",
+            "body": [
+              "You might say where you are and notice something ordinary in the room. You can switch attention, move, speak with a trusted person or stop. VA guidance notes that grounding or relaxation may worsen distress for some people. A lack of benefit is information about the exercise, not a failure of effort."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਹਿਲਾਂ ਅਸਲੀ ਸੁਰੱਖਿਆ ਅਤੇ ਚੋਣ",
+            "body": [
+              "ਜੇ ਅਸਲੀ ਖ਼ਤਰਾ ਹੈ ਤਾਂ ਸਭ ਠੀਕ ਹੈ ਕਹਿ ਕੇ ਆਪਣੇ ਆਪ ਨੂੰ ਮਨਾਉਣ ਦੀ ਥਾਂ ਮਦਦ ਅਤੇ ਸੁਰੱਖਿਅਤ ਥਾਂ ਨੂੰ ਪਹਿਲ ਦਿਓ। ਜੇ ਆਲਾ-ਦੁਆਲਾ ਕਾਫ਼ੀ ਸੁਰੱਖਿਅਤ ਹੈ ਅਤੇ ਮਨ ਹੈ, ਅੱਖਾਂ ਖੁੱਲ੍ਹੀਆਂ ਰੱਖ ਕੇ ਇੱਕ ਆਮ ਚੀਜ਼ ਵੇਖੋ। ਉਸ ਦਾ ਰੰਗ ਜਾਂ ਆਕਾਰ ਦੱਸੋ; ਖ਼ਾਸ ਸਾਹ ਲੈਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਅਭਿਆਸ ਛੋਟਾ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਦਾ",
+            "body": [
+              "ਕਹਿ ਸਕਦੇ ਹੋ ਹੁਣ ਕਿੱਥੇ ਹੋ ਅਤੇ ਕਮਰੇ ਵਿੱਚ ਆਮ ਚੀਜ਼ ਵੇਖ ਸਕਦੇ ਹੋ। ਧਿਆਨ ਬਦਲੋ, ਹਿਲੋ, ਭਰੋਸੇਯੋਗ ਮਨੁੱਖ ਨਾਲ ਬੋਲੋ ਜਾਂ ਰੁਕੋ। VA ਦੱਸਦਾ ਹੈ ਕਿ ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ grounding ਜਾਂ relaxation ਤਕਲੀਫ਼ ਵਧਾ ਸਕਦੇ ਹਨ। ਲਾਭ ਨਾ ਹੋਣਾ ਅਭਿਆਸ ਬਾਰੇ ਜਾਣਕਾਰੀ ਹੈ, ਜਤਨ ਦੀ ਅਸਫਲਤਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Understand its limited purpose",
+            "body": [
+              "Read VA’s coping and grounding explanations. Ask whether the goal is immediate orientation, broader symptom treatment or processing a memory. These are different tasks. Grounding can be a support strategy while a clinician addresses persistent symptoms; it should not become an app-led attempt to resolve trauma."
+            ]
+          },
+          {
+            "heading": "Compare support with pressure",
+            "body": [
+              "Imagine helping a fictional friend. One response offers a simple option and accepts no; another insists that the friend close their eyes and continue until calm. Which preserves choice? How could you ask what is helpful without interpreting their reactions or touching them without consent?"
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇਸ ਦਾ ਸੀਮਿਤ ਮਕਸਦ",
+            "body": [
+              "VA ਦੀ coping ਅਤੇ grounding ਵਿਆਖਿਆ ਪੜ੍ਹੋ। ਪੁੱਛੋ ਟੀਚਾ ਹੁਣ ਨਾਲ ਜੁੜਨਾ ਹੈ, ਵੱਡਾ ਲੱਛਣ-ਇਲਾਜ ਜਾਂ ਯਾਦ ਉੱਤੇ ਕੰਮ? ਇਹ ਵੱਖ ਕੰਮ ਹਨ। ਮਾਹਿਰ ਲਗਾਤਾਰ ਲੱਛਣ ਵੇਖੇ ਤਾਂ grounding ਸਹਾਇਕ ਢੰਗ ਹੋ ਸਕਦਾ ਹੈ; ਇਸ ਨੂੰ ਐਪ ਰਾਹੀਂ ਸਦਮਾ ਸੁਲਝਾਉਣ ਦਾ ਜਤਨ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਇਤਾ ਅਤੇ ਦਬਾਅ ਦੀ ਤੁਲਨਾ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਦੋਸਤ ਲਈ ਇੱਕ ਜਵਾਬ ਛੋਟੀ ਚੋਣ ਦਿੰਦਾ ਅਤੇ ਨਾਂਹ ਮੰਨਦਾ ਹੈ; ਦੂਜਾ ਅੱਖਾਂ ਬੰਦ ਕਰਕੇ ਸ਼ਾਂਤ ਹੋਣ ਤੱਕ ਜਾਰੀ ਰਹਿਣ ਲਈ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਕਿਹੜਾ ਚੋਣ ਰੱਖਦਾ ਹੈ? ਬਿਨਾਂ ਅਰਥ ਕੱਢੇ ਜਾਂ ਬਿਨਾਂ ਸਹਿਮਤੀ ਛੂਹੇ ਕਿਵੇਂ ਪੁੱਛ ਸਕਦੇ ਹੋ ਕਿ ਕੀ ਮਦਦਗਾਰ ਹੈ?"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: An unexpected noise leaves Jo unsettled. In a safe room, Jo looks at a blue folder and names the current location. The exercise feels unhelpful, so Jo stops and chooses to speak with a trusted person instead.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਅਚਾਨਕ ਆਵਾਜ਼ ਨਾਲ ਜੋ ਘਬਰਾ ਜਾਂਦਾ ਹੈ। ਸੁਰੱਖਿਅਤ ਕਮਰੇ ਵਿੱਚ ਨੀਲਾ ਫੋਲਡਰ ਵੇਖ ਕੇ ਮੌਜੂਦਾ ਥਾਂ ਦੱਸਦਾ ਹੈ। ਅਭਿਆਸ ਮਦਦਗਾਰ ਨਹੀਂ ਲੱਗਦਾ ਤਾਂ ਰੋਕ ਕੇ ਭਰੋਸੇਯੋਗ ਮਨੁੱਖ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "If you choose, notice one neutral object around you; stop whenever you wish.",
+          "What would tell you that a different form of support is needed?"
+        ],
+        "pa": [
+          "ਮਨ ਹੋਵੇ ਤਾਂ ਆਲੇ-ਦੁਆਲੇ ਇੱਕ ਆਮ ਚੀਜ਼ ਵੇਖੋ; ਜਦੋਂ ਚਾਹੋ ਰੁਕੋ।",
+          "ਕਿਹੜੀ ਗੱਲ ਦੱਸੇਗੀ ਕਿ ਹੋਰ ਕਿਸਮ ਦੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?"
+        ]
+      },
+      "limits": {
+        "en": "Optional coping education only. Stop if distress increases. Persistent disorientation or concerning new symptoms require appropriate medical help.",
+        "pa": "ਆਪਣੀ ਮਰਜ਼ੀ ਵਾਲੀ ਸਹਾਇਕ ਸਿੱਖਿਆ। ਤਕਲੀਫ਼ ਵਧੇ ਤਾਂ ਰੁਕੋ। ਲਗਾਤਾਰ ਦਿਸ਼ਾ ਭੁੱਲਣਾ ਜਾਂ ਚਿੰਤਾਜਨਕ ਨਵੇਂ ਲੱਛਣਾਂ ਲਈ ਢੁੱਕਵੀਂ ਡਾਕਟਰੀ ਮਦਦ ਲਵੋ।"
+      },
+      "sources": [
+        "r-va-grounding",
+        "r-va-coping"
+      ],
+      "related": [
+        "understanding-trauma",
+        "body-and-memory",
+        "trauma-treatment"
+      ]
+    },
+    {
+      "id": "trauma-relationships",
+      "section": "trauma",
+      "title": {
+        "en": "Trauma, trust and relationships",
+        "pa": "ਸਦਮਾ, ਭਰੋਸਾ ਅਤੇ ਰਿਸ਼ਤੇ"
+      },
+      "summary": {
+        "en": "Hold understanding, consent and accountability together when trauma affects connection.",
+        "pa": "ਸਦਮਾ ਜੁੜਾਅ ਉੱਤੇ ਅਸਰ ਕਰੇ ਤਾਂ ਸਮਝ, ਸਹਿਮਤੀ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਇਕੱਠੇ ਰੱਖੋ।"
+      },
+      "tags": [
+        "trauma",
+        "relationships",
+        "trust",
+        "boundaries"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Trauma-related symptoms can affect closeness, communication and trust; relationships can also influence recovery. A person may withdraw, feel on guard or struggle to explain what is happening. These are possible patterns, not a way to diagnose a partner. Understanding distress does not remove anyone’s right to safety and boundaries."
+        ],
+        "pa": [
+          "ਸਦਮੇ ਨਾਲ ਜੁੜੇ ਲੱਛਣ ਨੇੜਤਾ, ਗੱਲਬਾਤ ਅਤੇ ਭਰੋਸੇ ਉੱਤੇ ਅਸਰ ਕਰ ਸਕਦੇ ਹਨ; ਰਿਸ਼ਤੇ ਵੀ ਸੁਧਾਰ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ। ਮਨੁੱਖ ਪਿੱਛੇ ਹਟ ਸਕਦਾ, ਚੌਕਸ ਰਹਿ ਸਕਦਾ ਜਾਂ ਆਪਣੀ ਗੱਲ ਸਮਝਾਉਣ ਵਿੱਚ ਔਖਿਆਈ ਮਹਿਸੂਸ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਸੰਭਵ ਰੁਝਾਨ ਹਨ, ਸਾਥੀ ਦੀ ਤਸ਼ਖੀਸ ਦਾ ਢੰਗ ਨਹੀਂ। ਤਕਲੀਫ਼ ਸਮਝਣ ਨਾਲ ਸੁਰੱਖਿਆ ਅਤੇ ਹੱਦਾਂ ਦਾ ਹੱਕ ਨਹੀਂ ਮਿਟਦਾ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Ask about needs without demanding a story",
+            "body": [
+              "For an original supportive approach, ask whether the person wants company, practical help or space. They can discuss a present need without narrating trauma. Do not decide what their silence means. Predictable agreements, such as when to return to a paused conversation, can make expectations clearer without promising that trust will immediately follow."
+            ]
+          },
+          {
+            "heading": "Care and accountability can coexist",
+            "body": [
+              "A history of trauma can help explain a reaction without excusing intimidation or harm. A support person can be compassionate and still end an unsafe exchange. Family involvement in treatment should reflect consent, safety and clinical judgment; the app should not presume that joint discussion is appropriate in a coercive relationship."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਹਾਣੀ ਮੰਗੇ ਬਿਨਾਂ ਲੋੜ ਪੁੱਛੋ",
+            "body": [
+              "ਸਹਾਇਕ ਢੰਗ ਵਿੱਚ ਪੁੱਛੋ ਸਾਥ, ਕੰਮ ਦੀ ਮਦਦ ਜਾਂ ਥਾਂ ਚਾਹੀਦੀ ਹੈ? ਮਨੁੱਖ ਸਦਮਾ ਸੁਣਾਏ ਬਿਨਾਂ ਮੌਜੂਦਾ ਲੋੜ ਦੱਸ ਸਕਦਾ ਹੈ। ਉਸ ਦੀ ਚੁੱਪ ਦਾ ਅਰਥ ਆਪਣੇ ਆਪ ਨਾ ਤੈਅ ਕਰੋ। ਰੁਕੀ ਗੱਲਬਾਤ ਵੱਲ ਕਦੋਂ ਮੁੜਨਾ ਹੈ ਵਰਗੇ ਸਾਫ਼ ਸਮਝੌਤੇ ਉਮੀਦਾਂ ਸਪਸ਼ਟ ਕਰ ਸਕਦੇ ਹਨ, ਤੁਰੰਤ ਭਰੋਸੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਪਰਵਾਹ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਇਕੱਠੇ",
+            "body": [
+              "ਸਦਮੇ ਦਾ ਇਤਿਹਾਸ ਜਵਾਬ ਸਮਝਾ ਸਕਦਾ ਹੈ, ਧਮਕੀ ਜਾਂ ਨੁਕਸਾਨ ਠੀਕ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਸਹਾਇਕ ਦਇਆ ਰੱਖ ਕੇ ਵੀ ਅਸੁਰੱਖਿਅਤ ਗੱਲਬਾਤ ਰੋਕ ਸਕਦਾ ਹੈ। ਇਲਾਜ ਵਿੱਚ ਪਰਿਵਾਰ ਜੋੜਨਾ ਸਹਿਮਤੀ, ਸੁਰੱਖਿਆ ਅਤੇ ਮਾਹਿਰ ਦੀ ਸਮਝ ਨਾਲ ਹੋਵੇ; ਜ਼ਬਰਦਸਤੀ ਵਾਲੇ ਰਿਸ਼ਤੇ ਵਿੱਚ ਇਕੱਠੀ ਗੱਲ ਨੂੰ ਐਪ ਆਪਣੇ ਆਪ ਠੀਕ ਨਾ ਮੰਨੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read relationship evidence with its limits",
+            "body": [
+              "Read the VA family overview. It notes that much research concerns male heterosexual Veterans and their partners, so generalization requires care. Ask which observations are supported and where a family’s cultural setting, roles or preferences may differ. Do not turn group findings into predictions about a particular couple."
+            ]
+          },
+          {
+            "heading": "Practice a clear, respectful request",
+            "body": [
+              "In a fictional disagreement, write a statement that names an observation, a present need and a boundary. Avoid diagnosing motives or asking one person to absorb all the discomfort. Consider how a trusted professional could help when patterns persist or when either person feels unsafe."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਰਿਸ਼ਤਿਆਂ ਦੇ ਸਬੂਤ ਅਤੇ ਹੱਦਾਂ",
+            "body": [
+              "VA ਦਾ ਪਰਿਵਾਰ ਵਾਲਾ ਸਾਰ ਪੜ੍ਹੋ। ਉਹ ਦੱਸਦਾ ਹੈ ਕਿ ਕਾਫ਼ੀ ਖੋਜ ਮਰਦ, ਵਿਰੁੱਧ-ਲਿੰਗੀ ਸੰਬੰਧਾਂ ਵਾਲੇ Veterans ਅਤੇ ਉਹਨਾਂ ਦੇ ਸਾਥੀਆਂ ਬਾਰੇ ਹੈ; ਇਸ ਲਈ ਸਭ ਉੱਤੇ ਲਾਗੂ ਕਰਨ ਵਿੱਚ ਸਾਵਧਾਨੀ ਚਾਹੀਦੀ ਹੈ। ਕਿਹੜੀ ਗੱਲ ਦਾ ਸਬੂਤ ਹੈ ਅਤੇ ਕਿੱਥੇ ਪਰਿਵਾਰ ਦਾ ਸੱਭਿਆਚਾਰ, ਭੂਮਿਕਾ ਜਾਂ ਪਸੰਦ ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ? ਗਰੁੱਪ ਦੇ ਨਤੀਜੇ ਕਿਸੇ ਖ਼ਾਸ ਜੋੜੇ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਾ ਬਣਾਓ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਫ਼ ਅਤੇ ਇੱਜ਼ਤ ਵਾਲੀ ਬੇਨਤੀ",
+            "body": [
+              "ਕਾਲਪਨਿਕ ਤਕਰਾਰ ਵਿੱਚ ਵੇਖੀ ਗੱਲ, ਹੁਣ ਦੀ ਲੋੜ ਅਤੇ ਹੱਦ ਦੱਸਣ ਵਾਲਾ ਵਾਕ ਬਣਾਓ। ਮਨਸੂਬਿਆਂ ਦੀ ਤਸ਼ਖੀਸ ਜਾਂ ਸਾਰੀ ਬੇਚੈਨੀ ਇੱਕ ਨੂੰ ਸਹਿਣ ਲਈ ਨਾ ਕਹੋ। ਰੁਝਾਨ ਜਾਰੀ ਹੋਣ ਜਾਂ ਕਿਸੇ ਨੂੰ ਖ਼ਤਰਾ ਮਹਿਸੂਸ ਹੋਣ ਵੇਲੇ ਭਰੋਸੇਯੋਗ ਮਾਹਿਰ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ, ਸੋਚੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "Made-up example: After a tense exchange, one partner asks for a pause and suggests returning at an agreed time. The other accepts the pause while stating that shouting is not acceptable. Neither person needs to diagnose the other to make this agreement.",
+        "pa": "ਬਣਾਈ ਹੋਈ ਮਿਸਾਲ: ਤਣਾਅ ਵਾਲੀ ਗੱਲ ਤੋਂ ਬਾਅਦ ਇੱਕ ਸਾਥੀ ਠਹਿਰਾਅ ਮੰਗ ਕੇ ਤੈਅ ਸਮੇਂ ਮੁੜ ਗੱਲ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਦੂਜਾ ਠਹਿਰਾਅ ਮੰਨਦਾ ਅਤੇ ਕਹਿੰਦਾ ਹੈ ਕਿ ਚੀਕਣਾ ਠੀਕ ਨਹੀਂ। ਇਸ ਸਮਝੌਤੇ ਲਈ ਇੱਕ-ਦੂਜੇ ਦੀ ਤਸ਼ਖੀਸ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "What could a supportive question sound like without demanding disclosure?",
+          "What boundary would protect both dignity and safety in an invented example?"
+        ],
+        "pa": [
+          "ਵੇਰਵੇ ਦੱਸਣ ਦੀ ਮੰਗ ਤੋਂ ਬਿਨਾਂ ਸਹਾਇਕ ਸਵਾਲ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇ?",
+          "ਬਣਾਈ ਮਿਸਾਲ ਵਿੱਚ ਕਿਹੜੀ ਹੱਦ ਇੱਜ਼ਤ ਅਤੇ ਸੁਰੱਖਿਆ ਦੋਵੇਂ ਬਚਾਏਗੀ?"
+        ]
+      },
+      "limits": {
+        "en": "Relationship education is not couples therapy, an abuse assessment or a recommendation to reconcile. Ongoing danger takes priority over repair exercises.",
+        "pa": "ਰਿਸ਼ਤਿਆਂ ਦੀ ਸਿੱਖਿਆ ਜੋੜਿਆਂ ਦੀ ਥੈਰੇਪੀ, ਜ਼ੁਲਮ ਦੀ ਜਾਂਚ ਜਾਂ ਮੁੜ ਮਿਲਣ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਨਹੀਂ। ਮੌਜੂਦਾ ਖ਼ਤਰੇ ਨੂੰ ਭਰਪਾਈ ਦੇ ਅਭਿਆਸ ਤੋਂ ਪਹਿਲ ਦਿਓ।"
+      },
+      "sources": [
+        "r-va-family",
+        "r-nimh-ptsd"
+      ],
+      "related": [
+        "theme-attachment",
+        "theme-boundaries-repair",
+        "aa-09"
+      ]
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 {
-  "buildId": "qa7-2a0304b",
-  "preparedAtUtc": "2026-11-28T23:37:32.110219+00:00",
+  "buildId": "qa8-dce65a9",
+  "preparedAtUtc": "2026-11-29T00:25:36.965724+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
-  "integrationCheckoutHead": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
+  "sourceCommit": "dce65a9d8dc36f4e46ce1d69e43caadaa7048656",
+  "integrationCheckoutHead": "dce65a9d8dc36f4e46ce1d69e43caadaa7048656",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
+    "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
+    "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
     "PR76_source_learning_and_psychology": "cfded3e2186c1f6e325d135f1fa62da1f03d34bb",
     "PR78_listen_along_B1_L6_repairs": "dee066bf1e89bc3f0e0f88a52ceaae3c11b5dcfb",
@@ -13,15 +15,17 @@
     "PR83_Farid_1_to_64_reader": "27ac7565f8308d1f34d866bbc86c141b08eceee5"
   },
   "componentHeadsAreAncestors": {
+    "PR85_quiet_preview_home": true,
+    "PR86_visible_collections_shared_appearance": true,
     "PR75_collections_PIN_and_integrated_library": true,
     "PR76_source_learning_and_psychology": true,
     "PR78_listen_along_B1_L6_repairs": true,
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "511ef920cc8a31ab5c28baf171431dc11739bbb7",
-  "cacheVersion": "iphone-qa7-2a0304b-20261128-233732",
-  "sourceRuntimeDigest": "009cc3214280f436319c7a4ecdb2629d920ea920d1bd8128e156325606cf3d61",
+  "previousQaCommit": "2b487acee138b6e19634dac7f3924f58f67fc4ec",
+  "cacheVersion": "iphone-qa8-dce65a9-20261129-002536",
+  "sourceRuntimeDigest": "6b2e113bf4609b4151d7c7cdd7e217fdf4ce23f2e332a943dfcc18df4d2c2115",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
   "phoneGuide": "start.html",
   "previousGuideAlias": "preview.html",
@@ -43,6 +47,14 @@
   ],
   "meditationAndBreathingIncluded": true,
   "gurmatBreathStudyIncluded": true,
+  "psychologyRoomIncluded": true,
+  "psychologyNewLessons": 61,
+  "psychologyLanguages": [
+    "en",
+    "pa"
+  ],
+  "psychologyHtmlPages": 144,
+  "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
   "listenAlongIncluded": true,
   "youtubeProviderKeyConfigured": false,
   "dailyDatedReaderIncluded": true,
@@ -54,5 +66,5 @@
   "physicalIphoneAcceptance": "NOT_RECORDED",
   "physicalIpadAcceptance": "NOT_RECORDED",
   "familySiteRelease": false,
-  "previewAuthorization": "Founder requested visible Gurbani collection entrances and supplied the shared appearance/latest verified Hukamnama review for the existing phone/iPad preview, 28 November 2026."
+  "previewAuthorization": "Founder requested the complete Psychology Room, preserving the current visible collection entrances, shared appearance and latest verified Hukamnama in the isolated phone/iPad preview, 28 November 2026."
 }

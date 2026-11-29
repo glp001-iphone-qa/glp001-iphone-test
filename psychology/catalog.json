@@ -1,0 +1,999 @@
+{
+  "schema": "glp.psychology.catalog.v1",
+  "buildDate": "2026-11-28",
+  "editorialStatus": "AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING",
+  "languages": [
+    "en",
+    "pa"
+  ],
+  "lessonCount": 61,
+  "sourceCount": 124,
+  "pages": [
+    "psychology/aa-01-pa.html",
+    "psychology/aa-01.html",
+    "psychology/aa-02-pa.html",
+    "psychology/aa-02.html",
+    "psychology/aa-03-pa.html",
+    "psychology/aa-03.html",
+    "psychology/aa-04-pa.html",
+    "psychology/aa-04.html",
+    "psychology/aa-05-pa.html",
+    "psychology/aa-05.html",
+    "psychology/aa-06-pa.html",
+    "psychology/aa-06.html",
+    "psychology/aa-07-pa.html",
+    "psychology/aa-07.html",
+    "psychology/aa-08-pa.html",
+    "psychology/aa-08.html",
+    "psychology/aa-09-pa.html",
+    "psychology/aa-09.html",
+    "psychology/aa-10-pa.html",
+    "psychology/aa-10.html",
+    "psychology/aa-11-pa.html",
+    "psychology/aa-11.html",
+    "psychology/aa-12-pa.html",
+    "psychology/aa-12.html",
+    "psychology/aa-overview-pa.html",
+    "psychology/aa-overview.html",
+    "psychology/about-pa.html",
+    "psychology/about.html",
+    "psychology/assessment-and-diagnosis-pa.html",
+    "psychology/assessment-and-diagnosis.html",
+    "psychology/author-brene-brown-pa.html",
+    "psychology/author-brene-brown.html",
+    "psychology/author-carl-jung-pa.html",
+    "psychology/author-carl-jung.html",
+    "psychology/author-judith-herman-pa.html",
+    "psychology/author-judith-herman.html",
+    "psychology/author-kristin-neff-pa.html",
+    "psychology/author-kristin-neff.html",
+    "psychology/author-marsha-linehan-pa.html",
+    "psychology/author-marsha-linehan.html",
+    "psychology/author-viktor-frankl-pa.html",
+    "psychology/author-viktor-frankl.html",
+    "psychology/body-and-memory-pa.html",
+    "psychology/body-and-memory.html",
+    "psychology/book-body-keeps-score-pa.html",
+    "psychology/book-body-keeps-score.html",
+    "psychology/book-mind-over-mood-pa.html",
+    "psychology/book-mind-over-mood.html",
+    "psychology/book-motivational-interviewing-pa.html",
+    "psychology/book-motivational-interviewing.html",
+    "psychology/clinical-psychology-pa.html",
+    "psychology/clinical-psychology.html",
+    "psychology/clinical-recovery-care-pa.html",
+    "psychology/clinical-recovery-care.html",
+    "psychology/ego-defenses-pa.html",
+    "psychology/ego-defenses.html",
+    "psychology/emotions-regulation-pa.html",
+    "psychology/emotions-regulation.html",
+    "psychology/glossary-pa.html",
+    "psychology/glossary.html",
+    "psychology/index-pa.html",
+    "psychology/index.html",
+    "psychology/meetings-sponsorship-pa.html",
+    "psychology/meetings-sponsorship.html",
+    "psychology/mental-health-atlas-pa.html",
+    "psychology/mental-health-atlas.html",
+    "psychology/pd-antisocial-pa.html",
+    "psychology/pd-antisocial.html",
+    "psychology/pd-avoidant-pa.html",
+    "psychology/pd-avoidant.html",
+    "psychology/pd-borderline-pa.html",
+    "psychology/pd-borderline.html",
+    "psychology/pd-dependent-pa.html",
+    "psychology/pd-dependent.html",
+    "psychology/pd-histrionic-pa.html",
+    "psychology/pd-histrionic.html",
+    "psychology/pd-narcissistic-pa.html",
+    "psychology/pd-narcissistic.html",
+    "psychology/pd-ocpd-pa.html",
+    "psychology/pd-ocpd.html",
+    "psychology/pd-paranoid-pa.html",
+    "psychology/pd-paranoid.html",
+    "psychology/pd-schizoid-pa.html",
+    "psychology/pd-schizoid.html",
+    "psychology/pd-schizotypal-pa.html",
+    "psychology/pd-schizotypal.html",
+    "psychology/personality-foundations-pa.html",
+    "psychology/personality-foundations.html",
+    "psychology/practice-pa.html",
+    "psychology/practice.html",
+    "psychology/returning-to-support-pa.html",
+    "psychology/returning-to-support.html",
+    "psychology/safety-grounding-pa.html",
+    "psychology/safety-grounding.html",
+    "psychology/section-books-pa.html",
+    "psychology/section-books.html",
+    "psychology/section-mind-pa.html",
+    "psychology/section-mind.html",
+    "psychology/section-personality-pa.html",
+    "psychology/section-personality.html",
+    "psychology/section-recovery-pa.html",
+    "psychology/section-recovery.html",
+    "psychology/section-themes-pa.html",
+    "psychology/section-themes.html",
+    "psychology/section-trauma-pa.html",
+    "psychology/section-trauma.html",
+    "psychology/sources-pa.html",
+    "psychology/sources.html",
+    "psychology/theme-acceptance-help-pa.html",
+    "psychology/theme-acceptance-help.html",
+    "psychology/theme-anger-resentment-pa.html",
+    "psychology/theme-anger-resentment.html",
+    "psychology/theme-attachment-pa.html",
+    "psychology/theme-attachment.html",
+    "psychology/theme-boundaries-repair-pa.html",
+    "psychology/theme-boundaries-repair.html",
+    "psychology/theme-craving-control-pa.html",
+    "psychology/theme-craving-control.html",
+    "psychology/theme-defensiveness-pa.html",
+    "psychology/theme-defensiveness.html",
+    "psychology/theme-fear-avoidance-pa.html",
+    "psychology/theme-fear-avoidance.html",
+    "psychology/theme-loneliness-grief-pa.html",
+    "psychology/theme-loneliness-grief.html",
+    "psychology/theme-meaning-service-pa.html",
+    "psychology/theme-meaning-service.html",
+    "psychology/theme-perfectionism-pa.html",
+    "psychology/theme-perfectionism.html",
+    "psychology/theme-self-compassion-pa.html",
+    "psychology/theme-self-compassion.html",
+    "psychology/theme-shame-guilt-pa.html",
+    "psychology/theme-shame-guilt.html",
+    "psychology/therapy-approaches-pa.html",
+    "psychology/therapy-approaches.html",
+    "psychology/thoughts-learning-habits-pa.html",
+    "psychology/thoughts-learning-habits.html",
+    "psychology/traditions-anonymity-pa.html",
+    "psychology/traditions-anonymity.html",
+    "psychology/trauma-relationships-pa.html",
+    "psychology/trauma-relationships.html",
+    "psychology/trauma-treatment-pa.html",
+    "psychology/trauma-treatment.html",
+    "psychology/understanding-trauma-pa.html",
+    "psychology/understanding-trauma.html"
+  ],
+  "lessons": [
+    {
+      "id": "aa-overview",
+      "section": "recovery",
+      "title": {
+        "en": "AA and the recovery pathway",
+        "pa": "AA ਅਤੇ ਮੁੜ ਸੰਭਲਣ ਦਾ ਰਾਹ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-about",
+        "r-aa-info",
+        "r-cochrane-aa"
+      ]
+    },
+    {
+      "id": "aa-01",
+      "section": "recovery",
+      "title": {
+        "en": "Step 1: Seeing the pattern honestly",
+        "pa": "ਕਦਮ 1: ਆਪਣੇ ਰੁਝਾਨ ਨੂੰ ਇਮਾਨਦਾਰੀ ਨਾਲ ਵੇਖਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-01",
+        "r-niaaa-treatment"
+      ]
+    },
+    {
+      "id": "aa-02",
+      "section": "recovery",
+      "title": {
+        "en": "Step 2: Making room for hope and help",
+        "pa": "ਕਦਮ 2: ਆਸ ਅਤੇ ਮਦਦ ਲਈ ਥਾਂ ਬਣਾਉਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-02",
+        "r-aa-steps",
+        "r-aa-belief"
+      ]
+    },
+    {
+      "id": "aa-03",
+      "section": "recovery",
+      "title": {
+        "en": "Step 3: Turning willingness into a decision",
+        "pa": "ਕਦਮ 3: ਤਿਆਰੀ ਨੂੰ ਫ਼ੈਸਲੇ ਵਿੱਚ ਬਦਲਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-03"
+      ]
+    },
+    {
+      "id": "aa-04",
+      "section": "recovery",
+      "title": {
+        "en": "Step 4: Looking at patterns with accuracy",
+        "pa": "ਕਦਮ 4: ਆਪਣੇ ਰੁਝਾਨ ਸਹੀ ਢੰਗ ਨਾਲ ਵੇਖਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-04"
+      ]
+    },
+    {
+      "id": "aa-05",
+      "section": "recovery",
+      "title": {
+        "en": "Step 5: Honest sharing with a trusted person",
+        "pa": "ਕਦਮ 5: ਭਰੋਸੇਯੋਗ ਮਨੁੱਖ ਨਾਲ ਸੱਚੀ ਗੱਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-05",
+        "r-aa-sponsor",
+        "r-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-06",
+      "section": "recovery",
+      "title": {
+        "en": "Step 6: Becoming willing to change a pattern",
+        "pa": "ਕਦਮ 6: ਰੁਝਾਨ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-06"
+      ]
+    },
+    {
+      "id": "aa-07",
+      "section": "recovery",
+      "title": {
+        "en": "Step 7: Humility with dignity",
+        "pa": "ਕਦਮ 7: ਇੱਜ਼ਤ ਨਾਲ ਨਿਮਰਤਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-07",
+        "r-aa-medicine"
+      ]
+    },
+    {
+      "id": "aa-08",
+      "section": "recovery",
+      "title": {
+        "en": "Step 8: Preparing for responsible repair",
+        "pa": "ਕਦਮ 8: ਜ਼ਿੰਮੇਵਾਰ ਭਰਪਾਈ ਦੀ ਤਿਆਰੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-08"
+      ]
+    },
+    {
+      "id": "aa-09",
+      "section": "recovery",
+      "title": {
+        "en": "Step 9: Making amends without causing new harm",
+        "pa": "ਕਦਮ 9: ਨਵਾਂ ਨੁਕਸਾਨ ਕੀਤੇ ਬਿਨਾਂ ਭਰਪਾਈ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-09",
+        "r-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-10",
+      "section": "recovery",
+      "title": {
+        "en": "Step 10: Review, correct and continue",
+        "pa": "ਕਦਮ 10: ਵੇਖੋ, ਸੁਧਾਰੋ ਅਤੇ ਅੱਗੇ ਚੱਲੋ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-10"
+      ]
+    },
+    {
+      "id": "aa-11",
+      "section": "recovery",
+      "title": {
+        "en": "Step 11: Prayer, meditation and reflection",
+        "pa": "ਕਦਮ 11: ਪ੍ਰਾਰਥਨਾ, ਧਿਆਨ ਅਤੇ ਚਿੰਤਨ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-11",
+        "r-va-coping"
+      ]
+    },
+    {
+      "id": "aa-12",
+      "section": "recovery",
+      "title": {
+        "en": "Step 12: Service and living the principles",
+        "pa": "ਕਦਮ 12: ਸੇਵਾ ਅਤੇ ਅਸੂਲਾਂ ਨਾਲ ਜੀਉਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-12",
+        "r-aa-medicine"
+      ]
+    },
+    {
+      "id": "meetings-sponsorship",
+      "section": "recovery",
+      "title": {
+        "en": "Meetings, sponsorship and choosing support",
+        "pa": "ਮੀਟਿੰਗਾਂ, ਸਪਾਂਸਰਸ਼ਿਪ ਅਤੇ ਸਹਾਇਤਾ ਦੀ ਚੋਣ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-info",
+        "r-aa-sponsor",
+        "r-aa-medicine"
+      ]
+    },
+    {
+      "id": "traditions-anonymity",
+      "section": "recovery",
+      "title": {
+        "en": "Traditions, anonymity and shared responsibility",
+        "pa": "ਪਰੰਪਰਾਵਾਂ, ਅਣਪਛਾਤਾਪਣ ਅਤੇ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "r-aa-traditions",
+        "r-aa-anonymity",
+        "r-aa-safety",
+        "r-aa-rights"
+      ]
+    },
+    {
+      "id": "returning-to-support",
+      "section": "recovery",
+      "title": {
+        "en": "Returning to support after drinking again",
+        "pa": "ਮੁੜ ਪੀਣ ਤੋਂ ਬਾਅਦ ਸਹਾਇਤਾ ਵੱਲ ਵਾਪਸੀ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-niaaa-return",
+        "r-niaaa-treatment"
+      ]
+    },
+    {
+      "id": "clinical-recovery-care",
+      "section": "recovery",
+      "title": {
+        "en": "Clinical care alongside recovery support",
+        "pa": "ਰਿਕਵਰੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ ਡਾਕਟਰੀ ਦੇਖਭਾਲ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-niaaa-options",
+        "r-niaaa-treatment",
+        "r-niaaa-support"
+      ]
+    },
+    {
+      "id": "clinical-psychology",
+      "section": "mind",
+      "title": {
+        "en": "How clinical psychology works",
+        "pa": "ਕਲੀਨਿਕਲ ਮਨੋਵਿਗਿਆਨ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-apa-ebpp",
+        "c-nimh-therapy"
+      ]
+    },
+    {
+      "id": "assessment-and-diagnosis",
+      "section": "mind",
+      "title": {
+        "en": "Assessment, diagnosis and formulation",
+        "pa": "ਮੁਲਾਂਕਣ, ਨਿਦਾਨ ਅਤੇ ਵਿਅਕਤੀਗਤ ਸਮਝ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-apa-bpd-guideline",
+        "c-nimh-adhd",
+        "c-nimh-bipolar"
+      ]
+    },
+    {
+      "id": "thoughts-learning-habits",
+      "section": "mind",
+      "title": {
+        "en": "Thoughts, learning and habits",
+        "pa": "ਵਿਚਾਰ, ਸਿੱਖਣਾ ਅਤੇ ਆਦਤਾਂ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-nih-habits",
+        "c-nimh-therapy",
+        "c-niaaa-care"
+      ]
+    },
+    {
+      "id": "emotions-regulation",
+      "section": "mind",
+      "title": {
+        "en": "Understanding and regulating emotions",
+        "pa": "ਭਾਵਨਾਵਾਂ ਨੂੰ ਸਮਝਣਾ ਅਤੇ ਸੰਭਾਲਣਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-nimh-selfcare",
+        "c-nimh-bpd"
+      ]
+    },
+    {
+      "id": "ego-defenses",
+      "section": "mind",
+      "title": {
+        "en": "Ego, defenses and coping",
+        "pa": "ਈਗੋ, ਮਨ ਦੇ ਬਚਾਅ ਦੇ ਢੰਗ ਅਤੇ ਸਿੱਝਣਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-apa-ego",
+        "c-apa-defenses",
+        "c-apa-rationalization",
+        "c-apa-intellectualization",
+        "c-apa-projection",
+        "c-apa-reaction-formation",
+        "c-apa-repression",
+        "c-apa-splitting",
+        "c-apa-sublimation"
+      ]
+    },
+    {
+      "id": "therapy-approaches",
+      "section": "mind",
+      "title": {
+        "en": "A map of therapy approaches",
+        "pa": "ਥੈਰਪੀ ਦੇ ਵੱਖ ਢੰਗਾਂ ਦਾ ਨਕਸ਼ਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-nimh-therapy",
+        "c-nice-depression",
+        "c-nimh-ocd",
+        "c-nimh-bpd",
+        "c-act",
+        "c-niaaa-care",
+        "c-apa-bpd-guideline",
+        "c-va-ptsd"
+      ]
+    },
+    {
+      "id": "mental-health-atlas",
+      "section": "mind",
+      "title": {
+        "en": "Mental health conditions: an orientation",
+        "pa": "ਮਾਨਸਿਕ ਸਿਹਤ ਦੀਆਂ ਹਾਲਤਾਂ ਨਾਲ ਜਾਣ-ਪਛਾਣ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-who-disorders",
+        "c-who-cddr",
+        "c-nimh-ocd",
+        "c-nimh-bipolar",
+        "c-niaaa-care",
+        "c-nimh-eating",
+        "c-nimh-adhd",
+        "c-nimh-autism"
+      ]
+    },
+    {
+      "id": "personality-foundations",
+      "section": "personality",
+      "title": {
+        "en": "Personality: traits, patterns and two diagnostic models",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ: ਗੁਣ, ਨਮੂਨੇ ਅਤੇ ਨਿਦਾਨ ਦੇ ਦੋ ਮਾਡਲ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-apa-personality",
+        "c-who-cddr"
+      ]
+    },
+    {
+      "id": "pd-paranoid",
+      "section": "personality",
+      "title": {
+        "en": "Paranoid personality disorder",
+        "pa": "ਪੈਰਾਨੌਇਡ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-paranoid",
+        "c-pd-paranoid"
+      ]
+    },
+    {
+      "id": "pd-schizoid",
+      "section": "personality",
+      "title": {
+        "en": "Schizoid personality disorder",
+        "pa": "ਸਕਿਜ਼ੌਇਡ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-schizoid",
+        "c-pd-schizoid"
+      ]
+    },
+    {
+      "id": "pd-schizotypal",
+      "section": "personality",
+      "title": {
+        "en": "Schizotypal personality disorder",
+        "pa": "ਸਕਿਜ਼ੋਟਾਈਪਲ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-schizotypal",
+        "c-pd-schizotypal",
+        "c-who-cddr"
+      ]
+    },
+    {
+      "id": "pd-antisocial",
+      "section": "personality",
+      "title": {
+        "en": "Antisocial personality disorder",
+        "pa": "ਐਂਟੀਸੋਸ਼ਲ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-antisocial",
+        "c-pd-antisocial",
+        "c-nice-aspd"
+      ]
+    },
+    {
+      "id": "pd-borderline",
+      "section": "personality",
+      "title": {
+        "en": "Borderline personality disorder",
+        "pa": "ਬਾਰਡਰਲਾਈਨ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-borderline",
+        "c-nimh-bpd",
+        "c-apa-bpd-update",
+        "c-nimh-bipolar"
+      ]
+    },
+    {
+      "id": "pd-histrionic",
+      "section": "personality",
+      "title": {
+        "en": "Histrionic personality disorder",
+        "pa": "ਹਿਸਟ੍ਰਿਓਨਿਕ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-histrionic",
+        "c-pd-histrionic"
+      ]
+    },
+    {
+      "id": "pd-narcissistic",
+      "section": "personality",
+      "title": {
+        "en": "Narcissistic personality disorder",
+        "pa": "ਨਾਰਸਿਸਿਸਟਿਕ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-narcissistic",
+        "c-pd-narcissistic"
+      ]
+    },
+    {
+      "id": "pd-avoidant",
+      "section": "personality",
+      "title": {
+        "en": "Avoidant personality disorder",
+        "pa": "ਅਵੌਇਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-avoidant",
+        "c-pd-avoidant"
+      ]
+    },
+    {
+      "id": "pd-dependent",
+      "section": "personality",
+      "title": {
+        "en": "Dependent personality disorder",
+        "pa": "ਡਿਪੈਂਡੈਂਟ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-dependent",
+        "c-pd-dependent"
+      ]
+    },
+    {
+      "id": "pd-ocpd",
+      "section": "personality",
+      "title": {
+        "en": "Obsessive-compulsive personality disorder",
+        "pa": "ਔਬਸੈਸਿਵ-ਕੰਪਲਸਿਵ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "c-dictionary-ocpd",
+        "c-pd-ocpd",
+        "c-nimh-ocd"
+      ]
+    },
+    {
+      "id": "understanding-trauma",
+      "section": "trauma",
+      "title": {
+        "en": "Understanding trauma and PTSD",
+        "pa": "ਸਦਮੇ ਅਤੇ PTSD ਨੂੰ ਸਮਝਣਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-who-ptsd",
+        "r-va-complex",
+        "r-nimh-ptsd"
+      ]
+    },
+    {
+      "id": "body-and-memory",
+      "section": "trauma",
+      "title": {
+        "en": "The body, reminders and memory",
+        "pa": "ਸਰੀਰ, ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਅਤੇ ਯਾਦ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-nih-trauma",
+        "r-va-triggers",
+        "r-apa-memory"
+      ]
+    },
+    {
+      "id": "trauma-treatment",
+      "section": "trauma",
+      "title": {
+        "en": "What effective trauma treatment involves",
+        "pa": "ਅਸਰਦਾਰ ਸਦਮੇ ਦਾ ਇਲਾਜ ਕੀ ਕਰਦਾ ਹੈ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-va-therapy",
+        "r-va-cpt",
+        "r-va-pe",
+        "r-va-emdr",
+        "r-nimh-ptsd"
+      ]
+    },
+    {
+      "id": "safety-grounding",
+      "section": "trauma",
+      "title": {
+        "en": "Safety and finding the present moment",
+        "pa": "ਸੁਰੱਖਿਆ ਅਤੇ ਮੌਜੂਦਾ ਪਲ ਨਾਲ ਜੁੜਨਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-va-grounding",
+        "r-va-coping"
+      ]
+    },
+    {
+      "id": "trauma-relationships",
+      "section": "trauma",
+      "title": {
+        "en": "Trauma, trust and relationships",
+        "pa": "ਸਦਮਾ, ਭਰੋਸਾ ਅਤੇ ਰਿਸ਼ਤੇ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "r-va-family",
+        "r-nimh-ptsd"
+      ]
+    },
+    {
+      "id": "book-body-keeps-score",
+      "section": "books",
+      "title": {
+        "en": "The Body Keeps the Score",
+        "pa": "The Body Keeps the Score: ਸਦਮੇ ਨੂੰ ਸਮਝਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-body",
+        "a-va-trauma",
+        "a-va-treatment",
+        "a-memory"
+      ]
+    },
+    {
+      "id": "author-brene-brown",
+      "section": "books",
+      "title": {
+        "en": "Brené Brown: shame, courage and connection",
+        "pa": "ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ: ਸ਼ਰਮ, ਹਿੰਮਤ ਅਤੇ ਜੁੜਾਵ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-brown-guide",
+        "a-brown-research",
+        "a-brown-shame"
+      ]
+    },
+    {
+      "id": "author-carl-jung",
+      "section": "books",
+      "title": {
+        "en": "Carl Jung: persona, shadow and meaning",
+        "pa": "ਕਾਰਲ ਯੁੰਗ: ਪਰਸੋਨਾ, ਛਾਇਆ ਅਤੇ ਅਰਥ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-jung-symbols",
+        "a-jung-institute",
+        "a-jung-aa",
+        "a-niaaa-care"
+      ]
+    },
+    {
+      "id": "author-judith-herman",
+      "section": "books",
+      "title": {
+        "en": "Judith Herman: safety and reconnection",
+        "pa": "ਜੂਡਿਥ ਹਰਮਨ: ਸੁਰੱਖਿਆ ਅਤੇ ਮੁੜ ਜੁੜਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-herman-book",
+        "a-herman-paper"
+      ]
+    },
+    {
+      "id": "author-viktor-frankl",
+      "section": "books",
+      "title": {
+        "en": "Viktor Frankl: meaning and chosen responsibility",
+        "pa": "ਵਿਕਟਰ ਫ੍ਰੈਂਕਲ: ਅਰਥ ਅਤੇ ਆਪਣੀ ਚੁਣੀ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-frankl"
+      ]
+    },
+    {
+      "id": "book-motivational-interviewing",
+      "section": "books",
+      "title": {
+        "en": "Motivational interviewing: talking about change",
+        "pa": "ਪ੍ਰੇਰਕ ਸੰਵਾਦ: ਤਬਦੀਲੀ ਬਾਰੇ ਗੱਲਬਾਤ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-mi"
+      ]
+    },
+    {
+      "id": "author-kristin-neff",
+      "section": "books",
+      "title": {
+        "en": "Kristin Neff: compassion with accountability",
+        "pa": "ਕ੍ਰਿਸਟਿਨ ਨੇਫ਼: ਦਇਆ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-neff-books",
+        "a-neff-definition"
+      ]
+    },
+    {
+      "id": "book-mind-over-mood",
+      "section": "books",
+      "title": {
+        "en": "Mind Over Mood: examining thoughts and actions",
+        "pa": "Mind Over Mood: ਸੋਚ ਅਤੇ ਅਮਲ ਨੂੰ ਵੇਖਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-mom",
+        "a-mom-faq",
+        "a-nimh-therapy"
+      ]
+    },
+    {
+      "id": "author-marsha-linehan",
+      "section": "books",
+      "title": {
+        "en": "Marsha Linehan: acceptance and change",
+        "pa": "ਮਾਰਸ਼ਾ ਲਿਨਹੈਨ: ਸਵੀਕਾਰਤਾ ਅਤੇ ਤਬਦੀਲੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "a-linehan-book",
+        "a-dbt-uw",
+        "a-linehan-biography"
+      ]
+    },
+    {
+      "id": "theme-defensiveness",
+      "section": "themes",
+      "title": {
+        "en": "When criticism makes me defensive",
+        "pa": "ਜਦੋਂ ਆਲੋਚਨਾ ਸੁਣ ਕੇ ਬਚਾਅ ਕਰਨ ਲੱਗ ਪੈਂਦੇ ਹਾਂ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-apa-defense",
+        "a-nimh-therapy",
+        "a-brown-guide",
+        "a-jung-institute"
+      ]
+    },
+    {
+      "id": "theme-shame-guilt",
+      "section": "themes",
+      "title": {
+        "en": "Shame, guilt and proportionate responsibility",
+        "pa": "ਸ਼ਰਮ, ਦੋਸ਼-ਭਾਵਨਾ ਅਤੇ ਢੁੱਕਵੀਂ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-apa-shame-guilt",
+        "a-brown-shame",
+        "a-aa-steps"
+      ]
+    },
+    {
+      "id": "theme-perfectionism",
+      "section": "themes",
+      "title": {
+        "en": "Perfectionism and flexible standards",
+        "pa": "ਪਰਫੈਕਸ਼ਨਿਜ਼ਮ ਅਤੇ ਲਚਕੀਲੇ ਮਿਆਰ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-cci-perfectionism",
+        "a-brown-guide",
+        "a-neff-books"
+      ]
+    },
+    {
+      "id": "theme-anger-resentment",
+      "section": "themes",
+      "title": {
+        "en": "Anger, resentment and the next response",
+        "pa": "ਗੁੱਸਾ, ਰੰਜ ਅਤੇ ਅਗਲਾ ਜਵਾਬ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-nhs-anger",
+        "a-nhs-relationships"
+      ]
+    },
+    {
+      "id": "theme-fear-avoidance",
+      "section": "themes",
+      "title": {
+        "en": "Fear, avoidance and informed choice",
+        "pa": "ਡਰ, ਟਾਲਣਾ ਅਤੇ ਸਮਝ ਕੇ ਚੋਣ ਕਰਨੀ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-nhs-fear",
+        "a-nimh-therapy"
+      ]
+    },
+    {
+      "id": "theme-attachment",
+      "section": "themes",
+      "title": {
+        "en": "Attachment, closeness and relationship patterns",
+        "pa": "ਜੁੜਾਵ, ਨੇੜਤਾ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਢੰਗ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-attachment",
+        "a-nhs-relationships"
+      ]
+    },
+    {
+      "id": "theme-boundaries-repair",
+      "section": "themes",
+      "title": {
+        "en": "Boundaries, accountability and repair",
+        "pa": "ਹੱਦਾਂ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਰਿਸ਼ਤੇ ਦਾ ਸੁਧਾਰ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-nhs-relationships",
+        "a-dbt-uw",
+        "a-aa-steps"
+      ]
+    },
+    {
+      "id": "theme-loneliness-grief",
+      "section": "themes",
+      "title": {
+        "en": "Loneliness, grief and forms of connection",
+        "pa": "ਇਕੱਲਾਪਣ, ਸੋਗ ਅਤੇ ਜੁੜਨ ਦੇ ਰਾਹ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-nhs-loneliness",
+        "a-nhs-grief"
+      ]
+    },
+    {
+      "id": "theme-craving-control",
+      "section": "themes",
+      "title": {
+        "en": "Craving, cues and supported choices",
+        "pa": "ਤਲਬ, ਸੰਕੇਤ ਅਤੇ ਸਹਾਰੇ ਨਾਲ ਚੋਣਾਂ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-niaaa-cravings",
+        "a-mi",
+        "a-niaaa-care",
+        "a-aa-steps"
+      ]
+    },
+    {
+      "id": "theme-acceptance-help",
+      "section": "themes",
+      "title": {
+        "en": "Accepting what is happening and asking for help",
+        "pa": "ਹੋ ਰਹੀ ਗੱਲ ਮੰਨਣਾ ਅਤੇ ਮਦਦ ਮੰਗਣਾ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-dbt-uw",
+        "a-nimh-visit",
+        "a-aa-steps"
+      ]
+    },
+    {
+      "id": "theme-self-compassion",
+      "section": "themes",
+      "title": {
+        "en": "Responding to the inner critic with care",
+        "pa": "ਅੰਦਰਲੀ ਆਲੋਚਨਾ ਨੂੰ ਸੰਭਾਲ ਨਾਲ ਜਵਾਬ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-neff-definition",
+        "a-nimh-therapy"
+      ]
+    },
+    {
+      "id": "theme-meaning-service",
+      "section": "themes",
+      "title": {
+        "en": "Meaning, service and sustainable contribution",
+        "pa": "ਅਰਥ, ਸੇਵਾ ਅਤੇ ਨਿਭ ਸਕਣ ਵਾਲਾ ਯੋਗਦਾਨ"
+      },
+      "kind": "original-reflection",
+      "sources": [
+        "a-frankl",
+        "a-nhs-loneliness",
+        "a-aa-service"
+      ]
+    }
+  ]
+}
