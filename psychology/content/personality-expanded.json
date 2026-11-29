@@ -1,0 +1,2329 @@
+{
+  "schema": "glp.psychology.content.v1",
+  "lane": "personality-expanded",
+  "sources": [
+    {
+      "id": "px-who-cddr",
+      "title": "World Health Organization — ICD-11 Clinical Descriptions and Diagnostic Requirements (2024)",
+      "url": "https://www.who.int/publications/i/item/9789240077263",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official publication record and personality chapter, printed pages 553–569, inspected in the WHO PDF mirrored at drugsandalcohol.ie. The WHO download timed out. Only selected diagnostic, dimensional and cultural material was consulted; criteria and tables are not reproduced."
+    },
+    {
+      "id": "px-apa-personality",
+      "title": "American Psychiatric Association — What Are Personality Disorders?",
+      "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official public overview inspected for DSM-5-TR categories, persistence, impairment, cultural context and the OCD/OCPD distinction. Some source descriptions use categorical language; this room uses respectful original explanations."
+    },
+    {
+      "id": "px-apa-ampd",
+      "title": "American Psychiatric Association — Alternative DSM-5 Model for Personality Disorders",
+      "url": "https://psychiatryonline.org/doi/10.1176/appi.focus.11.2.189",
+      "kind": "clinical-reference",
+      "checked": "2026-11-28",
+      "note": "Official indexed model excerpt inspected for self/interpersonal functioning and the four functioning domains. Direct full-text access returned 403. No diagnostic scale or criteria are reproduced."
+    },
+    {
+      "id": "px-apa-measures",
+      "title": "American Psychiatric Association — DSM-5-TR Online Assessment Measures",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/educational-resources/assessment-measures",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official page inspected for the role and limitations of clinical measures and the distinct DSM personality-trait domains. No measure, item set or scoring system is reproduced."
+    },
+    {
+      "id": "px-apa-cfi",
+      "title": "American Psychiatric Association — Cultural Formulation Interview",
+      "url": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/DSM-5-TR/APA-DSM5TR-CulturalFormulationInterview.pdf",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed interview introduction and domains inspected. The room provides original discussion prompts, not a translated or reproduced Cultural Formulation Interview."
+    },
+    {
+      "id": "px-apa-bpd-guideline",
+      "title": "American Psychiatric Association — Practice Guideline for Treatment of Patients With Borderline Personality Disorder: Executive Summary",
+      "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.24181010",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed 2024 executive-summary recommendations inspected for assessment, collaborative planning and psychotherapy. Full-text direct access returned 403. The APA guideline landing page currently lists the full publication as 2025."
+    },
+    {
+      "id": "px-apa-bpd-update",
+      "title": "American Psychiatric Association — Updated BPD Practice Guideline announcement",
+      "url": "https://www.psychiatry.org/news-room/news-releases/updated-borderline-personality-disorder-guideline",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official December 2024 announcement inspected for assessment, structured psychotherapy and the possibility of improvement. It is a guideline summary, not a substitute for the full clinical guideline."
+    },
+    {
+      "id": "px-nice-bpd",
+      "title": "NICE CG78 — Borderline personality disorder: recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg78/chapter/Recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed recommendations inspected for collaborative care, family consent, hope, psychological treatment and co-occurring conditions. Direct NICE page access was restricted; no claim of complete full-guideline review."
+    },
+    {
+      "id": "px-nice-aspd",
+      "title": "NICE CG77 — Antisocial personality disorder: recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg77/chapter/Recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed guidance inspected for treatment participation, an optimistic non-punitive stance, assessment and care for co-occurring conditions. Evidence limitations are retained; findings are not generalized to every personality presentation."
+    },
+    {
+      "id": "px-nice-care",
+      "title": "NICE CG136 — Service user experience in adult mental health: recommendations",
+      "url": "https://www.nice.org.uk/guidance/cg136/chapter/Recommendations",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official indexed recommendations inspected for understandable communication, interpreting, confidentiality, participation and collaborative care plans. NHS-specific service entitlements are not presented as universal legal rights."
+    },
+    {
+      "id": "px-nimh-bpd",
+      "title": "National Institute of Mental Health — Borderline Personality Disorder",
+      "url": "https://www.nimh.nih.gov/health/publications/borderline-personality-disorder",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Public information revised in 2025 inspected for contributing factors, diagnosis, co-occurrence, treatment, family support and the distinction from manic/hypomanic episodes. No individualized treatment guidance is inferred."
+    },
+    {
+      "id": "px-nimh-ocd",
+      "title": "National Institute of Mental Health — Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over",
+      "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official explanation of obsessions, compulsions and functional impact inspected. Diagnostic thresholds, symptom checklists and treatment exercises are not reproduced."
+    },
+    {
+      "id": "px-nimh-therapy",
+      "title": "National Institute of Mental Health — Psychotherapies",
+      "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+      "kind": "clinical-guidance",
+      "checked": "2026-11-28",
+      "note": "Official overview inspected for professional assessment, treatment choice, functioning and questions about care. It provides general guidance, not comparative efficacy for every personality disorder."
+    },
+    {
+      "id": "px-recovery-study",
+      "title": "Zanarini and colleagues — Time to attainment of recovery from borderline personality disorder and stability of recovery (2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20395399/",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "PubMed abstract of the original 10-year prospective inpatient cohort inspected. Symptom remission and social/vocational recovery were distinct outcomes. This older observational sample does not predict an individual outcome or establish treatment causation."
+    },
+    {
+      "id": "px-apa-stigma",
+      "title": "American Psychiatric Association — Stigma, Prejudice and Discrimination Against People with Mental Illness",
+      "url": "https://www.psychiatry.org/patients-families/stigma-and-discrimination",
+      "kind": "clinical-education",
+      "checked": "2026-11-28",
+      "note": "Official education page inspected for public, self and structural stigma and barriers to support. This is an educational overview, not a personality-disorder-specific trial."
+    },
+    {
+      "id": "px-mbt-anna",
+      "title": "Anna Freud — About Mentalization-Based Treatment",
+      "url": "https://www.annafreud.org/training/health-and-social-care/mentalization-based-treatments-mbt/mentalization-based-treatment-adults/about-mbt/",
+      "kind": "therapy-framework",
+      "checked": "2026-11-28",
+      "note": "Official training organization explanation inspected for mentalizing and the distinction between learning a concept and undertaking formal MBT. Promotional efficacy language is not treated as independent comparative evidence."
+    },
+    {
+      "id": "px-mbt-stance",
+      "title": "Bateman and Fonagy — Clinician stance, in Mentalization-Based Treatment for Personality Disorders",
+      "url": "https://academic.oup.com/book/1358/chapter-abstract/140345420",
+      "kind": "theoretical-reference",
+      "checked": "2026-11-28",
+      "note": "Official Oxford chapter abstract inspected for curiosity, uncertainty, multiple perspectives and clinician self-reflection. Full paid chapter was not accessed."
+    },
+    {
+      "id": "px-schema-concepts",
+      "title": "International Society of Schema Therapy — Schema Therapy Central Concepts",
+      "url": "https://www.schematherapysociety.org/Schema-Therapy",
+      "kind": "therapy-framework",
+      "checked": "2026-11-28",
+      "note": "Official model explanation inspected for schemas, needs and moment-to-moment modes. These are formulation concepts; broad developmental claims are not treated as proof of a single cause for an individual."
+    },
+    {
+      "id": "px-schema-coping",
+      "title": "International Society of Schema Therapy — Coping Styles",
+      "url": "https://www.schematherapysociety.org/Coping-Styles",
+      "kind": "therapy-framework",
+      "checked": "2026-11-28",
+      "note": "Official model explanation of surrender, avoidance and overcompensation inspected. The lesson gives original present-day illustrations and does not infer childhood events from a coping style."
+    },
+    {
+      "id": "px-schema-trial",
+      "title": "Bamelis and colleagues — Multicenter randomized trial of schema therapy for personality disorders (2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24322378/",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Original trial abstract inspected: 323 participants in Dutch services with selected personality disorders, clinician-delivered treatments and three-year assessment. Interview and self-report findings differed. No claim that book reading reproduces the intervention."
+    },
+    {
+      "id": "px-dbt-model",
+      "title": "Behavioral Tech Institute — What is DBT?",
+      "url": "https://behavioraltech.org/dialectical-behavior-therapy-dbt/",
+      "kind": "therapy-framework",
+      "checked": "2026-11-28",
+      "note": "Official developer-associated training resource inspected for standard outpatient DBT components and skills areas. Service descriptions are distinguished from independent outcome evidence."
+    },
+    {
+      "id": "px-dbt-trial",
+      "title": "Linehan and colleagues — DBT randomized clinical trial and component analysis (2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25806661/",
+      "kind": "research",
+      "checked": "2026-11-28",
+      "note": "Original trial abstract inspected for the comparison of comprehensive DBT and professionally delivered component conditions in a high-risk BPD population. It did not test an unguided app or reading a skills manual alone."
+    },
+    {
+      "id": "px-book-cognitive",
+      "title": "Guilford Press — Cognitive Therapy of Personality Disorders, Third Edition",
+      "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Personality-Disorders/Beck-Davis-Freeman/9781462525812",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher bibliography, description and table of contents inspected. Edited by Aaron T. Beck, Denise D. Davis and Arthur Freeman; paperback 2015, ISBN 9781462525812. Full 506-page book not read; endorsement language is not efficacy evidence."
+    },
+    {
+      "id": "px-book-schema",
+      "title": "Guilford Press — Schema Therapy: A Practitioner’s Guide",
+      "url": "https://www.guilford.com/books/Schema-Therapy/Young-Klosko-Weishaar/9781593853723",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher bibliography, description and listed contents inspected. Jeffrey E. Young, Janet S. Klosko and Marjorie E. Weishaar; original hardcover 2003, paperback 2006, ISBN 9781593853723. Full book not read and clinical protocols not reproduced."
+    },
+    {
+      "id": "px-book-reinventing",
+      "title": "Penguin Random House / Plume — Reinventing Your Life",
+      "url": "https://www.penguinrandomhouse.com/books/327709/reinventing-your-life-by-jeffrey-e-young/9780452272040/",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher description and bibliography inspected. Jeffrey E. Young and Janet S. Klosko, foreword Aaron T. Beck; Plume paperback 1994, ISBN 9780452272040. Full book and its questionnaires were not reviewed; promotional treatment claims are not adopted."
+    },
+    {
+      "id": "px-book-dbt",
+      "title": "Guilford Press — DBT Skills Training Manual, Revised Edition",
+      "url": "https://www.guilford.com/books/DBT-Skills-Training-Manual/Marsha-Linehan/9781462556359",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Current publisher bibliography and description inspected. Marsha M. Linehan; revised paperback 2025, ISBN 9781462556359. Publisher distinguishes this edition from the older second edition and from the separately sold handouts volume. Full manual not read."
+    },
+    {
+      "id": "px-book-mbt",
+      "title": "Oxford University Press — Mentalization-Based Treatment for Personality Disorders: A Practical Guide",
+      "url": "https://academic.oup.com/book/1358",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Official book abstract, bibliography and contents inspected. Anthony Bateman and Peter Fonagy; January 2016, print ISBN 9780199680375. Selected chapter abstract was also consulted; full paid manual was not accessed."
+    },
+    {
+      "id": "px-book-loving",
+      "title": "Guilford Press — Loving Someone with Borderline Personality Disorder",
+      "url": "https://www.guilford.com/books/Loving-Someone-with-Borderline-Personality-Disorder/Shari-Manning/9781593856076",
+      "kind": "author-perspective",
+      "checked": "2026-11-28",
+      "note": "Publisher description, bibliography and table of contents inspected. Shari Y. Manning, foreword Marsha M. Linehan; 2011 paperback, ISBN 9781593856076. Full book not read; publisher claims of treatment superiority are not adopted."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "personality-traits-severity",
+      "section": "personality",
+      "title": {
+        "en": "Personality traits and severity: two different questions",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਗੁਣ ਅਤੇ ਗੰਭੀਰਤਾ: ਦੋ ਵੱਖਰੇ ਸਵਾਲ"
+      },
+      "summary": {
+        "en": "Understand a pattern’s style without confusing it with its impact on a person’s life.",
+        "pa": "ਕਿਸੇ ਢੰਗ ਦੀ ਕਿਸਮ ਨੂੰ ਉਸ ਦੇ ਜੀਵਨ ਉੱਤੇ ਅਸਰ ਨਾਲ ਰਲਾਏ ਬਿਨਾਂ ਸਮਝੋ।"
+      },
+      "tags": [
+        "personality-traits-severity",
+        "traits",
+        "severity"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A trait describes a recurring tendency; severity describes the extent of difficulty in functioning. Someone can be cautious, emotionally sensitive or highly orderly without having a personality disorder. Clinical concern depends on the wider pattern, its persistence, flexibility and consequences. The useful question is not whether a person possesses an undesirable trait, but what repeatedly becomes difficult and what support would improve their life. A diagnostic description should organize care, never rank human worth."
+        ],
+        "pa": [
+          "ਗੁਣ ਕਿਸੇ ਵਾਰ-ਵਾਰ ਆਉਂਦੇ ਰੁਝਾਨ ਦਾ ਨਾਂ ਹੈ; ਗੰਭੀਰਤਾ ਦੱਸਦੀ ਹੈ ਕਿ ਕੰਮਕਾਜ ਵਿੱਚ ਮੁਸ਼ਕਲ ਕਿੰਨੀ ਹੈ। ਸਾਵਧਾਨ, ਭਾਵਨਾਤਮਕ ਤੌਰ ਉੱਤੇ ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਂ ਬਹੁਤ ਤਰਤੀਬਪਸੰਦ ਹੋਣਾ ਆਪਣੇ ਆਪ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਵਿਕਾਰ ਨਹੀਂ। ਕਲੀਨੀਕੀ ਚਿੰਤਾ ਪੂਰੇ ਢੰਗ, ਉਸ ਦੇ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਹੋਣ, ਲਚਕੀਲੇਪਣ ਅਤੇ ਨਤੀਜਿਆਂ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਲਾਭਦਾਇਕ ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਕਿਹੜੀ ਮੁਸ਼ਕਲ ਮੁੜ ਆਉਂਦੀ ਹੈ ਅਤੇ ਕਿਹੜੀ ਮਦਦ ਨਾਲ ਜੀਵਨ ਸੁਧਰ ਸਕਦਾ ਹੈ। ਨਿਦਾਨ ਸੰਭਾਲ ਨੂੰ ਦਿਸ਼ਾ ਦੇਵੇ, ਮਨੁੱਖ ਦੀ ਕੀਮਤ ਦਾ ਦਰਜਾ ਨਾ ਬਣੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "How ICD-11 organizes the description",
+            "body": [
+              "ICD-11 describes severity as mild, moderate or severe, considering how broadly and seriously self and relationship functioning are affected. Personality difficulty is a separate description, not a mental disorder. Five optional trait domains describe style: negative affectivity means a strong tendency toward distressing emotions; detachment concerns interpersonal or emotional distance; dissociality concerns disregard for others’ feelings and rights; disinhibition concerns acting on immediate impulses with limited forethought; anankastia concerns rigid perfectionism and control. A borderline-pattern qualifier may also be used. These are professional descriptions, not five tests of character. Severity is not determined by counting traits: the same trait can have different effects depending on its intensity, flexibility and context. A clinician assesses the overall pattern and impact."
+            ]
+          },
+          {
+            "heading": "Keep diagnostic systems distinct",
+            "body": [
+              "DSM-5-TR retains ten familiar personality-disorder categories in its main model. Its alternative trait model and ICD-11 are related approaches, but their trait names and organization are not identical. A category, a trait profile and a personal formulation answer different questions. Ask which system a professional is using and how the description changes the proposed support, rather than trying to translate every category into one trait."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ICD-11 ਵਰਣਨ ਕਿਵੇਂ ਕਰਦਾ ਹੈ",
+            "body": [
+              "ICD-11 ਵਿੱਚ ਗੰਭੀਰਤਾ ਹਲਕੀ, ਦਰਮਿਆਨੀ ਜਾਂ ਤੀਬਰ ਦੱਸੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਆਪਣੇ ਆਪ ਤੇ ਰਿਸ਼ਤਿਆਂ ਦਾ ਕੰਮਕਾਜ ਕਿੰਨੇ ਖੇਤਰਾਂ ਵਿੱਚ ਅਤੇ ਕਿੰਨਾ ਪ੍ਰਭਾਵਿਤ ਹੈ। ਸ਼ਖ਼ਸੀਅਤੀ ਮੁਸ਼ਕਲ ਵੱਖ ਵਰਣਨ ਹੈ, ਮਾਨਸਿਕ ਵਿਕਾਰ ਨਹੀਂ। ਪੰਜ ਚੋਣਵੇਂ ਗੁਣ-ਖੇਤਰ ਢੰਗ ਦੱਸਦੇ ਹਨ: ਨਕਾਰਾਤਮਕ ਭਾਵਨਾਵਾਂ ਦਾ ਰੁਝਾਨ ਤੀਬਰ ਦੁਖਦਾਇਕ ਅਹਿਸਾਸਾਂ ਵੱਲ ਝੁਕਾਅ ਹੈ; ਦੂਰੀ ਦਾ ਰੁਝਾਨ ਰਿਸ਼ਤਿਆਂ ਜਾਂ ਭਾਵਨਾਵਾਂ ਵਿੱਚ ਵੱਖਰੇਪਣ ਨਾਲ ਜੁੜਦਾ ਹੈ; ਦੂਜਿਆਂ ਪ੍ਰਤੀ ਬੇਪਰਵਾਹੀ ਉਨ੍ਹਾਂ ਦੇ ਅਹਿਸਾਸਾਂ ਅਤੇ ਹੱਕਾਂ ਦੀ ਅਣਦੇਖੀ ਹੈ; ਰੋਕ ਦੀ ਘਾਟ ਅੱਗੇ ਦੇ ਨਤੀਜੇ ਘੱਟ ਸੋਚ ਕੇ ਤੁਰੰਤ ਇੱਛਾ ਉੱਤੇ ਕਰਮ ਕਰਨਾ ਹੈ; ਕਠੋਰ ਤਰਤੀਬਪਸੰਦੀ ਸੰਪੂਰਨਤਾ ਅਤੇ ਕਾਬੂ ਦੀ ਸਖ਼ਤ ਮੰਗ ਹੈ। ਬਾਰਡਰਲਾਈਨ ਢੰਗ ਦਾ ਵਾਧੂ ਸੰਕੇਤ ਵੀ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਪੇਸ਼ਾਵਰ ਵਰਣਨ ਹਨ, ਚਰਿੱਤਰ ਦੇ ਪੰਜ ਇਮਤਿਹਾਨ ਨਹੀਂ। ਗੁਣ ਗਿਣ ਕੇ ਗੰਭੀਰਤਾ ਨਹੀਂ ਪਤਾ ਲੱਗਦੀ: ਇੱਕੋ ਗੁਣ ਦੀ ਤੀਬਰਤਾ, ਲਚਕੀਲੇਪਣ ਅਤੇ ਹਾਲਾਤ ਅਨੁਸਾਰ ਅਸਰ ਬਦਲਦਾ ਹੈ। ਪੇਸ਼ਾਵਰ ਪੂਰਾ ਢੰਗ ਅਤੇ ਅਸਰ ਜਾਂਚਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਨਿਦਾਨੀ ਪ੍ਰਣਾਲੀਆਂ ਦਾ ਫ਼ਰਕ ਰੱਖੋ",
+            "body": [
+              "DSM-5-TR ਦੇ ਮੁੱਖ ਮਾਡਲ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰਾਂ ਦੀਆਂ ਦਸ ਜਾਣੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਕਾਇਮ ਹਨ। ਇਸ ਦਾ ਵਿਕਲਪਕ ਗੁਣ-ਮਾਡਲ ਅਤੇ ICD-11 ਸੰਬੰਧਤ ਪਹੁੰਚਾਂ ਹਨ, ਪਰ ਗੁਣਾਂ ਦੇ ਨਾਂ ਅਤੇ ਬਣਤਰ ਇੱਕੋ ਨਹੀਂ। ਸ਼੍ਰੇਣੀ, ਗੁਣਾਂ ਦਾ ਖ਼ਾਕਾ ਅਤੇ ਵਿਅਕਤੀਗਤ ਸਮਝ ਵੱਖਰੇ ਸਵਾਲਾਂ ਦਾ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਹਰ ਸ਼੍ਰੇਣੀ ਨੂੰ ਇੱਕ ਗੁਣ ਨਾਲ ਮਿਲਾਉਣ ਦੀ ਥਾਂ ਪੁੱਛੋ ਕਿ ਪੇਸ਼ਾਵਰ ਕਿਹੜੀ ਪ੍ਰਣਾਲੀ ਵਰਤਦਾ ਹੈ ਅਤੇ ਇਸ ਵਰਣਨ ਨਾਲ ਮਦਦ ਦੀ ਯੋਜਨਾ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Study impact in context",
+            "body": [
+              "For a deeper reading, separate an observation, its setting and its consequences. Being quiet during a large meeting says little about someone’s close friendships or private distress. A high-functioning appearance can also conceal considerable effort. This is a reason to ask about different areas of life, not permission to invent hidden pathology when another person says they are well."
+            ]
+          },
+          {
+            "heading": "Read dimensions without making a scorecard",
+            "body": [
+              "Compare the WHO overview with the APA explanation of assessment measures. Notice the distinction between information that supports clinical judgment and a result that supposedly decides a diagnosis by itself. When studying a trait, write one practical care question: what makes this pattern harder, where is flexibility already present, and what outcome matters to the person? Leave severity ratings to qualified assessment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹਾਲਾਤ ਵਿੱਚ ਅਸਰ ਵੇਖੋ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਲਈ ਵੇਖੀ ਗੱਲ, ਉਸ ਦੀ ਹਾਲਤ ਅਤੇ ਨਤੀਜਾ ਵੱਖ ਕਰੋ। ਵੱਡੀ ਮੀਟਿੰਗ ਵਿੱਚ ਚੁੱਪ ਰਹਿਣ ਤੋਂ ਕਿਸੇ ਦੀ ਨੇੜਲੀ ਦੋਸਤੀ ਜਾਂ ਅੰਦਰਲੀ ਪਰੇਸ਼ਾਨੀ ਬਾਰੇ ਘੱਟ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਬਾਹਰੋਂ ਚੰਗਾ ਕੰਮਕਾਜ ਕਈ ਵਾਰ ਬਹੁਤ ਮਿਹਨਤ ਨਾਲ ਕਾਇਮ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਜੀਵਨ ਦੇ ਵੱਖਰੇ ਖੇਤਰ ਪੁੱਛਣੇ ਲਾਭਦਾਇਕ ਹਨ; ਪਰ ਜੇ ਕੋਈ ਠੀਕ ਹੋਣ ਦੀ ਗੱਲ ਕਰੇ ਤਾਂ ਲੁਕਿਆ ਰੋਗ ਘੜਨਾ ਠੀਕ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਗੁਣਾਂ ਨੂੰ ਅੰਕ-ਸੂਚੀ ਨਾ ਬਣਾਓ",
+            "body": [
+              "WHO ਦੀ ਜਾਣਕਾਰੀ ਨੂੰ APA ਦੇ ਜਾਂਚ-ਮਾਪਾਂ ਬਾਰੇ ਵਰਣਨ ਨਾਲ ਮਿਲਾ ਕੇ ਪੜ੍ਹੋ। ਪੇਸ਼ਾਵਰ ਫ਼ੈਸਲੇ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲੀ ਜਾਣਕਾਰੀ ਅਤੇ ਆਪਣੇ ਆਪ ਨਿਦਾਨ ਸੁਣਾ ਦੇਣ ਵਾਲੇ ਨਤੀਜੇ ਵਿਚਕਾਰ ਫ਼ਰਕ ਵੇਖੋ। ਕੋਈ ਗੁਣ ਪੜ੍ਹਦਿਆਂ ਸੰਭਾਲ ਬਾਰੇ ਸਵਾਲ ਲਿਖੋ: ਕਿਹੜੀ ਹਾਲਤ ਮੁਸ਼ਕਲ ਵਧਾਉਂਦੀ ਹੈ, ਲਚਕੀਲਾਪਣ ਕਿੱਥੇ ਮੌਜੂਦ ਹੈ ਅਤੇ ਵਿਅਕਤੀ ਲਈ ਕਿਹੜਾ ਨਤੀਜਾ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ? ਗੰਭੀਰਤਾ ਦਾ ਮੁਲਾਂਕਣ ਯੋਗ ਪੇਸ਼ਾਵਰ ਉੱਤੇ ਛੱਡੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Aman likes a precise household schedule but comfortably changes it when a guest arrives. Another person repeatedly loses sleep and misses essential tasks while trying to make every detail perfect. Both might call themselves particular. The contrast invites questions about flexibility and impact; it does not diagnose either person or establish the reason for the difficulty.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਅਮਨ ਨੂੰ ਘਰ ਦੀ ਪੱਕੀ ਸਮਾਂ-ਸਾਰਣੀ ਪਸੰਦ ਹੈ, ਪਰ ਮਹਿਮਾਨ ਆਉਣ ਉੱਤੇ ਉਹ ਆਸਾਨੀ ਨਾਲ ਬਦਲ ਲੈਂਦਾ ਹੈ। ਦੂਜਾ ਵਿਅਕਤੀ ਹਰ ਵੇਰਵਾ ਸੰਪੂਰਨ ਬਣਾਉਂਦਿਆਂ ਵਾਰ-ਵਾਰ ਨੀਂਦ ਗੁਆਉਂਦਾ ਅਤੇ ਜ਼ਰੂਰੀ ਕੰਮ ਛੱਡਦਾ ਹੈ। ਦੋਵੇਂ ਆਪਣੇ ਆਪ ਨੂੰ ਬਾਰੀਕੀ ਪਸੰਦ ਕਹਿ ਸਕਦੇ ਹਨ। ਫ਼ਰਕ ਲਚਕੀਲੇਪਣ ਅਤੇ ਅਸਰ ਬਾਰੇ ਸਵਾਲ ਉਠਾਉਂਦਾ ਹੈ; ਇਹ ਕਿਸੇ ਦਾ ਨਿਦਾਨ ਜਾਂ ਮੁਸ਼ਕਲ ਦਾ ਕਾਰਨ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a mild everyday preference of your own and describe it without a diagnostic word.",
+          "Name a situation where that preference helps and one where you can adapt it.",
+          "If it creates repeated difficulty, write a concrete question for a professional instead of assigning yourself a severity label."
+        ],
+        "pa": [
+          "ਆਪਣੀ ਕਿਸੇ ਹਲਕੀ ਰੋਜ਼ਾਨਾ ਪਸੰਦ ਨੂੰ ਨਿਦਾਨੀ ਸ਼ਬਦ ਤੋਂ ਬਿਨਾਂ ਲਿਖੋ।",
+          "ਇੱਕ ਹਾਲਤ ਲਿਖੋ ਜਿੱਥੇ ਇਹ ਮਦਦ ਕਰਦੀ ਹੈ ਅਤੇ ਇੱਕ ਜਿੱਥੇ ਤੁਸੀਂ ਇਸ ਨੂੰ ਬਦਲ ਸਕਦੇ ਹੋ।",
+          "ਜੇ ਇਹ ਮੁੜ ਮੁਸ਼ਕਲ ਬਣੇ ਤਾਂ ਆਪਣੇ ਆਪ ਗੰਭੀਰਤਾ ਦਾ ਲੇਬਲ ਲਾਉਣ ਦੀ ਥਾਂ ਪੇਸ਼ਾਵਰ ਲਈ ਸਪਸ਼ਟ ਸਵਾਲ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is an orientation to dimensional thinking, not a screening tool. Trait names are technical descriptions, not explanations of every behaviour or permanent identities. Clinical interpretation requires developmental, cultural and health context; a brief reflection cannot supply it.",
+        "pa": "ਇਹ ਗੁਣਾਂ ਨੂੰ ਲਗਾਤਾਰ ਪੱਧਰਾਂ ਉੱਤੇ ਸਮਝਣ ਦੀ ਜਾਣ-ਪਛਾਣ ਹੈ, ਛਾਂਟ-ਜਾਂਚ ਨਹੀਂ। ਗੁਣਾਂ ਦੇ ਨਾਂ ਤਕਨੀਕੀ ਵਰਣਨ ਹਨ, ਹਰ ਵਿਹਾਰ ਦੀ ਵਿਆਖਿਆ ਜਾਂ ਪੱਕੀ ਪਛਾਣ ਨਹੀਂ। ਕਲੀਨੀਕੀ ਸਮਝ ਲਈ ਵਿਕਾਸ, ਸਭਿਆਚਾਰ ਅਤੇ ਸਿਹਤ ਦੇ ਹਾਲਾਤ ਲੋੜੀਂਦੇ ਹਨ; ਛੋਟਾ ਵਿਚਾਰ ਇਹ ਸਭ ਨਹੀਂ ਦੇ ਸਕਦਾ।"
+      },
+      "sources": [
+        "px-who-cddr",
+        "px-apa-personality",
+        "px-apa-measures"
+      ],
+      "related": [
+        "personality-foundations",
+        "personality-self-other-functioning",
+        "personality-assessment-care"
+      ]
+    },
+    {
+      "id": "personality-context-culture",
+      "section": "personality",
+      "title": {
+        "en": "Personality in culture and context",
+        "pa": "ਸਭਿਆਚਾਰ ਅਤੇ ਹਾਲਾਤ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤ"
+      },
+      "summary": {
+        "en": "Read behaviour with its language, relationships, environment and stage of life.",
+        "pa": "ਵਿਹਾਰ ਨੂੰ ਉਸ ਦੀ ਭਾਸ਼ਾ, ਰਿਸ਼ਤਿਆਂ, ਮਾਹੌਲ ਅਤੇ ਜੀਵਨ ਦੇ ਪੜਾਅ ਨਾਲ ਸਮਝੋ।"
+      },
+      "tags": [
+        "personality-context-culture",
+        "context",
+        "culture"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A behaviour acquires meaning within a life. Asking family members before making an important decision may express a freely chosen value, a practical need or a difficult dependency; the action alone cannot distinguish them. Clinical understanding requires curiosity about the person’s own explanation. Culture is not a single rulebook shared identically by everyone in a community. Age, migration, disability, finances, gender, faith and experiences of exclusion may shape what is possible and what feels safe."
+        ],
+        "pa": [
+          "ਵਿਹਾਰ ਦਾ ਅਰਥ ਕਿਸੇ ਦੇ ਜੀਵਨ ਦੇ ਹਾਲਾਤ ਵਿੱਚ ਬਣਦਾ ਹੈ। ਵੱਡਾ ਫ਼ੈਸਲਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਪਰਿਵਾਰ ਨਾਲ ਸਲਾਹ ਕਰਨਾ ਆਪਣੀ ਮਰਜ਼ੀ ਦਾ ਮੁੱਲ, ਵਰਤੋਂਯੋਗ ਲੋੜ ਜਾਂ ਔਖੀ ਨਿਰਭਰਤਾ ਹੋ ਸਕਦਾ ਹੈ; ਸਿਰਫ਼ ਕਰਮ ਤੋਂ ਫ਼ਰਕ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। ਕਲੀਨੀਕੀ ਸਮਝ ਲਈ ਵਿਅਕਤੀ ਦੀ ਆਪਣੀ ਵਿਆਖਿਆ ਸੁਣਨੀ ਲੋੜੀਂਦੀ ਹੈ। ਸਭਿਆਚਾਰ ਇੱਕੋ ਕਾਇਦਾ ਨਹੀਂ ਜੋ ਭਾਈਚਾਰੇ ਦੇ ਹਰ ਮਨੁੱਖ ਉੱਤੇ ਇਕਸਾਰ ਲਾਗੂ ਹੋਵੇ। ਉਮਰ, ਪਰਵਾਸ, ਅਪੰਗਤਾ, ਪੈਸਾ, ਲਿੰਗ, ਧਰਮ ਅਤੇ ਬਾਹਰ ਰੱਖੇ ਜਾਣ ਦੇ ਅਨੁਭਵ ਸੰਭਾਵਨਾਵਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਅਹਿਸਾਸ ਨੂੰ ਬਦਲ ਸਕਦੇ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Ask before interpreting",
+            "body": [
+              "The APA Cultural Formulation Interview provides a professional framework for understanding a person’s account of a difficulty, its context and sources of help. Its value is the invitation to listen, not a license to stereotype. An unfamiliar spiritual practice, communication style or family arrangement should prompt respectful clarification. A clinician also considers whether distress or impairment is present rather than equating difference with illness."
+            ]
+          },
+          {
+            "heading": "Make the encounter understandable",
+            "body": [
+              "Good assessment also depends on access. NICE guidance emphasizes understandable explanations, suitable communication support and attention to confidentiality. A person may need an independent interpreter or time to think before answering. Familiarity with psychological vocabulary is not evidence of better mental health. Neither a polished account nor a hesitant answer should substitute for careful exploration of actual experience."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਆਖਿਆ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ",
+            "body": [
+              "APA ਦੀ ਸੱਭਿਆਚਾਰਕ ਸਮਝ ਲਈ ਗੱਲਬਾਤ ਵਿਅਕਤੀ ਦੀ ਮੁਸ਼ਕਲ, ਉਸ ਦੇ ਹਾਲਾਤ ਅਤੇ ਮਦਦ ਦੇ ਸਰੋਤ ਜਾਣਨ ਦਾ ਪੇਸ਼ਾਵਰ ਢਾਂਚਾ ਹੈ। ਇਸ ਦੀ ਮਹੱਤਤਾ ਸੁਣਨ ਵਿੱਚ ਹੈ, ਰੂੜ੍ਹ ਧਾਰਨਾਵਾਂ ਲਾਉਣ ਵਿੱਚ ਨਹੀਂ। ਅਣਜਾਣ ਧਾਰਮਿਕ ਅਭਿਆਸ, ਗੱਲ ਕਰਨ ਦੇ ਢੰਗ ਜਾਂ ਪਰਿਵਾਰਕ ਬਣਤਰ ਬਾਰੇ ਇੱਜ਼ਤ ਨਾਲ ਸਪਸ਼ਟੀਕਰਨ ਮੰਗਣਾ ਚਾਹੀਦਾ ਹੈ। ਫ਼ਰਕ ਨੂੰ ਬਿਮਾਰੀ ਮੰਨਣ ਦੀ ਥਾਂ ਪੇਸ਼ਾਵਰ ਇਹ ਵੀ ਵੇਖਦਾ ਹੈ ਕਿ ਪਰੇਸ਼ਾਨੀ ਜਾਂ ਕੰਮਕਾਜ ਵਿੱਚ ਰੁਕਾਵਟ ਮੌਜੂਦ ਹੈ ਜਾਂ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਜਾਂਚ ਦੀ ਗੱਲਬਾਤ ਸਮਝਣਯੋਗ ਬਣਾਓ",
+            "body": [
+              "ਚੰਗੀ ਜਾਂਚ ਪਹੁੰਚ ਦੀ ਸਹੂਲਤ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। NICE ਸਮਝਣਯੋਗ ਵਿਆਖਿਆ, ਢੁਕਵੇਂ ਸੰਚਾਰ-ਸਹਿਯੋਗ ਅਤੇ ਗੁਪਤਤਾ ਵੱਲ ਧਿਆਨ ਦੇਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਕਿਸੇ ਨੂੰ ਸੁਤੰਤਰ ਦੁਭਾਸ਼ੀਆ ਜਾਂ ਜਵਾਬ ਤੋਂ ਪਹਿਲਾਂ ਸੋਚਣ ਲਈ ਸਮਾਂ ਚਾਹੀਦਾ ਹੋ ਸਕਦਾ ਹੈ। ਮਨੋਵਿਗਿਆਨ ਦੇ ਸ਼ਬਦ ਜਾਣਨਾ ਵਧੀਆ ਮਾਨਸਿਕ ਸਿਹਤ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਬਹੁਤ ਸੁਚੱਜੀ ਕਹਾਣੀ ਜਾਂ ਹਿਚਕਿਚਾਉਂਦਾ ਜਵਾਬ ਅਸਲੀ ਅਨੁਭਵ ਦੀ ਧਿਆਨ ਨਾਲ ਪੜਤਾਲ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Hold more than one explanation",
+            "body": [
+              "In deeper study, distinguish a personal tendency from a reasonable response to present circumstances. Mistrust after repeated discrimination needs contextual understanding. Silence may reflect language effort, fear of consequences or a preference for listening. These possibilities do not rule out a disorder; they prevent premature certainty. Seek evidence across situations, including places where the person experiences belonging and agency."
+            ]
+          },
+          {
+            "heading": "Context does not erase consent",
+            "body": [
+              "Respecting a community does not require treating every practice as acceptable to every member. Ask what the individual wants shared, who they want involved and which expectations feel supportive or restrictive. Development matters too: a young person’s changing identity deserves age-appropriate assessment. Avoid using an adult personality label to settle a family disagreement about independence, marriage, study or work."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਇੱਕ ਤੋਂ ਵੱਧ ਵਿਆਖਿਆ ਰੱਖੋ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਵਿੱਚ ਨਿੱਜੀ ਰੁਝਾਨ ਅਤੇ ਮੌਜੂਦਾ ਹਾਲਾਤ ਪ੍ਰਤੀ ਸਮਝ ਆਉਣ ਵਾਲੀ ਪ੍ਰਤੀਕਿਰਿਆ ਵੱਖ ਕਰੋ। ਵਾਰ-ਵਾਰ ਭੇਦਭਾਵ ਤੋਂ ਬਾਅਦ ਅਣਭਰੋਸੇ ਨੂੰ ਹਾਲਾਤ ਨਾਲ ਸਮਝਣਾ ਪੈਂਦਾ ਹੈ। ਚੁੱਪ ਦਾ ਕਾਰਨ ਭਾਸ਼ਾ ਦੀ ਮਿਹਨਤ, ਨਤੀਜਿਆਂ ਦਾ ਡਰ ਜਾਂ ਸੁਣਨ ਦੀ ਪਸੰਦ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਸੰਭਾਵਨਾਵਾਂ ਵਿਕਾਰ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕਰਦੀਆਂ; ਇਹ ਜਲਦੀ ਪੱਕਾ ਨਿਰਣਾ ਕਰਨ ਤੋਂ ਬਚਾਉਂਦੀਆਂ ਹਨ। ਵੱਖਰੀਆਂ ਹਾਲਤਾਂ, ਖ਼ਾਸ ਕਰਕੇ ਜਿੱਥੇ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣਾਪਣ ਅਤੇ ਚੋਣ ਮਿਲਦੀ ਹੈ, ਬਾਰੇ ਜਾਣੋ।"
+            ]
+          },
+          {
+            "heading": "ਹਾਲਾਤ ਸਹਿਮਤੀ ਨੂੰ ਮਿਟਾਉਂਦੇ ਨਹੀਂ",
+            "body": [
+              "ਭਾਈਚਾਰੇ ਦੀ ਇੱਜ਼ਤ ਦਾ ਅਰਥ ਇਹ ਨਹੀਂ ਕਿ ਉਸ ਦਾ ਹਰ ਰਿਵਾਜ ਹਰ ਮੈਂਬਰ ਲਈ ਕਬੂਲਯੋਗ ਮੰਨਿਆ ਜਾਵੇ। ਪੁੱਛੋ ਕਿ ਵਿਅਕਤੀ ਕੀ ਸਾਂਝਾ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹੈ, ਕਿਸ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹੈ ਅਤੇ ਕਿਹੜੀਆਂ ਉਮੀਦਾਂ ਸਹਾਰਾ ਜਾਂ ਰੋਕ ਲੱਗਦੀਆਂ ਹਨ। ਵਿਕਾਸ ਵੀ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ: ਨੌਜਵਾਨ ਦੀ ਬਦਲਦੀ ਪਛਾਣ ਨੂੰ ਉਮਰ ਅਨੁਸਾਰ ਸਮਝਣਾ ਚਾਹੀਦਾ ਹੈ। ਆਜ਼ਾਦੀ, ਵਿਆਹ, ਪੜ੍ਹਾਈ ਜਾਂ ਕੰਮ ਦੇ ਪਰਿਵਾਰਕ ਮਤਭੇਦ ਦਾ ਫ਼ੈਸਲਾ ਬਾਲਗ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਲੇਬਲ ਲਾ ਕੇ ਨਾ ਕਰੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Gurpreet asks to discuss a training opportunity with her parents before deciding. An interviewer initially interprets this as inability to choose. Further conversation reveals that she manages her own finances and wants to coordinate shared caregiving. The fuller account changes the interpretation without declaring that family consultation is always healthy or always a problem.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਗੁਰਪ੍ਰੀਤ ਸਿਖਲਾਈ ਦਾ ਮੌਕਾ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਮਾਪਿਆਂ ਨਾਲ ਗੱਲ ਕਰਨਾ ਚਾਹੁੰਦੀ ਹੈ। ਮੁਲਾਕਾਤ ਕਰਨ ਵਾਲਾ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਆਪਣੇ ਆਪ ਫ਼ੈਸਲਾ ਨਾ ਕਰ ਸਕਣ ਵਾਂਗ ਲੈਂਦਾ ਹੈ। ਅੱਗੇ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਉਹ ਆਪਣੇ ਪੈਸੇ ਆਪ ਸੰਭਾਲਦੀ ਹੈ ਅਤੇ ਸਾਂਝੀ ਦੇਖਭਾਲ ਦਾ ਪ੍ਰਬੰਧ ਮਿਲਾਉਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਵਧੇਰੇ ਜਾਣਕਾਰੀ ਅਰਥ ਬਦਲਦੀ ਹੈ; ਇਸ ਤੋਂ ਪਰਿਵਾਰਕ ਸਲਾਹ ਹਮੇਸ਼ਾ ਚੰਗੀ ਜਾਂ ਹਮੇਸ਼ਾ ਸਮੱਸਿਆ ਹੋਣ ਦਾ ਨਤੀਜਾ ਨਹੀਂ ਨਿਕਲਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Choose an ordinary behaviour that people in two settings might interpret differently.",
+          "Write two questions that would help you understand its meaning without assuming a diagnosis.",
+          "If preparing for care, note your preferred language, communication support and choices about involving others."
+        ],
+        "pa": [
+          "ਕੋਈ ਆਮ ਵਿਹਾਰ ਚੁਣੋ ਜਿਸ ਦਾ ਦੋ ਮਾਹੌਲਾਂ ਵਿੱਚ ਵੱਖਰਾ ਅਰਥ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+          "ਨਿਦਾਨ ਮੰਨੇ ਬਿਨਾਂ ਉਸ ਦਾ ਅਰਥ ਜਾਣਨ ਲਈ ਦੋ ਸਵਾਲ ਲਿਖੋ।",
+          "ਸੰਭਾਲ ਲਈ ਤਿਆਰ ਹੁੰਦਿਆਂ ਆਪਣੀ ਪਸੰਦ ਦੀ ਭਾਸ਼ਾ, ਸੰਚਾਰ ਦੀ ਮਦਦ ਅਤੇ ਦੂਜਿਆਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਬਾਰੇ ਚੋਣ ਲਿਖੋ।"
+        ]
+      },
+      "limits": {
+        "en": "Contextual understanding is compatible with addressing harm. Cultural explanations do not remove a person’s right to safety or consent. These original prompts are not the APA interview, a cultural competence assessment or a tool for deciding whether someone’s beliefs are pathological.",
+        "pa": "ਹਾਲਾਤ ਸਮਝਣ ਦੇ ਨਾਲ ਨੁਕਸਾਨ ਨੂੰ ਰੋਕਣਾ ਵੀ ਲਾਜ਼ਮੀ ਹੋ ਸਕਦਾ ਹੈ। ਸਭਿਆਚਾਰਕ ਵਿਆਖਿਆ ਕਿਸੇ ਦੀ ਸੁਰੱਖਿਆ ਜਾਂ ਸਹਿਮਤੀ ਦਾ ਹੱਕ ਨਹੀਂ ਮਿਟਾਉਂਦੀ। ਇਹ ਮੌਲਿਕ ਸਵਾਲ APA ਦੀ ਅਧਿਕਾਰਤ ਗੱਲਬਾਤ, ਸਭਿਆਚਾਰਕ ਯੋਗਤਾ ਦੀ ਜਾਂਚ ਜਾਂ ਕਿਸੇ ਦੇ ਵਿਸ਼ਵਾਸ ਨੂੰ ਰੋਗ ਕਹਿਣ ਦਾ ਸਾਧਨ ਨਹੀਂ ਹਨ।"
+      },
+      "sources": [
+        "px-apa-cfi",
+        "px-nice-care",
+        "px-who-cddr"
+      ],
+      "related": [
+        "personality-assessment-care",
+        "personality-stigma-language",
+        "assessment-and-diagnosis"
+      ]
+    },
+    {
+      "id": "personality-differential",
+      "section": "personality",
+      "title": {
+        "en": "Similar behaviours, different explanations",
+        "pa": "ਮਿਲਦਾ ਵਿਹਾਰ, ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ"
+      },
+      "summary": {
+        "en": "Learn why differential diagnosis considers time, context and co-occurring conditions.",
+        "pa": "ਜਾਣੋ ਕਿ ਵੱਖਰੇ ਸੰਭਾਵੀ ਨਿਦਾਨ ਵੇਖਦਿਆਂ ਸਮਾਂ, ਹਾਲਾਤ ਅਤੇ ਨਾਲ ਦੀਆਂ ਬਿਮਾਰੀਆਂ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹਨ।"
+      },
+      "tags": [
+        "personality-differential",
+        "differential"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Differential diagnosis means considering more than one plausible explanation before deciding what best accounts for a difficulty. Withdrawal, anger, impulsive action or repeated checking can occur for different reasons. A personality-disorder diagnosis should not become a shortcut that explains every new problem. A careful assessment asks about the person’s usual pattern, changes from that pattern, health, substances, sleep and current circumstances. More than one condition can be present and may require its own attention."
+        ],
+        "pa": [
+          "ਵੱਖਰੇ ਸੰਭਾਵੀ ਨਿਦਾਨਾਂ ਦੀ ਪੜਤਾਲ ਦਾ ਅਰਥ ਹੈ ਕਿ ਮੁਸ਼ਕਲ ਦੀ ਢੁਕਵੀ ਵਿਆਖਿਆ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਕਈ ਕਾਰਨ ਵਿਚਾਰੇ ਜਾਣ। ਪਿੱਛੇ ਹਟਣਾ, ਗੁੱਸਾ, ਅਚਾਨਕ ਕਰਮ ਜਾਂ ਵਾਰ-ਵਾਰ ਜਾਂਚ ਵੱਖਰੇ ਕਾਰਨਾਂ ਨਾਲ ਹੋ ਸਕਦੇ ਹਨ। ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਦਾ ਨਿਦਾਨ ਹਰ ਨਵੀਂ ਸਮੱਸਿਆ ਦਾ ਤੁਰੰਤ ਜਵਾਬ ਨਹੀਂ ਬਣਨਾ ਚਾਹੀਦਾ। ਧਿਆਨ ਵਾਲੀ ਜਾਂਚ ਆਮ ਢੰਗ, ਉਸ ਵਿੱਚ ਆਏ ਬਦਲਾਅ, ਸਿਹਤ, ਨਸ਼ੀਲੇ ਪਦਾਰਥਾਂ, ਨੀਂਦ ਅਤੇ ਮੌਜੂਦਾ ਹਾਲਾਤ ਬਾਰੇ ਪੁੱਛਦੀ ਹੈ। ਇੱਕ ਤੋਂ ਵੱਧ ਹਾਲਤਾਂ ਇਕੱਠੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਹਰ ਇੱਕ ਨੂੰ ਆਪਣੀ ਸੰਭਾਲ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "BPD and bipolar disorder",
+            "body": [
+              "BPD and bipolar disorder can both involve difficult changes in mood, and they can co-occur. NIMH distinguishes BPD symptoms from the markedly elevated mood of manic or hypomanic episodes in bipolar disorder. An assessor considers the whole episode, associated changes and course over time. Describing someone as moody, or timing a single emotional reaction, is not enough to choose between these diagnoses."
+            ]
+          },
+          {
+            "heading": "OCD and OCPD",
+            "body": [
+              "OCD concerns intrusive, unwanted obsessions and/or repetitive compulsions that cause substantial difficulty. OCPD describes a broader personality pattern involving perfectionism, order and control. Their similar names do not make them equivalent, and liking cleanliness establishes neither. Ask about what a behaviour means and what maintains it. Someone’s visible neatness cannot reveal whether they experience distressing unwanted thoughts, a rigid personal rule or an ordinary preference."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਬਾਰਡਰਲਾਈਨ ਅਤੇ ਬਾਇਪੋਲਰ ਵਿਕਾਰ",
+            "body": [
+              "ਬਾਰਡਰਲਾਈਨ ਅਤੇ ਬਾਇਪੋਲਰ ਵਿਕਾਰ ਦੋਵਾਂ ਵਿੱਚ ਮਨੋਦਸ਼ਾ ਦੇ ਔਖੇ ਬਦਲਾਅ ਹੋ ਸਕਦੇ ਹਨ ਅਤੇ ਦੋਵੇਂ ਇਕੱਠੇ ਵੀ ਹੋ ਸਕਦੇ ਹਨ। NIMH ਬਾਰਡਰਲਾਈਨ ਦੇ ਲੱਛਣਾਂ ਨੂੰ ਬਾਇਪੋਲਰ ਦੀ ਮੈਨੀਆ ਜਾਂ ਹਾਈਪੋਮੈਨੀਆ ਵਿੱਚ ਆਉਂਦੀ ਬਹੁਤ ਉੱਚੀ ਮਨੋਦਸ਼ਾ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਪੂਰੀ ਅਵਸਥਾ, ਨਾਲ ਦੇ ਬਦਲਾਅ ਅਤੇ ਸਮੇਂ ਦਾ ਕ੍ਰਮ ਵੇਖਦਾ ਹੈ। ਕਿਸੇ ਨੂੰ ਮੂਡੀ ਕਹਿਣਾ ਜਾਂ ਇੱਕ ਭਾਵਨਾਤਮਕ ਪ੍ਰਤੀਕਿਰਿਆ ਦੀ ਮਿਆਦ ਵੇਖਣਾ ਇਹ ਨਿਦਾਨ ਚੁਣਨ ਲਈ ਕਾਫ਼ੀ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "OCD ਅਤੇ OCPD ਦਾ ਫ਼ਰਕ",
+            "body": [
+              "OCD ਵਿੱਚ ਅਣਚਾਹੇ, ਮੁੜ ਆਉਂਦੇ ਵਿਚਾਰ ਅਤੇ ਜਾਂ ਵਾਰ-ਵਾਰ ਕਰਨ ਲਈ ਮਜਬੂਰ ਮਹਿਸੂਸ ਹੋਣ ਵਾਲੇ ਕਰਮ ਵੱਡੀ ਮੁਸ਼ਕਲ ਪੈਦਾ ਕਰਦੇ ਹਨ। OCPD ਵਿੱਚ ਸੰਪੂਰਨਤਾ, ਤਰਤੀਬ ਅਤੇ ਕਾਬੂ ਨਾਲ ਜੁੜਿਆ ਵਿਆਪਕ ਸ਼ਖ਼ਸੀਅਤੀ ਢੰਗ ਹੁੰਦਾ ਹੈ। ਮਿਲਦੇ ਨਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕੋ ਨਹੀਂ ਬਣਾਉਂਦੇ ਅਤੇ ਸਫ਼ਾਈ ਪਸੰਦ ਹੋਣਾ ਕਿਸੇ ਨੂੰ ਵੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਵਿਹਾਰ ਦਾ ਅਰਥ ਅਤੇ ਉਸ ਨੂੰ ਜਾਰੀ ਰੱਖਣ ਵਾਲੀ ਗੱਲ ਪੁੱਛੋ। ਬਾਹਰਲੀ ਸਫ਼ਾਈ ਤੋਂ ਅਣਚਾਹੇ ਦੁਖਦਾਈ ਵਿਚਾਰ, ਕਠੋਰ ਨਿੱਜੀ ਨਿਯਮ ਜਾਂ ਆਮ ਪਸੰਦ ਦਾ ਫ਼ਰਕ ਨਹੀਂ ਪਤਾ ਲੱਗਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Build a timeline, not a verdict",
+            "body": [
+              "For study, compare a long-standing tendency with a recent change. A new difficulty after a medicine change, illness or major stress deserves attention rather than automatic attribution to personality. A useful account includes periods when the problem was absent and what was different then. Professionals may seek several kinds of information; a social-media checklist cannot provide that longitudinal picture."
+            ]
+          },
+          {
+            "heading": "Keep care open to revision",
+            "body": [
+              "NICE guidance asks services to address co-occurring conditions rather than assuming personality treatment covers everything. The learning task is to ask what remains unexplained and what would alter a working formulation. Diagnostic uncertainty can be stated honestly while useful support begins. Avoid treating disagreement about a label as evidence that a person lacks insight or is deliberately resisting help."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਮੇਂ ਦਾ ਕ੍ਰਮ ਬਣਾਓ, ਫ਼ੈਸਲਾ ਨਹੀਂ",
+            "body": [
+              "ਅਧਿਐਨ ਵਿੱਚ ਲੰਮੇ ਸਮੇਂ ਦੇ ਰੁਝਾਨ ਅਤੇ ਹਾਲੀਆ ਬਦਲਾਅ ਨੂੰ ਵੱਖ ਕਰੋ। ਦਵਾਈ ਬਦਲਣ, ਬਿਮਾਰੀ ਜਾਂ ਵੱਡੇ ਤਣਾਅ ਤੋਂ ਬਾਅਦ ਨਵੀਂ ਮੁਸ਼ਕਲ ਨੂੰ ਆਪਣੇ ਆਪ ਸ਼ਖ਼ਸੀਅਤ ਨਾਲ ਜੋੜਨ ਦੀ ਥਾਂ ਧਿਆਨ ਦੇਣਾ ਚਾਹੀਦਾ ਹੈ। ਲਾਭਦਾਇਕ ਵਰਣਨ ਵਿੱਚ ਉਹ ਸਮਾਂ ਵੀ ਆਉਂਦਾ ਹੈ ਜਦੋਂ ਸਮੱਸਿਆ ਨਹੀਂ ਸੀ ਅਤੇ ਉਦੋਂ ਕੀ ਵੱਖਰਾ ਸੀ। ਪੇਸ਼ਾਵਰ ਕਈ ਕਿਸਮ ਦੀ ਜਾਣਕਾਰੀ ਲੈ ਸਕਦੇ ਹਨ; ਸਮਾਜਿਕ ਮੀਡੀਆ ਦੀ ਸੂਚੀ ਸਮੇਂ ਨਾਲ ਬਣੀ ਇਹ ਤਸਵੀਰ ਨਹੀਂ ਦੇ ਸਕਦੀ।"
+            ]
+          },
+          {
+            "heading": "ਸੰਭਾਲ ਨੂੰ ਮੁੜ ਵਿਚਾਰ ਲਈ ਖੁੱਲ੍ਹਾ ਰੱਖੋ",
+            "body": [
+              "NICE ਦੀ ਮਾਰਗਦਰਸ਼ਨਾ ਨਾਲ ਦੀਆਂ ਹਾਲਤਾਂ ਦੀ ਸੰਭਾਲ ਕਰਨ ਲਈ ਕਹਿੰਦੀ ਹੈ; ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਇਲਾਜ ਨੂੰ ਹਰ ਗੱਲ ਲਈ ਕਾਫ਼ੀ ਨਹੀਂ ਮੰਨਦੀ। ਸਿੱਖਣ ਵਾਲਾ ਸਵਾਲ ਹੈ ਕਿ ਕੀ ਅਜੇ ਨਹੀਂ ਸਮਝਿਆ ਗਿਆ ਅਤੇ ਕਿਹੜੀ ਨਵੀਂ ਜਾਣਕਾਰੀ ਸਮਝ ਦਾ ਖ਼ਾਕਾ ਬਦਲ ਸਕਦੀ ਹੈ। ਲਾਭਦਾਇਕ ਮਦਦ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਨਿਦਾਨ ਦੀ ਅਣਸ਼ਚਿਤਤਾ ਇਮਾਨਦਾਰੀ ਨਾਲ ਦੱਸੀ ਜਾ ਸਕਦੀ ਹੈ। ਲੇਬਲ ਨਾਲ ਅਸਹਿਮਤੀ ਨੂੰ ਸਮਝ ਦੀ ਘਾਟ ਜਾਂ ਜਾਣਬੁੱਝ ਕੇ ਮਦਦ ਰੋਕਣ ਦਾ ਸਬੂਤ ਨਾ ਬਣਾਓ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Dev repeatedly rereads messages at work. A colleague assumes he has an obsessive personality. During assessment, Dev can describe whether he is trying to meet a demanding standard, responding to an intrusive fear, struggling with concentration or checking because instructions are unclear. The same visible action leaves several possibilities open; this example supplies no diagnosis.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਦੇਵ ਕੰਮ ਉੱਤੇ ਸੁਨੇਹੇ ਮੁੜ-ਮੁੜ ਪੜ੍ਹਦਾ ਹੈ। ਸਾਥੀ ਇਸ ਨੂੰ ਬਹੁਤ ਜ਼ਿੱਦੀ ਸ਼ਖ਼ਸੀਅਤ ਸਮਝ ਲੈਂਦਾ ਹੈ। ਜਾਂਚ ਵਿੱਚ ਦੇਵ ਦੱਸ ਸਕਦਾ ਹੈ ਕਿ ਉਹ ਕਠੋਰ ਮਿਆਰ ਪੂਰਾ ਕਰ ਰਿਹਾ ਹੈ, ਅਣਚਾਹੇ ਡਰ ਦਾ ਜਵਾਬ ਦੇ ਰਿਹਾ ਹੈ, ਧਿਆਨ ਨਾਲ ਜੂਝ ਰਿਹਾ ਹੈ ਜਾਂ ਹਦਾਇਤਾਂ ਅਸਪਸ਼ਟ ਹੋਣ ਕਰਕੇ ਜਾਂਚਦਾ ਹੈ। ਇੱਕੋ ਦਿਸਦਾ ਕਰਮ ਕਈ ਸੰਭਾਵਨਾਵਾਂ ਖੁੱਲ੍ਹੀਆਂ ਰੱਖਦਾ ਹੈ; ਇਸ ਮਿਸਾਲ ਤੋਂ ਕੋਈ ਨਿਦਾਨ ਨਹੀਂ ਨਿਕਲਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Describe one concern using what happens, when it began and how it affects daily life.",
+          "Note important recent changes and one question you would like a clinician to clarify.",
+          "Keep this as information for a conversation, not a chart for assigning diagnoses to yourself or others."
+        ],
+        "pa": [
+          "ਇੱਕ ਚਿੰਤਾ ਲਈ ਲਿਖੋ ਕਿ ਕੀ ਹੁੰਦਾ ਹੈ, ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਉੱਤੇ ਕੀ ਅਸਰ ਹੈ।",
+          "ਹਾਲੀਆ ਮਹੱਤਵਪੂਰਨ ਬਦਲਾਅ ਅਤੇ ਪੇਸ਼ਾਵਰ ਤੋਂ ਸਮਝਣ ਵਾਲਾ ਇੱਕ ਸਵਾਲ ਲਿਖੋ।",
+          "ਇਸ ਨੂੰ ਗੱਲਬਾਤ ਦੀ ਜਾਣਕਾਰੀ ਰੱਖੋ, ਆਪਣੇ ਜਾਂ ਦੂਜਿਆਂ ਦੇ ਨਿਦਾਨ ਲਾਉਣ ਦੀ ਸਾਰਣੀ ਨਾ ਬਣਾਓ।"
+        ]
+      },
+      "limits": {
+        "en": "These distinctions are deliberately incomplete and cannot rule conditions in or out. Sudden or severe changes, major sleep disruption, confusion or immediate safety concerns need appropriate professional attention. Do not start, stop or change medication using this lesson.",
+        "pa": "ਇਹ ਫ਼ਰਕ ਜਾਣ-ਬੁੱਝ ਕੇ ਸੰਖੇਪ ਹਨ ਅਤੇ ਕਿਸੇ ਹਾਲਤ ਨੂੰ ਪੱਕਾ ਜਾਂ ਰੱਦ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਅਚਾਨਕ ਜਾਂ ਤੀਬਰ ਬਦਲਾਅ, ਨੀਂਦ ਵਿੱਚ ਵੱਡੀ ਖ਼ਰਾਬੀ, ਉਲਝਣ ਜਾਂ ਤੁਰੰਤ ਸੁਰੱਖਿਆ ਦੀ ਚਿੰਤਾ ਲਈ ਢੁਕਵੀਂ ਪੇਸ਼ਾਵਰ ਮਦਦ ਲਵੋ। ਇਸ ਪਾਠ ਦੇ ਆਧਾਰ ਉੱਤੇ ਦਵਾਈ ਸ਼ੁਰੂ, ਬੰਦ ਜਾਂ ਬਦਲੋ ਨਾ।"
+      },
+      "sources": [
+        "px-nimh-bpd",
+        "px-nimh-ocd",
+        "px-apa-personality",
+        "px-nice-bpd"
+      ],
+      "related": [
+        "pd-borderline",
+        "pd-ocpd",
+        "mental-health-atlas",
+        "personality-assessment-care"
+      ]
+    },
+    {
+      "id": "personality-assessment-care",
+      "section": "personality",
+      "title": {
+        "en": "From assessment to a shared care plan",
+        "pa": "ਜਾਂਚ ਤੋਂ ਸਾਂਝੀ ਸੰਭਾਲ ਦੀ ਯੋਜਨਾ ਤੱਕ"
+      },
+      "summary": {
+        "en": "Understand what an assessment should clarify and how its conclusions can guide useful support.",
+        "pa": "ਜਾਣੋ ਕਿ ਜਾਂਚ ਕੀ ਸਪਸ਼ਟ ਕਰੇ ਅਤੇ ਉਸ ਦੇ ਨਤੀਜੇ ਲਾਭਦਾਇਕ ਸਹਾਇਤਾ ਨੂੰ ਕਿਵੇਂ ਦਿਸ਼ਾ ਦੇ ਸਕਦੇ ਹਨ।"
+      },
+      "tags": [
+        "personality-assessment-care",
+        "assessment",
+        "care"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Assessment is a conversation with a purpose: understanding the difficulties, the person’s strengths and circumstances, and the help they want. A useful outcome is more than a label. Diagnosis names a recognized pattern; formulation offers a working explanation of how difficulties develop and continue; a care plan identifies what to do next. These can be discussed separately. Someone may understand a diagnosis yet disagree with part of a formulation, or need practical support before longer psychological work is possible."
+        ],
+        "pa": [
+          "ਜਾਂਚ ਮਕਸਦ ਵਾਲੀ ਗੱਲਬਾਤ ਹੈ: ਮੁਸ਼ਕਲਾਂ, ਵਿਅਕਤੀ ਦੀਆਂ ਤਾਕਤਾਂ ਅਤੇ ਹਾਲਾਤ, ਅਤੇ ਉਸ ਦੀ ਚਾਹੀਦੀ ਮਦਦ ਨੂੰ ਸਮਝਣਾ। ਲਾਭਦਾਇਕ ਨਤੀਜਾ ਸਿਰਫ਼ ਲੇਬਲ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ। ਨਿਦਾਨ ਪਛਾਣੇ ਢੰਗ ਨੂੰ ਨਾਂ ਦਿੰਦਾ ਹੈ; ਵਿਅਕਤੀਗਤ ਸਮਝ ਦਾ ਖ਼ਾਕਾ ਦੱਸਦਾ ਹੈ ਕਿ ਮੁਸ਼ਕਲਾਂ ਕਿਵੇਂ ਬਣੀਆਂ ਅਤੇ ਜਾਰੀ ਰਹਿੰਦੀਆਂ ਹਨ; ਸੰਭਾਲ ਦੀ ਯੋਜਨਾ ਅਗਲਾ ਕਦਮ ਦੱਸਦੀ ਹੈ। ਇਹ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਵਿਚਾਰੇ ਜਾ ਸਕਦੇ ਹਨ। ਕੋਈ ਨਿਦਾਨ ਸਮਝ ਕੇ ਵੀ ਵਿਆਖਿਆ ਦੇ ਹਿੱਸੇ ਨਾਲ ਅਸਹਿਮਤ ਹੋ ਸਕਦਾ ਹੈ ਜਾਂ ਲੰਮੇ ਮਨੋਵਿਗਿਆਨਕ ਕੰਮ ਤੋਂ ਪਹਿਲਾਂ ਵਰਤੋਂਯੋਗ ਮਦਦ ਚਾਹੁੰਦਾ ਹੋ ਸਕਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "The person’s goals belong in the assessment",
+            "body": [
+              "APA guidance for possible BPD includes the person’s goals and preferences alongside symptoms, history, physical health, context and safety. An assessment is therefore broader than checking personality features. Measures can help organize information, but their scores need interpretation. A good question is how a finding changes the plan: does it suggest a different therapy, support with daily living, another assessment or coordinated care for a separate condition?"
+            ]
+          },
+          {
+            "heading": "Turn an explanation into an agreement",
+            "body": [
+              "A practical plan can identify a priority, the proposed approach, who is responsible and when progress will be reviewed. Ask how questions or disagreements can be raised between reviews. A plan that assumes unlimited money, transport or free time may fail for reasons unrelated to motivation. Naming those barriers early makes the plan more realistic and prevents missed appointments from becoming a judgment about someone’s character."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਅਕਤੀ ਦੇ ਮਕਸਦ ਜਾਂਚ ਦਾ ਹਿੱਸਾ ਹਨ",
+            "body": [
+              "ਸੰਭਾਵੀ ਬਾਰਡਰਲਾਈਨ ਵਿਕਾਰ ਲਈ APA ਦੀ ਮਾਰਗਦਰਸ਼ਨਾ ਵਿੱਚ ਲੱਛਣਾਂ, ਪਿਛੋਕੜ, ਸਰੀਰਕ ਸਿਹਤ, ਹਾਲਾਤ ਅਤੇ ਸੁਰੱਖਿਆ ਦੇ ਨਾਲ ਵਿਅਕਤੀ ਦੇ ਮਕਸਦ ਅਤੇ ਪਸੰਦ ਵੀ ਹਨ। ਇਸ ਲਈ ਜਾਂਚ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਲੱਛਣ ਮਿਲਾਉਣ ਤੋਂ ਵੱਡੀ ਹੈ। ਮਾਪ ਜਾਣਕਾਰੀ ਸੰਗਠਿਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੇ ਹਨ, ਪਰ ਅੰਕਾਂ ਦੀ ਵਿਆਖਿਆ ਲੋੜੀਂਦੀ ਹੈ। ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਨਤੀਜਾ ਯੋਜਨਾ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ: ਵੱਖਰੀ ਥੈਰੇਪੀ, ਰੋਜ਼ਾਨਾ ਕੰਮ ਵਿੱਚ ਸਹਾਰਾ, ਹੋਰ ਜਾਂਚ ਜਾਂ ਨਾਲ ਦੀ ਹਾਲਤ ਲਈ ਮਿਲੀ-ਜੁਲੀ ਸੰਭਾਲ?"
+            ]
+          },
+          {
+            "heading": "ਵਿਆਖਿਆ ਨੂੰ ਸਾਂਝੀ ਸਹਿਮਤੀ ਬਣਾਓ",
+            "body": [
+              "ਵਰਤੋਂਯੋਗ ਯੋਜਨਾ ਵਿੱਚ ਪਹਿਲ, ਸੁਝਾਈ ਪਹੁੰਚ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਤਰੱਕੀ ਮੁੜ ਵੇਖਣ ਦਾ ਸਮਾਂ ਹੋ ਸਕਦਾ ਹੈ। ਪੁੱਛੋ ਕਿ ਵਿਚਕਾਰ ਸਵਾਲ ਜਾਂ ਅਸਹਿਮਤੀ ਕਿਵੇਂ ਦੱਸੀ ਜਾਵੇ। ਬੇਹੱਦ ਪੈਸਾ, ਆਵਾਜਾਈ ਜਾਂ ਖਾਲੀ ਸਮਾਂ ਮੰਨ ਕੇ ਬਣੀ ਯੋਜਨਾ ਇੱਛਾ ਤੋਂ ਵੱਖਰੇ ਕਾਰਨਾਂ ਕਰਕੇ ਅਸਫਲ ਹੋ ਸਕਦੀ ਹੈ। ਰੁਕਾਵਟਾਂ ਪਹਿਲਾਂ ਦੱਸਣ ਨਾਲ ਯੋਜਨਾ ਹਕੀਕਤੀ ਬਣਦੀ ਹੈ ਅਤੇ ਮੁਲਾਕਾਤ ਰਹਿ ਜਾਣ ਨੂੰ ਵਿਅਕਤੀ ਦੇ ਸੁਭਾਅ ਦਾ ਫ਼ੈਸਲਾ ਬਣਾਉਣ ਤੋਂ ਬਚਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Separate what is known from what is provisional",
+            "body": [
+              "For deeper study, organize an assessment summary into observations, explanations and decisions. An observation might be repeated conflict at work. An explanation might concern expectations of rejection; it remains open to revision. A decision might be to explore a particular therapy. Confusing these levels can make a tentative explanation sound like an established fact about a person’s past or identity."
+            ]
+          },
+          {
+            "heading": "Understand participation and privacy",
+            "body": [
+              "Read the NICE care guidance as a model of collaborative practice, not a promise that every service works identically. Ask what information will be recorded, who may see it and what the limits of confidentiality are. Family involvement can be helpful when wanted and appropriate. A private opportunity to describe one’s own experience matters, especially when other people disagree about what is happening."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪੱਕੀ ਅਤੇ ਅਜੇ ਖੁੱਲ੍ਹੀ ਗੱਲ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਲਈ ਜਾਂਚ ਦੇ ਸਾਰ ਨੂੰ ਵੇਖੀਆਂ ਗੱਲਾਂ, ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਫ਼ੈਸਲਿਆਂ ਵਿੱਚ ਵੰਡੋ। ਵੇਖੀ ਗੱਲ ਕੰਮ ਉੱਤੇ ਮੁੜ-ਮੁੜ ਟਕਰਾਅ ਹੋ ਸਕਦੀ ਹੈ। ਵਿਆਖਿਆ ਰੱਦ ਹੋਣ ਦੀ ਉਮੀਦ ਨਾਲ ਸੰਬੰਧਤ ਹੋ ਸਕਦੀ ਹੈ; ਇਹ ਬਦਲਣ ਲਈ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਫ਼ੈਸਲਾ ਕਿਸੇ ਥੈਰੇਪੀ ਬਾਰੇ ਹੋਰ ਜਾਣਨਾ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਪੱਧਰ ਰਲਾਉਣ ਨਾਲ ਅੰਦਾਜ਼ਾ ਕਿਸੇ ਦੇ ਪਿਛੋਕੜ ਜਾਂ ਪਛਾਣ ਬਾਰੇ ਪੱਕਾ ਤੱਥ ਬਣ ਕੇ ਸੁਣਾਈ ਦੇ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸ਼ਮੂਲੀਅਤ ਅਤੇ ਨਿੱਜਤਾ ਸਮਝੋ",
+            "body": [
+              "NICE ਦੀ ਸੰਭਾਲ-ਮਾਰਗਦਰਸ਼ਨਾ ਨੂੰ ਸਹਿਯੋਗੀ ਕੰਮ ਦੇ ਮਾਡਲ ਵਾਂਗ ਪੜ੍ਹੋ, ਇਹ ਵਾਅਦਾ ਨਾ ਮੰਨੋ ਕਿ ਹਰ ਸੇਵਾ ਇੱਕੋ ਤਰ੍ਹਾਂ ਚੱਲਦੀ ਹੈ। ਪੁੱਛੋ ਕੀ ਦਰਜ ਹੋਵੇਗਾ, ਕੌਣ ਵੇਖ ਸਕਦਾ ਹੈ ਅਤੇ ਗੁਪਤਤਾ ਦੀਆਂ ਹੱਦਾਂ ਕੀ ਹਨ। ਚਾਹੀਦੀ ਅਤੇ ਢੁਕਵੀਂ ਪਰਿਵਾਰਕ ਸ਼ਮੂਲੀਅਤ ਮਦਦਗਾਰ ਹੋ ਸਕਦੀ ਹੈ। ਆਪਣਾ ਅਨੁਭਵ ਇਕੱਲੇ ਦੱਸਣ ਦਾ ਮੌਕਾ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ, ਖ਼ਾਸ ਕਰਕੇ ਜਦੋਂ ਦੂਜੇ ਲੋਕਾਂ ਦੀ ਸਮਝ ਵੱਖਰੀ ਹੋਵੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Meena misses two therapy appointments because her bus route changes. She worries that staff will see her as unwilling to improve. During a review, she explains the transport problem and the team discusses feasible arrangements and a clearer contact process. The care plan changes in response to information; no personality inference is needed to explain those absences.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਬੱਸ ਦਾ ਰਸਤਾ ਬਦਲਣ ਕਰਕੇ ਮੀਨਾ ਦੀਆਂ ਦੋ ਥੈਰੇਪੀ ਮੁਲਾਕਾਤਾਂ ਰਹਿ ਜਾਂਦੀਆਂ ਹਨ। ਉਸ ਨੂੰ ਡਰ ਹੈ ਕਿ ਕਰਮਚਾਰੀ ਉਸ ਨੂੰ ਸੁਧਰਨਾ ਨਾ ਚਾਹੁਣ ਵਾਲੀ ਸਮਝਣਗੇ। ਮੁੜ ਗੱਲਬਾਤ ਵਿੱਚ ਉਹ ਆਵਾਜਾਈ ਦੀ ਮੁਸ਼ਕਲ ਦੱਸਦੀ ਹੈ ਅਤੇ ਟੀਮ ਸੰਭਵ ਪ੍ਰਬੰਧ ਤੇ ਸਪਸ਼ਟ ਸੰਪਰਕ-ਢੰਗ ਵਿਚਾਰਦੀ ਹੈ। ਜਾਣਕਾਰੀ ਦੇ ਅਨੁਸਾਰ ਸੰਭਾਲ ਦੀ ਯੋਜਨਾ ਬਦਲਦੀ ਹੈ; ਇਹ ਗੈਰਹਾਜ਼ਰੀ ਸਮਝਾਉਣ ਲਈ ਸ਼ਖ਼ਸੀਅਤ ਬਾਰੇ ਅੰਦਾਜ਼ਾ ਲੋੜੀਂਦਾ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Write one difficulty, one strength and one practical outcome you want from an appointment.",
+          "List access needs or obstacles that might affect participation, without judging yourself for them.",
+          "Prepare a question about the working explanation, next step or review date; you do not need to arrive with a diagnosis."
+        ],
+        "pa": [
+          "ਮੁਲਾਕਾਤ ਲਈ ਇੱਕ ਮੁਸ਼ਕਲ, ਇੱਕ ਤਾਕਤ ਅਤੇ ਇੱਕ ਵਰਤੋਂਯੋਗ ਚਾਹਿਆ ਨਤੀਜਾ ਲਿਖੋ।",
+          "ਸ਼ਾਮਲ ਹੋਣ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਵਾਲੀਆਂ ਲੋੜਾਂ ਜਾਂ ਰੁਕਾਵਟਾਂ ਆਪਣੇ ਆਪ ਨੂੰ ਦੋਸ਼ ਦਿੱਤੇ ਬਿਨਾਂ ਲਿਖੋ।",
+          "ਵਿਆਖਿਆ, ਅਗਲੇ ਕਦਮ ਜਾਂ ਮੁੜ ਵੇਖਣ ਦੀ ਮਿਤੀ ਬਾਰੇ ਸਵਾਲ ਤਿਆਰ ਕਰੋ; ਨਿਦਾਨ ਲੈ ਕੇ ਆਉਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This lesson explains a care process, not the qualifications or legal duties of a particular service. Assessment may require more than one visit. Immediate safety or medical concerns need timely professional attention rather than waiting to complete a reading pathway.",
+        "pa": "ਇਹ ਪਾਠ ਸੰਭਾਲ ਦੀ ਪ੍ਰਕਿਰਿਆ ਸਮਝਾਉਂਦਾ ਹੈ, ਕਿਸੇ ਖ਼ਾਸ ਸੇਵਾ ਦੀ ਯੋਗਤਾ ਜਾਂ ਕਾਨੂੰਨੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਹੀਂ। ਜਾਂਚ ਲਈ ਇੱਕ ਤੋਂ ਵੱਧ ਮੁਲਾਕਾਤਾਂ ਚਾਹੀਦੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਤੁਰੰਤ ਸੁਰੱਖਿਆ ਜਾਂ ਡਾਕਟਰੀ ਚਿੰਤਾ ਹੋਵੇ ਤਾਂ ਪੜ੍ਹਾਈ ਦਾ ਰਾਹ ਪੂਰਾ ਕਰਨ ਦੀ ਉਡੀਕ ਦੀ ਥਾਂ ਸਮੇਂ ਸਿਰ ਪੇਸ਼ਾਵਰ ਮਦਦ ਲਵੋ।"
+      },
+      "sources": [
+        "px-apa-bpd-guideline",
+        "px-apa-measures",
+        "px-nice-care"
+      ],
+      "related": [
+        "assessment-and-diagnosis",
+        "personality-context-culture",
+        "personality-treatment-choices"
+      ]
+    },
+    {
+      "id": "personality-change-recovery",
+      "section": "personality",
+      "title": {
+        "en": "Personality change and recovery over time",
+        "pa": "ਸਮੇਂ ਨਾਲ ਸ਼ਖ਼ਸੀਅਤੀ ਬਦਲਾਅ ਅਤੇ ਰਿਕਵਰੀ"
+      },
+      "summary": {
+        "en": "Hold realistic hope while distinguishing fewer symptoms from a fuller, more workable life.",
+        "pa": "ਲੱਛਣ ਘਟਣ ਅਤੇ ਜੀਵਨ ਵਧੇਰੇ ਸੰਤੁਲਿਤ ਹੋਣ ਦਾ ਫ਼ਰਕ ਰੱਖਦਿਆਂ ਹਕੀਕਤੀ ਆਸ ਬਣਾਓ।"
+      },
+      "tags": [
+        "personality-change-recovery",
+        "change",
+        "recovery"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A personality-disorder diagnosis is not a prediction that nothing can change. Difficult patterns can become more manageable, and people may build safer relationships and more satisfying lives. Improvement also has several meanings. A person might have fewer crises while still needing help with work, loneliness or confidence. Another may make meaningful life changes before all symptoms settle. Hope becomes more useful when it includes realistic support and the person’s own priorities, rather than a deadline for becoming a different person."
+        ],
+        "pa": [
+          "ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਦਾ ਨਿਦਾਨ ਇਹ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ ਕਿ ਕੁਝ ਨਹੀਂ ਬਦਲ ਸਕਦਾ। ਔਖੇ ਢੰਗ ਸੰਭਾਲਣਯੋਗ ਹੋ ਸਕਦੇ ਹਨ ਅਤੇ ਲੋਕ ਵਧੇਰੇ ਸੁਰੱਖਿਅਤ ਰਿਸ਼ਤੇ ਤੇ ਤਸੱਲੀ ਵਾਲਾ ਜੀਵਨ ਬਣਾ ਸਕਦੇ ਹਨ। ਸੁਧਾਰ ਦੇ ਅਰਥ ਵੀ ਕਈ ਹਨ। ਸੰਕਟ ਘੱਟ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਕੰਮ, ਇਕੱਲੇਪਣ ਜਾਂ ਭਰੋਸੇ ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਕਿਸੇ ਦਾ ਜੀਵਨ ਸਾਰੇ ਲੱਛਣ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਅਰਥਪੂਰਨ ਤਰ੍ਹਾਂ ਬਦਲ ਸਕਦਾ ਹੈ। ਆਸ ਉਦੋਂ ਲਾਭਦਾਇਕ ਹੈ ਜਦੋਂ ਉਸ ਨਾਲ ਹਕੀਕਤੀ ਸਹਾਰਾ ਅਤੇ ਵਿਅਕਤੀ ਦੀਆਂ ਆਪਣੀਆਂ ਪਹਿਲਾਂ ਹੋਣ, ਹੋਰ ਮਨੁੱਖ ਬਣਨ ਦੀ ਮਿਆਦ ਨਾ ਹੋਵੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Remission and functioning are different outcomes",
+            "body": [
+              "A ten-year study by Zanarini and colleagues followed people initially treated as inpatients for BPD. Symptom remission was more common than recovery defined by both remission and good social and vocational functioning. This finding helps explain why a person can need continuing support after a diagnostic threshold is no longer met. It describes that cohort; it is not a personal forecast or a result for every personality disorder."
+            ]
+          },
+          {
+            "heading": "Make change concrete and personal",
+            "body": [
+              "A practical recovery conversation can include asking for help sooner, repairing an ordinary disagreement, keeping a valued commitment or returning to study. These are examples, not universal milestones. The person decides which goals matter, with professional help where needed. Housing, money, health and social opportunity can affect progress; calling every obstacle a symptom may hide the support that would actually make a difference."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਲੱਛਣਾਂ ਤੋਂ ਰਾਹਤ ਅਤੇ ਕੰਮਕਾਜ ਵੱਖਰੇ ਨਤੀਜੇ ਹਨ",
+            "body": [
+              "ਜ਼ਾਨਾਰਿਨੀ ਅਤੇ ਸਹਿਕਰਮੀਆਂ ਦੇ ਦਸ ਸਾਲਾਂ ਦੇ ਅਧਿਐਨ ਨੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹਸਪਤਾਲ ਵਿੱਚ ਇਲਾਜ ਲੈ ਰਹੇ ਬਾਰਡਰਲਾਈਨ ਵਿਕਾਰ ਵਾਲੇ ਲੋਕਾਂ ਨੂੰ ਵੇਖਿਆ। ਲੱਛਣ ਘਟ ਜਾਣਾ ਉਸ ਰਿਕਵਰੀ ਨਾਲੋਂ ਵਧੇਰੇ ਆਮ ਸੀ ਜਿਸ ਵਿੱਚ ਚੰਗਾ ਸਮਾਜਿਕ ਅਤੇ ਕੰਮਕਾਜੀ ਜੀਵਨ ਵੀ ਸ਼ਾਮਲ ਸੀ। ਇਸ ਨਾਲ ਸਮਝ ਆਉਂਦੀ ਹੈ ਕਿ ਨਿਦਾਨ ਦੀ ਹੱਦ ਪੂਰੀ ਨਾ ਰਹਿਣ ਉੱਤੇ ਵੀ ਸਹਾਰਾ ਲੋੜੀਂਦਾ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਉਸ ਸਮੂਹ ਦਾ ਨਤੀਜਾ ਹੈ; ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਭਵਿੱਖਬਾਣੀ ਜਾਂ ਹਰ ਸ਼ਖ਼ਸੀਅਤੀ ਵਿਕਾਰ ਦਾ ਨਤੀਜਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਬਦਲਾਅ ਨੂੰ ਸਪਸ਼ਟ ਅਤੇ ਨਿੱਜੀ ਬਣਾਓ",
+            "body": [
+              "ਰਿਕਵਰੀ ਦੀ ਵਰਤੋਂਯੋਗ ਗੱਲਬਾਤ ਵਿੱਚ ਸਮੇਂ ਸਿਰ ਮਦਦ ਮੰਗਣਾ, ਆਮ ਮਤਭੇਦ ਸੁਧਾਰਨਾ, ਮਹੱਤਵਪੂਰਨ ਵਚਨ ਨਿਭਾਉਣਾ ਜਾਂ ਪੜ੍ਹਾਈ ਵੱਲ ਵਾਪਸ ਜਾਣਾ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਮਿਸਾਲਾਂ ਹਨ, ਸਭ ਲਈ ਇੱਕੋ ਪੜਾਅ ਨਹੀਂ। ਲੋੜ ਅਨੁਸਾਰ ਪੇਸ਼ਾਵਰ ਦੀ ਮਦਦ ਨਾਲ ਵਿਅਕਤੀ ਆਪਣੇ ਮਕਸਦ ਚੁਣਦਾ ਹੈ। ਘਰ, ਪੈਸਾ, ਸਿਹਤ ਅਤੇ ਸਮਾਜਿਕ ਮੌਕੇ ਤਰੱਕੀ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰ ਸਕਦੇ ਹਨ; ਹਰ ਰੁਕਾਵਟ ਨੂੰ ਲੱਛਣ ਕਹਿਣ ਨਾਲ ਅਸਲ ਮਦਦ ਦੀ ਲੋੜ ਲੁਕ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read outcome research carefully",
+            "body": [
+              "When studying a recovery paper, ask who participated, what counted as improvement and how long people were followed. Were relationships and quality of life measured, or only symptom counts? Observing improvement over time does not establish which part of treatment caused it. Equally, a group average cannot tell you what effort is worthwhile for one individual. Read research as information for planning, not a verdict."
+            ]
+          },
+          {
+            "heading": "Allow setbacks without erasing gains",
+            "body": [
+              "Consider a setback as a reason to review the situation and support plan. Ask what changed, which earlier skills remain available and whether another problem needs attention. Avoid turning a difficult week into proof that treatment has failed or the person has been dishonest. Hope and accountability can coexist: acknowledge a harmful action, address its consequences and still recognize evidence of learning."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਨਤੀਜਿਆਂ ਦੀ ਖੋਜ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਰਿਕਵਰੀ ਦੀ ਖੋਜ ਪੜ੍ਹਦਿਆਂ ਪੁੱਛੋ ਕਿ ਕੌਣ ਸ਼ਾਮਲ ਸੀ, ਸੁਧਾਰ ਕਿਸ ਨੂੰ ਕਿਹਾ ਗਿਆ ਅਤੇ ਲੋਕਾਂ ਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਵੇਖਿਆ ਗਿਆ। ਕੀ ਰਿਸ਼ਤੇ ਅਤੇ ਜੀਵਨ ਦੀ ਗੁਣਵੱਤਾ ਮਾਪੀ ਗਈ ਜਾਂ ਸਿਰਫ਼ ਲੱਛਣ ਗਿਣੇ ਗਏ? ਸਮੇਂ ਨਾਲ ਸੁਧਾਰ ਵੇਖਣਾ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ ਕਿ ਇਲਾਜ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਨੇ ਕੀਤਾ। ਸਮੂਹ ਦੀ ਔਸਤ ਵੀ ਕਿਸੇ ਇੱਕ ਮਨੁੱਖ ਲਈ ਮਿਹਨਤ ਦੀ ਕੀਮਤ ਨਹੀਂ ਦੱਸਦੀ। ਖੋਜ ਨੂੰ ਯੋਜਨਾ ਦੀ ਜਾਣਕਾਰੀ ਬਣਾਓ, ਅੰਤਿਮ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਔਖੇ ਦੌਰ ਨਾਲ ਪਿਛਲਾ ਸੁਧਾਰ ਨਾ ਮਿਟਾਓ",
+            "body": [
+              "ਔਖਾ ਦੌਰ ਹਾਲਾਤ ਅਤੇ ਸਹਾਇਤਾ ਦੀ ਯੋਜਨਾ ਮੁੜ ਵੇਖਣ ਦਾ ਕਾਰਨ ਹੋ ਸਕਦਾ ਹੈ। ਪੁੱਛੋ ਕੀ ਬਦਲਿਆ, ਕਿਹੜੇ ਪਹਿਲਾਂ ਸਿੱਖੇ ਹੁਨਰ ਅਜੇ ਮੌਜੂਦ ਹਨ ਅਤੇ ਕੀ ਹੋਰ ਸਮੱਸਿਆ ਨੂੰ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ। ਔਖੇ ਹਫ਼ਤੇ ਨੂੰ ਇਲਾਜ ਫੇਲ੍ਹ ਹੋਣ ਜਾਂ ਵਿਅਕਤੀ ਬੇਈਮਾਨ ਹੋਣ ਦਾ ਸਬੂਤ ਨਾ ਬਣਾਓ। ਆਸ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ: ਨੁਕਸਾਨ ਵਾਲਾ ਕਰਮ ਮੰਨੋ, ਉਸ ਦੇ ਨਤੀਜੇ ਸੰਭਾਲੋ ਅਤੇ ਸਿੱਖਣ ਦੇ ਸਬੂਤ ਵੀ ਵੇਖੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Kiran and her clinician notice that she now pauses before leaving a difficult conversation. She still feels lonely and struggles to return to work. They recognize the new capacity while discussing social and practical support. Improvement in one area does not require pretending that everything is resolved, and remaining difficulty does not cancel the progress she has made.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਕਿਰਨ ਅਤੇ ਉਸ ਦਾ ਪੇਸ਼ਾਵਰ ਵੇਖਦੇ ਹਨ ਕਿ ਔਖੀ ਗੱਲਬਾਤ ਛੱਡਣ ਤੋਂ ਪਹਿਲਾਂ ਹੁਣ ਉਹ ਕੁਝ ਰੁਕ ਸਕਦੀ ਹੈ। ਉਹ ਅਜੇ ਇਕੱਲੀ ਮਹਿਸੂਸ ਕਰਦੀ ਅਤੇ ਕੰਮ ਉੱਤੇ ਵਾਪਸੀ ਨਾਲ ਜੂਝਦੀ ਹੈ। ਉਹ ਨਵੀਂ ਸਮਰੱਥਾ ਮੰਨਦਿਆਂ ਸਮਾਜਿਕ ਅਤੇ ਵਰਤੋਂਯੋਗ ਸਹਾਇਤਾ ਵਿਚਾਰਦੇ ਹਨ। ਇੱਕ ਖੇਤਰ ਦਾ ਸੁਧਾਰ ਸਭ ਕੁਝ ਠੀਕ ਹੋਣ ਦਾ ਦਿਖਾਵਾ ਨਹੀਂ ਮੰਗਦਾ ਅਤੇ ਬਾਕੀ ਮੁਸ਼ਕਲ ਪਿਛਲੀ ਤਰੱਕੀ ਨਹੀਂ ਮਿਟਾਉਂਦੀ।"
+      },
+      "practice": {
+        "en": [
+          "Choose one meaningful change in how you live, rather than a judgment about your whole personality.",
+          "Name one support and one obstacle relevant to that change.",
+          "If reviewing progress, include what remains difficult and what has become easier; do not make a daily score or streak."
+        ],
+        "pa": [
+          "ਪੂਰੀ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਦੀ ਥਾਂ ਜੀਵਨ ਵਿੱਚ ਇੱਕ ਅਰਥਪੂਰਨ ਬਦਲਾਅ ਚੁਣੋ।",
+          "ਉਸ ਬਦਲਾਅ ਨਾਲ ਜੁੜਿਆ ਇੱਕ ਸਹਾਰਾ ਅਤੇ ਇੱਕ ਰੁਕਾਵਟ ਲਿਖੋ।",
+          "ਤਰੱਕੀ ਵੇਖਦਿਆਂ ਜੋ ਅਜੇ ਔਖਾ ਹੈ ਅਤੇ ਜੋ ਸੌਖਾ ਹੋਇਆ ਦੋਵੇਂ ਲਿਖੋ; ਰੋਜ਼ਾਨਾ ਅੰਕ ਜਾਂ ਲਗਾਤਾਰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਨਾ ਬਣਾਓ।"
+        ]
+      },
+      "limits": {
+        "en": "Outcomes vary, and evidence is stronger for some presentations than others. The cited cohort is older and observational. This lesson does not promise a cure, a timetable or a result from self-help alone. Changes to professional care should be discussed with the treating team.",
+        "pa": "ਨਤੀਜੇ ਵੱਖਰੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੁਝ ਹਾਲਤਾਂ ਲਈ ਸਬੂਤ ਹੋਰਾਂ ਨਾਲੋਂ ਵੱਧ ਹਨ। ਦਿੱਤਾ ਸਮੂਹ-ਅਧਿਐਨ ਪੁਰਾਣਾ ਅਤੇ ਨਿਰੀਖਣ ਵਾਲਾ ਹੈ। ਇਹ ਪਾਠ ਪੂਰੇ ਠੀਕ ਹੋਣ, ਸਮਾਂ-ਸੀਮਾ ਜਾਂ ਸਿਰਫ਼ ਸਵੈ-ਮਦਦ ਦੇ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕਰਦਾ। ਪੇਸ਼ਾਵਰ ਸੰਭਾਲ ਦੇ ਬਦਲਾਅ ਆਪਣੀ ਇਲਾਜ-ਟੀਮ ਨਾਲ ਵਿਚਾਰੋ।"
+      },
+      "sources": [
+        "px-recovery-study",
+        "px-apa-bpd-update",
+        "px-nice-aspd"
+      ],
+      "related": [
+        "personality-treatment-choices",
+        "personality-self-other-functioning",
+        "theme-acceptance-help"
+      ]
+    },
+    {
+      "id": "personality-relationships-boundaries",
+      "section": "personality",
+      "title": {
+        "en": "Relationships, support and workable boundaries",
+        "pa": "ਰਿਸ਼ਤੇ, ਸਹਾਰਾ ਅਤੇ ਵਰਤੋਂਯੋਗ ਨਿੱਜੀ ਹੱਦਾਂ"
+      },
+      "summary": {
+        "en": "Support someone’s dignity while staying clear about consent, responsibility and safety.",
+        "pa": "ਸਹਿਮਤੀ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ ਬਾਰੇ ਸਪਸ਼ਟ ਰਹਿੰਦਿਆਂ ਕਿਸੇ ਦੀ ਇੱਜ਼ਤ ਦਾ ਸਾਥ ਦਿਓ।"
+      },
+      "tags": [
+        "personality-relationships-boundaries",
+        "relationships",
+        "boundaries"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Understanding a personality pattern can help a relationship, but it does not make one person responsible for managing another person’s whole emotional life. Support works best when the people involved can say what they can offer and what they cannot. A boundary describes your participation: when you are available, what behaviour you will respond to and what you will do if a conversation becomes unsafe. It is not a diagnosis, a threat or a command that another person stop feeling something."
+        ],
+        "pa": [
+          "ਸ਼ਖ਼ਸੀਅਤੀ ਢੰਗ ਸਮਝਣ ਨਾਲ ਰਿਸ਼ਤੇ ਵਿੱਚ ਮਦਦ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਇਸ ਨਾਲ ਇੱਕ ਮਨੁੱਖ ਦੂਜੇ ਦੀ ਪੂਰੀ ਭਾਵਨਾਤਮਕ ਜ਼ਿੰਦਗੀ ਦਾ ਜ਼ਿੰਮੇਵਾਰ ਨਹੀਂ ਬਣ ਜਾਂਦਾ। ਸਹਾਰਾ ਉਦੋਂ ਵਧੇਰੇ ਵਰਤੋਂਯੋਗ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਲੋਕ ਦੱਸ ਸਕਣ ਕਿ ਕੀ ਦੇ ਸਕਦੇ ਹਨ ਅਤੇ ਕੀ ਨਹੀਂ। ਹੱਦ ਆਪਣੀ ਸ਼ਮੂਲੀਅਤ ਦੱਸਦੀ ਹੈ: ਤੁਸੀਂ ਕਦੋਂ ਉਪਲਬਧ ਹੋ, ਕਿਹੜੇ ਵਿਹਾਰ ਨਾਲ ਗੱਲ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਗੱਲਬਾਤ ਅਸੁਰੱਖਿਅਤ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰੋਗੇ। ਇਹ ਨਿਦਾਨ, ਧਮਕੀ ਜਾਂ ਦੂਜੇ ਨੂੰ ਭਾਵਨਾ ਬੰਦ ਕਰਨ ਦਾ ਹੁਕਮ ਨਹੀਂ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Validation and agreement are separate",
+            "body": [
+              "You can acknowledge that an experience was frightening or disappointing while remaining uncertain about someone’s interpretation. Saying that you understand the hurt does not require agreeing that everybody intended harm. Keep statements specific and truthful. A validating response should leave room for both people’s experience rather than become a script used to quiet the other person or avoid discussing a real problem."
+            ]
+          },
+          {
+            "heading": "Agree on the role of supporters",
+            "body": [
+              "NICE guidance makes the person’s wishes and confidentiality relevant to family involvement. NIMH also recognizes that supporters can need their own help. A relative can offer transport, company or an agreed reminder without becoming a therapist or receiving every clinical detail. Discuss roles when things are relatively settled. Clear arrangements are easier to understand than expectations that appear only during an argument."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਭਾਵਨਾ ਮੰਨਣਾ ਅਤੇ ਸਹਿਮਤ ਹੋਣਾ ਵੱਖ ਹਨ",
+            "body": [
+              "ਤੁਸੀਂ ਮੰਨ ਸਕਦੇ ਹੋ ਕਿ ਅਨੁਭਵ ਡਰਾਉਣਾ ਜਾਂ ਨਿਰਾਸ਼ਾਜਨਕ ਸੀ, ਭਾਵੇਂ ਉਸ ਦੀ ਵਿਆਖਿਆ ਬਾਰੇ ਅਜੇ ਪੱਕੇ ਨਾ ਹੋਵੋ। ਦੁੱਖ ਸਮਝਣ ਦਾ ਅਰਥ ਇਹ ਮੰਨਣਾ ਨਹੀਂ ਕਿ ਸਭ ਨੇ ਜਾਣਬੁੱਝ ਕੇ ਨੁਕਸਾਨ ਕੀਤਾ। ਗੱਲ ਖ਼ਾਸ ਅਤੇ ਸੱਚੀ ਰੱਖੋ। ਭਾਵਨਾ ਨੂੰ ਮੰਨਣ ਵਾਲਾ ਜਵਾਬ ਦੋਵਾਂ ਦੇ ਅਨੁਭਵ ਲਈ ਥਾਂ ਰੱਖੇ; ਇਹ ਦੂਜੇ ਨੂੰ ਚੁੱਪ ਕਰਾਉਣ ਜਾਂ ਅਸਲੀ ਸਮੱਸਿਆ ਦੀ ਗੱਲ ਟਾਲਣ ਦਾ ਤਰੀਕਾ ਨਾ ਬਣੇ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਿਯੋਗੀਆਂ ਦੀ ਭੂਮਿਕਾ ਬਾਰੇ ਸਹਿਮਤੀ ਕਰੋ",
+            "body": [
+              "NICE ਦੀ ਮਾਰਗਦਰਸ਼ਨਾ ਪਰਿਵਾਰ ਦੀ ਸ਼ਮੂਲੀਅਤ ਵਿੱਚ ਵਿਅਕਤੀ ਦੀ ਇੱਛਾ ਅਤੇ ਗੁਪਤਤਾ ਨੂੰ ਮਹੱਤਵ ਦਿੰਦੀ ਹੈ। NIMH ਇਹ ਵੀ ਮੰਨਦਾ ਹੈ ਕਿ ਸਹਾਰਾ ਦੇਣ ਵਾਲੇ ਨੂੰ ਆਪਣੀ ਮਦਦ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਰਿਸ਼ਤੇਦਾਰ ਆਵਾਜਾਈ, ਸਾਥ ਜਾਂ ਸਹਿਮਤੀ ਵਾਲੀ ਯਾਦ ਦਿਵਾਉਣ ਦੀ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ, ਬਿਨਾਂ ਥੈਰੇਪਿਸਟ ਬਣੇ ਜਾਂ ਹਰ ਕਲੀਨੀਕੀ ਵੇਰਵਾ ਜਾਣੇ। ਹਾਲਾਤ ਕੁਝ ਸ਼ਾਂਤ ਹੋਣ ਵੇਲੇ ਭੂਮਿਕਾਵਾਂ ਵਿਚਾਰੋ। ਸਪਸ਼ਟ ਪ੍ਰਬੰਧ ਉਸ ਉਮੀਦ ਨਾਲੋਂ ਸੌਖੇ ਹਨ ਜੋ ਸਿਰਫ਼ ਝਗੜੇ ਵੇਲੇ ਸਾਹਮਣੇ ਆਵੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Describe conduct before explaining it",
+            "body": [
+              "For deeper reflection, separate an action, its effect and the change you are requesting. Repeated insults, unwanted contact or intimidation can be addressed directly. You do not need to prove a personality diagnosis before protecting yourself. Equally, a diagnosis does not establish that someone is abusive. Focus on the conduct and available choices rather than treating clinical labels as evidence about intention."
+            ]
+          },
+          {
+            "heading": "Support does not require unlimited access",
+            "body": [
+              "Consider whether an agreement protects both people’s needs and whether it can actually be kept. A planned pause can include an honest time to return, when safe and feasible. Repair may mean changing behaviour, not insisting on immediate forgiveness. If there is coercion or violence, ordinary communication exercises are not a sufficient response; seek suitable safety support rather than negotiating under pressure."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਾਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕਰਮ ਦਾ ਵਰਣਨ ਕਰੋ",
+            "body": [
+              "ਡੂੰਘੇ ਵਿਚਾਰ ਲਈ ਕਰਮ, ਉਸ ਦਾ ਅਸਰ ਅਤੇ ਮੰਗਿਆ ਬਦਲਾਅ ਵੱਖ ਕਰੋ। ਵਾਰ-ਵਾਰ ਬੇਇੱਜ਼ਤੀ, ਅਣਚਾਹਾ ਸੰਪਰਕ ਜਾਂ ਡਰਾਉਣ ਵਾਲਾ ਵਿਹਾਰ ਸਿੱਧਾ ਸੰਬੋਧਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਆਪਣੀ ਰੱਖਿਆ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਖ਼ਸੀਅਤੀ ਨਿਦਾਨ ਸਾਬਤ ਕਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਇਸੇ ਤਰ੍ਹਾਂ ਨਿਦਾਨ ਕਿਸੇ ਦੇ ਜ਼ੁਲਮ ਕਰਨ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਨੀਅਤ ਲਈ ਕਲੀਨੀਕੀ ਲੇਬਲ ਵਰਤਣ ਦੀ ਥਾਂ ਕਰਮ ਅਤੇ ਮੌਜੂਦ ਚੋਣਾਂ ਵੇਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਰੇ ਲਈ ਬੇਹੱਦ ਉਪਲਬਧਤਾ ਲਾਜ਼ਮੀ ਨਹੀਂ",
+            "body": [
+              "ਵੇਖੋ ਕਿ ਸਮਝੌਤਾ ਦੋਵਾਂ ਦੀਆਂ ਲੋੜਾਂ ਦਾ ਧਿਆਨ ਰੱਖਦਾ ਹੈ ਅਤੇ ਅਸਲ ਵਿੱਚ ਨਿਭਾਇਆ ਜਾ ਸਕਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਜਿੱਥੇ ਸੁਰੱਖਿਅਤ ਅਤੇ ਸੰਭਵ ਹੋਵੇ, ਵਿਰਾਮ ਨਾਲ ਗੱਲ ਵਾਪਸ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸੱਚਾ ਸਮਾਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ ਹੈ। ਸੁਧਾਰ ਦਾ ਅਰਥ ਵਿਹਾਰ ਬਦਲਣਾ ਹੋ ਸਕਦਾ ਹੈ, ਤੁਰੰਤ ਮਾਫ਼ੀ ਮੰਗਣ ਉੱਤੇ ਅੜਨਾ ਨਹੀਂ। ਜ਼ਬਰਦਸਤੀ ਜਾਂ ਹਿੰਸਾ ਹੋਵੇ ਤਾਂ ਆਮ ਗੱਲਬਾਤ ਦਾ ਅਭਿਆਸ ਕਾਫ਼ੀ ਨਹੀਂ; ਦਬਾਅ ਹੇਠ ਸੌਦਾ ਕਰਨ ਦੀ ਥਾਂ ਢੁਕਵੀਂ ਸੁਰੱਖਿਆ-ਮਦਦ ਲਵੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Harjit wants to support his sister but their calls often become shouting matches. In a calm conversation he offers a regular time to talk and explains that he will pause a call if insults begin. He also asks what support she actually wants. The agreement concerns availability and behaviour; it does not tell her which feelings she is allowed to have.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਹਰਜੀਤ ਭੈਣ ਦਾ ਸਾਥ ਦੇਣਾ ਚਾਹੁੰਦਾ ਹੈ, ਪਰ ਫ਼ੋਨ ਗੱਲਾਂ ਅਕਸਰ ਚੀਕਣ ਵਿੱਚ ਬਦਲ ਜਾਂਦੀਆਂ ਹਨ। ਸ਼ਾਂਤ ਵੇਲੇ ਉਹ ਨਿਯਮਤ ਗੱਲ ਦਾ ਸਮਾਂ ਸੁਝਾਉਂਦਾ ਹੈ ਅਤੇ ਦੱਸਦਾ ਹੈ ਕਿ ਬੇਇੱਜ਼ਤੀ ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ ਕਾਲ ਰੋਕ ਦੇਵੇਗਾ। ਉਹ ਇਹ ਵੀ ਪੁੱਛਦਾ ਹੈ ਕਿ ਭੈਣ ਅਸਲ ਵਿੱਚ ਕਿਹੜੀ ਮਦਦ ਚਾਹੁੰਦੀ ਹੈ। ਸਮਝੌਤਾ ਉਪਲਬਧਤਾ ਅਤੇ ਵਿਹਾਰ ਬਾਰੇ ਹੈ; ਇਹ ਉਸ ਦੀਆਂ ਭਾਵਨਾਵਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਾ ਨਿਯਮ ਨਹੀਂ ਬਣਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a low-stakes situation and name one need you can express without diagnosing the other person.",
+          "Write an offer you can realistically keep and a limit on your own participation.",
+          "Check whether the wording leaves the other person a choice and respects your safety as well as theirs."
+        ],
+        "pa": [
+          "ਘੱਟ ਤਣਾਅ ਵਾਲੀ ਹਾਲਤ ਚੁਣੋ ਅਤੇ ਦੂਜੇ ਦਾ ਨਿਦਾਨ ਕੀਤੇ ਬਿਨਾਂ ਆਪਣੀ ਇੱਕ ਲੋੜ ਦੱਸੋ।",
+          "ਜੋ ਮਦਦ ਅਸਲ ਵਿੱਚ ਨਿਭਾ ਸਕਦੇ ਹੋ ਅਤੇ ਆਪਣੀ ਸ਼ਮੂਲੀਅਤ ਦੀ ਇੱਕ ਹੱਦ ਲਿਖੋ।",
+          "ਵੇਖੋ ਕਿ ਸ਼ਬਦ ਦੂਜੇ ਲਈ ਚੋਣ ਛੱਡਦੇ ਹਨ ਅਤੇ ਉਸ ਦੇ ਨਾਲ ਤੁਹਾਡੀ ਸੁਰੱਖਿਆ ਦਾ ਵੀ ਧਿਆਨ ਰੱਖਦੇ ਹਨ।"
+        ]
+      },
+      "limits": {
+        "en": "These examples are not a treatment plan or a test of a relationship. Do not use a boundary exercise to confront an unsafe person. Immediate danger requires emergency help; persistent distress or complex family needs may call for appropriate professional support for each person involved.",
+        "pa": "ਇਹ ਮਿਸਾਲਾਂ ਇਲਾਜ ਦੀ ਯੋਜਨਾ ਜਾਂ ਰਿਸ਼ਤੇ ਦੀ ਜਾਂਚ ਨਹੀਂ। ਹੱਦ ਦਾ ਅਭਿਆਸ ਅਸੁਰੱਖਿਅਤ ਵਿਅਕਤੀ ਨਾਲ ਟਕਰਾਉਣ ਲਈ ਨਾ ਵਰਤੋ। ਤੁਰੰਤ ਖ਼ਤਰੇ ਵਿੱਚ ਐਮਰਜੈਂਸੀ ਮਦਦ ਲੋੜੀਂਦੀ ਹੈ; ਲਗਾਤਾਰ ਪਰੇਸ਼ਾਨੀ ਜਾਂ ਗੁੰਝਲਦਾਰ ਪਰਿਵਾਰਕ ਲੋੜਾਂ ਲਈ ਹਰ ਸੰਬੰਧਤ ਵਿਅਕਤੀ ਨੂੰ ਢੁਕਵਾਂ ਪੇਸ਼ਾਵਰ ਸਹਾਰਾ ਚਾਹੀਦਾ ਹੋ ਸਕਦਾ ਹੈ।"
+      },
+      "sources": [
+        "px-nice-bpd",
+        "px-nimh-bpd",
+        "px-book-loving"
+      ],
+      "related": [
+        "theme-boundaries-repair",
+        "book-loving-someone-bpd",
+        "personality-mentalizing"
+      ]
+    },
+    {
+      "id": "personality-stigma-language",
+      "section": "personality",
+      "title": {
+        "en": "Language, stigma and the person behind a diagnosis",
+        "pa": "ਭਾਸ਼ਾ, ਕਲੰਕ ਅਤੇ ਨਿਦਾਨ ਤੋਂ ਪਰੇ ਮਨੁੱਖ"
+      },
+      "summary": {
+        "en": "Use precise descriptions that preserve dignity, accountability and access to help.",
+        "pa": "ਅਜਿਹਾ ਸਪਸ਼ਟ ਵਰਣਨ ਵਰਤੋ ਜੋ ਇੱਜ਼ਤ, ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਮਦਦ ਦੀ ਪਹੁੰਚ ਕਾਇਮ ਰੱਖੇ।"
+      },
+      "tags": [
+        "personality-stigma-language",
+        "stigma",
+        "language"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A clinical term can become harmful when it is used as an insult or a complete explanation of a person. Calling someone a narcissist after a disagreement does not establish narcissistic personality disorder. Calling a person borderline as shorthand for being difficult hides the actual situation. More useful language identifies what happened, its impact and what support or change is needed. Respectful wording is not a demand to excuse harm; it helps us describe harm without making unsupported claims about an entire identity."
+        ],
+        "pa": [
+          "ਕਲੀਨੀਕੀ ਸ਼ਬਦ ਉਦੋਂ ਨੁਕਸਾਨ ਕਰ ਸਕਦਾ ਹੈ ਜਦੋਂ ਉਸ ਨੂੰ ਗਾਲੀ ਜਾਂ ਪੂਰੇ ਮਨੁੱਖ ਦੀ ਵਿਆਖਿਆ ਬਣਾਇਆ ਜਾਵੇ। ਮਤਭੇਦ ਤੋਂ ਬਾਅਦ ਕਿਸੇ ਨੂੰ ਨਾਰਸਿਸਿਸਟ ਕਹਿਣਾ ਨਾਰਸਿਸਿਸਟਿਕ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਵਿਕਾਰ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਕਿਸੇ ਨੂੰ ਔਖਾ ਕਹਿਣ ਲਈ ਬਾਰਡਰਲਾਈਨ ਸ਼ਬਦ ਵਰਤਣਾ ਅਸਲੀ ਹਾਲਤ ਲੁਕਾਉਂਦਾ ਹੈ। ਵਧੇਰੇ ਲਾਭਦਾਇਕ ਭਾਸ਼ਾ ਦੱਸਦੀ ਹੈ ਕਿ ਕੀ ਹੋਇਆ, ਕੀ ਅਸਰ ਪਿਆ ਅਤੇ ਕਿਹੜੀ ਮਦਦ ਜਾਂ ਬਦਲਾਅ ਚਾਹੀਦਾ ਹੈ। ਇੱਜ਼ਤ ਵਾਲੇ ਸ਼ਬਦ ਨੁਕਸਾਨ ਮਾਫ਼ ਕਰਨ ਦੀ ਮੰਗ ਨਹੀਂ; ਇਹ ਪੂਰੀ ਪਛਾਣ ਬਾਰੇ ਬੇਸਬੂਤ ਦਾਅਵੇ ਕੀਤੇ ਬਿਨਾਂ ਨੁਕਸਾਨ ਦਾ ਵਰਣਨ ਕਰਦੇ ਹਨ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Notice the different forms of stigma",
+            "body": [
+              "The APA distinguishes public stigma, self-stigma and structural stigma. These involve other people’s prejudices, internalized shame and barriers built into systems. In a learning room, an important response is to avoid presenting people as hopeless, dangerous or unworthy of care because of a label. A reader should be able to learn about a diagnosis without being invited to fear everyone who has it."
+            ]
+          },
+          {
+            "heading": "Replace judgments with useful information",
+            "body": [
+              "Words such as manipulative or attention-seeking often mix an observation with an assumption about motive. Describe the behaviour and context first: a person called repeatedly after a disagreement, or asked urgently for reassurance. Then identify the effect and the response needed. Possible distress deserves attention, while threats, coercion and other harmful conduct still require appropriate action. Compassion and clear limits are compatible."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਕਲੰਕ ਦੇ ਵੱਖਰੇ ਰੂਪ ਵੇਖੋ",
+            "body": [
+              "APA ਲੋਕਾਂ ਦੇ ਪੱਖਪਾਤ, ਆਪਣੇ ਅੰਦਰ ਵੱਸੇ ਕਲੰਕ ਅਤੇ ਪ੍ਰਣਾਲੀਕ ਕਲੰਕ ਵਿਚਕਾਰ ਫ਼ਰਕ ਕਰਦਾ ਹੈ। ਇਹ ਦੂਜਿਆਂ ਦੀਆਂ ਧਾਰਨਾਵਾਂ, ਅੰਦਰ ਬੈਠੀ ਸ਼ਰਮ ਅਤੇ ਪ੍ਰਣਾਲੀਆਂ ਵਿੱਚ ਬਣੀਆਂ ਰੁਕਾਵਟਾਂ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਸਿੱਖਣ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਲੇਬਲ ਕਰਕੇ ਲੋਕਾਂ ਨੂੰ ਬੇਆਸ, ਖ਼ਤਰਨਾਕ ਜਾਂ ਸੰਭਾਲ ਦੇ ਅਯੋਗ ਵਾਂਗ ਪੇਸ਼ ਕਰਨ ਤੋਂ ਬਚਣਾ ਚਾਹੀਦਾ ਹੈ। ਪਾਠਕ ਨਿਦਾਨ ਬਾਰੇ ਸਿੱਖ ਸਕੇ, ਬਿਨਾਂ ਉਸ ਨਿਦਾਨ ਵਾਲੇ ਹਰ ਮਨੁੱਖ ਤੋਂ ਡਰਨ ਦਾ ਸੱਦਾ ਮਿਲੇ।"
+            ]
+          },
+          {
+            "heading": "ਨਿਰਣਿਆਂ ਦੀ ਥਾਂ ਲਾਭਦਾਇਕ ਜਾਣਕਾਰੀ ਦਿਓ",
+            "body": [
+              "ਚਾਲਾਕੀ ਕਰਨ ਵਾਲਾ ਜਾਂ ਧਿਆਨ ਖਿੱਚਣ ਵਾਲਾ ਵਰਗੇ ਸ਼ਬਦ ਅਕਸਰ ਵੇਖੀ ਗੱਲ ਨਾਲ ਨੀਅਤ ਦਾ ਅੰਦਾਜ਼ਾ ਜੋੜ ਦਿੰਦੇ ਹਨ। ਪਹਿਲਾਂ ਵਿਹਾਰ ਅਤੇ ਹਾਲਾਤ ਦੱਸੋ: ਮਤਭੇਦ ਮਗਰੋਂ ਕਿਸੇ ਨੇ ਕਈ ਵਾਰ ਫ਼ੋਨ ਕੀਤਾ ਜਾਂ ਤੁਰੰਤ ਭਰੋਸਾ ਮੰਗਿਆ। ਫਿਰ ਅਸਰ ਅਤੇ ਲੋੜੀਂਦਾ ਜਵਾਬ ਦੱਸੋ। ਸੰਭਾਵੀ ਦੁੱਖ ਨੂੰ ਧਿਆਨ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ, ਨਾਲ ਹੀ ਧਮਕੀ, ਜ਼ਬਰਦਸਤੀ ਜਾਂ ਹੋਰ ਨੁਕਸਾਨ ਲਈ ਢੁਕਵਾਂ ਕਦਮ ਲੋੜੀਂਦਾ ਹੈ। ਦਇਆ ਅਤੇ ਸਪਸ਼ਟ ਹੱਦਾਂ ਇਕੱਠੇ ਰਹਿ ਸਕਦੀਆਂ ਹਨ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read service expectations as well as symptoms",
+            "body": [
+              "Study the NICE guidance on relationships and participation alongside descriptions of disorders. It asks professionals to work with people respectfully and involve them in care decisions. This changes the learning question from how to manage a difficult type of person to how to build a useful working relationship. Notice when an account explains the patient’s obligations but says nothing about communication, access or professional responsibility."
+            ]
+          },
+          {
+            "heading": "Respect privacy and preferred language",
+            "body": [
+              "For an ordinary conversation, ask whether a diagnostic term is needed at all. A person may prefer person-first language, another may describe their identity differently, and some may not wish to disclose a diagnosis. A learning example should not become gossip about a relative or colleague. Share only what is appropriate to the purpose and consent involved; public curiosity is not a reason to expose private health information."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਲੱਛਣਾਂ ਦੇ ਨਾਲ ਸੇਵਾ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵੀ ਪੜ੍ਹੋ",
+            "body": [
+              "ਵਿਕਾਰਾਂ ਦੇ ਵਰਣਨ ਦੇ ਨਾਲ NICE ਦੀ ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਸ਼ਮੂਲੀਅਤ ਵਾਲੀ ਮਾਰਗਦਰਸ਼ਨਾ ਪੜ੍ਹੋ। ਇਹ ਪੇਸ਼ਾਵਰਾਂ ਨੂੰ ਇੱਜ਼ਤ ਨਾਲ ਕੰਮ ਕਰਨ ਅਤੇ ਲੋਕਾਂ ਨੂੰ ਸੰਭਾਲ ਦੇ ਫ਼ੈਸਲਿਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਨ ਲਈ ਕਹਿੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਸਵਾਲ ਔਖੀ ਕਿਸਮ ਦੇ ਮਨੁੱਖ ਨੂੰ ਕਾਬੂ ਕਰਨ ਤੋਂ ਬਦਲ ਕੇ ਲਾਭਦਾਇਕ ਕੰਮਕਾਜੀ ਰਿਸ਼ਤਾ ਬਣਾਉਣ ਦਾ ਹੁੰਦਾ ਹੈ। ਵੇਖੋ ਕਿ ਕਿਤੇ ਵਰਣਨ ਸਿਰਫ਼ ਮਰੀਜ਼ ਦੇ ਫ਼ਰਜ਼ ਦੱਸਦਾ ਅਤੇ ਸੰਚਾਰ, ਪਹੁੰਚ ਜਾਂ ਪੇਸ਼ਾਵਰ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਛੱਡ ਤਾਂ ਨਹੀਂ ਰਿਹਾ।"
+            ]
+          },
+          {
+            "heading": "ਨਿੱਜਤਾ ਅਤੇ ਪਸੰਦ ਦੇ ਸ਼ਬਦਾਂ ਦਾ ਧਿਆਨ ਰੱਖੋ",
+            "body": [
+              "ਆਮ ਗੱਲਬਾਤ ਵਿੱਚ ਪੁੱਛੋ ਕਿ ਨਿਦਾਨੀ ਸ਼ਬਦ ਦੀ ਲੋੜ ਹੈ ਵੀ ਜਾਂ ਨਹੀਂ। ਕੋਈ ਮਨੁੱਖ ਨੂੰ ਪਹਿਲਾਂ ਰੱਖਣ ਵਾਲੀ ਭਾਸ਼ਾ ਪਸੰਦ ਕਰ ਸਕਦਾ ਹੈ, ਕੋਈ ਆਪਣੀ ਪਛਾਣ ਹੋਰ ਤਰ੍ਹਾਂ ਦੱਸ ਸਕਦਾ ਹੈ ਅਤੇ ਕੋਈ ਨਿਦਾਨ ਦੱਸਣਾ ਨਹੀਂ ਚਾਹੁੰਦਾ। ਸਿੱਖਣ ਦੀ ਮਿਸਾਲ ਰਿਸ਼ਤੇਦਾਰ ਜਾਂ ਸਾਥੀ ਬਾਰੇ ਚੁਗਲੀ ਨਾ ਬਣੇ। ਮਕਸਦ ਅਤੇ ਸਹਿਮਤੀ ਅਨੁਸਾਰ ਢੁਕਵੀ ਜਾਣਕਾਰੀ ਹੀ ਸਾਂਝੀ ਕਰੋ; ਲੋਕਾਂ ਦੀ ਉਤਸੁਕਤਾ ਨਿੱਜੀ ਸਿਹਤ-ਜਾਣਕਾਰੀ ਖੋਲ੍ਹਣ ਦਾ ਕਾਰਨ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, a group calls a coworker narcissistic because he interrupted a meeting. One member redirects the discussion: he interrupted three people, important ideas were missed, and the next meeting needs a clear turn-taking agreement. This description supports accountability and a practical response. It does not excuse the interruptions or claim to know his diagnosis, motives or behaviour in every setting.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਮੀਟਿੰਗ ਵਿੱਚ ਟੋਕਣ ਕਰਕੇ ਸਮੂਹ ਸਾਥੀ ਨੂੰ ਨਾਰਸਿਸਿਸਟਿਕ ਕਹਿੰਦਾ ਹੈ। ਇੱਕ ਮੈਂਬਰ ਗੱਲ ਮੋੜਦਾ ਹੈ: ਉਸ ਨੇ ਤਿੰਨ ਲੋਕਾਂ ਨੂੰ ਟੋਕਿਆ, ਜ਼ਰੂਰੀ ਵਿਚਾਰ ਰਹਿ ਗਏ ਅਤੇ ਅਗਲੀ ਮੀਟਿੰਗ ਵਿੱਚ ਵਾਰੀ ਦਾ ਸਪਸ਼ਟ ਸਮਝੌਤਾ ਚਾਹੀਦਾ ਹੈ। ਇਹ ਵਰਣਨ ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਵਰਤੋਂਯੋਗ ਜਵਾਬ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਹ ਟੋਕਣ ਨੂੰ ਮਾਫ਼ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਨਾ ਹੀ ਉਸ ਦਾ ਨਿਦਾਨ, ਨੀਅਤ ਜਾਂ ਹਰ ਹਾਲਤ ਦਾ ਵਿਹਾਰ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਕਰਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Rewrite one judgmental sentence as a description of an action and its effect.",
+          "Add the practical change or support that would help, without adding a diagnosis.",
+          "Check whether the sentence respects privacy and whether you would use the same care if the person could hear it."
+        ],
+        "pa": [
+          "ਇੱਕ ਨਿਰਣੇ ਵਾਲੇ ਵਾਕ ਨੂੰ ਕਰਮ ਅਤੇ ਉਸ ਦੇ ਅਸਰ ਦੇ ਵਰਣਨ ਵਾਂਗ ਮੁੜ ਲਿਖੋ।",
+          "ਨਿਦਾਨ ਜੋੜੇ ਬਿਨਾਂ ਲਾਭਦਾਇਕ ਬਦਲਾਅ ਜਾਂ ਮਦਦ ਦੀ ਗੱਲ ਸ਼ਾਮਲ ਕਰੋ।",
+          "ਵੇਖੋ ਕਿ ਵਾਕ ਨਿੱਜਤਾ ਦਾ ਆਦਰ ਕਰਦਾ ਹੈ ਅਤੇ ਜੇ ਵਿਅਕਤੀ ਸੁਣ ਰਿਹਾ ਹੁੰਦਾ ਤਾਂ ਵੀ ਤੁਸੀਂ ਇੰਨਾ ਧਿਆਨ ਰੱਖਦੇ।"
+        ]
+      },
+      "limits": {
+        "en": "Language alone does not remove discrimination, unsafe behaviour or gaps in services. Respectful communication should accompany concrete action when needed. This lesson does not ask anyone to reveal a diagnosis, stay in an unsafe relationship or abandon their own preferred way of describing an experience.",
+        "pa": "ਭਾਸ਼ਾ ਇਕੱਲੀ ਭੇਦਭਾਵ, ਅਸੁਰੱਖਿਅਤ ਵਿਹਾਰ ਜਾਂ ਸੇਵਾਵਾਂ ਦੀਆਂ ਘਾਟਾਂ ਨਹੀਂ ਮਿਟਾਉਂਦੀ। ਲੋੜ ਵੇਲੇ ਇੱਜ਼ਤ ਵਾਲੀ ਗੱਲ ਨਾਲ ਅਸਲ ਕਦਮ ਵੀ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਇਹ ਪਾਠ ਕਿਸੇ ਨੂੰ ਨਿਦਾਨ ਖੋਲ੍ਹਣ, ਅਸੁਰੱਖਿਅਤ ਰਿਸ਼ਤੇ ਵਿੱਚ ਰਹਿਣ ਜਾਂ ਅਨੁਭਵ ਦੱਸਣ ਲਈ ਆਪਣੇ ਪਸੰਦ ਦੇ ਸ਼ਬਦ ਛੱਡਣ ਨੂੰ ਨਹੀਂ ਕਹਿੰਦਾ।"
+      },
+      "sources": [
+        "px-apa-stigma",
+        "px-nice-care",
+        "px-apa-personality"
+      ],
+      "related": [
+        "personality-context-culture",
+        "personality-relationships-boundaries",
+        "theme-shame-guilt"
+      ]
+    },
+    {
+      "id": "personality-treatment-choices",
+      "section": "personality",
+      "title": {
+        "en": "Choosing treatment for personality difficulties",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤੀ ਮੁਸ਼ਕਲਾਂ ਲਈ ਇਲਾਜ ਦੀ ਚੋਣ"
+      },
+      "summary": {
+        "en": "Compare the purpose, structure and evidence of care rather than choosing by a therapy name alone.",
+        "pa": "ਸਿਰਫ਼ ਥੈਰੇਪੀ ਦੇ ਨਾਂ ਦੀ ਥਾਂ ਸੰਭਾਲ ਦੇ ਮਕਸਦ, ਬਣਤਰ ਅਤੇ ਸਬੂਤਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।"
+      },
+      "tags": [
+        "personality-treatment-choices",
+        "treatment",
+        "choices"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "A useful treatment question begins with the difficulty someone wants help with: repeated crises, rigid patterns, relationship problems, avoidance or another concern. The choice also depends on health, preferences, access and the clinician’s training. A familiar therapy name does not tell you what a service actually provides. Ask about the approach, how sessions work, how progress is reviewed and what happens when the plan is not helping. A book can support that conversation, but it cannot select a treatment for an individual."
+        ],
+        "pa": [
+          "ਇਲਾਜ ਦਾ ਲਾਭਦਾਇਕ ਸਵਾਲ ਉਸ ਮੁਸ਼ਕਲ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਜਿਸ ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਹੈ: ਮੁੜ ਸੰਕਟ, ਕਠੋਰ ਢੰਗ, ਰਿਸ਼ਤਿਆਂ ਦੀ ਸਮੱਸਿਆ, ਬਚਾਅ ਜਾਂ ਹੋਰ ਚਿੰਤਾ। ਚੋਣ ਸਿਹਤ, ਪਸੰਦ, ਪਹੁੰਚ ਅਤੇ ਪੇਸ਼ਾਵਰ ਦੀ ਸਿਖਲਾਈ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। ਜਾਣਿਆ ਥੈਰੇਪੀ-ਨਾਂ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਸੇਵਾ ਅਸਲ ਵਿੱਚ ਕੀ ਦਿੰਦੀ ਹੈ। ਪਹੁੰਚ, ਮੁਲਾਕਾਤਾਂ ਦੇ ਢੰਗ, ਤਰੱਕੀ ਦੀ ਸਮੀਖਿਆ ਅਤੇ ਯੋਜਨਾ ਮਦਦ ਨਾ ਕਰੇ ਤਾਂ ਅਗਲਾ ਕਦਮ ਪੁੱਛੋ। ਕਿਤਾਬ ਗੱਲਬਾਤ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਕਿਸੇ ਵਿਅਕਤੀ ਲਈ ਇਲਾਜ ਨਹੀਂ ਚੁਣ ਸਕਦੀ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Different approaches emphasize different tasks",
+            "body": [
+              "CBT explores links among interpretations, feelings and actions. Schema therapy examines recurring patterns and modes. MBT develops a more flexible understanding of minds in relationships. DBT combines acceptance and change within an organized treatment approach. These brief descriptions overlap but are not interchangeable. A clinician should explain what their proposed approach is intended to address, how it fits the assessment and which parts require specialist skill."
+            ]
+          },
+          {
+            "heading": "Structure and coordination matter",
+            "body": [
+              "For BPD, APA guidance recommends structured psychotherapy supported by research and directed at core difficulties. That does not mean one branded therapy is best for everyone. Clear goals, an understandable working model and coordinated responsibility matter. Medication decisions require a prescriber and may concern specific symptoms or co-occurring conditions; this room provides no medication plan. Support with practical circumstances can belong alongside psychological treatment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੱਖਰੀਆਂ ਪਹੁੰਚਾਂ ਦੇ ਵੱਖਰੇ ਕੰਮ",
+            "body": [
+              "ਸੰਜਾਣਾਤਮਕ ਵਿਹਾਰ ਥੈਰੇਪੀ ਵਿਆਖਿਆ, ਭਾਵਨਾ ਅਤੇ ਕਰਮ ਦੇ ਸੰਬੰਧ ਵੇਖਦੀ ਹੈ। ਸਕੀਮਾ ਥੈਰੇਪੀ ਮੁੜ ਆਉਂਦੇ ਢੰਗ ਅਤੇ ਅਵਸਥਾਵਾਂ ਸਮਝਦੀ ਹੈ। ਮਾਨਸਿਕ ਅਵਸਥਾਵਾਂ ਨੂੰ ਸਮਝਣ ਵਾਲੀ MBT ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਆਪਣੇ ਅਤੇ ਦੂਜੇ ਦੇ ਮਨ ਬਾਰੇ ਲਚਕੀਲੀ ਸਮਝ ਵਿਕਸਿਤ ਕਰਦੀ ਹੈ। DBT ਸੰਗਠਿਤ ਇਲਾਜ ਵਿੱਚ ਸਵੀਕਾਰਤਾ ਅਤੇ ਬਦਲਾਅ ਜੋੜਦੀ ਹੈ। ਇਹ ਛੋਟੇ ਵਰਣਨ ਕੁਝ ਮਿਲਦੇ ਹਨ ਪਰ ਇੱਕੋ ਨਹੀਂ। ਪੇਸ਼ਾਵਰ ਦੱਸੇ ਕਿ ਚੁਣੀ ਪਹੁੰਚ ਕਿਹੜੀ ਮੁਸ਼ਕਲ ਲਈ ਹੈ, ਜਾਂਚ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੀ ਹੈ ਅਤੇ ਕਿੱਥੇ ਖ਼ਾਸ ਹੁਨਰ ਲੋੜੀਂਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਬਣਤਰ ਅਤੇ ਤਾਲਮੇਲ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ",
+            "body": [
+              "ਬਾਰਡਰਲਾਈਨ ਵਿਕਾਰ ਲਈ APA ਖੋਜ ਦੇ ਸਹਾਰੇ ਵਾਲੀ, ਮੁੱਖ ਮੁਸ਼ਕਲਾਂ ਵੱਲ ਧਿਆਨ ਦੇਣ ਵਾਲੀ ਢਾਂਚੇਬੱਧ ਮਨੋਚਿਕਿਤਸਾ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦਾ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਇਹ ਨਹੀਂ ਕਿ ਇੱਕੋ ਨਾਂ ਵਾਲੀ ਥੈਰੇਪੀ ਸਭ ਲਈ ਸਭ ਤੋਂ ਚੰਗੀ ਹੈ। ਸਪਸ਼ਟ ਮਕਸਦ, ਸਮਝ ਆਉਣ ਵਾਲਾ ਕੰਮ ਦਾ ਮਾਡਲ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਦਾ ਤਾਲਮੇਲ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ। ਦਵਾਈ ਦਾ ਫ਼ੈਸਲਾ ਯੋਗ ਡਾਕਟਰ ਕਰਦਾ ਹੈ ਅਤੇ ਇਹ ਖ਼ਾਸ ਲੱਛਣ ਜਾਂ ਨਾਲ ਦੀ ਹਾਲਤ ਲਈ ਹੋ ਸਕਦਾ ਹੈ; ਇਹ ਕਮਰਾ ਦਵਾਈ ਦੀ ਯੋਜਨਾ ਨਹੀਂ ਦਿੰਦਾ। ਵਰਤੋਂਯੋਗ ਹਾਲਾਤ ਦੀ ਮਦਦ ਮਨੋਵਿਗਿਆਨਕ ਇਲਾਜ ਦੇ ਨਾਲ ਹੋ ਸਕਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Match the evidence to the claim",
+            "body": [
+              "When a treatment is described as evidence based, ask: evidence for which condition, population and outcome? Research in people with BPD cannot automatically answer a question about every other personality disorder. A trial of professionally delivered therapy does not establish that an app exercise has the same effect. Publisher endorsements and an appealing explanation are useful for orientation, not a substitute for clinical outcome research."
+            ]
+          },
+          {
+            "heading": "Prepare for a review, not a loyalty test",
+            "body": [
+              "Agree how to discuss benefits, burdens and difficulties with the therapist. Improvement can include functioning and quality of life as well as symptoms. If a treatment feels unclear or unhelpful, describe the problem and ask about adjustments or another opinion. Needing a different arrangement is not evidence of personal failure. Equally, understandable discomfort during change is something to explore rather than interpret automatically as harm."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦਾਅਵੇ ਨਾਲ ਸਬੂਤ ਮਿਲਾਓ",
+            "body": [
+              "ਕਿਸੇ ਇਲਾਜ ਨੂੰ ਸਬੂਤ-ਆਧਾਰਿਤ ਕਹਿਣ ਉੱਤੇ ਪੁੱਛੋ: ਕਿਹੜੀ ਹਾਲਤ, ਕਿਹੜੇ ਲੋਕਾਂ ਅਤੇ ਕਿਹੜੇ ਨਤੀਜੇ ਲਈ ਸਬੂਤ? ਬਾਰਡਰਲਾਈਨ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਖੋਜ ਆਪਣੇ ਆਪ ਹਰ ਹੋਰ ਸ਼ਖ਼ਸੀਅਤੀ ਵਿਕਾਰ ਦਾ ਜਵਾਬ ਨਹੀਂ ਬਣਦੀ। ਪੇਸ਼ਾਵਰ ਦੇ ਇਲਾਜ ਦੀ ਅਜ਼ਮਾਇਸ਼ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ ਕਿ ਐਪ ਦਾ ਅਭਿਆਸ ਉਹੀ ਅਸਰ ਕਰੇਗਾ। ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਤਾਰੀਫ਼ ਅਤੇ ਮਨ ਨੂੰ ਲੱਗਦੀ ਵਿਆਖਿਆ ਜਾਣ-ਪਛਾਣ ਦੇ ਸਕਦੇ ਹਨ, ਪਰ ਇਲਾਜ ਦੇ ਨਤੀਜਿਆਂ ਦੀ ਖੋਜ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੇ।"
+            ]
+          },
+          {
+            "heading": "ਸਮੀਖਿਆ ਲਈ ਤਿਆਰ ਹੋਵੋ, ਵਫ਼ਾਦਾਰੀ ਦੀ ਜਾਂਚ ਲਈ ਨਹੀਂ",
+            "body": [
+              "ਥੈਰੇਪਿਸਟ ਨਾਲ ਲਾਭ, ਬੋਝ ਅਤੇ ਮੁਸ਼ਕਲਾਂ ਬਾਰੇ ਗੱਲ ਦਾ ਢੰਗ ਤੈਅ ਕਰੋ। ਸੁਧਾਰ ਵਿੱਚ ਲੱਛਣਾਂ ਦੇ ਨਾਲ ਕੰਮਕਾਜ ਅਤੇ ਜੀਵਨ ਦੀ ਗੁਣਵੱਤਾ ਵੀ ਆ ਸਕਦੀ ਹੈ। ਇਲਾਜ ਅਸਪਸ਼ਟ ਜਾਂ ਬੇਲਾਭ ਲੱਗੇ ਤਾਂ ਸਮੱਸਿਆ ਦੱਸ ਕੇ ਸੋਧ ਜਾਂ ਹੋਰ ਰਾਇ ਬਾਰੇ ਪੁੱਛੋ। ਵੱਖਰਾ ਪ੍ਰਬੰਧ ਚਾਹੁਣਾ ਨਿੱਜੀ ਅਸਫਲਤਾ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਬਦਲਾਅ ਵੇਲੇ ਸਮਝ ਆਉਣ ਵਾਲੀ ਅਸੁਵਿਧਾ ਨੂੰ ਵੀ ਆਪਣੇ ਆਪ ਨੁਕਸਾਨ ਮੰਨਣ ਦੀ ਥਾਂ ਸਮਝਣਾ ਚਾਹੀਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Ravi compares two services that both advertise DBT. One offers a skills class; another describes a fuller clinical programme with individual care and coordinated support. He asks what each provides, whether it matches his assessed needs and how urgent concerns are handled. The comparison is about actual care and fit, not assuming the longer programme must suit every reader.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਰਵੀ ਦੋ DBT ਸੇਵਾਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ। ਇੱਕ ਹੁਨਰਾਂ ਦੀ ਕਲਾਸ ਦਿੰਦੀ ਹੈ; ਦੂਜੀ ਵਿਅਕਤੀਗਤ ਸੰਭਾਲ ਅਤੇ ਮਿਲੇ ਸਹਿਯੋਗ ਵਾਲਾ ਵੱਡਾ ਕਲੀਨੀਕੀ ਪ੍ਰੋਗਰਾਮ ਦੱਸਦੀ ਹੈ। ਉਹ ਪੁੱਛਦਾ ਹੈ ਕਿ ਹਰ ਸੇਵਾ ਕੀ ਦਿੰਦੀ ਹੈ, ਉਸ ਦੀਆਂ ਜਾਂਚੀਆਂ ਲੋੜਾਂ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੀ ਹੈ ਅਤੇ ਤੁਰੰਤ ਚਿੰਤਾ ਕਿਵੇਂ ਸੰਭਾਲੀ ਜਾਂਦੀ ਹੈ। ਤੁਲਨਾ ਅਸਲੀ ਸੰਭਾਲ ਅਤੇ ਢੁਕਵੇਂਪਣ ਦੀ ਹੈ; ਇਹ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ ਕਿ ਲੰਮਾ ਪ੍ਰੋਗਰਾਮ ਹਰ ਪਾਠਕ ਲਈ ਠੀਕ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name the difficulty and the daily-life change you want help achieving.",
+          "Prepare questions about the provider’s training, the actual treatment components and how progress will be discussed.",
+          "Include practical limits such as cost, language, transport and time when discussing options."
+        ],
+        "pa": [
+          "ਉਹ ਮੁਸ਼ਕਲ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਦਾ ਬਦਲਾਅ ਲਿਖੋ ਜਿਸ ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਹੈ।",
+          "ਸੇਵਾਦਾਤਾ ਦੀ ਸਿਖਲਾਈ, ਇਲਾਜ ਦੇ ਅਸਲ ਹਿੱਸਿਆਂ ਅਤੇ ਤਰੱਕੀ ਦੀ ਗੱਲਬਾਤ ਬਾਰੇ ਸਵਾਲ ਬਣਾਓ।",
+          "ਚੋਣਾਂ ਵਿਚਾਰਦਿਆਂ ਖ਼ਰਚਾ, ਭਾਸ਼ਾ, ਆਵਾਜਾਈ ਅਤੇ ਸਮੇਂ ਦੀਆਂ ਹੱਦਾਂ ਵੀ ਦੱਸੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This comparison is educational and deliberately brief. It does not rank all therapies or recommend treatment for a reader. Evidence and local availability differ, and clinical plans must account for co-occurring conditions and safety. Do not replace existing care with a book or this room’s exercises.",
+        "pa": "ਇਹ ਤੁਲਨਾ ਸਿੱਖਿਆ ਲਈ ਅਤੇ ਜਾਣ-ਬੁੱਝ ਕੇ ਸੰਖੇਪ ਹੈ। ਇਹ ਸਾਰੀਆਂ ਥੈਰੇਪੀਆਂ ਦੀ ਦਰਜਾਬੰਦੀ ਜਾਂ ਪਾਠਕ ਲਈ ਇਲਾਜ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਨਹੀਂ। ਸਬੂਤ ਅਤੇ ਸਥਾਨਕ ਪਹੁੰਚ ਵੱਖ ਹਨ; ਕਲੀਨੀਕੀ ਯੋਜਨਾ ਵਿੱਚ ਨਾਲ ਦੀਆਂ ਹਾਲਤਾਂ ਅਤੇ ਸੁਰੱਖਿਆ ਆਉਣੀ ਚਾਹੀਦੀ ਹੈ। ਮੌਜੂਦਾ ਸੰਭਾਲ ਨੂੰ ਕਿਤਾਬ ਜਾਂ ਇਸ ਕਮਰੇ ਦੇ ਅਭਿਆਸ ਨਾਲ ਨਾ ਬਦਲੋ।"
+      },
+      "sources": [
+        "px-apa-bpd-guideline",
+        "px-nimh-therapy",
+        "px-dbt-model",
+        "px-schema-trial"
+      ],
+      "related": [
+        "therapy-approaches",
+        "personality-assessment-care",
+        "book-dbt-skills-training",
+        "book-mentalization-treatment"
+      ]
+    },
+    {
+      "id": "personality-mentalizing",
+      "section": "personality",
+      "title": {
+        "en": "Mentalizing: curiosity about your mind and another person’s",
+        "pa": "ਆਪਣੇ ਅਤੇ ਦੂਜੇ ਦੇ ਮਨ ਬਾਰੇ ਉਤਸੁਕ ਸਮਝ"
+      },
+      "summary": {
+        "en": "Notice feelings and intentions while leaving room for uncertainty and correction.",
+        "pa": "ਭਾਵਨਾਵਾਂ ਅਤੇ ਮਨਸ਼ਾਵਾਂ ਵੇਖੋ, ਨਾਲ ਹੀ ਅਣਸ਼ਚਿਤਤਾ ਅਤੇ ਸੋਧ ਲਈ ਥਾਂ ਰੱਖੋ।"
+      },
+      "tags": [
+        "personality-mentalizing",
+        "mentalizing"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Mentalizing means trying to understand actions in relation to thoughts, feelings, intentions and other mental experiences. The important word is trying: another person’s mind is not directly visible, and our own experience can be confusing too. A useful stance combines attention with uncertainty. You can notice that an interaction hurts without being certain why the other person acted as they did. The aim is a more flexible understanding that supports a workable response, not an elaborate story about hidden motives."
+        ],
+        "pa": [
+          "ਮਾਨਸਿਕ ਅਵਸਥਾਵਾਂ ਨੂੰ ਸਮਝਣ ਦਾ ਅਰਥ ਕਰਮ ਨੂੰ ਵਿਚਾਰਾਂ, ਭਾਵਨਾਵਾਂ, ਮਨਸ਼ਾਵਾਂ ਅਤੇ ਹੋਰ ਅੰਦਰਲੇ ਅਨੁਭਵਾਂ ਨਾਲ ਜੋੜ ਕੇ ਸਮਝਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੈ। ਕੋਸ਼ਿਸ਼ ਸ਼ਬਦ ਮਹੱਤਵਪੂਰਨ ਹੈ: ਦੂਜੇ ਦਾ ਮਨ ਸਿੱਧਾ ਨਹੀਂ ਦਿਸਦਾ ਅਤੇ ਆਪਣਾ ਅਨੁਭਵ ਵੀ ਉਲਝਿਆ ਹੋ ਸਕਦਾ ਹੈ। ਲਾਭਦਾਇਕ ਰਵੱਈਏ ਵਿੱਚ ਧਿਆਨ ਅਤੇ ਅਣਸ਼ਚਿਤਤਾ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ। ਤੁਸੀਂ ਮੰਨ ਸਕਦੇ ਹੋ ਕਿ ਗੱਲ ਦੁਖੀ ਕਰਦੀ ਹੈ, ਭਾਵੇਂ ਦੂਜੇ ਨੇ ਅਜਿਹਾ ਕਿਉਂ ਕੀਤਾ ਇਸ ਬਾਰੇ ਪੱਕੇ ਨਾ ਹੋਵੋ। ਮਕਸਦ ਲਚਕੀਲੀ ਸਮਝ ਨਾਲ ਵਰਤੋਂਯੋਗ ਜਵਾਬ ਚੁਣਨਾ ਹੈ, ਲੁਕੀ ਨੀਅਤ ਦੀ ਵੱਡੀ ਕਹਾਣੀ ਘੜਨਾ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Separate experience from certainty",
+            "body": [
+              "In the mentalizing framework, emotional arousal and relationship stress can make understanding minds more difficult. A person may become very certain that a feeling proves an intention, or may lose touch with what they feel. These are possibilities within a therapeutic model, not an explanation for every conflict. Slowing the interpretation can create space to distinguish what you observed, what you felt and what remains unknown."
+            ]
+          },
+          {
+            "heading": "Curiosity includes your own contribution",
+            "body": [
+              "The clinician’s stance described by Bateman and Fonagy includes openness, patience and willingness to recognize misunderstanding. An everyday learning version is to ask what you may have missed and whether your response affected the exchange. This does not mean taking responsibility for everything. You can revise an interpretation while keeping a boundary about unacceptable behaviour, and you can remain uncertain without agreeing with the other person."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅਨੁਭਵ ਅਤੇ ਪੱਕੇ ਨਤੀਜੇ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਮਾਨਸਿਕ ਅਵਸਥਾਵਾਂ ਦੇ ਇਸ ਮਾਡਲ ਵਿੱਚ ਤੀਬਰ ਭਾਵਨਾ ਅਤੇ ਰਿਸ਼ਤੇ ਦਾ ਤਣਾਅ ਮਨ ਸਮਝਣਾ ਔਖਾ ਕਰ ਸਕਦੇ ਹਨ। ਕੋਈ ਭਾਵਨਾ ਨੂੰ ਦੂਜੇ ਦੀ ਨੀਅਤ ਦਾ ਪੱਕਾ ਸਬੂਤ ਮੰਨ ਸਕਦਾ ਹੈ ਜਾਂ ਆਪਣੇ ਅਹਿਸਾਸ ਨਾਲ ਸੰਪਰਕ ਗੁਆ ਸਕਦਾ ਹੈ। ਇਹ ਥੈਰੇਪੀ ਦੇ ਮਾਡਲ ਅੰਦਰ ਸੰਭਾਵਨਾਵਾਂ ਹਨ, ਹਰ ਟਕਰਾਅ ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ। ਵਿਆਖਿਆ ਵਿੱਚ ਕੁਝ ਰੁਕਣ ਨਾਲ ਵੇਖੀ ਗੱਲ, ਆਪਣੀ ਭਾਵਨਾ ਅਤੇ ਅਜੇ ਅਣਜਾਣ ਗੱਲ ਵੱਖ ਕਰਨ ਲਈ ਥਾਂ ਮਿਲ ਸਕਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਉਤਸੁਕਤਾ ਵਿੱਚ ਆਪਣਾ ਹਿੱਸਾ ਵੀ ਆਉਂਦਾ ਹੈ",
+            "body": [
+              "ਬੇਟਮੈਨ ਅਤੇ ਫੋਨਾਗੀ ਦੇ ਪੇਸ਼ਾਵਰ ਰਵੱਈਏ ਵਿੱਚ ਖੁੱਲ੍ਹਾਪਣ, ਧੀਰਜ ਅਤੇ ਗਲਤ ਸਮਝ ਮੰਨਣ ਦੀ ਤਿਆਰੀ ਸ਼ਾਮਲ ਹੈ। ਰੋਜ਼ਾਨਾ ਸਿੱਖਣ ਵਿੱਚ ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਕੀ ਰਹਿ ਗਿਆ ਅਤੇ ਕੀ ਆਪਣੇ ਜਵਾਬ ਨੇ ਗੱਲਬਾਤ ਉੱਤੇ ਅਸਰ ਕੀਤਾ। ਇਸ ਦਾ ਅਰਥ ਹਰ ਗੱਲ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣਾ ਨਹੀਂ। ਤੁਸੀਂ ਵਿਆਖਿਆ ਬਦਲਦਿਆਂ ਅਣਕਬੂਲੇ ਵਿਹਾਰ ਦੀ ਹੱਦ ਕਾਇਮ ਰੱਖ ਸਕਦੇ ਹੋ ਅਤੇ ਅਸਹਿਮਤ ਰਹਿੰਦਿਆਂ ਵੀ ਅਣਸ਼ਚਿਤਤਾ ਮੰਨ ਸਕਦੇ ਹੋ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Distinguish reflection from endless analysis",
+            "body": [
+              "For deeper study, ask whether thinking about an interaction is producing a clearer question or simply multiplying explanations. Repeatedly constructing a stranger’s inner story may increase certainty without adding evidence. A useful stopping point is a small action: clarify one ambiguity, state a need, postpone a response or accept that you cannot know. The quality of reflection is not measured by how much private history you can infer."
+            ]
+          },
+          {
+            "heading": "A concept is smaller than a treatment programme",
+            "body": [
+              "Formal MBT is a clinician-delivered approach with assessment, a treatment structure and attention to relationships within care. Anna Freud’s training information explains that context. Reading about mentalizing can help you ask informed questions, but a friendly conversation or journal entry is not MBT. When comparing this approach with CBT or schema therapy, identify each model’s specific question instead of treating their different terms as synonyms."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਚਾਰ ਅਤੇ ਬੇਅੰਤ ਵਿਸ਼ਲੇਸ਼ਣ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਲਈ ਵੇਖੋ ਕਿ ਗੱਲਬਾਤ ਬਾਰੇ ਸੋਚਣ ਨਾਲ ਸਵਾਲ ਸਪਸ਼ਟ ਹੋ ਰਿਹਾ ਹੈ ਜਾਂ ਸਿਰਫ਼ ਹੋਰ ਕਹਾਣੀਆਂ ਬਣ ਰਹੀਆਂ ਹਨ। ਅਣਜਾਣ ਦੇ ਅੰਦਰ ਦੀ ਕਹਾਣੀ ਮੁੜ ਘੜਨ ਨਾਲ ਸਬੂਤ ਵਧੇ ਬਿਨਾਂ ਯਕੀਨ ਵਧ ਸਕਦਾ ਹੈ। ਰੁਕਣ ਦਾ ਲਾਭਦਾਇਕ ਬਿੰਦੂ ਛੋਟਾ ਕਰਮ ਹੋ ਸਕਦਾ ਹੈ: ਇੱਕ ਅਸਪਸ਼ਟ ਗੱਲ ਪੁੱਛਣਾ, ਲੋੜ ਦੱਸਣਾ, ਜਵਾਬ ਰੋਕਣਾ ਜਾਂ ਅਣਜਾਣ ਨੂੰ ਮੰਨਣਾ। ਵਿਚਾਰ ਦੀ ਗੁਣਵੱਤਾ ਇਸ ਨਾਲ ਨਹੀਂ ਮਾਪੀ ਜਾਂਦੀ ਕਿ ਤੁਸੀਂ ਕਿੰਨਾ ਨਿੱਜੀ ਪਿਛੋਕੜ ਅੰਦਾਜ਼ੇ ਨਾਲ ਘੜ ਸਕਦੇ ਹੋ।"
+            ]
+          },
+          {
+            "heading": "ਧਾਰਨਾ ਪੂਰੇ ਇਲਾਜ ਨਾਲੋਂ ਛੋਟੀ ਹੈ",
+            "body": [
+              "ਰਸਮੀ MBT ਪੇਸ਼ਾਵਰ ਵੱਲੋਂ ਦਿੱਤੀ ਪਹੁੰਚ ਹੈ, ਜਿਸ ਵਿੱਚ ਜਾਂਚ, ਇਲਾਜ ਦੀ ਬਣਤਰ ਅਤੇ ਸੰਭਾਲ ਅੰਦਰ ਰਿਸ਼ਤਿਆਂ ਵੱਲ ਧਿਆਨ ਹੁੰਦਾ ਹੈ। ਐਨਾ ਫ੍ਰੌਇਡ ਦੀ ਸਿਖਲਾਈ ਜਾਣਕਾਰੀ ਇਹ ਸੰਦਰਭ ਦੱਸਦੀ ਹੈ। ਮਨ ਸਮਝਣ ਬਾਰੇ ਪੜ੍ਹਨ ਨਾਲ ਚੰਗੇ ਸਵਾਲ ਪੁੱਛਣ ਵਿੱਚ ਮਦਦ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਦੋਸਤਾਨਾ ਗੱਲ ਜਾਂ ਡਾਇਰੀ ਦਾ ਪੰਨਾ MBT ਨਹੀਂ। ਇਸ ਨੂੰ ਸੰਜਾਣਾਤਮਕ ਜਾਂ ਸਕੀਮਾ ਥੈਰੇਪੀ ਨਾਲ ਮਿਲਾਉਂਦਿਆਂ ਵੱਖਰੇ ਸ਼ਬਦਾਂ ਨੂੰ ਇੱਕੋ ਮੰਨਣ ਦੀ ਥਾਂ ਹਰ ਮਾਡਲ ਦਾ ਖ਼ਾਸ ਸਵਾਲ ਪਛਾਣੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Noor receives a short reply and concludes that her friend is angry. She notices hurt and an urge to withdraw. Instead of building a detailed explanation, she asks whether this is a bad time to talk. The friend may be busy, upset or something else. Noor’s question creates an opportunity to learn; it does not guarantee reassurance or prove that her original concern was wrong.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਨੂਰ ਨੂੰ ਛੋਟਾ ਜਵਾਬ ਮਿਲਦਾ ਹੈ ਅਤੇ ਉਹ ਮੰਨਦੀ ਹੈ ਕਿ ਦੋਸਤ ਨਾਰਾਜ਼ ਹੈ। ਉਹ ਦੁੱਖ ਅਤੇ ਪਿੱਛੇ ਹਟਣ ਦੀ ਇੱਛਾ ਵੇਖਦੀ ਹੈ। ਵੱਡੀ ਵਿਆਖਿਆ ਬਣਾਉਣ ਦੀ ਥਾਂ ਪੁੱਛਦੀ ਹੈ ਕਿ ਕੀ ਹੁਣ ਗੱਲ ਕਰਨ ਦਾ ਸਮਾਂ ਠੀਕ ਨਹੀਂ। ਦੋਸਤ ਰੁੱਝਿਆ, ਪਰੇਸ਼ਾਨ ਜਾਂ ਕਿਸੇ ਹੋਰ ਹਾਲਤ ਵਿੱਚ ਹੋ ਸਕਦਾ ਹੈ। ਨੂਰ ਦਾ ਸਵਾਲ ਜਾਣਨ ਦਾ ਮੌਕਾ ਬਣਾਉਂਦਾ ਹੈ; ਇਹ ਭਰੋਸੇ ਦੀ ਗਰੰਟੀ ਜਾਂ ਪਹਿਲੀ ਚਿੰਤਾ ਗਲਤ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a mild interaction and write one observation, one feeling and one interpretation separately.",
+          "Name what you do not know and one respectful clarification you could seek if appropriate.",
+          "Stop if reflection becomes rumination; a pause or an ordinary activity is also an available choice."
+        ],
+        "pa": [
+          "ਹਲਕੀ ਗੱਲਬਾਤ ਚੁਣ ਕੇ ਇੱਕ ਵੇਖੀ ਗੱਲ, ਇੱਕ ਭਾਵਨਾ ਅਤੇ ਇੱਕ ਵਿਆਖਿਆ ਵੱਖ ਲਿਖੋ।",
+          "ਜੋ ਨਹੀਂ ਪਤਾ ਉਹ ਲਿਖੋ ਅਤੇ ਢੁਕਵਾਂ ਹੋਵੇ ਤਾਂ ਇੱਕ ਇੱਜ਼ਤ ਵਾਲਾ ਸਪਸ਼ਟੀਕਰਨ ਪੁੱਛਣ ਦਾ ਢੰਗ ਸੋਚੋ।",
+          "ਜੇ ਵਿਚਾਰ ਮੁੜ-ਮੁੜ ਉਲਝਣ ਬਣੇ ਤਾਂ ਰੁਕੋ; ਵਿਰਾਮ ਜਾਂ ਕੋਈ ਆਮ ਕੰਮ ਵੀ ਚੋਣ ਹੈ।"
+        ]
+      },
+      "limits": {
+        "en": "Mentalizing is not mind-reading, a diagnostic test or a requirement to understand an unsafe person before protecting yourself. This original exercise does not reproduce MBT procedures. Persistent relational distress or loss of safety needs appropriate support beyond self-reflection.",
+        "pa": "ਮਨ ਨੂੰ ਸਮਝਣਾ ਮਨ ਪੜ੍ਹਨਾ, ਨਿਦਾਨੀ ਜਾਂਚ ਜਾਂ ਆਪਣੀ ਰੱਖਿਆ ਤੋਂ ਪਹਿਲਾਂ ਅਸੁਰੱਖਿਅਤ ਵਿਅਕਤੀ ਨੂੰ ਸਮਝਣ ਦੀ ਸ਼ਰਤ ਨਹੀਂ। ਇਹ ਮੌਲਿਕ ਅਭਿਆਸ MBT ਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਦੀ ਨਕਲ ਨਹੀਂ। ਰਿਸ਼ਤਿਆਂ ਦੀ ਲਗਾਤਾਰ ਪਰੇਸ਼ਾਨੀ ਜਾਂ ਸੁਰੱਖਿਆ ਦੀ ਘਾਟ ਲਈ ਸਵੈ-ਵਿਚਾਰ ਤੋਂ ਵੱਧ ਢੁਕਵੀ ਮਦਦ ਲੋੜੀਂਦੀ ਹੈ।"
+      },
+      "sources": [
+        "px-mbt-anna",
+        "px-mbt-stance",
+        "px-book-mbt"
+      ],
+      "related": [
+        "book-mentalization-treatment",
+        "personality-relationships-boundaries",
+        "personality-self-other-functioning"
+      ]
+    },
+    {
+      "id": "personality-schemas-modes",
+      "section": "personality",
+      "title": {
+        "en": "Schemas and modes: a model of recurring patterns",
+        "pa": "ਸਕੀਮਾ ਅਤੇ ਮੋਡ: ਮੁੜ ਆਉਂਦੇ ਢੰਗਾਂ ਦਾ ਇੱਕ ਮਾਡਲ"
+      },
+      "summary": {
+        "en": "Learn how schema therapy connects meanings, coping responses and changing emotional states.",
+        "pa": "ਸਮਝੋ ਕਿ ਸਕੀਮਾ ਥੈਰਪੀ ਅਰਥਾਂ, ਮੁਕਾਬਲਾ ਕਰਨ ਦੇ ਢੰਗਾਂ ਅਤੇ ਬਦਲਦੀਆਂ ਭਾਵਨਾਤਮਕ ਹਾਲਤਾਂ ਨੂੰ ਕਿਵੇਂ ਜੋੜਦੀ ਹੈ।"
+      },
+      "tags": [
+        "personality-schemas-modes",
+        "schemas",
+        "modes"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Schema therapy uses schemas for broad recurring patterns of meaning and modes for states that become active in a particular moment. In this model, someone may expect rejection across relationships, then shift between feeling exposed, withdrawing and becoming harshly self-critical. The language offers a way to organize experience and possible change. A schema is not a diagnosis, and a mode is not a separate person inside someone. The model should help a person understand choices without turning every reaction into another label."
+        ],
+        "pa": [
+          "ਸਕੀਮਾ ਥੈਰਪੀ ਵਿੱਚ ਸਕੀਮਾ ਅਰਥਾਂ ਦੇ ਵਾਰ-ਵਾਰ ਆਉਂਦੇ ਵੱਡੇ ਢੰਗ ਨੂੰ ਅਤੇ ਮੋਡ ਕਿਸੇ ਵੇਲੇ ਸਰਗਰਮ ਹੋਈ ਹਾਲਤ ਨੂੰ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਮਾਡਲ ਵਿੱਚ ਕੋਈ ਵਿਅਕਤੀ ਵੱਖਰੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਠੁਕਰਾਏ ਜਾਣ ਦੀ ਉਮੀਦ ਰੱਖ ਸਕਦਾ ਹੈ, ਫਿਰ ਬੇਸਹਾਰਾ ਮਹਿਸੂਸ ਕਰਨ, ਪਿੱਛੇ ਹਟਣ ਅਤੇ ਆਪਣੇ ਆਪ ਦੀ ਸਖ਼ਤ ਆਲੋਚਨਾ ਕਰਨ ਵਿਚਕਾਰ ਬਦਲ ਸਕਦਾ ਹੈ। ਇਹ ਭਾਸ਼ਾ ਤਜਰਬਾ ਅਤੇ ਬਦਲਾਅ ਸਮਝਣ ਦਾ ਢੰਗ ਹੈ। ਸਕੀਮਾ ਨਿਦਾਨ ਨਹੀਂ ਅਤੇ ਮੋਡ ਅੰਦਰ ਵੱਸਦਾ ਵੱਖਰਾ ਵਿਅਕਤੀ ਨਹੀਂ। ਮਾਡਲ ਚੋਣਾਂ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰੇ, ਹਰ ਪ੍ਰਤੀਕਿਰਿਆ ਲਈ ਨਵਾਂ ਲੇਬਲ ਨਾ ਬਣੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Meaning and coping are different",
+            "body": [
+              "The same expectation can be followed by different responses. Someone who expects rejection might accept unfair treatment, avoid closeness, or act forcefully to prevent feeling vulnerable. Schema therapy describes such responses as surrender, avoidance or overcompensation. These are proposed coping patterns, not proof of a childhood event. Ask what a response achieves immediately and what it costs over time; a once-useful strategy may now restrict connection."
+            ]
+          },
+          {
+            "heading": "Modes describe movement",
+            "body": [
+              "A momentary state may involve emotion, bodily sensation, inner speech and action. Calling it a mode can make a sequence easier to discuss: hurt, self-attack, withdrawal, then support and a more balanced response. It is more useful to identify the transition and an unmet present need than to memorize a catalogue. A clinician may use relational and experiential methods; this room teaches the concepts without directing those procedures."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਅਰਥ ਅਤੇ ਮੁਕਾਬਲੇ ਦਾ ਢੰਗ ਵੱਖ ਹਨ",
+            "body": [
+              "ਇੱਕੋ ਉਮੀਦ ਤੋਂ ਵੱਖਰੇ ਜਵਾਬ ਨਿਕਲ ਸਕਦੇ ਹਨ। ਠੁਕਰਾਏ ਜਾਣ ਦੀ ਉਮੀਦ ਵਾਲਾ ਵਿਅਕਤੀ ਬੇਇਨਸਾਫ਼ੀ ਸਹਿ ਸਕਦਾ ਹੈ, ਨੇੜਤਾ ਤੋਂ ਬਚ ਸਕਦਾ ਹੈ ਜਾਂ ਕਮਜ਼ੋਰ ਮਹਿਸੂਸ ਨਾ ਕਰਨ ਲਈ ਜ਼ੋਰਦਾਰ ਢੰਗ ਵਰਤ ਸਕਦਾ ਹੈ। ਸਕੀਮਾ ਥੈਰਪੀ ਇਨ੍ਹਾਂ ਨੂੰ ਹਾਰ ਮੰਨਣ, ਬਚਣ ਜਾਂ ਉਲਟੀ ਦਿਸ਼ਾ ਵਿੱਚ ਵੱਧ ਜ਼ੋਰ ਲਾਉਣ ਦੇ ਢੰਗ ਕਹਿੰਦੀ ਹੈ। ਇਹ ਮੁਕਾਬਲੇ ਬਾਰੇ ਸੁਝਾਏ ਖ਼ਾਕੇ ਹਨ, ਬਚਪਨ ਦੀ ਕਿਸੇ ਘਟਨਾ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਪੁੱਛੋ ਕਿ ਢੰਗ ਤੁਰੰਤ ਕੀ ਦਿੰਦਾ ਅਤੇ ਸਮੇਂ ਨਾਲ ਕੀ ਕੀਮਤ ਲੈਂਦਾ ਹੈ; ਪਹਿਲਾਂ ਮਦਦਗਾਰ ਢੰਗ ਹੁਣ ਨੇੜਤਾ ਰੋਕ ਸਕਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਮੋਡ ਬਦਲਦੀ ਹਾਲਤ ਦੱਸਦੇ ਹਨ",
+            "body": [
+              "ਕਿਸੇ ਵੇਲੇ ਦੀ ਹਾਲਤ ਵਿੱਚ ਭਾਵਨਾ, ਸਰੀਰਕ ਅਹਿਸਾਸ, ਅੰਦਰਲੀ ਗੱਲਬਾਤ ਅਤੇ ਕਰਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਮੋਡ ਕਹਿਣ ਨਾਲ ਲੜੀ ਬਾਰੇ ਗੱਲ ਆਸਾਨ ਹੋ ਸਕਦੀ ਹੈ: ਚੋਟ, ਆਪਣੇ ਉੱਤੇ ਹਮਲਾ, ਪਿੱਛੇ ਹਟਣਾ, ਫਿਰ ਸਹਾਰਾ ਅਤੇ ਸੰਤੁਲਿਤ ਜਵਾਬ। ਨਾਵਾਂ ਦੀ ਸੂਚੀ ਯਾਦ ਕਰਨ ਨਾਲੋਂ ਬਦਲਾਅ ਦਾ ਮੋੜ ਅਤੇ ਮੌਜੂਦਾ ਅਧੂਰੀ ਲੋੜ ਪਛਾਣਨਾ ਵੱਧ ਲਾਭਦਾਇਕ ਹੈ। ਪੇਸ਼ਾਵਰ ਰਿਸ਼ਤਾਤਮਕ ਅਤੇ ਤਜਰਬੇ ਅਧਾਰਤ ਤਰੀਕੇ ਵਰਤ ਸਕਦਾ ਹੈ; ਇਹ ਕਮਰਾ ਉਨ੍ਹਾਂ ਦੀ ਕਾਰਵਾਈ ਕਰਵਾਏ ਬਿਨਾਂ ਵਿਚਾਰ ਸਿਖਾਉਂਦਾ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read a model as a working account",
+            "body": [
+              "Compare two explanations of one ordinary disagreement: a present misunderstanding and a recurring expectation. Both could matter. The better formulation explains the evidence, stays open to correction and suggests a practical next step. A person need not agree with the language of wounded parts to discuss loneliness, harsh self-judgment or a wish for reliable support. Translate terminology into experiences they actually recognize."
+            ]
+          },
+          {
+            "heading": "Read the treatment evidence precisely",
+            "body": [
+              "The linked randomized study examined professionally delivered schema therapy for selected personality disorders. Its interview and self-report findings were not identical. This supports asking which people, comparison treatments and outcomes were studied; it does not establish that every schema explanation is true. Distinguish the usefulness of a model, evidence for a structured treatment and the much narrower activity of reading this lesson."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਾਡਲ ਨੂੰ ਕੰਮਕਾਜੀ ਸਮਝ ਵਜੋਂ ਪੜ੍ਹੋ",
+            "body": [
+              "ਇੱਕ ਆਮ ਅਸਹਿਮਤੀ ਦੀਆਂ ਦੋ ਸਮਝਾਂ ਵੇਖੋ: ਮੌਜੂਦਾ ਗਲਤਫ਼ਹਿਮੀ ਅਤੇ ਮੁੜ ਆਉਂਦੀ ਉਮੀਦ। ਦੋਵੇਂ ਅਹਿਮ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਚੰਗੀ ਸਮਝ ਸਬੂਤ ਨਾਲ ਮਿਲਦੀ, ਸੁਧਾਰ ਲਈ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਅਤੇ ਅਗਲਾ ਵਰਤੋਂਯੋਗ ਕਦਮ ਦੱਸਦੀ ਹੈ। ਇਕੱਲੇਪਣ, ਸਖ਼ਤ ਸਵੈ-ਆਲੋਚਨਾ ਜਾਂ ਭਰੋਸੇਯੋਗ ਸਹਾਰੇ ਬਾਰੇ ਗੱਲ ਕਰਨ ਲਈ ਕਿਸੇ ਨੂੰ ਜ਼ਖ਼ਮੀ ਹਿੱਸਿਆਂ ਵਾਲੀ ਭਾਸ਼ਾ ਮੰਨਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਸ਼ਬਦਾਂ ਨੂੰ ਉਹਨਾਂ ਤਜਰਬਿਆਂ ਨਾਲ ਜੋੜੋ ਜੋ ਵਿਅਕਤੀ ਆਪ ਪਛਾਣਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਇਲਾਜ ਦੇ ਸਬੂਤ ਨੂੰ ਸਹੀ ਹੱਦ ਵਿੱਚ ਪੜ੍ਹੋ",
+            "body": [
+              "ਜੁੜੇ ਬੇਤਰਤੀਬ ਵੰਡ ਵਾਲੇ ਅਧਿਐਨ ਨੇ ਚੁਣੇ ਸ਼ਖ਼ਸੀਅਤੀ ਵਿਕਾਰਾਂ ਲਈ ਪੇਸ਼ਾਵਰਾਂ ਵੱਲੋਂ ਦਿੱਤੀ ਸਕੀਮਾ ਥੈਰਪੀ ਜਾਂਚੀ। ਇੰਟਰਵਿਊ ਅਤੇ ਸਵੈ-ਰਿਪੋਰਟ ਦੇ ਨਤੀਜੇ ਇੱਕੋ ਨਹੀਂ ਸਨ। ਇਸ ਲਈ ਪੁੱਛਣਾ ਚਾਹੀਦਾ ਹੈ ਕਿ ਕਿਹੜੇ ਲੋਕ, ਤੁਲਨਾਤਮਕ ਇਲਾਜ ਅਤੇ ਨਤੀਜੇ ਜਾਂਚੇ ਗਏ; ਇਹ ਹਰ ਸਕੀਮਾ ਵਿਆਖਿਆ ਸੱਚੀ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਮਾਡਲ ਦੀ ਮਦਦਗਾਰੀ, ਬਣਤਰਬੱਧ ਇਲਾਜ ਦਾ ਸਬੂਤ ਅਤੇ ਇਹ ਪਾਠ ਪੜ੍ਹਨ ਦੀ ਸੀਮਿਤ ਕਿਰਿਆ ਵੱਖ ਰੱਖੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Jas receives a small correction at work and thinks, “I always disappoint people.” Jas avoids the next discussion, which leaves the task unclear. A useful formulation separates the correction from the broad conclusion and the withdrawal. A next step could be asking what needs changing in the task, without first deciding which childhood experience caused the reaction.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਜਸ ਨੂੰ ਕੰਮ ਉੱਤੇ ਛੋਟਾ ਸੁਧਾਰ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉਹ ਸੋਚਦਾ ਹੈ, “ਮੈਂ ਹਮੇਸ਼ਾ ਲੋਕਾਂ ਨੂੰ ਨਿਰਾਸ਼ ਕਰਦਾ ਹਾਂ।” ਜਸ ਅਗਲੀ ਗੱਲਬਾਤ ਤੋਂ ਬਚਦਾ ਹੈ ਅਤੇ ਕੰਮ ਅਸਪਸ਼ਟ ਰਹਿੰਦਾ ਹੈ। ਲਾਭਦਾਇਕ ਸਮਝ ਸੁਧਾਰ ਦੀ ਗੱਲ, ਵੱਡੇ ਨਤੀਜੇ ਅਤੇ ਪਿੱਛੇ ਹਟਣ ਨੂੰ ਵੱਖ ਕਰਦੀ ਹੈ। ਅਗਲਾ ਕਦਮ ਕੰਮ ਵਿੱਚ ਲੋੜੀਂਦਾ ਬਦਲਾਅ ਪੁੱਛਣਾ ਹੋ ਸਕਦਾ ਹੈ; ਪਹਿਲਾਂ ਬਚਪਨ ਦਾ ਕਾਰਨ ਤੈਅ ਕਰਨਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a mild recent situation and describe the expectation you noticed, using ordinary language.",
+          "Describe what you did next and one immediate benefit or later cost of that response.",
+          "Consider one small present-day alternative that protects your needs without assuming hidden causes."
+        ],
+        "pa": [
+          "ਹਾਲ ਦੀ ਕੋਈ ਹਲਕੀ ਹਾਲਤ ਚੁਣ ਕੇ ਆਮ ਭਾਸ਼ਾ ਵਿੱਚ ਆਪਣੀ ਉਮੀਦ ਲਿਖੋ।",
+          "ਫਿਰ ਤੁਸੀਂ ਕੀ ਕੀਤਾ ਅਤੇ ਉਸ ਜਵਾਬ ਦਾ ਇੱਕ ਤੁਰੰਤ ਲਾਭ ਜਾਂ ਬਾਅਦ ਦੀ ਕੀਮਤ ਲਿਖੋ।",
+          "ਲੁਕੇ ਕਾਰਨ ਮੰਨੇ ਬਿਨਾਂ ਮੌਜੂਦਾ ਵੇਲੇ ਦਾ ਇੱਕ ਛੋਟਾ ਬਦਲਵਾਂ ਕਦਮ ਸੋਚੋ ਜੋ ਤੁਹਾਡੀ ਲੋੜ ਦੀ ਰੱਖਿਆ ਕਰੇ।"
+        ]
+      },
+      "limits": {
+        "en": "Schemas and modes are a therapy framework, not a universal account of personality or a method of recovering memories. This original reflection is not a schema questionnaire or experiential treatment. Difficult patterns may have many influences, including current circumstances.",
+        "pa": "ਸਕੀਮਾ ਅਤੇ ਮੋਡ ਥੈਰਪੀ ਦਾ ਖ਼ਾਕਾ ਹਨ, ਹਰ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਸਰਬਵਿਆਪੀ ਵਿਆਖਿਆ ਜਾਂ ਯਾਦਾਂ ਵਾਪਸ ਲਿਆਉਣ ਦਾ ਤਰੀਕਾ ਨਹੀਂ। ਇਹ ਮੂਲ ਵਿਚਾਰ-ਅਭਿਆਸ ਸਕੀਮਾ ਪ੍ਰਸ਼ਨਾਵਲੀ ਜਾਂ ਤਜਰਬੇ ਅਧਾਰਤ ਇਲਾਜ ਨਹੀਂ। ਮੁਸ਼ਕਲ ਢੰਗਾਂ ਉੱਤੇ ਮੌਜੂਦਾ ਹਾਲਾਤ ਸਮੇਤ ਕਈ ਅਸਰ ਹੋ ਸਕਦੇ ਹਨ।"
+      },
+      "sources": [
+        "px-schema-concepts",
+        "px-schema-coping",
+        "px-schema-trial",
+        "px-book-schema"
+      ],
+      "related": [
+        "book-schema-therapy",
+        "book-reinventing-your-life",
+        "personality-treatment-choices"
+      ]
+    },
+    {
+      "id": "personality-emotion-regulation",
+      "section": "personality",
+      "title": {
+        "en": "Emotion regulation: feelings, urges and chosen actions",
+        "pa": "ਭਾਵਨਾਵਾਂ ਦੀ ਸੰਭਾਲ: ਅਹਿਸਾਸ, ਤੀਬਰ ਇੱਛਾਵਾਂ ਅਤੇ ਚੁਣੇ ਕਰਮ"
+      },
+      "summary": {
+        "en": "Separate feeling an emotion from acting on every urge, while keeping context and needs visible.",
+        "pa": "ਭਾਵਨਾ ਮਹਿਸੂਸ ਕਰਨ ਅਤੇ ਹਰ ਤੀਬਰ ਇੱਛਾ ਉੱਤੇ ਕਰਮ ਕਰਨ ਨੂੰ ਵੱਖ ਸਮਝੋ, ਨਾਲ ਹਾਲਾਤ ਅਤੇ ਲੋੜਾਂ ਵੀ ਵੇਖੋ।"
+      },
+      "tags": [
+        "personality-emotion-regulation",
+        "emotion",
+        "regulation"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Emotion regulation means influencing how we respond to emotion, not eliminating emotion or being calm all the time. A feeling, an urge and an action are related but different. Anger may signal a perceived unfairness; the urge to send a harsh message does not require sending it. An effective response could involve pausing, asking a question, setting a limit or changing an unfair arrangement. The aim is a response that fits the situation and supports what matters to the person."
+        ],
+        "pa": [
+          "ਭਾਵਨਾਵਾਂ ਦੀ ਸੰਭਾਲ ਦਾ ਅਰਥ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਟਾਉਣਾ ਜਾਂ ਹਮੇਸ਼ਾ ਸ਼ਾਂਤ ਰਹਿਣਾ ਨਹੀਂ, ਸਗੋਂ ਉਨ੍ਹਾਂ ਦੇ ਜਵਾਬ ਉੱਤੇ ਅਸਰ ਪਾਉਣਾ ਹੈ। ਭਾਵਨਾ, ਤੀਬਰ ਇੱਛਾ ਅਤੇ ਕਰਮ ਜੁੜੇ ਹੋਏ ਪਰ ਵੱਖ ਹਨ। ਗੁੱਸਾ ਮਹਿਸੂਸ ਹੋਈ ਬੇਇਨਸਾਫ਼ੀ ਦਾ ਸੰਕੇਤ ਹੋ ਸਕਦਾ ਹੈ; ਸਖ਼ਤ ਸੁਨੇਹਾ ਭੇਜਣ ਦੀ ਇੱਛਾ ਹੋਣ ਨਾਲ ਭੇਜਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਠੀਕ ਜਵਾਬ ਰੁਕਣਾ, ਸਵਾਲ ਪੁੱਛਣਾ, ਹੱਦ ਰੱਖਣਾ ਜਾਂ ਬੇਇਨਸਾਫ਼ ਪ੍ਰਬੰਧ ਬਦਲਣਾ ਹੋ ਸਕਦਾ ਹੈ। ਮਕਸਦ ਹਾਲਤ ਅਨੁਸਾਰ ਉਹ ਕਰਮ ਚੁਣਨਾ ਹੈ ਜੋ ਵਿਅਕਤੀ ਦੀ ਮਹੱਤਵਪੂਰਨ ਲੋੜ ਨਾਲ ਮਿਲੇ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Notice the sequence",
+            "body": [
+              "A useful educational sequence is situation, interpretation, feeling, urge, action and consequence. These elements can overlap rather than arriving neatly in order. Noticing them creates several possible points of change: clarify an interpretation, reduce an immediate demand, seek support or choose a different action. The feeling itself is information, not a courtroom verdict about another person’s motives or your own worth."
+            ]
+          },
+          {
+            "heading": "Acceptance and change in DBT",
+            "body": [
+              "Dialectical behaviour therapy brings acceptance and change into the same treatment. Its skills teaching includes mindfulness, managing emotion, tolerating distress and navigating relationships. Acceptance can mean accurately recognizing the present feeling; change can mean practising a more useful action or altering the environment. Neither requires approving mistreatment. Full DBT also involves treatment arrangements beyond a skills class, so the name should not conceal what a service actually provides."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਘਟਨਾ ਦੀ ਲੜੀ ਵੇਖੋ",
+            "body": [
+              "ਸਿੱਖਣ ਲਈ ਇੱਕ ਲਾਭਦਾਇਕ ਲੜੀ ਹੈ: ਹਾਲਤ, ਉਸ ਦਾ ਅਰਥ, ਭਾਵਨਾ, ਤੀਬਰ ਇੱਛਾ, ਕਰਮ ਅਤੇ ਨਤੀਜਾ। ਇਹ ਹਮੇਸ਼ਾ ਸਾਫ਼ ਕ੍ਰਮ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੇ, ਸਗੋਂ ਰਲ ਸਕਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਵੇਖਣ ਨਾਲ ਬਦਲਾਅ ਦੇ ਕਈ ਮੋੜ ਮਿਲਦੇ ਹਨ: ਅਰਥ ਸਪਸ਼ਟ ਕਰਨਾ, ਤੁਰੰਤ ਮੰਗ ਘਟਾਉਣਾ, ਮਦਦ ਮੰਗਣਾ ਜਾਂ ਵੱਖਰਾ ਕਰਮ ਚੁਣਨਾ। ਭਾਵਨਾ ਜਾਣਕਾਰੀ ਹੈ, ਦੂਜੇ ਦੇ ਮਨੋਰਥ ਜਾਂ ਆਪਣੀ ਕੀਮਤ ਬਾਰੇ ਅਦਾਲਤੀ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "DBT ਵਿੱਚ ਸਵੀਕਾਰ ਅਤੇ ਬਦਲਾਅ",
+            "body": [
+              "ਦਵੰਦਾਤਮਕ ਵਿਹਾਰ ਥੈਰਪੀ, ਜਿਸ ਨੂੰ DBT ਕਹਿੰਦੇ ਹਨ, ਸਵੀਕਾਰ ਅਤੇ ਬਦਲਾਅ ਨੂੰ ਇੱਕੋ ਇਲਾਜ ਵਿੱਚ ਰੱਖਦੀ ਹੈ। ਹੁਨਰਾਂ ਵਿੱਚ ਧਿਆਨ ਨਾਲ ਮੌਜੂਦ ਰਹਿਣਾ, ਭਾਵਨਾ ਸੰਭਾਲਣਾ, ਔਖਾ ਅਹਿਸਾਸ ਸਹਿਣਾ ਅਤੇ ਰਿਸ਼ਤੇ ਨਿਭਾਉਣਾ ਸ਼ਾਮਲ ਹਨ। ਸਵੀਕਾਰ ਮੌਜੂਦਾ ਅਹਿਸਾਸ ਨੂੰ ਸਹੀ ਪਛਾਣਨਾ ਹੋ ਸਕਦਾ ਹੈ; ਬਦਲਾਅ ਵਧੀਆ ਕਰਮ ਅਜ਼ਮਾਉਣਾ ਜਾਂ ਮਾਹੌਲ ਬਦਲਣਾ ਹੋ ਸਕਦਾ ਹੈ। ਕਿਸੇ ਲਈ ਵੀ ਬੁਰਾ ਸਲੂਕ ਠੀਕ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਪੂਰੀ DBT ਹੁਨਰਾਂ ਦੀ ਕਲਾਸ ਤੋਂ ਵੱਧ ਹੈ; ਸੇਵਾ ਦੇ ਨਾਂ ਤੋਂ ਉਸ ਦੀ ਅਸਲ ਬਣਤਰ ਸਪਸ਼ਟ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "A response can be useful without feeling good",
+            "body": [
+              "Study a situation in which a respectful boundary still feels uncomfortable. The discomfort does not automatically mean the boundary was mistaken. Conversely, an immediately relieving response may create a later problem. Evaluate an action through safety, values, realistic consequences and available support. This is more informative than judging whether an emotion was positive or negative, or demanding that every person regulate in the same way."
+            ]
+          },
+          {
+            "heading": "Separate a component from a treatment",
+            "body": [
+              "The linked DBT component trial studied clinician-delivered treatment for a particular high-risk borderline-personality-disorder population. It cannot tell us that any isolated tip, app or reading exercise produces the same outcomes. When reading a skills claim, identify the setting, support and comparison. A modest practice can still be useful as personal learning without being advertised as equivalent to a complete intervention."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਲਾਭਦਾਇਕ ਜਵਾਬ ਹਮੇਸ਼ਾ ਸੁਖਦਾਇਕ ਨਹੀਂ ਹੁੰਦਾ",
+            "body": [
+              "ਉਹ ਹਾਲਤ ਸੋਚੋ ਜਿੱਥੇ ਆਦਰ ਨਾਲ ਰੱਖੀ ਹੱਦ ਫਿਰ ਵੀ ਬੇਆਰਾਮ ਕਰਦੀ ਹੈ। ਬੇਆਰਾਮੀ ਆਪਣੇ ਆਪ ਹੱਦ ਨੂੰ ਗਲਤ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਇਸੇ ਤਰ੍ਹਾਂ ਤੁਰੰਤ ਰਾਹਤ ਦੇਣ ਵਾਲਾ ਜਵਾਬ ਬਾਅਦ ਵਿੱਚ ਮੁਸ਼ਕਲ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ। ਕਰਮ ਨੂੰ ਸੁਰੱਖਿਆ, ਮੁੱਲਾਂ, ਸੰਭਵ ਨਤੀਜਿਆਂ ਅਤੇ ਮਿਲਦੇ ਸਹਾਰੇ ਰਾਹੀਂ ਵੇਖੋ। ਇਹ ਭਾਵਨਾ ਨੂੰ ਚੰਗੀ ਜਾਂ ਮਾੜੀ ਕਹਿਣ ਜਾਂ ਹਰ ਮਨੁੱਖ ਤੋਂ ਇੱਕੋ ਤਰੀਕੇ ਨਾਲ ਸੰਭਾਲ ਕਰਨ ਦੀ ਮੰਗ ਨਾਲੋਂ ਵੱਧ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਇੱਕ ਹਿੱਸੇ ਨੂੰ ਪੂਰੇ ਇਲਾਜ ਤੋਂ ਵੱਖ ਰੱਖੋ",
+            "body": [
+              "ਜੁੜੇ DBT ਹਿੱਸਿਆਂ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਬਾਰਡਰਲਾਈਨ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਵਾਲੇ ਇੱਕ ਖ਼ਾਸ ਉੱਚ-ਖ਼ਤਰੇ ਸਮੂਹ ਨੂੰ ਪੇਸ਼ਾਵਰ ਇਲਾਜ ਮਿਲਿਆ ਸੀ। ਇਸ ਤੋਂ ਇਹ ਨਹੀਂ ਨਿਕਲਦਾ ਕਿ ਕੋਈ ਇਕੱਲਾ ਸੁਝਾਅ, ਐਪ ਜਾਂ ਪੜ੍ਹਨ ਦਾ ਅਭਿਆਸ ਉਹੀ ਨਤੀਜੇ ਦੇਵੇਗਾ। ਕਿਸੇ ਹੁਨਰ ਦੇ ਦਾਅਵੇ ਨੂੰ ਪੜ੍ਹਦਿਆਂ ਮਾਹੌਲ, ਸਹਾਰਾ ਅਤੇ ਤੁਲਨਾ ਵੇਖੋ। ਛੋਟਾ ਅਭਿਆਸ ਨਿੱਜੀ ਸਿੱਖਿਆ ਲਈ ਮਦਦਗਾਰ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਪੂਰੇ ਇਲਾਜ ਦੇ ਬਰਾਬਰ ਦੱਸਣਾ ਠੀਕ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Ravi reads a disappointing email and wants to reply immediately. Ravi notices the urge, saves a draft and checks the requested change after lunch. The disappointment remains, but the eventual message asks one clear question. The learning is that an emotion can stay present while behaviour becomes more deliberate; this does not establish a diagnosis or a guaranteed technique.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਰਵੀ ਨਿਰਾਸ਼ ਕਰਨ ਵਾਲੀ ਈਮੇਲ ਪੜ੍ਹ ਕੇ ਤੁਰੰਤ ਜਵਾਬ ਦੇਣਾ ਚਾਹੁੰਦਾ ਹੈ। ਰਵੀ ਇੱਛਾ ਪਛਾਣਦਾ, ਖ਼ਰੜਾ ਸੰਭਾਲਦਾ ਅਤੇ ਦੁਪਹਿਰ ਬਾਅਦ ਮੰਗਿਆ ਬਦਲਾਅ ਵੇਖਦਾ ਹੈ। ਨਿਰਾਸ਼ਾ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਆਖ਼ਰੀ ਸੁਨੇਹੇ ਵਿੱਚ ਇੱਕ ਸਪਸ਼ਟ ਸਵਾਲ ਹੁੰਦਾ ਹੈ। ਸਿੱਖਿਆ ਇਹ ਹੈ ਕਿ ਅਹਿਸਾਸ ਰਹਿੰਦਿਆਂ ਵੀ ਕਰਮ ਸੋਚਿਆ ਹੋਇਆ ਹੋ ਸਕਦਾ ਹੈ; ਇਹ ਨਿਦਾਨ ਜਾਂ ਪੱਕਾ ਅਸਰ ਕਰਨ ਵਾਲਾ ਤਰੀਕਾ ਨਹੀਂ ਬਣਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "For a mild everyday frustration, name the feeling and the action urge separately.",
+          "Choose one small action that would fit your purpose and the present circumstances.",
+          "Later, describe what happened without grading yourself as good or bad at emotions."
+        ],
+        "pa": [
+          "ਕਿਸੇ ਹਲਕੀ ਰੋਜ਼ਾਨਾ ਨਿਰਾਸ਼ਾ ਲਈ ਅਹਿਸਾਸ ਅਤੇ ਕਰਮ ਦੀ ਇੱਛਾ ਵੱਖ ਲਿਖੋ।",
+          "ਇੱਕ ਛੋਟਾ ਕਰਮ ਚੁਣੋ ਜੋ ਤੁਹਾਡੇ ਮਕਸਦ ਅਤੇ ਮੌਜੂਦਾ ਹਾਲਾਤ ਨਾਲ ਮਿਲੇ।",
+          "ਬਾਅਦ ਵਿੱਚ ਜੋ ਹੋਇਆ ਲਿਖੋ; ਆਪਣੇ ਆਪ ਨੂੰ ਭਾਵਨਾਵਾਂ ਵਿੱਚ ਚੰਗਾ ਜਾਂ ਮਾੜਾ ਹੋਣ ਦਾ ਅੰਕ ਨਾ ਦਿਓ।"
+        ]
+      },
+      "limits": {
+        "en": "This optional reflection is original education, not a DBT worksheet, crisis plan or replacement for treatment. Regulation difficulty occurs in many situations and does not identify a personality disorder. Skip inward attention if it increases distress and choose ordinary external support.",
+        "pa": "ਇਹ ਚੋਣਵਾਂ ਮੂਲ ਵਿਚਾਰ-ਅਭਿਆਸ ਸਿੱਖਿਆ ਹੈ, DBT ਦੀ ਵਰਕਸ਼ੀਟ, ਸੰਕਟ ਯੋਜਨਾ ਜਾਂ ਇਲਾਜ ਦਾ ਬਦਲ ਨਹੀਂ। ਸੰਭਾਲ ਦੀ ਔਖ ਕਈ ਹਾਲਤਾਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਸ ਤੋਂ ਸ਼ਖ਼ਸੀਅਤ ਦਾ ਵਿਕਾਰ ਨਹੀਂ ਪਛਾਣਿਆ ਜਾਂਦਾ। ਅੰਦਰ ਧਿਆਨ ਦੇਣ ਨਾਲ ਪਰੇਸ਼ਾਨੀ ਵਧੇ ਤਾਂ ਇਸ ਨੂੰ ਛੱਡ ਕੇ ਆਮ ਬਾਹਰੀ ਸਹਾਰਾ ਚੁਣੋ।"
+      },
+      "sources": [
+        "px-nimh-bpd",
+        "px-dbt-model",
+        "px-dbt-trial"
+      ],
+      "related": [
+        "emotions-regulation",
+        "book-dbt-skills-training",
+        "personality-relationships-boundaries"
+      ]
+    },
+    {
+      "id": "personality-self-other-functioning",
+      "section": "personality",
+      "title": {
+        "en": "Self and relationships: understanding personality functioning",
+        "pa": "ਆਪਣੇ ਆਪ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤੀ ਕੰਮਕਾਜ ਸਮਝਣਾ"
+      },
+      "summary": {
+        "en": "Explore identity, direction, empathy and closeness without reducing a person to a score.",
+        "pa": "ਕਿਸੇ ਮਨੁੱਖ ਨੂੰ ਅੰਕ ਵਿੱਚ ਘਟਾਏ ਬਿਨਾਂ ਪਛਾਣ, ਦਿਸ਼ਾ, ਹਮਦਰਦੀ ਅਤੇ ਨੇੜਤਾ ਸਮਝੋ।"
+      },
+      "tags": [
+        "personality-self-other-functioning",
+        "self",
+        "other",
+        "functioning"
+      ],
+      "kind": "clinical-education",
+      "simple": {
+        "en": [
+          "Personality functioning concerns how a person experiences themselves and manages relationships. The DSM alternative model describes identity and self-direction on the self side, and empathy and intimacy on the interpersonal side. These ideas are different from being socially impressive, productive or universally liked. A person may work successfully while struggling to know what matters to them, or need considerable practical support while having warm, mutual relationships. Functioning is a clinical description of difficulties and capacities, not a measure of dignity."
+        ],
+        "pa": [
+          "ਸ਼ਖ਼ਸੀਅਤੀ ਕੰਮਕਾਜ ਇਸ ਨਾਲ ਜੁੜਦਾ ਹੈ ਕਿ ਵਿਅਕਤੀ ਆਪਣੇ ਆਪ ਨੂੰ ਕਿਵੇਂ ਮਹਿਸੂਸ ਕਰਦਾ ਅਤੇ ਰਿਸ਼ਤੇ ਕਿਵੇਂ ਨਿਭਾਉਂਦਾ ਹੈ। DSM ਦਾ ਵਿਕਲਪਕ ਮਾਡਲ ਆਪਣੇ ਪਾਸੇ ਪਛਾਣ ਅਤੇ ਸਵੈ-ਦਿਸ਼ਾ, ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਦੇ ਪਾਸੇ ਹਮਦਰਦੀ ਅਤੇ ਨੇੜਤਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਸਮਾਜ ਵਿੱਚ ਪ੍ਰਭਾਵਸ਼ਾਲੀ, ਬਹੁਤ ਉਤਪਾਦਕ ਜਾਂ ਸਭ ਨੂੰ ਪਸੰਦ ਹੋਣ ਤੋਂ ਵੱਖ ਗੱਲਾਂ ਹਨ। ਕੋਈ ਕੰਮ ਵਿੱਚ ਸਫਲ ਹੋ ਕੇ ਵੀ ਆਪਣੇ ਮੁੱਲ ਪਛਾਣਨ ਵਿੱਚ ਔਖ ਮਹਿਸੂਸ ਕਰ ਸਕਦਾ ਹੈ; ਦੂਜੇ ਨੂੰ ਬਹੁਤ ਵਰਤੋਂਯੋਗ ਮਦਦ ਚਾਹੀਦੀ ਹੋ ਕੇ ਵੀ ਉਸ ਦੇ ਨਿੱਘੇ, ਆਪਸੀ ਰਿਸ਼ਤੇ ਹੋ ਸਕਦੇ ਹਨ। ਕੰਮਕਾਜ ਔਖਾਂ ਅਤੇ ਸਮਰੱਥਾਵਾਂ ਦਾ ਕਲੀਨੀਕੀ ਵਰਣਨ ਹੈ, ਇੱਜ਼ਤ ਦਾ ਮਾਪ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Identity and self-direction",
+            "body": [
+              "Identity includes a sense of who one is; self-direction concerns meaningful goals and ways of pursuing them. In ordinary life, both can be flexible: changing a career or revising a belief need not mean losing oneself. A useful question is whether choices can reflect the person’s values while accommodating reality. Goals imposed by someone else may look organized without helping the person build a life they recognize as their own."
+            ]
+          },
+          {
+            "heading": "Empathy and intimacy",
+            "body": [
+              "Empathy concerns understanding another person’s experience; intimacy concerns the capacity for close, mutual relationships. Neither means always agreeing, accurately guessing every thought, or giving unlimited access to oneself. A disagreement can preserve empathy when both viewpoints remain thinkable. Closeness can include time apart and clear limits. Cultural and personal preferences influence how connection is expressed, so a clinician must explore meaning rather than count friends or demand one relationship style."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪਛਾਣ ਅਤੇ ਆਪਣੀ ਦਿਸ਼ਾ",
+            "body": [
+              "ਪਛਾਣ ਵਿੱਚ ਆਪਣੇ ਬਾਰੇ ਸਮਝ ਆਉਂਦੀ ਹੈ; ਸਵੈ-ਦਿਸ਼ਾ ਅਰਥਪੂਰਨ ਟੀਚਿਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵੱਲ ਤੁਰਨ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਆਮ ਜੀਵਨ ਵਿੱਚ ਦੋਵੇਂ ਲਚਕੀਲੇ ਹੋ ਸਕਦੇ ਹਨ: ਪੇਸ਼ਾ ਬਦਲਣਾ ਜਾਂ ਵਿਚਾਰ ਸੁਧਾਰਨਾ ਆਪਣੇ ਆਪ ਨੂੰ ਗੁਆਉਣਾ ਨਹੀਂ। ਲਾਭਦਾਇਕ ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਚੋਣਾਂ ਹਕੀਕਤ ਨਾਲ ਮਿਲਦਿਆਂ ਵਿਅਕਤੀ ਦੇ ਮੁੱਲਾਂ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ ਜਾਂ ਨਹੀਂ। ਕਿਸੇ ਹੋਰ ਵੱਲੋਂ ਥੋਪੇ ਟੀਚੇ ਤਰਤੀਬਵਾਰ ਲੱਗ ਸਕਦੇ ਹਨ, ਪਰ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣਾ ਲੱਗਦਾ ਜੀਵਨ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਨਾ ਕਰਨ।"
+            ]
+          },
+          {
+            "heading": "ਹਮਦਰਦੀ ਅਤੇ ਨੇੜਤਾ",
+            "body": [
+              "ਹਮਦਰਦੀ ਦੂਜੇ ਦੇ ਤਜਰਬੇ ਨੂੰ ਸਮਝਣ ਅਤੇ ਨੇੜਤਾ ਨਜ਼ਦੀਕੀ, ਆਪਸੀ ਰਿਸ਼ਤੇ ਬਣਾਉਣ ਦੀ ਸਮਰੱਥਾ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਕਿਸੇ ਦਾ ਅਰਥ ਹਮੇਸ਼ਾ ਸਹਿਮਤ ਹੋਣਾ, ਹਰ ਵਿਚਾਰ ਸਹੀ ਅੰਦਾਜ਼ਣਾ ਜਾਂ ਆਪਣੇ ਤੱਕ ਬੇਹੱਦ ਪਹੁੰਚ ਦੇਣਾ ਨਹੀਂ। ਅਸਹਿਮਤੀ ਵਿੱਚ ਵੀ ਹਮਦਰਦੀ ਰਹਿ ਸਕਦੀ ਹੈ ਜੇ ਦੋਵੇਂ ਨਜ਼ਰੀਏ ਸੋਚੇ ਜਾ ਸਕਣ। ਨੇੜਤਾ ਵਿੱਚ ਵੱਖਰਾ ਸਮਾਂ ਅਤੇ ਸਪਸ਼ਟ ਹੱਦਾਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਸਭਿਆਚਾਰਕ ਅਤੇ ਨਿੱਜੀ ਪਸੰਦ ਜੁੜਾਅ ਦੇ ਪ੍ਰਗਟਾਵੇ ਨੂੰ ਬਦਲਦੀ ਹੈ; ਇਸ ਲਈ ਪੇਸ਼ਾਵਰ ਅਰਥ ਪੁੱਛੇ, ਦੋਸਤ ਨਾ ਗਿਣੇ ਅਤੇ ਇੱਕੋ ਰਿਸ਼ਤਾ-ਢੰਗ ਦੀ ਮੰਗ ਨਾ ਕਰੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Describe capacity and difficulty together",
+            "body": [
+              "For deeper study, consider a person who can make clear plans at work but feels uncertain in family decisions. Avoid a single global judgment. Ask what changes across settings: power, time pressure, support, competing duties or fear of disagreement. A formulation can identify strengths that help in one context and barriers in another. Describing this variation makes care goals more specific than calling the whole personality weak or strong."
+            ]
+          },
+          {
+            "heading": "Do not confuse systems or measurements",
+            "body": [
+              "The WHO system also examines self and interpersonal functioning, but it should not be treated as an identical scoring scheme. Read the professional model named in a source before comparing its terms. Assessment measures can organize a conversation; they do not remove the need for judgment, context and the person’s account. For this room, use the concepts to ask better questions rather than assigning levels to yourself or a partner."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਮਰੱਥਾ ਅਤੇ ਮੁਸ਼ਕਲ ਇਕੱਠੇ ਦਰਸਾਓ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਲਈ ਉਸ ਵਿਅਕਤੀ ਨੂੰ ਸੋਚੋ ਜੋ ਕੰਮ ਵਿੱਚ ਸਪਸ਼ਟ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਪਰ ਪਰਿਵਾਰਕ ਫ਼ੈਸਲਿਆਂ ਵਿੱਚ ਅਣਪੱਕਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹੈ। ਇੱਕ ਕੁੱਲ ਫ਼ੈਸਲੇ ਤੋਂ ਬਚੋ। ਪੁੱਛੋ ਕਿ ਮਾਹੌਲ ਬਦਲਣ ਨਾਲ ਕੀ ਬਦਲਦਾ ਹੈ: ਤਾਕਤ, ਸਮੇਂ ਦਾ ਦਬਾਅ, ਸਹਾਰਾ, ਟਕਰਾਉਂਦੇ ਫ਼ਰਜ਼ ਜਾਂ ਅਸਹਿਮਤੀ ਦਾ ਡਰ। ਵਿਅਕਤੀਗਤ ਸਮਝ ਇੱਕ ਹਾਲਤ ਦੀਆਂ ਤਾਕਤਾਂ ਅਤੇ ਦੂਜੀ ਦੀਆਂ ਰੁਕਾਵਟਾਂ ਪਛਾਣ ਸਕਦੀ ਹੈ। ਇਹ ਫ਼ਰਕ ਦੱਸਣ ਨਾਲ ਪੂਰੀ ਸ਼ਖ਼ਸੀਅਤ ਨੂੰ ਕਮਜ਼ੋਰ ਜਾਂ ਮਜ਼ਬੂਤ ਕਹਿਣ ਨਾਲੋਂ ਸੰਭਾਲ ਦੇ ਟੀਚੇ ਸਪਸ਼ਟ ਬਣਦੇ ਹਨ।"
+            ]
+          },
+          {
+            "heading": "ਪ੍ਰਣਾਲੀਆਂ ਅਤੇ ਮਾਪਾਂ ਨੂੰ ਨਾ ਰਲਾਓ",
+            "body": [
+              "WHO ਪ੍ਰਣਾਲੀ ਵੀ ਆਪਣੇ ਆਪ ਅਤੇ ਆਪਸੀ ਰਿਸ਼ਤਿਆਂ ਦੇ ਕੰਮਕਾਜ ਨੂੰ ਵੇਖਦੀ ਹੈ, ਪਰ ਇਸ ਨੂੰ ਬਿਲਕੁਲ ਇੱਕੋ ਅੰਕ-ਪ੍ਰਣਾਲੀ ਨਾ ਸਮਝੋ। ਸ਼ਬਦਾਂ ਦੀ ਤੁਲਨਾ ਤੋਂ ਪਹਿਲਾਂ ਸਰੋਤ ਵਿੱਚ ਦੱਸਿਆ ਪੇਸ਼ਾਵਰ ਮਾਡਲ ਪੜ੍ਹੋ। ਜਾਂਚ ਦੇ ਮਾਪ ਗੱਲਬਾਤ ਨੂੰ ਤਰਤੀਬ ਦੇ ਸਕਦੇ ਹਨ; ਉਹ ਸੋਚੇ ਫ਼ੈਸਲੇ, ਹਾਲਾਤ ਅਤੇ ਵਿਅਕਤੀ ਦੇ ਆਪਣੇ ਬਿਆਨ ਦੀ ਲੋੜ ਨਹੀਂ ਮਿਟਾਉਂਦੇ। ਇਸ ਕਮਰੇ ਵਿੱਚ ਵਿਚਾਰਾਂ ਨਾਲ ਵਧੀਆ ਸਵਾਲ ਪੁੱਛੋ, ਆਪਣੇ ਜਾਂ ਸਾਥੀ ਲਈ ਪੱਧਰ ਤੈਅ ਨਾ ਕਰੋ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Simran notices agreeing to every family plan and later feeling resentful. Simran values family connection and also needs a predictable evening for study. A small expression of self-direction is proposing one available evening and one unavailable evening. Maintaining that preference while hearing others’ needs can support both personal direction and mutuality, without requiring withdrawal from family life.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਸਿਮਰਨ ਹਰ ਪਰਿਵਾਰਕ ਯੋਜਨਾ ਮੰਨ ਕੇ ਬਾਅਦ ਵਿੱਚ ਰੋਸ ਮਹਿਸੂਸ ਕਰਦੀ ਹੈ। ਉਸ ਲਈ ਪਰਿਵਾਰਕ ਜੁੜਾਅ ਅਹਿਮ ਹੈ ਅਤੇ ਪੜ੍ਹਾਈ ਲਈ ਇੱਕ ਪੱਕੀ ਸ਼ਾਮ ਵੀ ਚਾਹੀਦੀ ਹੈ। ਸਵੈ-ਦਿਸ਼ਾ ਦਾ ਛੋਟਾ ਪ੍ਰਗਟਾਵਾ ਇੱਕ ਉਪਲਬਧ ਅਤੇ ਇੱਕ ਅਣਉਪਲਬਧ ਸ਼ਾਮ ਦੱਸਣਾ ਹੈ। ਦੂਜਿਆਂ ਦੀਆਂ ਲੋੜਾਂ ਸੁਣਦਿਆਂ ਆਪਣੀ ਪਸੰਦ ਰੱਖਣਾ ਪਰਿਵਾਰ ਤੋਂ ਦੂਰ ਹੋਏ ਬਿਨਾਂ ਨਿੱਜੀ ਦਿਸ਼ਾ ਅਤੇ ਆਪਸੀਪਣ ਦੋਵੇਂ ਨੂੰ ਸਹਾਰਾ ਦੇ ਸਕਦਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Name one value you want a small upcoming decision to reflect.",
+          "Describe your own preference and one other person’s possible perspective, keeping uncertainty visible.",
+          "Choose a respectful way to express the preference and invite a response without surrendering the decision automatically."
+        ],
+        "pa": [
+          "ਇੱਕ ਮੁੱਲ ਲਿਖੋ ਜੋ ਆਉਣ ਵਾਲੇ ਛੋਟੇ ਫ਼ੈਸਲੇ ਵਿੱਚ ਤੁਸੀਂ ਰੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ।",
+          "ਆਪਣੀ ਪਸੰਦ ਅਤੇ ਦੂਜੇ ਦਾ ਇੱਕ ਸੰਭਵ ਨਜ਼ਰੀਆ ਲਿਖੋ; ਅੰਦਾਜ਼ੇ ਨੂੰ ਪੱਕਾ ਗਿਆਨ ਨਾ ਬਣਾਓ।",
+          "ਪਸੰਦ ਆਦਰ ਨਾਲ ਦੱਸਣ ਅਤੇ ਜਵਾਬ ਸੁਣਨ ਦਾ ਢੰਗ ਚੁਣੋ; ਫ਼ੈਸਲਾ ਆਪਣੇ ਆਪ ਦੂਜੇ ਨੂੰ ਨਾ ਦੇ ਦਿਓ।"
+        ]
+      },
+      "limits": {
+        "en": "These concepts describe areas of functioning and are not a personality scorecard. Interdependence, disability, solitude or cultural difference does not by itself establish impairment. Professional assessment considers development, context, persistence and impact rather than one isolated choice.",
+        "pa": "ਇਹ ਵਿਚਾਰ ਕੰਮਕਾਜ ਦੇ ਖੇਤਰ ਦੱਸਦੇ ਹਨ, ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਅੰਕ-ਸੂਚੀ ਨਹੀਂ। ਆਪਸੀ ਨਿਰਭਰਤਾ, ਅਪੰਗਤਾ, ਇਕੱਲੇ ਰਹਿਣ ਦੀ ਪਸੰਦ ਜਾਂ ਸਭਿਆਚਾਰਕ ਫ਼ਰਕ ਆਪਣੇ ਆਪ ਖ਼ਰਾਬ ਕੰਮਕਾਜ ਨਹੀਂ ਬਣਦੇ। ਪੇਸ਼ਾਵਰ ਜਾਂਚ ਇੱਕ ਇਕੱਲੀ ਚੋਣ ਦੀ ਥਾਂ ਵਿਕਾਸ, ਹਾਲਾਤ, ਲੰਮੇ ਸਮੇਂ ਦੇ ਢੰਗ ਅਤੇ ਅਸਰ ਨੂੰ ਵੇਖਦੀ ਹੈ।"
+      },
+      "sources": [
+        "px-apa-ampd",
+        "px-who-cddr",
+        "px-apa-measures"
+      ],
+      "related": [
+        "personality-traits-severity",
+        "personality-context-culture",
+        "personality-relationships-boundaries"
+      ]
+    },
+    {
+      "id": "book-cognitive-therapy-personality",
+      "section": "books",
+      "title": {
+        "en": "Cognitive Therapy of Personality Disorders: a professional reading guide",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤੀ ਵਿਕਾਰਾਂ ਦੀ ਕਾਗਨੀਟਿਵ ਥੈਰਪੀ: ਪੇਸ਼ਾਵਰ ਕਿਤਾਬ ਲਈ ਪੜ੍ਹਨ ਦੀ ਸੇਧ"
+      },
+      "summary": {
+        "en": "Read the cognitive model as a collaborative account of beliefs, strategies and current difficulties.",
+        "pa": "ਧਾਰਨਾਵਾਂ, ਕਰਮ ਦੇ ਢੰਗਾਂ ਅਤੇ ਮੌਜੂਦਾ ਔਖਾਂ ਦੀ ਸਾਂਝੀ ਸਮਝ ਵਜੋਂ ਕਾਗਨੀਟਿਵ ਮਾਡਲ ਪੜ੍ਹੋ।"
+      },
+      "tags": [
+        "book-cognitive-therapy-personality",
+        "cognitive",
+        "therapy",
+        "personality"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Cognitive Therapy of Personality Disorders, Third Edition, is edited by Aaron T. Beck, Denise D. Davis and Arthur Freeman and published by Guilford; the linked paperback is the 2015 edition. It is a professional clinical book, not a self-diagnosis workbook. Its useful starting question is how a person’s interpretations and protective strategies interact with recurring difficulties. Reading that question carefully can widen curiosity: what does an event mean to this person, what do they expect, and what happens when they act on that expectation?"
+        ],
+        "pa": [
+          "ਕਾਗਨੀਟਿਵ ਥੈਰਪੀ ਆਫ਼ ਪਰਸਨੈਲਿਟੀ ਡਿਸਆਰਡਰਜ਼ ਦੇ ਤੀਜੇ ਸੰਸਕਰਣ ਦੇ ਸੰਪਾਦਕ ਆਰਨ ਟੀ. ਬੈਕ, ਡਨੀਸ ਡੀ. ਡੇਵਿਸ ਅਤੇ ਆਰਥਰ ਫ਼ਰੀਮੈਨ ਹਨ। ਗਿਲਫ਼ੋਰਡ ਦੀ ਜੁੜੀ ਪੇਪਰਬੈਕ ਕਿਤਾਬ 2015 ਦੀ ਹੈ। ਇਹ ਪੇਸ਼ਾਵਰ ਕਲੀਨੀਕੀ ਕਿਤਾਬ ਹੈ, ਆਪਣਾ ਨਿਦਾਨ ਕਰਨ ਵਾਲੀ ਵਰਕਬੁੱਕ ਨਹੀਂ। ਇਸ ਦਾ ਲਾਭਦਾਇਕ ਸ਼ੁਰੂਆਤੀ ਸਵਾਲ ਹੈ ਕਿ ਵਿਅਕਤੀ ਦੇ ਅਰਥ ਅਤੇ ਬਚਾਅ ਲਈ ਵਰਤੇ ਢੰਗ ਮੁੜ ਆਉਂਦੀਆਂ ਔਖਾਂ ਨਾਲ ਕਿਵੇਂ ਜੁੜਦੇ ਹਨ। ਇਹ ਸਵਾਲ ਉਤਸੁਕਤਾ ਵਧਾ ਸਕਦਾ ਹੈ: ਘਟਨਾ ਉਸ ਲਈ ਕੀ ਮਾਇਨੇ ਰੱਖਦੀ ਹੈ, ਉਹ ਕੀ ਉਮੀਦ ਕਰਦਾ ਹੈ ਅਤੇ ਉਸ ਉਮੀਦ ਅਨੁਸਾਰ ਕਰਮ ਕਰਨ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Beliefs guide attention and predictions",
+            "body": [
+              "Consider an ordinary belief such as “If I ask for help, I will lose respect.” It can shape which reactions a person notices and what they predict before speaking. A protective strategy might be hiding uncertainty. That strategy may reduce immediate embarrassment while preventing useful feedback. A cognitive formulation connects these elements as a testable working explanation, while allowing practical obstacles, relationships and wider circumstances to matter too."
+            ]
+          },
+          {
+            "heading": "Collaboration changes the quality of inquiry",
+            "body": [
+              "The educational aim is not to announce that another person’s beliefs are irrational. A collaborative question invites their account and considers evidence together. “What happened when you asked last time?” is different from “Your thinking is the problem.” An agreed alternative should be plausible and connected to a real situation. Replacing an unpleasant thought with an unrealistically cheerful sentence does not by itself address a recurring interpersonal pattern."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਧਾਰਨਾਵਾਂ ਧਿਆਨ ਅਤੇ ਅੰਦਾਜ਼ੇ ਨੂੰ ਦਿਸ਼ਾ ਦਿੰਦੀਆਂ ਹਨ",
+            "body": [
+              "ਇੱਕ ਆਮ ਧਾਰਨਾ ਸੋਚੋ: “ਮਦਦ ਮੰਗਾਂਗਾ ਤਾਂ ਇੱਜ਼ਤ ਘਟੇਗੀ।” ਇਸ ਨਾਲ ਉਹ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਬਦਲ ਸਕਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਵਿਅਕਤੀ ਧਿਆਨ ਦਿੰਦਾ ਅਤੇ ਬੋਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦਾ ਹੈ। ਆਪਣੀ ਅਣਪੱਕਤਾ ਲੁਕਾਉਣਾ ਬਚਾਅ ਦਾ ਢੰਗ ਬਣ ਸਕਦਾ ਹੈ। ਤੁਰੰਤ ਸ਼ਰਮ ਘਟ ਸਕਦੀ ਹੈ ਪਰ ਲਾਭਦਾਇਕ ਸੁਝਾਅ ਵੀ ਰੁਕ ਸਕਦਾ ਹੈ। ਕਾਗਨੀਟਿਵ ਸਮਝ ਇਨ੍ਹਾਂ ਹਿੱਸਿਆਂ ਨੂੰ ਪਰਖੀ ਜਾ ਸਕਣ ਵਾਲੀ ਕੰਮਕਾਜੀ ਵਿਆਖਿਆ ਵਿੱਚ ਜੋੜਦੀ ਹੈ ਅਤੇ ਵਰਤੋਂਯੋਗ ਰੁਕਾਵਟਾਂ, ਰਿਸ਼ਤਿਆਂ ਤੇ ਵੱਡੇ ਹਾਲਾਤ ਲਈ ਵੀ ਥਾਂ ਰੱਖਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸਾਂਝੀ ਖੋਜ ਸਵਾਲ ਦੀ ਗੁਣਵੱਤਾ ਬਦਲਦੀ ਹੈ",
+            "body": [
+              "ਸਿੱਖਣ ਦਾ ਮਕਸਦ ਦੂਜੇ ਦੀਆਂ ਧਾਰਨਾਵਾਂ ਨੂੰ ਤਰਕਹੀਣ ਘੋਸ਼ਿਤ ਕਰਨਾ ਨਹੀਂ। ਸਾਂਝਾ ਸਵਾਲ ਉਸ ਦੀ ਗੱਲ ਮੰਗਦਾ ਅਤੇ ਸਬੂਤ ਮਿਲ ਕੇ ਵੇਖਦਾ ਹੈ। “ਪਿਛਲੀ ਵਾਰ ਪੁੱਛਿਆ ਤਾਂ ਕੀ ਹੋਇਆ?” ਅਤੇ “ਤੁਹਾਡੀ ਸੋਚ ਹੀ ਸਮੱਸਿਆ ਹੈ” ਵੱਖ ਗੱਲਾਂ ਹਨ। ਸਹਿਮਤੀ ਨਾਲ ਚੁਣਿਆ ਬਦਲਵਾਂ ਅਰਥ ਸੰਭਵ ਅਤੇ ਅਸਲੀ ਹਾਲਤ ਨਾਲ ਜੁੜਿਆ ਹੋਵੇ। ਔਖੇ ਵਿਚਾਰ ਦੀ ਥਾਂ ਬੇਹੱਦ ਖੁਸ਼ਗਵਾਰ ਵਾਕ ਲਿਖਣਾ ਆਪਣੇ ਆਪ ਮੁੜ ਆਉਂਦੇ ਰਿਸ਼ਤਾਤਮਕ ਢੰਗ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Keep formulation separate from diagnosis",
+            "body": [
+              "A diagnosis groups a clinical presentation; a formulation proposes how this person’s difficulties may be maintained and changed. Two people with the same diagnosis can need different formulations. While reading, separate an observed event, the person’s interpretation and the author’s explanatory model. Ask what information could change the explanation. This habit helps prevent a theory from becoming a fixed story imposed on someone."
+            ]
+          },
+          {
+            "heading": "Read the edition and contents critically",
+            "body": [
+              "The publisher’s contents include historically used personality descriptions beyond the current ten main DSM categories. A chapter heading is therefore not evidence that a label is a current standalone diagnosis. Use current diagnostic guidance alongside this older professional volume. Our guide relies on the publisher’s description and contents, not a claimed reading or review of every chapter, clinical procedure or case in the book."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵਿਅਕਤੀਗਤ ਸਮਝ ਨੂੰ ਨਿਦਾਨ ਤੋਂ ਵੱਖ ਰੱਖੋ",
+            "body": [
+              "ਨਿਦਾਨ ਕਲੀਨੀਕੀ ਪੇਸ਼ਕਾਰੀ ਨੂੰ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਰੱਖਦਾ ਹੈ; ਵਿਅਕਤੀਗਤ ਸਮਝ ਦੱਸਦੀ ਹੈ ਕਿ ਇਸ ਵਿਅਕਤੀ ਦੀ ਔਖ ਕਿਵੇਂ ਕਾਇਮ ਰਹਿ ਜਾਂ ਬਦਲ ਸਕਦੀ ਹੈ। ਇੱਕੋ ਨਿਦਾਨ ਵਾਲੇ ਦੋ ਲੋਕਾਂ ਲਈ ਵੱਖ ਸਮਝ ਲੋੜੀਂਦੀ ਹੋ ਸਕਦੀ ਹੈ। ਪੜ੍ਹਦਿਆਂ ਵੇਖੀ ਘਟਨਾ, ਵਿਅਕਤੀ ਦੇ ਅਰਥ ਅਤੇ ਲੇਖਕ ਦੇ ਮਾਡਲ ਨੂੰ ਵੱਖ ਰੱਖੋ। ਪੁੱਛੋ ਕਿ ਕਿਹੜੀ ਜਾਣਕਾਰੀ ਵਿਆਖਿਆ ਬਦਲ ਸਕਦੀ ਹੈ। ਇਸ ਨਾਲ ਸਿਧਾਂਤ ਕਿਸੇ ਉੱਤੇ ਥੋਪੀ ਪੱਕੀ ਕਹਾਣੀ ਬਣਨ ਤੋਂ ਬਚਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸੰਸਕਰਣ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਸੋਚ ਕੇ ਪੜ੍ਹੋ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਦੀ ਵਿਸ਼ਾ-ਸੂਚੀ ਵਿੱਚ ਮੌਜੂਦਾ DSM ਦੀਆਂ ਦਸ ਮੁੱਖ ਸ਼੍ਰੇਣੀਆਂ ਤੋਂ ਇਲਾਵਾ ਇਤਿਹਾਸ ਵਿੱਚ ਵਰਤੇ ਸ਼ਖ਼ਸੀਅਤੀ ਵਰਣਨ ਵੀ ਹਨ। ਇਸ ਲਈ ਅਧਿਆਇ ਦਾ ਸਿਰਲੇਖ ਕਿਸੇ ਲੇਬਲ ਨੂੰ ਮੌਜੂਦਾ ਸੁਤੰਤਰ ਨਿਦਾਨ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਇਸ ਪੁਰਾਣੀ ਪੇਸ਼ਾਵਰ ਕਿਤਾਬ ਦੇ ਨਾਲ ਮੌਜੂਦਾ ਨਿਦਾਨੀ ਸੇਧ ਵੀ ਪੜ੍ਹੋ। ਸਾਡੀ ਸੇਧ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵਰਣਨ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਉੱਤੇ ਹੈ; ਕਿਤਾਬ ਦਾ ਹਰ ਅਧਿਆਇ, ਕਲੀਨੀਕੀ ਕਾਰਵਾਈ ਜਾਂ ਮਿਸਾਲ ਪੂਰੀ ਪੜ੍ਹਨ ਜਾਂ ਸਮੀਖਿਆ ਕਰਨ ਦਾ ਦਾਅਵਾ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Neel interprets a request for a revised draft as “They think I am incapable,” then avoids the next meeting. A small alternative is to ask which section needs revision and compare that answer with the original prediction. The purpose is to learn from available information, not to prove that all distress comes from mistaken thinking.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਨੀਲ ਖ਼ਰੜਾ ਸੁਧਾਰਨ ਦੀ ਬੇਨਤੀ ਦਾ ਅਰਥ ਲੈਂਦਾ ਹੈ, “ਉਹ ਮੈਨੂੰ ਅਯੋਗ ਸਮਝਦੇ ਹਨ,” ਅਤੇ ਅਗਲੀ ਮੀਟਿੰਗ ਤੋਂ ਬਚਦਾ ਹੈ। ਛੋਟਾ ਬਦਲਵਾਂ ਕਦਮ ਪੁੱਛਣਾ ਹੈ ਕਿ ਕਿਹੜਾ ਹਿੱਸਾ ਸੁਧਾਰਨਾ ਹੈ ਅਤੇ ਜਵਾਬ ਨੂੰ ਪਹਿਲੇ ਅੰਦਾਜ਼ੇ ਨਾਲ ਮਿਲਾਉਣਾ ਹੈ। ਮਕਸਦ ਮਿਲਦੀ ਜਾਣਕਾਰੀ ਤੋਂ ਸਿੱਖਣਾ ਹੈ, ਇਹ ਸਾਬਤ ਕਰਨਾ ਨਹੀਂ ਕਿ ਹਰ ਪਰੇਸ਼ਾਨੀ ਗਲਤ ਸੋਚ ਤੋਂ ਆਉਂਦੀ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a low-stakes event and write what happened before writing what it meant to you.",
+          "Name one prediction and one question that could clarify it through ordinary conversation.",
+          "Notice whether the answer supports, complicates or changes the prediction; certainty is not required."
+        ],
+        "pa": [
+          "ਕੋਈ ਹਲਕੀ ਘਟਨਾ ਚੁਣੋ ਅਤੇ ਉਸ ਦਾ ਅਰਥ ਲਿਖਣ ਤੋਂ ਪਹਿਲਾਂ ਲਿਖੋ ਕਿ ਅਸਲ ਵਿੱਚ ਕੀ ਹੋਇਆ।",
+          "ਇੱਕ ਅੰਦਾਜ਼ਾ ਅਤੇ ਇੱਕ ਸਵਾਲ ਲਿਖੋ ਜੋ ਆਮ ਗੱਲਬਾਤ ਰਾਹੀਂ ਉਸ ਨੂੰ ਸਪਸ਼ਟ ਕਰ ਸਕੇ।",
+          "ਵੇਖੋ ਕਿ ਜਵਾਬ ਅੰਦਾਜ਼ੇ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦਾ, ਹੋਰ ਗੁੰਝਲਦਾਰ ਬਣਾਉਂਦਾ ਜਾਂ ਬਦਲਦਾ ਹੈ; ਪੱਕਾ ਨਤੀਜਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This is an original reading companion, not a condensed clinical manual or permission to practise therapy on someone. Professional case formulation and behavioural experiments require appropriate competence and agreement. The book’s existence or publisher description is not independent evidence of treatment effectiveness.",
+        "pa": "ਇਹ ਪੜ੍ਹਨ ਲਈ ਮੂਲ ਸਾਥੀ ਸੇਧ ਹੈ, ਕਲੀਨੀਕੀ ਹੱਥਪੁਸਤਕ ਦਾ ਛੋਟਾ ਰੂਪ ਜਾਂ ਕਿਸੇ ਉੱਤੇ ਥੈਰਪੀ ਕਰਨ ਦੀ ਆਗਿਆ ਨਹੀਂ। ਪੇਸ਼ਾਵਰ ਸਮਝ ਅਤੇ ਵਿਹਾਰਕ ਅਜ਼ਮਾਇਸ਼ ਲਈ ਯੋਗਤਾ ਅਤੇ ਸਹਿਮਤੀ ਲੋੜੀਂਦੀ ਹੈ। ਕਿਤਾਬ ਦਾ ਹੋਣਾ ਜਾਂ ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਵਰਣਨ ਇਲਾਜ ਦੇ ਅਸਰ ਦਾ ਸੁਤੰਤਰ ਸਬੂਤ ਨਹੀਂ।"
+      },
+      "sources": [
+        "px-book-cognitive",
+        "px-apa-personality",
+        "px-nimh-therapy"
+      ],
+      "related": [
+        "personality-assessment-care",
+        "thoughts-learning-habits",
+        "book-schema-therapy"
+      ]
+    },
+    {
+      "id": "book-schema-therapy",
+      "section": "books",
+      "title": {
+        "en": "Schema Therapy: a practitioner’s guide, read with care",
+        "pa": "ਸਕੀਮਾ ਥੈਰਪੀ: ਪੇਸ਼ਾਵਰ ਸੇਧ ਨੂੰ ਸੋਚ-ਸਮਝ ਕੇ ਪੜ੍ਹਨਾ"
+      },
+      "summary": {
+        "en": "Understand the model’s focus on recurring patterns, emotional needs and therapeutic change.",
+        "pa": "ਮੁੜ ਆਉਂਦੇ ਢੰਗਾਂ, ਭਾਵਨਾਤਮਕ ਲੋੜਾਂ ਅਤੇ ਥੈਰਪੀ ਵਿੱਚ ਬਦਲਾਅ ਉੱਤੇ ਮਾਡਲ ਦਾ ਧਿਆਨ ਸਮਝੋ।"
+      },
+      "tags": [
+        "book-schema-therapy",
+        "schema",
+        "therapy"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Schema Therapy: A Practitioner’s Guide is by Jeffrey E. Young, Janet S. Klosko and Marjorie E. Weishaar. Guilford published the hardcover in 2003 and the linked paperback in 2006. It is written for clinicians. The model connects recurring meanings, coping responses and emotional states with work on present needs and change. A public reader can use the concepts to become more curious about patterns, while recognizing that the therapeutic relationship and experiential procedures described by a professional manual require training and appropriate care."
+        ],
+        "pa": [
+          "ਸਕੀਮਾ ਥੈਰਪੀ: ਏ ਪ੍ਰੈਕਟੀਸ਼ਨਰਜ਼ ਗਾਈਡ ਦੇ ਲੇਖਕ ਜੈਫ਼ਰੀ ਈ. ਯੰਗ, ਜੈਨਟ ਐੱਸ. ਕਲੋਸਕੋ ਅਤੇ ਮਾਰਜਰੀ ਈ. ਵਾਈਸ਼ਾਰ ਹਨ। ਗਿਲਫ਼ੋਰਡ ਨੇ ਹਾਰਡਕਵਰ 2003 ਅਤੇ ਜੁੜੀ ਪੇਪਰਬੈਕ 2006 ਵਿੱਚ ਛਾਪੀ। ਇਹ ਕਲੀਨੀਕੀ ਪੇਸ਼ਾਵਰਾਂ ਲਈ ਲਿਖੀ ਗਈ ਹੈ। ਮਾਡਲ ਮੁੜ ਆਉਂਦੇ ਅਰਥਾਂ, ਮੁਕਾਬਲੇ ਦੇ ਢੰਗਾਂ ਅਤੇ ਭਾਵਨਾਤਮਕ ਹਾਲਤਾਂ ਨੂੰ ਮੌਜੂਦਾ ਲੋੜਾਂ ਤੇ ਬਦਲਾਅ ਦੇ ਕੰਮ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਆਮ ਪਾਠਕ ਵਿਚਾਰਾਂ ਰਾਹੀਂ ਢੰਗਾਂ ਬਾਰੇ ਉਤਸੁਕ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਪੇਸ਼ਾਵਰ ਹੱਥਪੁਸਤਕ ਵਿੱਚ ਰਿਸ਼ਤਾਤਮਕ ਅਤੇ ਤਜਰਬੇ ਅਧਾਰਤ ਕੰਮ ਲਈ ਸਿਖਲਾਈ ਅਤੇ ਢੁਕਵੀਂ ਸੰਭਾਲ ਲੋੜੀਂਦੀ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "From a pattern to a present need",
+            "body": [
+              "An expectation such as “My needs will not matter” may influence attention and behaviour. Someone might avoid asking, then feel unseen when others do not notice. A useful present-focused inquiry separates the need, the prediction and the response. What would a clear request look like? Is this relationship able to respond? Changing a pattern can include choosing a more supportive setting, rather than endlessly adjusting oneself to an unresponsive environment."
+            ]
+          },
+          {
+            "heading": "An explanation should remain revisable",
+            "body": [
+              "The model offers language for persistent patterns, but a label does not establish their origin. Similar behaviour can have different histories and present purposes. Instead of deciding that a reaction proves childhood neglect, consider what is known, what is uncertain and what helps now. A working explanation should become more accurate through the person’s account; it should not require them to accept a story supplied by a reader or helper."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਢੰਗ ਤੋਂ ਮੌਜੂਦਾ ਲੋੜ ਤੱਕ",
+            "body": [
+              "“ਮੇਰੀਆਂ ਲੋੜਾਂ ਦੀ ਪਰਵਾਹ ਨਹੀਂ ਹੋਵੇਗੀ” ਵਰਗੀ ਉਮੀਦ ਧਿਆਨ ਅਤੇ ਕਰਮ ਬਦਲ ਸਕਦੀ ਹੈ। ਕੋਈ ਮੰਗਣ ਤੋਂ ਬਚਦਾ ਅਤੇ ਫਿਰ ਦੂਜਿਆਂ ਦੇ ਨਾ ਵੇਖਣ ਉੱਤੇ ਅਣਡਿੱਠਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹੈ। ਮੌਜੂਦਾ ਵੇਲੇ ਦੀ ਲਾਭਦਾਇਕ ਖੋਜ ਲੋੜ, ਅੰਦਾਜ਼ਾ ਅਤੇ ਜਵਾਬ ਵੱਖ ਕਰਦੀ ਹੈ। ਸਪਸ਼ਟ ਬੇਨਤੀ ਕਿਹੋ ਜਿਹੀ ਹੋਵੇਗੀ? ਕੀ ਇਹ ਰਿਸ਼ਤਾ ਜਵਾਬ ਦੇ ਸਕਦਾ ਹੈ? ਢੰਗ ਬਦਲਣ ਵਿੱਚ ਵੱਧ ਸਹਾਇਕ ਮਾਹੌਲ ਚੁਣਨਾ ਵੀ ਆ ਸਕਦਾ ਹੈ; ਬੇਪਰਵਾਹ ਮਾਹੌਲ ਲਈ ਆਪਣੇ ਆਪ ਨੂੰ ਬੇਅੰਤ ਢਾਲਣਾ ਹੀ ਇੱਕੋ ਰਾਹ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਵਿਆਖਿਆ ਸੁਧਾਰੀ ਜਾ ਸਕਣ ਵਾਲੀ ਰਹੇ",
+            "body": [
+              "ਮਾਡਲ ਕਾਇਮ ਰਹਿੰਦੇ ਢੰਗਾਂ ਲਈ ਭਾਸ਼ਾ ਦਿੰਦਾ ਹੈ, ਪਰ ਲੇਬਲ ਉਨ੍ਹਾਂ ਦਾ ਮੂਲ ਨਹੀਂ ਦੱਸਦਾ। ਇੱਕੋ ਜਿਹੇ ਵਿਹਾਰ ਦੇ ਵੱਖ ਇਤਿਹਾਸ ਅਤੇ ਮੌਜੂਦਾ ਮਕਸਦ ਹੋ ਸਕਦੇ ਹਨ। ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ ਬਚਪਨ ਦੀ ਅਣਦੇਖੀ ਦਾ ਸਬੂਤ ਕਹਿਣ ਦੀ ਥਾਂ ਵੇਖੋ ਕਿ ਕੀ ਪਤਾ ਹੈ, ਕੀ ਅਣਪੱਕਾ ਹੈ ਅਤੇ ਹੁਣ ਕੀ ਮਦਦ ਕਰਦਾ ਹੈ। ਵਿਅਕਤੀ ਦੀ ਗੱਲ ਨਾਲ ਕੰਮਕਾਜੀ ਵਿਆਖਿਆ ਹੋਰ ਸਹੀ ਬਣੇ; ਉਸ ਨੂੰ ਪਾਠਕ ਜਾਂ ਮਦਦਗਾਰ ਵੱਲੋਂ ਦਿੱਤੀ ਕਹਾਣੀ ਮੰਨਣੀ ਲਾਜ਼ਮੀ ਨਾ ਹੋਵੇ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Connect reading to a clear question",
+            "body": [
+              "For deeper study, choose a conceptual question before opening the book: how do expectations and avoidance reinforce each other, or how can a person state a need without demanding a particular response? Compare the explanation with a recent mild example. Identify where it fits and where it leaves something unexplained. This produces a more useful reading note than assigning yourself a long list of schema labels."
+            ]
+          },
+          {
+            "heading": "What evidence can and cannot establish",
+            "body": [
+              "The linked clinical trial gives evidence about a structured course of schema therapy in a specified population, with particular comparison treatments and outcomes. It does not evaluate reading this manual alone. Look for the distinction between a treatment result and an explanation of why it worked. Publisher descriptions establish the book’s identity and intended scope; they are a different kind of source from an original treatment study."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਪੜ੍ਹਨ ਨੂੰ ਸਪਸ਼ਟ ਸਵਾਲ ਨਾਲ ਜੋੜੋ",
+            "body": [
+              "ਡੂੰਘੇ ਅਧਿਐਨ ਲਈ ਕਿਤਾਬ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਵਿਚਾਰਕ ਸਵਾਲ ਚੁਣੋ: ਉਮੀਦ ਅਤੇ ਬਚਣ ਦਾ ਢੰਗ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਕਿਵੇਂ ਕਾਇਮ ਰੱਖਦੇ ਹਨ, ਜਾਂ ਕੋਈ ਖ਼ਾਸ ਜਵਾਬ ਮੰਗੇ ਬਿਨਾਂ ਆਪਣੀ ਲੋੜ ਕਿਵੇਂ ਦੱਸ ਸਕਦਾ ਹੈ? ਵਿਆਖਿਆ ਨੂੰ ਹਾਲ ਦੀ ਹਲਕੀ ਮਿਸਾਲ ਨਾਲ ਮਿਲਾਓ। ਵੇਖੋ ਕਿ ਕਿੱਥੇ ਮਿਲਦੀ ਹੈ ਅਤੇ ਕਿੱਥੇ ਕੁਝ ਅਣਸਮਝਿਆ ਛੱਡਦੀ ਹੈ। ਇਹ ਆਪਣੇ ਲਈ ਸਕੀਮਾ ਲੇਬਲਾਂ ਦੀ ਲੰਮੀ ਸੂਚੀ ਨਾਲੋਂ ਵੱਧ ਲਾਭਦਾਇਕ ਪੜ੍ਹਨ-ਨੋਟ ਬਣਾਉਂਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਸਬੂਤ ਕੀ ਦੱਸ ਸਕਦਾ ਅਤੇ ਕੀ ਨਹੀਂ",
+            "body": [
+              "ਜੁੜਿਆ ਕਲੀਨੀਕੀ ਅਧਿਐਨ ਖ਼ਾਸ ਸਮੂਹ ਵਿੱਚ ਸਕੀਮਾ ਥੈਰਪੀ ਦੇ ਬਣਤਰਬੱਧ ਕੋਰਸ ਬਾਰੇ ਸਬੂਤ ਦਿੰਦਾ ਹੈ, ਜਿਸ ਦੇ ਖ਼ਾਸ ਤੁਲਨਾਤਮਕ ਇਲਾਜ ਅਤੇ ਨਤੀਜੇ ਹਨ। ਇਹ ਇਕੱਲੇ ਹੱਥਪੁਸਤਕ ਪੜ੍ਹਨ ਦੀ ਜਾਂਚ ਨਹੀਂ। ਇਲਾਜ ਦੇ ਨਤੀਜੇ ਅਤੇ ਉਹ ਕਿਉਂ ਕੰਮ ਕਰਦਾ ਹੈ ਵਾਲੀ ਵਿਆਖਿਆ ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵਰਣਨ ਨਾਲ ਕਿਤਾਬ ਦੀ ਪਛਾਣ ਅਤੇ ਮਕਸਦ ਪਤਾ ਲੱਗਦਾ ਹੈ; ਉਹ ਮੂਲ ਇਲਾਜ-ਅਧਿਐਨ ਤੋਂ ਵੱਖ ਕਿਸਮ ਦਾ ਸਰੋਤ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Leena expects a friend to dismiss requests and therefore never proposes a meeting time. When the friend makes other plans, Leena feels forgotten. A useful next step is a clear invitation and attention to the actual response. The outcome may challenge the expectation, confirm a mismatch, or remain unclear; none requires inventing an early memory.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਲੀਨਾ ਨੂੰ ਉਮੀਦ ਹੈ ਕਿ ਦੋਸਤ ਬੇਨਤੀ ਰੱਦ ਕਰੇਗੀ, ਇਸ ਲਈ ਉਹ ਮਿਲਣ ਦਾ ਸਮਾਂ ਦੱਸਦੀ ਹੀ ਨਹੀਂ। ਦੋਸਤ ਹੋਰ ਯੋਜਨਾ ਬਣਾਏ ਤਾਂ ਲੀਨਾ ਆਪਣੇ ਆਪ ਨੂੰ ਭੁੱਲਿਆ ਮਹਿਸੂਸ ਕਰਦੀ ਹੈ। ਲਾਭਦਾਇਕ ਅਗਲਾ ਕਦਮ ਸਪਸ਼ਟ ਸੱਦਾ ਅਤੇ ਅਸਲੀ ਜਵਾਬ ਨੂੰ ਵੇਖਣਾ ਹੈ। ਨਤੀਜਾ ਉਮੀਦ ਬਦਲ ਸਕਦਾ, ਰਿਸ਼ਤੇ ਦਾ ਅਣਮੇਲ ਦੱਸ ਸਕਦਾ ਜਾਂ ਅਸਪਸ਼ਟ ਰਹਿ ਸਕਦਾ ਹੈ; ਕਿਸੇ ਲਈ ਪੁਰਾਣੀ ਯਾਦ ਘੜਨੀ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Describe one small current need without explaining your entire life history.",
+          "Separate the request you can make from the response another person is free to choose.",
+          "Ask what support or boundary would remain useful if the response were disappointing."
+        ],
+        "pa": [
+          "ਪੂਰਾ ਜੀਵਨ-ਇਤਿਹਾਸ ਸਮਝਾਏ ਬਿਨਾਂ ਮੌਜੂਦਾ ਛੋਟੀ ਲੋੜ ਲਿਖੋ।",
+          "ਆਪਣੀ ਬੇਨਤੀ ਅਤੇ ਦੂਜੇ ਦੀ ਚੋਣ ਨਾਲ ਆਉਣ ਵਾਲੇ ਜਵਾਬ ਨੂੰ ਵੱਖ ਰੱਖੋ।",
+          "ਪੁੱਛੋ ਕਿ ਜਵਾਬ ਨਿਰਾਸ਼ ਕਰਨ ਵਾਲਾ ਹੋਵੇ ਤਾਂ ਵੀ ਕਿਹੜਾ ਸਹਾਰਾ ਜਾਂ ਹੱਦ ਲਾਭਦਾਇਕ ਰਹੇਗੀ।"
+        ]
+      },
+      "limits": {
+        "en": "This guide uses the publisher description and professional model sources, not a full-book review. It does not reproduce questionnaires or teach imagery, chair work or trauma-memory procedures. Schema theory does not establish that trauma explains every personality difficulty.",
+        "pa": "ਇਹ ਸੇਧ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵਰਣਨ ਅਤੇ ਪੇਸ਼ਾਵਰ ਮਾਡਲ ਦੇ ਸਰੋਤਾਂ ਉੱਤੇ ਹੈ, ਪੂਰੀ ਕਿਤਾਬ ਦੀ ਸਮੀਖਿਆ ਨਹੀਂ। ਇਸ ਵਿੱਚ ਪ੍ਰਸ਼ਨਾਵਲੀਆਂ ਦੀ ਨਕਲ ਜਾਂ ਕਲਪਨਾ, ਕੁਰਸੀ-ਆਧਾਰਤ ਕੰਮ ਜਾਂ ਸਦਮੇ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜੀਆਂ ਕਾਰਵਾਈਆਂ ਦੀ ਸਿਖਲਾਈ ਨਹੀਂ। ਸਕੀਮਾ ਸਿਧਾਂਤ ਹਰ ਸ਼ਖ਼ਸੀਅਤੀ ਔਖ ਦਾ ਕਾਰਨ ਸਦਮਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+      },
+      "sources": [
+        "px-book-schema",
+        "px-schema-concepts",
+        "px-schema-trial"
+      ],
+      "related": [
+        "personality-schemas-modes",
+        "book-reinventing-your-life",
+        "personality-treatment-choices"
+      ]
+    },
+    {
+      "id": "book-reinventing-your-life",
+      "section": "books",
+      "title": {
+        "en": "Reinventing Your Life: patterns, needs and everyday choices",
+        "pa": "ਰੀਇਨਵੈਂਟਿੰਗ ਯੋਰ ਲਾਈਫ਼: ਢੰਗ, ਲੋੜਾਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਚੋਣਾਂ"
+      },
+      "summary": {
+        "en": "Read a public self-help book without turning its patterns into diagnoses or fixed identities.",
+        "pa": "ਆਮ ਪਾਠਕਾਂ ਦੀ ਸਵੈ-ਮਦਦ ਕਿਤਾਬ ਦੇ ਢੰਗਾਂ ਨੂੰ ਨਿਦਾਨ ਜਾਂ ਪੱਕੀ ਪਛਾਣ ਬਣਾਏ ਬਿਨਾਂ ਪੜ੍ਹੋ।"
+      },
+      "tags": [
+        "book-reinventing-your-life",
+        "reinventing",
+        "your",
+        "life"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Reinventing Your Life is by Jeffrey E. Young and Janet S. Klosko, with a foreword by Aaron T. Beck; the linked Plume edition was published in 1994. Unlike a clinician’s schema-therapy manual, it is public self-help. Its “lifetrap” language draws attention to recurring patterns that may frustrate a person’s needs and goals. Treat that language as the authors’ explanatory lens. It can prompt useful questions about a present choice without becoming a verdict about your personality, your family or the cause of your entire life story."
+        ],
+        "pa": [
+          "ਰੀਇਨਵੈਂਟਿੰਗ ਯੋਰ ਲਾਈਫ਼ ਦੇ ਲੇਖਕ ਜੈਫ਼ਰੀ ਈ. ਯੰਗ ਅਤੇ ਜੈਨਟ ਐੱਸ. ਕਲੋਸਕੋ ਹਨ; ਭੂਮਿਕਾ ਆਰਨ ਟੀ. ਬੈਕ ਨੇ ਲਿਖੀ। ਜੁੜਿਆ ਪਲੂਮ ਸੰਸਕਰਣ 1994 ਦਾ ਹੈ। ਪੇਸ਼ਾਵਰ ਸਕੀਮਾ ਹੱਥਪੁਸਤਕ ਤੋਂ ਵੱਖ ਇਹ ਆਮ ਪਾਠਕਾਂ ਦੀ ਸਵੈ-ਮਦਦ ਕਿਤਾਬ ਹੈ। ਇਸ ਦੀ “ਜੀਵਨ-ਫੰਧਿਆਂ” ਵਾਲੀ ਭਾਸ਼ਾ ਉਹਨਾਂ ਦੁਹਰਾਉਂਦੇ ਢੰਗਾਂ ਵੱਲ ਧਿਆਨ ਦਿੰਦੀ ਹੈ ਜੋ ਲੋੜਾਂ ਅਤੇ ਟੀਚਿਆਂ ਵਿੱਚ ਰੁਕਾਵਟ ਬਣ ਸਕਦੇ ਹਨ। ਇਸ ਨੂੰ ਲੇਖਕਾਂ ਦਾ ਵਿਆਖਿਆਕਾਰੀ ਨਜ਼ਰੀਆ ਸਮਝੋ। ਇਹ ਮੌਜੂਦਾ ਚੋਣ ਬਾਰੇ ਲਾਭਦਾਇਕ ਸਵਾਲ ਦੇ ਸਕਦਾ ਹੈ; ਤੁਹਾਡੀ ਸ਼ਖ਼ਸੀਅਤ, ਪਰਿਵਾਰ ਜਾਂ ਪੂਰੇ ਜੀਵਨ ਦੇ ਕਾਰਨ ਬਾਰੇ ਫ਼ੈਸਲਾ ਨਹੀਂ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Look for a repeating sequence",
+            "body": [
+              "A pattern is more informative when described as a sequence than as an identity. “I postpone asking, then feel overlooked” suggests places where a different action might be possible. “I am a broken person” closes inquiry. Consider the situation, expectation, response and result. A recurring sequence can be shaped by current relationships and practical constraints as well as earlier learning; recognizing it does not reveal a single hidden cause."
+            ]
+          },
+          {
+            "heading": "Change can be small and specific",
+            "body": [
+              "An everyday change need not be a dramatic reinvention. It might be making one request earlier, allowing a reasonable imperfection or checking whether an old expectation fits this person and situation. Choose a change with a manageable cost and a clear purpose. If a setting is persistently disrespectful, the useful change may concern support or boundaries. Self-help should not require becoming better at tolerating mistreatment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਦੁਹਰਾਉਂਦੀ ਲੜੀ ਵੇਖੋ",
+            "body": [
+              "ਢੰਗ ਨੂੰ ਪਛਾਣ ਦੀ ਥਾਂ ਲੜੀ ਵਜੋਂ ਦੱਸਣਾ ਵੱਧ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ। “ਮੈਂ ਮੰਗਣਾ ਟਾਲਦਾ, ਫਿਰ ਅਣਡਿੱਠਾ ਮਹਿਸੂਸ ਕਰਦਾ ਹਾਂ” ਬਦਲਵਾਂ ਕਰਮ ਕਰਨ ਲਈ ਥਾਵਾਂ ਦਿਖਾਉਂਦਾ ਹੈ। “ਮੈਂ ਟੁੱਟਿਆ ਮਨੁੱਖ ਹਾਂ” ਖੋਜ ਬੰਦ ਕਰਦਾ ਹੈ। ਹਾਲਤ, ਉਮੀਦ, ਜਵਾਬ ਅਤੇ ਨਤੀਜਾ ਵੇਖੋ। ਦੁਹਰਾਉਂਦੀ ਲੜੀ ਉੱਤੇ ਮੌਜੂਦਾ ਰਿਸ਼ਤੇ, ਵਰਤੋਂਯੋਗ ਰੁਕਾਵਟਾਂ ਅਤੇ ਪਹਿਲੀ ਸਿੱਖਿਆ ਅਸਰ ਕਰ ਸਕਦੇ ਹਨ; ਪਛਾਣ ਲੈਣ ਨਾਲ ਇੱਕ ਲੁਕਿਆ ਕਾਰਨ ਨਹੀਂ ਮਿਲ ਜਾਂਦਾ।"
+            ]
+          },
+          {
+            "heading": "ਬਦਲਾਅ ਛੋਟਾ ਅਤੇ ਸਪਸ਼ਟ ਹੋ ਸਕਦਾ ਹੈ",
+            "body": [
+              "ਰੋਜ਼ਾਨਾ ਬਦਲਾਅ ਲਈ ਨਾਟਕੀ ਨਵਾਂ ਜੀਵਨ ਬਣਾਉਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਇੱਕ ਬੇਨਤੀ ਪਹਿਲਾਂ ਕਰਨਾ, ਵਾਜਬ ਅਧੂਰਾਪਣ ਮੰਨਣਾ ਜਾਂ ਵੇਖਣਾ ਕਿ ਪੁਰਾਣੀ ਉਮੀਦ ਇਸ ਵਿਅਕਤੀ ਅਤੇ ਹਾਲਤ ਨਾਲ ਮਿਲਦੀ ਹੈ, ਛੋਟੇ ਬਦਲਾਅ ਹਨ। ਸੰਭਾਲੀ ਜਾ ਸਕਣ ਵਾਲੀ ਕੀਮਤ ਅਤੇ ਸਪਸ਼ਟ ਮਕਸਦ ਵਾਲਾ ਕਦਮ ਚੁਣੋ। ਜੇ ਮਾਹੌਲ ਲਗਾਤਾਰ ਬੇਅਦਬ ਹੋਵੇ ਤਾਂ ਲਾਭਦਾਇਕ ਬਦਲਾਅ ਸਹਾਰੇ ਜਾਂ ਹੱਦਾਂ ਨਾਲ ਜੁੜ ਸਕਦਾ ਹੈ। ਸਵੈ-ਮਦਦ ਦਾ ਅਰਥ ਬੁਰਾ ਸਲੂਕ ਹੋਰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਹਿਣਾ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Read public education alongside current care",
+            "body": [
+              "This book reflects an earlier period of popular schema writing. Its categories are not a substitute for current diagnostic guidance. When a passage seems to fit, ask whether it helps describe a concrete problem and whether other explanations remain possible. Read with room for disagreement. Recognizing yourself in a compelling story can be meaningful, but recognition alone is not validation of a clinical formulation."
+            ]
+          },
+          {
+            "heading": "Separate marketing from evidence",
+            "body": [
+              "A publisher page tells us how a book is presented and whom it aims to reach. It does not show that readers can replace medication, professional treatment or a tailored care plan. If promotional wording promises unusually broad change, ask what actual study supports that claim and what outcome it measured. The professional schema-therapy evidence concerns delivered treatment; it should not be transferred automatically to unguided reading."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਆਮ ਸਿੱਖਿਆ ਦੇ ਨਾਲ ਮੌਜੂਦਾ ਸੰਭਾਲ ਪੜ੍ਹੋ",
+            "body": [
+              "ਇਹ ਕਿਤਾਬ ਲੋਕਪ੍ਰਿਯ ਸਕੀਮਾ ਲਿਖਤ ਦੇ ਪੁਰਾਣੇ ਦੌਰ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ। ਇਸ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਮੌਜੂਦਾ ਨਿਦਾਨੀ ਸੇਧ ਦਾ ਬਦਲ ਨਹੀਂ। ਕੋਈ ਪੈਰਾ ਜਾਣਿਆ ਲੱਗੇ ਤਾਂ ਪੁੱਛੋ ਕਿ ਕੀ ਇਸ ਨਾਲ ਸਪਸ਼ਟ ਮੁਸ਼ਕਲ ਦਰਸਾਈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਸੰਭਵ ਰਹਿੰਦੀਆਂ ਹਨ। ਅਸਹਿਮਤੀ ਲਈ ਥਾਂ ਰੱਖ ਕੇ ਪੜ੍ਹੋ। ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਹਾਣੀ ਵਿੱਚ ਆਪਣਾ ਤਜਰਬਾ ਵੇਖਣਾ ਅਰਥਪੂਰਨ ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ ਪਛਾਣ ਕਲੀਨੀਕੀ ਸਮਝ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਪ੍ਰਚਾਰ ਅਤੇ ਸਬੂਤ ਵੱਖ ਕਰੋ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਸਫ਼ਾ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਤਾਬ ਕਿਵੇਂ ਪੇਸ਼ ਕੀਤੀ ਅਤੇ ਕਿਸ ਲਈ ਲਿਖੀ ਗਈ ਹੈ। ਇਹ ਨਹੀਂ ਸਾਬਤ ਕਰਦਾ ਕਿ ਪੜ੍ਹਨ ਨਾਲ ਦਵਾਈ, ਪੇਸ਼ਾਵਰ ਇਲਾਜ ਜਾਂ ਵਿਅਕਤੀਗਤ ਸੰਭਾਲ ਦੀ ਥਾਂ ਲਈ ਜਾ ਸਕਦੀ ਹੈ। ਪ੍ਰਚਾਰ ਬਹੁਤ ਵੱਡੇ ਬਦਲਾਅ ਦਾ ਵਾਅਦਾ ਕਰੇ ਤਾਂ ਪੁੱਛੋ ਕਿ ਕਿਹੜਾ ਅਸਲੀ ਅਧਿਐਨ ਸਹਾਰਾ ਦਿੰਦਾ ਅਤੇ ਕਿਹੜਾ ਨਤੀਜਾ ਮਾਪਿਆ ਗਿਆ। ਪੇਸ਼ਾਵਰ ਸਕੀਮਾ ਥੈਰਪੀ ਦਾ ਸਬੂਤ ਦਿੱਤੇ ਗਏ ਇਲਾਜ ਲਈ ਹੈ; ਉਸ ਨੂੰ ਆਪਣੇ ਆਪ ਬਿਨਾਂ ਸੇਧ ਪੜ੍ਹਨ ਉੱਤੇ ਨਾ ਲਗਾਓ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Arun usually says yes to extra tasks and later feels resentful. Instead of adopting a lifelong label, Arun tries one clear response: “I can do this on Friday, but not today.” The result provides information about workload and the relationship. The useful learning is specific; a disappointing response would not mean Arun failed to reinvent a whole personality.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਅਰੁਣ ਵਾਧੂ ਕੰਮ ਲਈ ਅਕਸਰ ਹਾਂ ਕਰਦਾ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਰੋਸ ਮਹਿਸੂਸ ਕਰਦਾ ਹੈ। ਜੀਵਨ-ਭਰ ਦਾ ਲੇਬਲ ਲਾਉਣ ਦੀ ਥਾਂ ਉਹ ਸਪਸ਼ਟ ਜਵਾਬ ਅਜ਼ਮਾਉਂਦਾ ਹੈ: “ਇਹ ਸ਼ੁੱਕਰਵਾਰ ਕਰ ਸਕਦਾ ਹਾਂ, ਅੱਜ ਨਹੀਂ।” ਨਤੀਜੇ ਤੋਂ ਕੰਮ ਦੇ ਬੋਝ ਅਤੇ ਰਿਸ਼ਤੇ ਬਾਰੇ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ। ਲਾਭਦਾਇਕ ਸਿੱਖਿਆ ਖ਼ਾਸ ਹੈ; ਨਿਰਾਸ਼ ਕਰਨ ਵਾਲਾ ਜਵਾਬ ਪੂਰੀ ਸ਼ਖ਼ਸੀਅਤ ਬਦਲਣ ਵਿੱਚ ਅਸਫਲਤਾ ਨਹੀਂ ਬਣਦਾ।"
+      },
+      "practice": {
+        "en": [
+          "Choose one ordinary repeating difficulty and describe it as a sequence of events and actions.",
+          "Identify one small choice you can make without requiring another person to change first.",
+          "Review the result with curiosity and keep what was useful; a book need not explain everything."
+        ],
+        "pa": [
+          "ਇੱਕ ਆਮ ਦੁਹਰਾਉਂਦੀ ਔਖ ਚੁਣ ਕੇ ਉਸ ਨੂੰ ਘਟਨਾਵਾਂ ਅਤੇ ਕਰਮਾਂ ਦੀ ਲੜੀ ਵਜੋਂ ਲਿਖੋ।",
+          "ਇੱਕ ਛੋਟੀ ਆਪਣੀ ਚੋਣ ਪਛਾਣੋ ਜਿਸ ਲਈ ਦੂਜੇ ਦਾ ਪਹਿਲਾਂ ਬਦਲਣਾ ਲਾਜ਼ਮੀ ਨਾ ਹੋਵੇ।",
+          "ਨਤੀਜਾ ਉਤਸੁਕਤਾ ਨਾਲ ਵੇਖੋ ਅਤੇ ਮਦਦਗਾਰ ਗੱਲ ਰੱਖੋ; ਕਿਤਾਬ ਨੂੰ ਹਰ ਗੱਲ ਸਮਝਾਉਣੀ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+        ]
+      },
+      "limits": {
+        "en": "This guide uses the official publisher description, not a full-book inspection. It does not reproduce the book’s tests, exercises or lifetrap inventories. Do not use a self-help interpretation to diagnose others, recover alleged memories or abruptly change an established treatment plan.",
+        "pa": "ਇਹ ਸੇਧ ਅਧਿਕਾਰਤ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵਰਣਨ ਉੱਤੇ ਹੈ, ਪੂਰੀ ਕਿਤਾਬ ਦੀ ਜਾਂਚ ਉੱਤੇ ਨਹੀਂ। ਇਸ ਵਿੱਚ ਕਿਤਾਬ ਦੇ ਟੈਸਟ, ਅਭਿਆਸ ਜਾਂ ਜੀਵਨ-ਫੰਧਿਆਂ ਦੀਆਂ ਸੂਚੀਆਂ ਨਕਲ ਨਹੀਂ ਕੀਤੀਆਂ। ਸਵੈ-ਮਦਦ ਦੀ ਵਿਆਖਿਆ ਨਾਲ ਦੂਜਿਆਂ ਦਾ ਨਿਦਾਨ, ਕਥਿਤ ਯਾਦਾਂ ਦੀ ਖੋਜ ਜਾਂ ਚੱਲਦੀ ਇਲਾਜ ਯੋਜਨਾ ਵਿੱਚ ਅਚਾਨਕ ਬਦਲਾਅ ਨਾ ਕਰੋ।"
+      },
+      "sources": [
+        "px-book-reinventing",
+        "px-schema-coping",
+        "px-nimh-therapy",
+        "px-schema-trial"
+      ],
+      "related": [
+        "book-schema-therapy",
+        "personality-schemas-modes",
+        "theme-boundaries-repair"
+      ]
+    },
+    {
+      "id": "book-dbt-skills-training",
+      "section": "books",
+      "title": {
+        "en": "DBT Skills Training Manual: understanding the revised edition",
+        "pa": "DBT ਹੁਨਰ ਸਿਖਲਾਈ ਹੱਥਪੁਸਤਕ: ਸੋਧਿਆ ਸੰਸਕਰਣ ਸਮਝਣਾ"
+      },
+      "summary": {
+        "en": "Distinguish the four skill areas, a skills course and the wider structure of comprehensive DBT.",
+        "pa": "ਹੁਨਰਾਂ ਦੇ ਚਾਰ ਖੇਤਰਾਂ, ਹੁਨਰ ਕੋਰਸ ਅਤੇ ਪੂਰੀ DBT ਦੀ ਵੱਡੀ ਬਣਤਰ ਦਾ ਫ਼ਰਕ ਸਮਝੋ।"
+      },
+      "tags": [
+        "book-dbt-skills-training",
+        "dbt",
+        "skills",
+        "training"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Marsha M. Linehan’s DBT Skills Training Manual, Revised Edition, was published by Guilford in 2025. This is a manual for clinicians and skills trainers, with a separate companion volume of handouts and worksheets. It teaches within the dialectical behaviour therapy tradition, which holds acceptance and change together. This room offers an original orientation to the ideas, not copied training materials. A learner should first know whether they are reading about a skill, joining a skills course or considering a comprehensive treatment programme."
+        ],
+        "pa": [
+          "ਮਾਰਸ਼ਾ ਐੱਮ. ਲਿਨਹੈਨ ਦੀ DBT ਸਕਿਲਜ਼ ਟ੍ਰੇਨਿੰਗ ਮੈਨੁਅਲ ਦਾ ਸੋਧਿਆ ਸੰਸਕਰਣ ਗਿਲਫ਼ੋਰਡ ਨੇ 2025 ਵਿੱਚ ਛਾਪਿਆ। ਇਹ ਕਲੀਨੀਕੀ ਪੇਸ਼ਾਵਰਾਂ ਅਤੇ ਹੁਨਰ ਸਿਖਾਉਣ ਵਾਲਿਆਂ ਦੀ ਹੱਥਪੁਸਤਕ ਹੈ; ਹੈਂਡਆਉਟ ਅਤੇ ਵਰਕਸ਼ੀਟਾਂ ਦੀ ਵੱਖਰੀ ਸਾਥੀ ਕਿਤਾਬ ਹੈ। ਇਹ ਦਵੰਦਾਤਮਕ ਵਿਹਾਰ ਥੈਰਪੀ ਦੀ ਪਰੰਪਰਾ ਵਿੱਚ ਸਵੀਕਾਰ ਅਤੇ ਬਦਲਾਅ ਨੂੰ ਇਕੱਠਾ ਰੱਖਦੀ ਹੈ। ਇਹ ਕਮਰਾ ਵਿਚਾਰਾਂ ਦੀ ਮੂਲ ਜਾਣ-ਪਛਾਣ ਦਿੰਦਾ ਹੈ, ਨਕਲ ਕੀਤੀ ਸਿਖਲਾਈ ਸਮੱਗਰੀ ਨਹੀਂ। ਸਿੱਖਣ ਵਾਲੇ ਨੂੰ ਪਹਿਲਾਂ ਪਤਾ ਹੋਵੇ ਕਿ ਉਹ ਕਿਸੇ ਹੁਨਰ ਬਾਰੇ ਪੜ੍ਹਦਾ, ਹੁਨਰ ਕੋਰਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੁੰਦਾ ਜਾਂ ਪੂਰੇ ਇਲਾਜ ਪ੍ਰੋਗਰਾਮ ਬਾਰੇ ਸੋਚਦਾ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Four different jobs for skills",
+            "body": [
+              "Mindfulness involves noticing the present experience. Emotion regulation concerns understanding emotions and responding more effectively. Distress tolerance concerns getting through a difficult period without making matters worse. Interpersonal effectiveness concerns asking, declining and maintaining self-respect in relationships. These purposes overlap, but they are not interchangeable. A misunderstanding may call for a clarifying conversation; a situation that cannot immediately change may call for tolerating discomfort while arranging support."
+            ]
+          },
+          {
+            "heading": "A full treatment has more than a class",
+            "body": [
+              "Standard comprehensive outpatient DBT includes individual therapy, skills training, between-session coaching and a therapist consultation team. A service may offer only one component or an adapted programme. Ask what is actually included, who supports practice and how difficulties are addressed. Calling a resource DBT-informed describes an influence; it does not establish that it provides the complete model or the outcomes found in a particular clinical study."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹੁਨਰਾਂ ਦੇ ਚਾਰ ਵੱਖਰੇ ਕੰਮ",
+            "body": [
+              "ਧਿਆਨ ਨਾਲ ਮੌਜੂਦ ਰਹਿਣਾ ਹੁਣ ਦੇ ਤਜਰਬੇ ਨੂੰ ਵੇਖਣ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਭਾਵਨਾ ਸੰਭਾਲ ਉਸ ਨੂੰ ਸਮਝਣ ਅਤੇ ਵਧੀਆ ਜਵਾਬ ਦੇਣ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਪਰੇਸ਼ਾਨੀ ਸਹਿਣ ਦਾ ਮਤਲਬ ਔਖੇ ਸਮੇਂ ਵਿੱਚ ਹਾਲਤ ਹੋਰ ਖ਼ਰਾਬ ਕੀਤੇ ਬਿਨਾਂ ਲੰਘਣਾ ਹੈ। ਰਿਸ਼ਤਾਤਮਕ ਹੁਨਰ ਮੰਗਣ, ਇਨਕਾਰ ਕਰਨ ਅਤੇ ਆਪਣੀ ਇੱਜ਼ਤ ਰੱਖਣ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਮਕਸਦ ਰਲ ਸਕਦੇ ਹਨ ਪਰ ਇੱਕੋ ਨਹੀਂ। ਗਲਤਫ਼ਹਿਮੀ ਲਈ ਸਪਸ਼ਟ ਗੱਲਬਾਤ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ; ਤੁਰੰਤ ਨਾ ਬਦਲ ਸਕਣ ਵਾਲੀ ਹਾਲਤ ਵਿੱਚ ਸਹਾਰਾ ਬਣਾਉਂਦਿਆਂ ਬੇਆਰਾਮੀ ਸਹਿਣੀ ਪੈ ਸਕਦੀ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਪੂਰਾ ਇਲਾਜ ਕਲਾਸ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+            "body": [
+              "ਮਿਆਰੀ ਪੂਰੀ ਬਾਹਰੀ-ਮਰੀਜ਼ DBT ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਥੈਰਪੀ, ਹੁਨਰ ਸਿਖਲਾਈ, ਸੈਸ਼ਨਾਂ ਵਿਚਕਾਰ ਸੇਧ ਅਤੇ ਥੈਰਪਿਸਟਾਂ ਦੀ ਸਲਾਹਕਾਰ ਟੀਮ ਹੁੰਦੀ ਹੈ। ਕੋਈ ਸੇਵਾ ਸਿਰਫ਼ ਇੱਕ ਹਿੱਸਾ ਜਾਂ ਬਦਲਿਆ ਪ੍ਰੋਗਰਾਮ ਦੇ ਸਕਦੀ ਹੈ। ਪੁੱਛੋ ਕਿ ਅਸਲ ਵਿੱਚ ਕੀ ਸ਼ਾਮਲ ਹੈ, ਅਭਿਆਸ ਲਈ ਕੌਣ ਸਹਾਰਾ ਦਿੰਦਾ ਅਤੇ ਔਖ ਕਿਵੇਂ ਸੰਭਾਲੀ ਜਾਂਦੀ ਹੈ। DBT ਤੋਂ ਪ੍ਰੇਰਿਤ ਸਰੋਤ ਉਸ ਦਾ ਅਸਰ ਦੱਸਦਾ ਹੈ; ਇਸ ਤੋਂ ਪੂਰਾ ਮਾਡਲ ਜਾਂ ਕਿਸੇ ਕਲੀਨੀਕੀ ਅਧਿਐਨ ਦੇ ਨਤੀਜੇ ਮਿਲਣ ਦਾ ਸਬੂਤ ਨਹੀਂ ਬਣਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Acceptance is accurate acknowledgement",
+            "body": [
+              "Consider the difference between “I am angry” and “Because I am angry, this action is justified.” The first names a present experience; the second adds a decision about behaviour. Acceptance can make room for a feeling while change concerns what happens next. A response may involve a boundary or a practical solution. Skills should support a workable life, not require agreeable behaviour in every circumstance."
+            ]
+          },
+          {
+            "heading": "A revision is not an efficacy comparison",
+            "body": [
+              "The publisher describes a revised edition, but a revision alone does not prove superior clinical outcomes over an earlier edition. For efficacy questions, inspect original treatment studies and their populations, comparators and support arrangements. The linked component trial concerns professionally delivered DBT conditions. Reading a manual or practising one original reflection here is a different activity and should be described with correspondingly modest claims."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਸਵੀਕਾਰ ਦਾ ਅਰਥ ਸਹੀ ਪਛਾਣ ਹੈ",
+            "body": [
+              "“ਮੈਨੂੰ ਗੁੱਸਾ ਹੈ” ਅਤੇ “ਮੈਨੂੰ ਗੁੱਸਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਰਮ ਠੀਕ ਹੈ” ਦਾ ਫ਼ਰਕ ਵੇਖੋ। ਪਹਿਲਾ ਮੌਜੂਦਾ ਤਜਰਬਾ ਦੱਸਦਾ; ਦੂਜਾ ਕਰਮ ਬਾਰੇ ਫ਼ੈਸਲਾ ਜੋੜਦਾ ਹੈ। ਸਵੀਕਾਰ ਭਾਵਨਾ ਲਈ ਥਾਂ ਬਣਾਉਂਦਾ ਅਤੇ ਬਦਲਾਅ ਅਗਲੇ ਕਦਮ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਜਵਾਬ ਵਿੱਚ ਹੱਦ ਜਾਂ ਵਰਤੋਂਯੋਗ ਹੱਲ ਹੋ ਸਕਦਾ ਹੈ। ਹੁਨਰ ਜੀਵਨ ਸੰਭਾਲਣ ਲਈ ਹੋਣ, ਹਰ ਹਾਲਤ ਵਿੱਚ ਸਹਿਮਤ ਜਾਂ ਸੁਹਾਵਣਾ ਵਿਹਾਰ ਕਰਨ ਦੀ ਮੰਗ ਲਈ ਨਹੀਂ।"
+            ]
+          },
+          {
+            "heading": "ਸੋਧਿਆ ਸੰਸਕਰਣ ਅਸਰ ਦੀ ਤੁਲਨਾ ਨਹੀਂ",
+            "body": [
+              "ਪ੍ਰਕਾਸ਼ਕ ਸੋਧਿਆ ਸੰਸਕਰਣ ਦੱਸਦਾ ਹੈ, ਪਰ ਸੋਧ ਹੋਣਾ ਆਪਣੇ ਆਪ ਪੁਰਾਣੇ ਸੰਸਕਰਣ ਨਾਲੋਂ ਵਧੀਆ ਕਲੀਨੀਕੀ ਨਤੀਜੇ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਅਸਰ ਦੇ ਸਵਾਲ ਲਈ ਮੂਲ ਇਲਾਜ-ਅਧਿਐਨ, ਲੋਕਾਂ ਦੇ ਸਮੂਹ, ਤੁਲਨਾ ਅਤੇ ਸਹਾਰੇ ਦੀ ਬਣਤਰ ਵੇਖੋ। ਜੁੜਿਆ ਹਿੱਸਿਆਂ ਵਾਲਾ ਅਧਿਐਨ ਪੇਸ਼ਾਵਰ ਤੌਰ ਉੱਤੇ ਦਿੱਤੀ DBT ਬਾਰੇ ਹੈ। ਹੱਥਪੁਸਤਕ ਪੜ੍ਹਨਾ ਜਾਂ ਇੱਥੇ ਮੂਲ ਵਿਚਾਰ-ਅਭਿਆਸ ਕਰਨਾ ਵੱਖ ਕੰਮ ਹੈ ਅਤੇ ਉਸ ਲਈ ਦਾਅਵਾ ਵੀ ਸੀਮਿਤ ਰਹੇ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Priya wants a housemate to stop leaving dishes overnight. Noticing irritation serves one purpose; making a specific request serves another. Priya chooses a calm time, describes the practical problem and asks for an agreed routine. The housemate may disagree. The example illustrates matching a response to a goal, not a proprietary script or proof that a skill controls another person.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਪ੍ਰਿਆ ਚਾਹੁੰਦੀ ਹੈ ਕਿ ਘਰ-ਸਾਥੀ ਰਾਤ ਭਰ ਬਰਤਨ ਨਾ ਛੱਡੇ। ਚਿੜਚਿੜਾਹਟ ਵੇਖਣਾ ਇੱਕ ਕੰਮ ਹੈ; ਸਪਸ਼ਟ ਬੇਨਤੀ ਕਰਨਾ ਦੂਜਾ। ਪ੍ਰਿਆ ਸ਼ਾਂਤ ਸਮਾਂ ਚੁਣਦੀ, ਵਰਤੋਂਯੋਗ ਸਮੱਸਿਆ ਦੱਸਦੀ ਅਤੇ ਸਾਂਝੀ ਰੀਤ ਮੰਗਦੀ ਹੈ। ਸਾਥੀ ਅਸਹਿਮਤ ਹੋ ਸਕਦਾ ਹੈ। ਮਿਸਾਲ ਟੀਚੇ ਅਨੁਸਾਰ ਜਵਾਬ ਚੁਣਨਾ ਦਿਖਾਉਂਦੀ ਹੈ, ਕਿਸੇ ਮਲਕੀਅਤੀ ਬੋਲਚਾਲ ਦੀ ਨਕਲ ਜਾਂ ਦੂਜੇ ਨੂੰ ਕਾਬੂ ਕਰਨ ਵਾਲੇ ਹੁਨਰ ਦਾ ਸਬੂਤ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a mild situation and identify whether you need awareness, a practical change, support through discomfort or a conversation.",
+          "Name one action that fits that purpose and respects both your limits and the other person’s choice.",
+          "Notice the actual result without assuming one attempt establishes whether treatment works."
+        ],
+        "pa": [
+          "ਹਲਕੀ ਹਾਲਤ ਚੁਣ ਕੇ ਵੇਖੋ ਕਿ ਤੁਹਾਨੂੰ ਜਾਗਰੂਕਤਾ, ਵਰਤੋਂਯੋਗ ਬਦਲਾਅ, ਬੇਆਰਾਮੀ ਵਿੱਚ ਸਹਾਰਾ ਜਾਂ ਗੱਲਬਾਤ ਚਾਹੀਦੀ ਹੈ।",
+          "ਉਸ ਮਕਸਦ ਨਾਲ ਮਿਲਦਾ ਇੱਕ ਕਰਮ ਲਿਖੋ ਜੋ ਆਪਣੀਆਂ ਹੱਦਾਂ ਅਤੇ ਦੂਜੇ ਦੀ ਚੋਣ ਦਾ ਆਦਰ ਕਰੇ।",
+          "ਅਸਲੀ ਨਤੀਜਾ ਵੇਖੋ; ਇੱਕ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਇਲਾਜ ਦੇ ਅਸਰ ਬਾਰੇ ਫ਼ੈਸਲਾ ਨਾ ਬਣਾਓ।"
+        ]
+      },
+      "limits": {
+        "en": "This guide is based on the official publisher description and model sources, not inspection of the complete revised manual. It does not provide DBT certification, clinical coaching, worksheets or crisis procedures. Skills education and comprehensive therapy should remain clearly distinguished.",
+        "pa": "ਇਹ ਸੇਧ ਅਧਿਕਾਰਤ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਵਰਣਨ ਅਤੇ ਮਾਡਲ ਸਰੋਤਾਂ ਉੱਤੇ ਹੈ, ਪੂਰੀ ਸੋਧੀ ਹੱਥਪੁਸਤਕ ਦੀ ਜਾਂਚ ਉੱਤੇ ਨਹੀਂ। ਇਹ DBT ਪ੍ਰਮਾਣੀਕਰਨ, ਕਲੀਨੀਕੀ ਕੋਚਿੰਗ, ਵਰਕਸ਼ੀਟਾਂ ਜਾਂ ਸੰਕਟ ਕਾਰਵਾਈ ਨਹੀਂ ਦਿੰਦੀ। ਹੁਨਰਾਂ ਦੀ ਸਿੱਖਿਆ ਅਤੇ ਪੂਰੀ ਥੈਰਪੀ ਦਾ ਫ਼ਰਕ ਸਪਸ਼ਟ ਰਹੇ।"
+      },
+      "sources": [
+        "px-book-dbt",
+        "px-dbt-model",
+        "px-dbt-trial"
+      ],
+      "related": [
+        "personality-emotion-regulation",
+        "author-marsha-linehan",
+        "personality-treatment-choices"
+      ]
+    },
+    {
+      "id": "book-mentalization-treatment",
+      "section": "books",
+      "title": {
+        "en": "Mentalization-Based Treatment: a practical guide for professionals",
+        "pa": "ਮੈਂਟਲਾਈਜ਼ੇਸ਼ਨ ਅਧਾਰਤ ਇਲਾਜ: ਪੇਸ਼ਾਵਰਾਂ ਲਈ ਵਰਤੋਂਯੋਗ ਸੇਧ"
+      },
+      "summary": {
+        "en": "Study a curious, tentative approach to understanding your own mind and other people’s minds.",
+        "pa": "ਆਪਣੇ ਅਤੇ ਦੂਜਿਆਂ ਦੇ ਮਨ ਨੂੰ ਉਤਸੁਕਤਾ ਅਤੇ ਅਣਪੱਕਤਾ ਲਈ ਥਾਂ ਨਾਲ ਸਮਝਣ ਦੀ ਪਹੁੰਚ ਪੜ੍ਹੋ।"
+      },
+      "tags": [
+        "book-mentalization-treatment",
+        "mentalization",
+        "treatment"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Mentalization-Based Treatment for Personality Disorders: A Practical Guide is by Anthony Bateman and Peter Fonagy, published by Oxford University Press in 2016. It is a professional treatment manual. Mentalizing means trying to understand behaviour in terms of feelings, intentions and other mental states while recognizing that minds cannot be directly observed. The central educational lesson is curiosity with uncertainty: an interpretation may be plausible without being established. This is different from confidently announcing a partner’s hidden motives or treating every disagreement as evidence of a disorder."
+        ],
+        "pa": [
+          "ਮੈਂਟਲਾਈਜ਼ੇਸ਼ਨ ਅਧਾਰਤ ਇਲਾਜ ਬਾਰੇ ਇਹ ਪ੍ਰੈਕਟੀਕਲ ਗਾਈਡ ਐਂਥਨੀ ਬੇਟਮੈਨ ਅਤੇ ਪੀਟਰ ਫ਼ੋਨਾਗੀ ਦੀ ਹੈ, ਜੋ ਆਕਸਫ਼ੋਰਡ ਯੂਨੀਵਰਸਿਟੀ ਪ੍ਰੈੱਸ ਨੇ 2016 ਵਿੱਚ ਛਾਪੀ। ਇਹ ਪੇਸ਼ਾਵਰ ਇਲਾਜ ਦੀ ਹੱਥਪੁਸਤਕ ਹੈ। ਮੈਂਟਲਾਈਜ਼ ਕਰਨਾ ਭਾਵਨਾਵਾਂ, ਇਰਾਦਿਆਂ ਅਤੇ ਹੋਰ ਮਨੋਦਸ਼ਾਵਾਂ ਰਾਹੀਂ ਵਿਹਾਰ ਸਮਝਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੈ, ਨਾਲ ਇਹ ਮੰਨਣਾ ਕਿ ਮਨ ਸਿੱਧਾ ਨਹੀਂ ਵੇਖਿਆ ਜਾ ਸਕਦਾ। ਮੁੱਖ ਸਿੱਖਿਆ ਅਣਪੱਕਤਾ ਲਈ ਥਾਂ ਵਾਲੀ ਉਤਸੁਕਤਾ ਹੈ: ਅਰਥ ਸੰਭਵ ਹੋ ਸਕਦਾ ਹੈ ਪਰ ਪੱਕਾ ਨਹੀਂ। ਇਹ ਸਾਥੀ ਦੇ ਲੁਕੇ ਇਰਾਦੇ ਯਕੀਨ ਨਾਲ ਦੱਸਣ ਜਾਂ ਹਰ ਅਸਹਿਮਤੀ ਨੂੰ ਵਿਕਾਰ ਦਾ ਸਬੂਤ ਬਣਾਉਣ ਤੋਂ ਵੱਖ ਹੈ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Observation and interpretation are different",
+            "body": [
+              "“The reply was short” is an observation; “They want to end the friendship” is an interpretation. Mentalizing leaves room to explore both the other person’s possible state and your own reaction. You might be tired, expecting rejection or responding to a real history of dismissiveness. More than one account can remain possible until further information arrives. The task is not to invent the kindest story, but to avoid mistaking a guess for knowledge."
+            ]
+          },
+          {
+            "heading": "Curiosity includes the helper’s mistakes",
+            "body": [
+              "The linked chapter abstract describes a therapeutic stance that includes humility, patience and acknowledging mistakes. For an ordinary conversation, the parallel is simple: “I may have misunderstood” opens a different exchange from “I know why you did that.” A helper can be thoughtful without pretending to know everything. Recognizing uncertainty also includes recognizing when a conversation is too heated or unsafe for further inquiry at that moment."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਵੇਖੀ ਗੱਲ ਅਤੇ ਉਸ ਦਾ ਅਰਥ ਵੱਖ ਹਨ",
+            "body": [
+              "“ਜਵਾਬ ਛੋਟਾ ਸੀ” ਵੇਖੀ ਗੱਲ ਹੈ; “ਉਹ ਦੋਸਤੀ ਖ਼ਤਮ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹਨ” ਉਸ ਦਾ ਅਰਥ ਹੈ। ਮੈਂਟਲਾਈਜ਼ ਕਰਨਾ ਦੂਜੇ ਦੀ ਸੰਭਵ ਹਾਲਤ ਅਤੇ ਆਪਣੇ ਜਵਾਬ ਦੋਵੇਂ ਵੇਖਣ ਲਈ ਥਾਂ ਰੱਖਦਾ ਹੈ। ਤੁਸੀਂ ਥੱਕੇ, ਠੁਕਰਾਏ ਜਾਣ ਦੀ ਉਮੀਦ ਵਾਲੇ ਜਾਂ ਅਸਲੀ ਪਿਛਲੀ ਬੇਪਰਵਾਹੀ ਦਾ ਜਵਾਬ ਦੇ ਰਹੇ ਹੋ ਸਕਦੇ ਹੋ। ਹੋਰ ਜਾਣਕਾਰੀ ਆਉਣ ਤੱਕ ਕਈ ਸਮਝਾਂ ਸੰਭਵ ਰਹਿ ਸਕਦੀਆਂ ਹਨ। ਕੰਮ ਸਭ ਤੋਂ ਨਰਮ ਕਹਾਣੀ ਘੜਨਾ ਨਹੀਂ, ਸਗੋਂ ਅੰਦਾਜ਼ੇ ਨੂੰ ਗਿਆਨ ਮੰਨਣ ਤੋਂ ਬਚਣਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਉਤਸੁਕਤਾ ਵਿੱਚ ਮਦਦਗਾਰ ਦੀ ਗਲਤੀ ਵੀ ਆਉਂਦੀ ਹੈ",
+            "body": [
+              "ਜੁੜੇ ਅਧਿਆਇ ਦੇ ਸਾਰ ਵਿੱਚ ਥੈਰਪੀ ਦੀ ਪਹੁੰਚ ਲਈ ਨਿਮਰਤਾ, ਧੀਰਜ ਅਤੇ ਗਲਤੀਆਂ ਮੰਨਣਾ ਦੱਸਿਆ ਹੈ। ਆਮ ਗੱਲਬਾਤ ਵਿੱਚ ਇਸ ਦਾ ਸੌਖਾ ਰੂਪ ਹੈ: “ਸ਼ਾਇਦ ਮੈਂ ਗਲਤ ਸਮਝਿਆ” ਨਾਲ ਵੱਖ ਗੱਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ “ਮੈਨੂੰ ਪਤਾ ਹੈ ਤੁਸੀਂ ਇਹ ਕਿਉਂ ਕੀਤਾ” ਨਾਲ ਵੱਖ। ਮਦਦਗਾਰ ਸਭ ਕੁਝ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਕੀਤੇ ਬਿਨਾਂ ਸੋਚਵਾਨ ਹੋ ਸਕਦਾ ਹੈ। ਅਣਪੱਕਤਾ ਪਛਾਣਨ ਵਿੱਚ ਇਹ ਵੀ ਆਉਂਦਾ ਹੈ ਕਿ ਉਸ ਵੇਲੇ ਗੱਲਬਾਤ ਅੱਗੇ ਪੁੱਛਣ ਲਈ ਬਹੁਤ ਤਿੱਖੀ ਜਾਂ ਅਸੁਰੱਖਿਅਤ ਹੈ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Compare the question each model asks",
+            "body": [
+              "A cognitive formulation may examine a prediction and its consequences. A schema formulation may examine a recurring expectation and coping response. A mentalizing inquiry may focus on how a person is making sense of minds in the current interaction. These approaches can share concerns without being identical. Keep the model’s specific question visible instead of translating everything into ego, trauma or one universal explanation."
+            ]
+          },
+          {
+            "heading": "Know what the source actually establishes",
+            "body": [
+              "The Oxford abstract and contents establish this volume’s professional scope; the inspected chapter abstract explains a stance, not the entire treatment. A training organization’s description explains its model and should not be mistaken for an independent effectiveness study. For treatment decisions, ask about clinician competence, the programme’s structure and evidence relevant to the person’s needs. A thoughtful conversational habit is not equivalent to delivering MBT."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਹਰ ਮਾਡਲ ਦੇ ਸਵਾਲ ਦੀ ਤੁਲਨਾ ਕਰੋ",
+            "body": [
+              "ਕਾਗਨੀਟਿਵ ਸਮਝ ਅੰਦਾਜ਼ੇ ਅਤੇ ਉਸ ਦੇ ਨਤੀਜੇ ਵੇਖ ਸਕਦੀ ਹੈ। ਸਕੀਮਾ ਸਮਝ ਮੁੜ ਆਉਂਦੀ ਉਮੀਦ ਅਤੇ ਮੁਕਾਬਲੇ ਦਾ ਢੰਗ ਵੇਖ ਸਕਦੀ ਹੈ। ਮੈਂਟਲਾਈਜ਼ ਕਰਨ ਵਾਲੀ ਖੋਜ ਮੌਜੂਦਾ ਗੱਲਬਾਤ ਵਿੱਚ ਮਨਾਂ ਨੂੰ ਸਮਝਣ ਦੇ ਢੰਗ ਉੱਤੇ ਧਿਆਨ ਦੇ ਸਕਦੀ ਹੈ। ਪਹੁੰਚਾਂ ਦੀਆਂ ਚਿੰਤਾਵਾਂ ਸਾਂਝੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ ਪਰ ਉਹ ਇੱਕੋ ਨਹੀਂ। ਹਰ ਗੱਲ ਨੂੰ ਹਉਮੈ, ਸਦਮੇ ਜਾਂ ਇੱਕ ਸਰਬਵਿਆਪੀ ਵਿਆਖਿਆ ਵਿੱਚ ਬਦਲਣ ਦੀ ਥਾਂ ਮਾਡਲ ਦਾ ਖ਼ਾਸ ਸਵਾਲ ਸਾਹਮਣੇ ਰੱਖੋ।"
+            ]
+          },
+          {
+            "heading": "ਜਾਣੋ ਕਿ ਸਰੋਤ ਅਸਲ ਵਿੱਚ ਕੀ ਦੱਸਦਾ ਹੈ",
+            "body": [
+              "ਆਕਸਫ਼ੋਰਡ ਦਾ ਸਾਰ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਕਿਤਾਬ ਦਾ ਪੇਸ਼ਾਵਰ ਦਾਇਰਾ ਦੱਸਦੇ ਹਨ; ਵੇਖਿਆ ਅਧਿਆਇ-ਸਾਰ ਇੱਕ ਪਹੁੰਚ ਦੱਸਦਾ ਹੈ, ਪੂਰਾ ਇਲਾਜ ਨਹੀਂ। ਸਿਖਲਾਈ ਸੰਸਥਾ ਦਾ ਵਰਣਨ ਉਸ ਦਾ ਮਾਡਲ ਸਮਝਾਉਂਦਾ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਸੁਤੰਤਰ ਅਸਰ-ਅਧਿਐਨ ਨਾ ਮੰਨੋ। ਇਲਾਜ ਦੇ ਫ਼ੈਸਲੇ ਲਈ ਪੇਸ਼ਾਵਰ ਦੀ ਯੋਗਤਾ, ਪ੍ਰੋਗਰਾਮ ਦੀ ਬਣਤਰ ਅਤੇ ਵਿਅਕਤੀ ਦੀ ਲੋੜ ਨਾਲ ਜੁੜਿਆ ਸਬੂਤ ਪੁੱਛੋ। ਸੋਚਵਾਨ ਗੱਲਬਾਤ ਦੀ ਆਦਤ MBT ਦੇਣ ਦੇ ਬਰਾਬਰ ਨਹੀਂ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional example, Iqbal hears “Fine” and assumes a colleague is angry. Iqbal notices feeling defensive and asks whether the plan needs another discussion. The colleague says they were distracted by a deadline. On another occasion the answer might reveal a real disagreement. Curiosity helps gather information; it does not guarantee reassurance or require ignoring clear behaviour.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਮਿਸਾਲ ਵਿੱਚ ਇਕਬਾਲ “ਠੀਕ ਹੈ” ਸੁਣ ਕੇ ਮੰਨ ਲੈਂਦਾ ਹੈ ਕਿ ਸਹਿਕਰਮੀ ਗੁੱਸੇ ਹੈ। ਇਕਬਾਲ ਆਪਣਾ ਬਚਾਅ ਕਰਨ ਵਾਲਾ ਅਹਿਸਾਸ ਪਛਾਣ ਕੇ ਪੁੱਛਦਾ ਹੈ ਕਿ ਯੋਜਨਾ ਉੱਤੇ ਹੋਰ ਗੱਲ ਚਾਹੀਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਸਹਿਕਰਮੀ ਦੱਸਦਾ ਹੈ ਕਿ ਅੰਤਿਮ ਮਿਤੀ ਕਰਕੇ ਧਿਆਨ ਹੋਰ ਸੀ। ਕਿਸੇ ਹੋਰ ਵਾਰ ਅਸਲੀ ਅਸਹਿਮਤੀ ਪਤਾ ਲੱਗ ਸਕਦੀ ਹੈ। ਉਤਸੁਕਤਾ ਜਾਣਕਾਰੀ ਦਿੰਦੀ ਹੈ; ਤਸੱਲੀ ਦੀ ਗਰੰਟੀ ਜਾਂ ਸਪਸ਼ਟ ਵਿਹਾਰ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰਨਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।"
+      },
+      "practice": {
+        "en": [
+          "Choose a mild ambiguous interaction and separate what you observed from the meaning you supplied.",
+          "Name your own feeling and one alternative explanation without declaring either explanation true.",
+          "If appropriate, ask one open question and listen to the answer before revising your view."
+        ],
+        "pa": [
+          "ਹਲਕੀ ਅਸਪਸ਼ਟ ਗੱਲਬਾਤ ਚੁਣੋ ਅਤੇ ਵੇਖੀ ਗੱਲ ਨੂੰ ਆਪਣੇ ਦਿੱਤੇ ਅਰਥ ਤੋਂ ਵੱਖ ਕਰੋ।",
+          "ਆਪਣੀ ਭਾਵਨਾ ਅਤੇ ਇੱਕ ਬਦਲਵੀਂ ਵਿਆਖਿਆ ਲਿਖੋ; ਕਿਸੇ ਨੂੰ ਵੀ ਪੱਕਾ ਸੱਚ ਨਾ ਘੋਸ਼ਿਤ ਕਰੋ।",
+          "ਢੁਕਵਾਂ ਹੋਵੇ ਤਾਂ ਇੱਕ ਖੁੱਲ੍ਹਾ ਸਵਾਲ ਪੁੱਛੋ ਅਤੇ ਆਪਣਾ ਨਜ਼ਰੀਆ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਜਵਾਬ ਸੁਣੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This is an original conceptual companion based on official abstracts and contents, not a full-manual review or therapist training. Mentalizing is not mind reading, forced empathy or an obligation to remain in a harmful interaction. Use uncertainty without erasing observable facts.",
+        "pa": "ਇਹ ਅਧਿਕਾਰਤ ਸਾਰਾਂ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਉੱਤੇ ਮੂਲ ਵਿਚਾਰਕ ਸਾਥੀ ਸੇਧ ਹੈ, ਪੂਰੀ ਹੱਥਪੁਸਤਕ ਦੀ ਸਮੀਖਿਆ ਜਾਂ ਥੈਰਪਿਸਟ ਸਿਖਲਾਈ ਨਹੀਂ। ਮੈਂਟਲਾਈਜ਼ ਕਰਨਾ ਮਨ ਪੜ੍ਹਨਾ, ਜ਼ਬਰਦਸਤੀ ਹਮਦਰਦੀ ਜਾਂ ਨੁਕਸਾਨਦਾਇਕ ਗੱਲਬਾਤ ਵਿੱਚ ਰਹਿਣ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਹੀਂ। ਅਣਪੱਕਤਾ ਲਈ ਥਾਂ ਰੱਖੋ ਪਰ ਵੇਖੇ ਤੱਥ ਨਾ ਮਿਟਾਓ।"
+      },
+      "sources": [
+        "px-book-mbt",
+        "px-mbt-stance",
+        "px-mbt-anna"
+      ],
+      "related": [
+        "personality-mentalizing",
+        "book-cognitive-therapy-personality",
+        "personality-relationships-boundaries"
+      ]
+    },
+    {
+      "id": "book-loving-someone-bpd",
+      "section": "books",
+      "title": {
+        "en": "Loving Someone with Borderline Personality Disorder: support and boundaries",
+        "pa": "ਬਾਰਡਰਲਾਈਨ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਵਾਲੇ ਪਿਆਰੇ ਲਈ ਸਹਾਰਾ ਅਤੇ ਹੱਦਾਂ"
+      },
+      "summary": {
+        "en": "Read Shari Manning’s family guide with respect for both the person receiving care and the supporter.",
+        "pa": "ਸ਼ਾਰੀ ਮੈਨਿੰਗ ਦੀ ਪਰਿਵਾਰਕ ਸੇਧ ਨੂੰ ਸੰਭਾਲ ਲੈਣ ਵਾਲੇ ਅਤੇ ਸਹਾਰਾ ਦੇਣ ਵਾਲੇ ਦੋਵਾਂ ਦੇ ਆਦਰ ਨਾਲ ਪੜ੍ਹੋ।"
+      },
+      "tags": [
+        "book-loving-someone-bpd",
+        "loving",
+        "someone",
+        "bpd"
+      ],
+      "kind": "author-perspective",
+      "simple": {
+        "en": [
+          "Shari Y. Manning’s Loving Someone with Borderline Personality Disorder: How to Keep Out-of-Control Emotions from Destroying Your Relationship was published by Guilford in 2011, with a foreword by Marsha M. Linehan. It is public education for loved ones, not a professional diagnostic manual. The useful reading question is how to respond with understanding while protecting limits and encouraging appropriate support. A relationship difficulty alone does not show that someone has BPD, and this guide should never become a way to diagnose a partner from a distance."
+        ],
+        "pa": [
+          "ਸ਼ਾਰੀ ਵਾਈ. ਮੈਨਿੰਗ ਦੀ ਕਿਤਾਬ ਲਵਿੰਗ ਸਮਵਨ ਵਿਦ ਬਾਰਡਰਲਾਈਨ ਪਰਸਨੈਲਿਟੀ ਡਿਸਆਰਡਰ ਦਾ ਉਪਸਿਰਲੇਖ ਰਿਸ਼ਤੇ ਨੂੰ ਬੇਕਾਬੂ ਭਾਵਨਾਵਾਂ ਦੇ ਨੁਕਸਾਨ ਤੋਂ ਬਚਾਉਣ ਬਾਰੇ ਹੈ। ਗਿਲਫ਼ੋਰਡ ਨੇ ਇਸ ਨੂੰ 2011 ਵਿੱਚ ਛਾਪਿਆ ਅਤੇ ਭੂਮਿਕਾ ਮਾਰਸ਼ਾ ਐੱਮ. ਲਿਨਹੈਨ ਦੀ ਹੈ। ਇਹ ਪਿਆਰਿਆਂ ਲਈ ਆਮ ਸਿੱਖਿਆ ਹੈ, ਪੇਸ਼ਾਵਰ ਨਿਦਾਨੀ ਹੱਥਪੁਸਤਕ ਨਹੀਂ। ਲਾਭਦਾਇਕ ਸਵਾਲ ਹੈ ਕਿ ਸਮਝ ਨਾਲ ਜਵਾਬ ਦਿੰਦਿਆਂ ਆਪਣੀਆਂ ਹੱਦਾਂ ਅਤੇ ਢੁਕਵਾਂ ਸਹਾਰਾ ਕਿਵੇਂ ਰੱਖਿਆ ਜਾਵੇ। ਰਿਸ਼ਤੇ ਦੀ ਔਖ ਇਕੱਲੀ BPD ਨਹੀਂ ਦੱਸਦੀ ਅਤੇ ਸੇਧ ਨੂੰ ਦੂਰੋਂ ਸਾਥੀ ਦਾ ਨਿਦਾਨ ਕਰਨ ਦਾ ਢੰਗ ਨਾ ਬਣਾਓ।"
+        ]
+      },
+      "detail": {
+        "en": [
+          {
+            "heading": "Validation does not require agreement",
+            "body": [
+              "You can recognize that a feeling is painful without confirming every interpretation or accepting every action. “I can hear that you felt left out” differs from agreeing that someone deliberately excluded them. Acknowledgement can precede a clarifying question or a limit. It becomes less useful when used as a formula to make another person comply. The aim is an honest exchange in which experience is heard and behaviour remains discussable."
+            ]
+          },
+          {
+            "heading": "Supporters also have needs and choices",
+            "body": [
+              "A supporter can offer time, practical help or encouragement without becoming a therapist or being available without limits. Agreements about contact, privacy and involvement should be explicit where possible. The person receiving care retains a voice in their treatment; the supporter can seek support for their own strain. A diagnosis does not cancel consent, excuse harm or require someone to remain in an unsafe relationship."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਭਾਵਨਾ ਮੰਨਣ ਲਈ ਸਹਿਮਤੀ ਲਾਜ਼ਮੀ ਨਹੀਂ",
+            "body": [
+              "ਤੁਸੀਂ ਇਹ ਮੰਨ ਸਕਦੇ ਹੋ ਕਿ ਅਹਿਸਾਸ ਦੁਖਦਾਇਕ ਹੈ, ਬਿਨਾਂ ਹਰ ਅਰਥ ਸਹੀ ਮੰਨੇ ਜਾਂ ਹਰ ਕਰਮ ਮੰਨੇ। “ਮੈਨੂੰ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ ਕਿ ਤੁਹਾਨੂੰ ਬਾਹਰ ਰਹਿ ਜਾਣ ਦਾ ਦੁੱਖ ਹੈ” ਉਸ ਗੱਲ ਨਾਲ ਸਹਿਮਤੀ ਤੋਂ ਵੱਖ ਹੈ ਕਿ ਕਿਸੇ ਨੇ ਜਾਣਬੁੱਝ ਕੇ ਬਾਹਰ ਰੱਖਿਆ। ਪਛਾਣ ਤੋਂ ਬਾਅਦ ਸਪਸ਼ਟ ਸਵਾਲ ਜਾਂ ਹੱਦ ਆ ਸਕਦੀ ਹੈ। ਦੂਜੇ ਨੂੰ ਮਨਾਉਣ ਦੇ ਨੁਸਖ਼ੇ ਵਜੋਂ ਵਰਤਣਾ ਘੱਟ ਲਾਭਦਾਇਕ ਹੈ। ਮਕਸਦ ਸੱਚੀ ਗੱਲਬਾਤ ਹੈ ਜਿੱਥੇ ਤਜਰਬਾ ਸੁਣਿਆ ਅਤੇ ਕਰਮ ਉੱਤੇ ਗੱਲ ਕੀਤੀ ਜਾ ਸਕੇ।"
+            ]
+          },
+          {
+            "heading": "ਸਹਾਰਾ ਦੇਣ ਵਾਲਿਆਂ ਦੀਆਂ ਵੀ ਲੋੜਾਂ ਅਤੇ ਚੋਣਾਂ ਹਨ",
+            "body": [
+              "ਸਹਾਰਾ ਦੇਣ ਵਾਲਾ ਸਮਾਂ, ਵਰਤੋਂਯੋਗ ਮਦਦ ਜਾਂ ਹੌਸਲਾ ਦੇ ਸਕਦਾ ਹੈ, ਬਿਨਾਂ ਥੈਰਪਿਸਟ ਬਣੇ ਜਾਂ ਬੇਹੱਦ ਉਪਲਬਧ ਰਹੇ। ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਸੰਪਰਕ, ਨਿੱਜਤਾ ਅਤੇ ਸ਼ਮੂਲੀਅਤ ਬਾਰੇ ਸਹਿਮਤੀਆਂ ਸਪਸ਼ਟ ਹੋਣ। ਸੰਭਾਲ ਲੈਣ ਵਾਲੇ ਦੀ ਆਪਣੇ ਇਲਾਜ ਵਿੱਚ ਆਵਾਜ਼ ਰਹਿੰਦੀ ਹੈ; ਮਦਦਗਾਰ ਆਪਣੀ ਥਕਾਵਟ ਲਈ ਸਹਾਰਾ ਲੈ ਸਕਦਾ ਹੈ। ਨਿਦਾਨ ਸਹਿਮਤੀ ਨਹੀਂ ਮਿਟਾਉਂਦਾ, ਨੁਕਸਾਨ ਨੂੰ ਠੀਕ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਕਿਸੇ ਨੂੰ ਅਸੁਰੱਖਿਅਤ ਰਿਸ਼ਤੇ ਵਿੱਚ ਰਹਿਣ ਲਈ ਮਜਬੂਰ ਨਹੀਂ ਕਰਦਾ।"
+            ]
+          }
+        ]
+      },
+      "study": {
+        "en": [
+          {
+            "heading": "Describe behaviour before explaining motive",
+            "body": [
+              "When studying a difficult interaction, begin with what happened: repeated late calls, a missed agreement or an insulting message. Then identify the practical impact and what boundary is needed. Do not assume a diagnostic label explains intent. A person may need compassion and accountability at the same time. Clear descriptions make a conversation more workable than accusations about being manipulative, impossible or permanently unable to change."
+            ]
+          },
+          {
+            "heading": "Read family guidance alongside clinical guidance",
+            "body": [
+              "The official publisher page and contents establish this book’s intended audience and topics; they do not independently verify every technique. NIMH and NICE guidance provide a separate clinical frame for treatment and appropriate family involvement. Ask which part of a plan belongs to a trained professional, which belongs to the person receiving care, and what the supporter has freely agreed to do. A book should clarify roles rather than expand informal authority."
+            ]
+          }
+        ],
+        "pa": [
+          {
+            "heading": "ਮਨੋਰਥ ਸਮਝਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਵਿਹਾਰ ਦੱਸੋ",
+            "body": [
+              "ਔਖੀ ਗੱਲਬਾਤ ਪੜ੍ਹਦਿਆਂ ਪਹਿਲਾਂ ਜੋ ਹੋਇਆ ਲਿਖੋ: ਦੇਰ ਰਾਤ ਮੁੜ ਫ਼ੋਨ, ਟੁੱਟੀ ਸਹਿਮਤੀ ਜਾਂ ਬੇਇੱਜ਼ਤ ਸੁਨੇਹਾ। ਫਿਰ ਵਰਤੋਂਯੋਗ ਅਸਰ ਅਤੇ ਲੋੜੀਂਦੀ ਹੱਦ ਵੇਖੋ। ਨਿਦਾਨੀ ਲੇਬਲ ਤੋਂ ਇਰਾਦਾ ਨਾ ਮੰਨੋ। ਵਿਅਕਤੀ ਨੂੰ ਇੱਕੋ ਵੇਲੇ ਦਇਆ ਅਤੇ ਜਵਾਬਦੇਹੀ ਦੋਵੇਂ ਲੋੜੀਂਦੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਸਪਸ਼ਟ ਵਰਣਨ ਨਾਲ ਗੱਲਬਾਤ ਉਹਨਾਂ ਦੋਸ਼ਾਂ ਨਾਲੋਂ ਵੱਧ ਸੰਭਵ ਬਣਦੀ ਹੈ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕਿਸੇ ਨੂੰ ਚਾਲਾਕ, ਅਸੰਭਵ ਜਾਂ ਸਦਾ ਨਾ ਬਦਲ ਸਕਣ ਵਾਲਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+            ]
+          },
+          {
+            "heading": "ਪਰਿਵਾਰਕ ਸੇਧ ਦੇ ਨਾਲ ਕਲੀਨੀਕੀ ਸੇਧ ਪੜ੍ਹੋ",
+            "body": [
+              "ਅਧਿਕਾਰਤ ਪ੍ਰਕਾਸ਼ਕ ਦਾ ਸਫ਼ਾ ਅਤੇ ਵਿਸ਼ਾ-ਸੂਚੀ ਕਿਤਾਬ ਦੇ ਪਾਠਕ ਅਤੇ ਵਿਸ਼ੇ ਦੱਸਦੇ ਹਨ; ਉਹ ਹਰ ਤਰੀਕੇ ਦੀ ਸੁਤੰਤਰ ਪੁਸ਼ਟੀ ਨਹੀਂ। NIMH ਅਤੇ NICE ਦੀ ਸੇਧ ਇਲਾਜ ਅਤੇ ਢੁਕਵੀਂ ਪਰਿਵਾਰਕ ਸ਼ਮੂਲੀਅਤ ਲਈ ਵੱਖ ਕਲੀਨੀਕੀ ਖ਼ਾਕਾ ਦਿੰਦੀ ਹੈ। ਪੁੱਛੋ ਕਿ ਯੋਜਨਾ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਸਿਖਲਾਈਯਾਫ਼ਤਾ ਪੇਸ਼ਾਵਰ, ਕਿਹੜਾ ਸੰਭਾਲ ਲੈਣ ਵਾਲੇ ਅਤੇ ਕਿਹੜਾ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਸਹਿਮਤ ਮਦਦਗਾਰ ਦਾ ਹੈ। ਕਿਤਾਬ ਭੂਮਿਕਾ ਸਪਸ਼ਟ ਕਰੇ, ਗੈਰ-ਰਸਮੀ ਅਧਿਕਾਰ ਨਾ ਵਧਾਏ।"
+            ]
+          }
+        ]
+      },
+      "example": {
+        "en": "In this fictional non-crisis example, Sana’s friend repeatedly calls during work. Sana says the friendship matters and offers a regular evening call, while explaining that work calls will usually go unanswered. This names availability without ordering the friend to feel differently. If contact includes threats or immediate danger, an agreed professional or emergency response is a separate matter from this ordinary communication example.",
+        "pa": "ਇਸ ਕਲਪਿਤ ਗੈਰ-ਸੰਕਟ ਮਿਸਾਲ ਵਿੱਚ ਸਨਾ ਦੀ ਦੋਸਤ ਕੰਮ ਵੇਲੇ ਮੁੜ ਫ਼ੋਨ ਕਰਦੀ ਹੈ। ਸਨਾ ਦੋਸਤੀ ਦੀ ਅਹਿਮੀਅਤ ਦੱਸਦੀ ਅਤੇ ਸ਼ਾਮ ਦਾ ਪੱਕਾ ਫ਼ੋਨ ਸਮਾਂ ਪੇਸ਼ ਕਰਦੀ ਹੈ, ਨਾਲ ਦੱਸਦੀ ਹੈ ਕਿ ਕੰਮ ਵੇਲੇ ਆਮ ਤੌਰ ਉੱਤੇ ਜਵਾਬ ਨਹੀਂ ਦੇਵੇਗੀ। ਇਹ ਉਪਲਬਧਤਾ ਦੱਸਣਾ ਹੈ, ਦੋਸਤ ਨੂੰ ਹੋਰ ਤਰ੍ਹਾਂ ਮਹਿਸੂਸ ਕਰਨ ਦਾ ਹੁਕਮ ਨਹੀਂ। ਧਮਕੀ ਜਾਂ ਤੁਰੰਤ ਖ਼ਤਰਾ ਹੋਵੇ ਤਾਂ ਸਹਿਮਤ ਪੇਸ਼ਾਵਰ ਜਾਂ ਐਮਰਜੈਂਸੀ ਜਵਾਬ ਇਸ ਆਮ ਗੱਲਬਾਤ ਦੀ ਮਿਸਾਲ ਤੋਂ ਵੱਖ ਮਾਮਲਾ ਹੈ।"
+      },
+      "practice": {
+        "en": [
+          "Choose an ordinary support request and write what you can realistically offer.",
+          "Add one sentence acknowledging the other person’s feeling without asserting you know its cause.",
+          "State one limit in terms of your own availability or action, and identify support for yourself if needed."
+        ],
+        "pa": [
+          "ਆਮ ਸਹਾਰੇ ਦੀ ਬੇਨਤੀ ਚੁਣ ਕੇ ਲਿਖੋ ਕਿ ਤੁਸੀਂ ਅਸਲ ਵਿੱਚ ਕੀ ਦੇ ਸਕਦੇ ਹੋ।",
+          "ਦੂਜੇ ਦੀ ਭਾਵਨਾ ਮੰਨਣ ਵਾਲਾ ਇੱਕ ਵਾਕ ਜੋੜੋ; ਉਸ ਦਾ ਕਾਰਨ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਨਾ ਕਰੋ।",
+          "ਆਪਣੀ ਉਪਲਬਧਤਾ ਜਾਂ ਕਰਮ ਦੇ ਰੂਪ ਵਿੱਚ ਇੱਕ ਹੱਦ ਦੱਸੋ ਅਤੇ ਲੋੜ ਹੋਵੇ ਤਾਂ ਆਪਣੇ ਲਈ ਸਹਾਰਾ ਪਛਾਣੋ।"
+        ]
+      },
+      "limits": {
+        "en": "This guide is not a partner-diagnosis tool, a complete book review or a crisis protocol. BPD does not mean abusive behaviour, and abusive behaviour does not require a BPD diagnosis before protection is appropriate. Support remains voluntary and bounded.",
+        "pa": "ਇਹ ਸੇਧ ਸਾਥੀ ਦਾ ਨਿਦਾਨ ਕਰਨ ਦਾ ਸੰਦ, ਪੂਰੀ ਕਿਤਾਬ ਦੀ ਸਮੀਖਿਆ ਜਾਂ ਸੰਕਟ ਕਾਰਵਾਈ ਨਹੀਂ। BPD ਦਾ ਅਰਥ ਜ਼ੁਲਮੀ ਵਿਹਾਰ ਨਹੀਂ ਅਤੇ ਜ਼ੁਲਮੀ ਵਿਹਾਰ ਤੋਂ ਬਚਾਅ ਲਈ ਪਹਿਲਾਂ BPD ਦਾ ਨਿਦਾਨ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਸਹਾਰਾ ਆਪਣੀ ਮਰਜ਼ੀ ਅਤੇ ਹੱਦਾਂ ਨਾਲ ਰਹਿੰਦਾ ਹੈ।"
+      },
+      "sources": [
+        "px-book-loving",
+        "px-nimh-bpd",
+        "px-nice-bpd"
+      ],
+      "related": [
+        "personality-relationships-boundaries",
+        "personality-stigma-language",
+        "pd-borderline"
+      ]
+    }
+  ]
+}

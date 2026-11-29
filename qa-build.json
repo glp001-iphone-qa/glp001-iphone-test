@@ -1,11 +1,12 @@
 {
-  "buildId": "qa8-dce65a9",
-  "preparedAtUtc": "2026-11-29T00:25:36.965724+00:00",
+  "buildId": "qa9-684e6b8",
+  "preparedAtUtc": "2026-11-29T01:51:52.241894+00:00",
   "sourceRepository": "sskhangura82/gurbani-learning-library",
-  "sourceCommit": "dce65a9d8dc36f4e46ce1d69e43caadaa7048656",
-  "integrationCheckoutHead": "dce65a9d8dc36f4e46ce1d69e43caadaa7048656",
+  "sourceCommit": "684e6b81e4390626ea43335076e8a64a70af271a",
+  "integrationCheckoutHead": "684e6b81e4390626ea43335076e8a64a70af271a",
   "sourceState": "COMMITTED_INTEGRATION",
   "componentHeads": {
+    "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
     "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
@@ -15,6 +16,7 @@
     "PR83_Farid_1_to_64_reader": "27ac7565f8308d1f34d866bbc86c141b08eceee5"
   },
   "componentHeadsAreAncestors": {
+    "PR87_complete_psychology_room": true,
     "PR85_quiet_preview_home": true,
     "PR86_visible_collections_shared_appearance": true,
     "PR75_collections_PIN_and_integrated_library": true,
@@ -23,9 +25,9 @@
     "PR82_meditation_Gurmat_and_paced_sigh": true,
     "PR83_Farid_1_to_64_reader": true
   },
-  "previousQaCommit": "2b487acee138b6e19634dac7f3924f58f67fc4ec",
-  "cacheVersion": "iphone-qa8-dce65a9-20261129-002536",
-  "sourceRuntimeDigest": "6b2e113bf4609b4151d7c7cdd7e217fdf4ce23f2e332a943dfcc18df4d2c2115",
+  "previousQaCommit": "3c7191649319d727cf6266533ad0b4cf56700a70",
+  "cacheVersion": "iphone-qa9-684e6b8-20261129-015152",
+  "sourceRuntimeDigest": "be8b6805f22d27b5ecc4f5868d3b1d3376c8941dc49f40bf51b80c2034dfd7d9",
   "publicPreviewUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
   "phoneGuide": "start.html",
   "previousGuideAlias": "preview.html",
@@ -48,12 +50,14 @@
   "meditationAndBreathingIncluded": true,
   "gurmatBreathStudyIncluded": true,
   "psychologyRoomIncluded": true,
-  "psychologyNewLessons": 61,
+  "psychologyNewLessons": 158,
+  "psychologyAddedLessons": 97,
+  "psychologyStudyPaths": 6,
   "psychologyLanguages": [
     "en",
     "pa"
   ],
-  "psychologyHtmlPages": 144,
+  "psychologyHtmlPages": 352,
   "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
   "listenAlongIncluded": true,
   "youtubeProviderKeyConfigured": false,

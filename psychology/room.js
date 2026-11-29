@@ -15,7 +15,7 @@
   if(button){button.textContent=theme==='day'?t('Night view','ਰਾਤ ਦਾ ਰੂਪ'):t('Day view','ਦਿਨ ਦਾ ਰੂਪ');}
   document.querySelectorAll('a[data-room-link],a[data-language]').forEach(a=>{
    const url=new URL(a.href,location.href);url.searchParams.set('theme',theme);
-   if(a.hasAttribute('data-language')&&params.has('depth'))url.searchParams.set('depth',params.get('depth'));
+   if(['simple','detail','study'].includes(params.get('depth')))url.searchParams.set('depth',params.get('depth'));
    a.href=url.pathname+url.search+url.hash;
   });
  };
@@ -32,6 +32,7 @@
  const panels=[...document.querySelectorAll('[data-depth-section]')];
  const setDepth=(requested,update=false)=>{
   const depth=['simple','detail','study'].includes(requested)?requested:'simple';
+  params.set('depth',depth);
   panels.forEach(el=>{el.hidden=el.dataset.depthSection!==depth;});
   document.querySelectorAll('[data-depth]').forEach(el=>el.setAttribute('aria-current',String(el.dataset.depth===depth)));
   const announcement=document.querySelector('[data-depth-status]');

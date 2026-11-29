@@ -6,8 +6,411 @@
     "en",
     "pa"
   ],
-  "lessonCount": 61,
-  "sourceCount": 124,
+  "lessonCount": 158,
+  "sourceCount": 302,
+  "pathways": [
+    {
+      "id": "aa",
+      "title": {
+        "en": "The complete AA study path",
+        "pa": "AA ਦਾ ਪੂਰਾ ਅਧਿਐਨ ਰਾਹ"
+      },
+      "lessonCount": 65,
+      "groups": [
+        {
+          "id": "begin",
+          "title": {
+            "en": "Begin with the foundations",
+            "pa": "ਬੁਨਿਆਦਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+          },
+          "lessons": [
+            "aa-overview",
+            "aa-history-and-language",
+            "aa-honesty-open-willing",
+            "aa-powerlessness-agency",
+            "aa-spirituality-agnostic"
+          ]
+        },
+        {
+          "id": "steps",
+          "title": {
+            "en": "The twelve Steps: personal recovery",
+            "pa": "ਬਾਰਾਂ ਕਦਮ: ਨਿੱਜੀ ਰਿਕਵਰੀ"
+          },
+          "lessons": [
+            "aa-01",
+            "aa-02",
+            "aa-03",
+            "aa-04",
+            "aa-05",
+            "aa-06",
+            "aa-07",
+            "aa-08",
+            "aa-09",
+            "aa-10",
+            "aa-11",
+            "aa-12"
+          ]
+        },
+        {
+          "id": "daily",
+          "title": {
+            "en": "Living the programme",
+            "pa": "ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਲਿਆਉਣਾ"
+          },
+          "lessons": [
+            "meetings-sponsorship",
+            "aa-resentment-fear-inventory",
+            "aa-amends-forgiveness-boundaries",
+            "aa-emotional-sobriety",
+            "aa-living-sober",
+            "aa-craving-relapse-plan",
+            "returning-to-support",
+            "aa-home-group-service",
+            "aa-family-alanon",
+            "aa-medication-and-care",
+            "clinical-recovery-care"
+          ]
+        },
+        {
+          "id": "big-book",
+          "title": {
+            "en": "Big Book topic companions",
+            "pa": "Big Book ਦੇ ਵਿਸ਼ਿਆਂ ਦੇ ਸਾਥੀ ਪਾਠ"
+          },
+          "lessons": [
+            "aa-bigbook-00",
+            "aa-bigbook-01",
+            "aa-bigbook-02",
+            "aa-bigbook-03",
+            "aa-bigbook-04",
+            "aa-bigbook-05",
+            "aa-bigbook-06",
+            "aa-bigbook-07",
+            "aa-bigbook-08",
+            "aa-bigbook-09",
+            "aa-bigbook-10",
+            "aa-bigbook-11"
+          ]
+        },
+        {
+          "id": "traditions",
+          "title": {
+            "en": "The twelve Traditions: the fellowship",
+            "pa": "ਬਾਰਾਂ ਪਰੰਪਰਾਵਾਂ: ਸੰਗਤ"
+          },
+          "lessons": [
+            "traditions-anonymity",
+            "aa-tradition-01",
+            "aa-tradition-02",
+            "aa-tradition-03",
+            "aa-tradition-04",
+            "aa-tradition-05",
+            "aa-tradition-06",
+            "aa-tradition-07",
+            "aa-tradition-08",
+            "aa-tradition-09",
+            "aa-tradition-10",
+            "aa-tradition-11",
+            "aa-tradition-12"
+          ]
+        },
+        {
+          "id": "concepts",
+          "title": {
+            "en": "The twelve Concepts: world service",
+            "pa": "ਬਾਰਾਂ ਸੰਕਲਪ: ਵਿਸ਼ਵ ਸੇਵਾ"
+          },
+          "lessons": [
+            "aa-concept-01",
+            "aa-concept-02",
+            "aa-concept-03",
+            "aa-concept-04",
+            "aa-concept-05",
+            "aa-concept-06",
+            "aa-concept-07",
+            "aa-concept-08",
+            "aa-concept-09",
+            "aa-concept-10",
+            "aa-concept-11",
+            "aa-concept-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body-keeps-score",
+      "title": {
+        "en": "The Body Keeps the Score: a study companion",
+        "pa": "The Body Keeps the Score: ਅਧਿਐਨ ਦਾ ਸਾਥੀ"
+      },
+      "lessonCount": 21,
+      "groups": [
+        {
+          "id": "orientation",
+          "title": {
+            "en": "Before the chapter topics",
+            "pa": "ਅਧਿਆਇਆਂ ਦੇ ਵਿਸ਼ਿਆਂ ਤੋਂ ਪਹਿਲਾਂ"
+          },
+          "lessons": [
+            "book-body-keeps-score"
+          ]
+        },
+        {
+          "id": "recognition",
+          "title": {
+            "en": "Chapters 1–3 · Recognizing trauma",
+            "pa": "ਅਧਿਆਇ 1–3 · ਸਦਮੇ ਨੂੰ ਸਮਝਣਾ"
+          },
+          "lessons": [
+            "tbks-01",
+            "tbks-02",
+            "tbks-03"
+          ]
+        },
+        {
+          "id": "body-brain",
+          "title": {
+            "en": "Chapters 4–6 · Body, brain and survival",
+            "pa": "ਅਧਿਆਇ 4–6 · ਸਰੀਰ, ਦਿਮਾਗ ਅਤੇ ਬਚਾਅ"
+          },
+          "lessons": [
+            "tbks-04",
+            "tbks-05",
+            "tbks-06"
+          ]
+        },
+        {
+          "id": "development",
+          "title": {
+            "en": "Chapters 7–10 · Childhood and relationships",
+            "pa": "ਅਧਿਆਇ 7–10 · ਬਚਪਨ ਅਤੇ ਰਿਸ਼ਤੇ"
+          },
+          "lessons": [
+            "tbks-07",
+            "tbks-08",
+            "tbks-09",
+            "tbks-10"
+          ]
+        },
+        {
+          "id": "memory",
+          "title": {
+            "en": "Chapters 11–12 · Trauma and memory",
+            "pa": "ਅਧਿਆਇ 11–12 · ਸਦਮਾ ਅਤੇ ਯਾਦ"
+          },
+          "lessons": [
+            "tbks-11",
+            "tbks-12"
+          ]
+        },
+        {
+          "id": "recovery",
+          "title": {
+            "en": "Chapters 13–20 · Approaches to recovery",
+            "pa": "ਅਧਿਆਇ 13–20 · ਰਿਕਵਰੀ ਦੀਆਂ ਪਹੁੰਚਾਂ"
+          },
+          "lessons": [
+            "tbks-13",
+            "tbks-14",
+            "tbks-15",
+            "tbks-16",
+            "tbks-17",
+            "tbks-18",
+            "tbks-19",
+            "tbks-20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": {
+        "en": "Personality, relationships and care",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ, ਰਿਸ਼ਤੇ ਅਤੇ ਸੰਭਾਲ"
+      },
+      "lessonCount": 23,
+      "groups": [
+        {
+          "id": "foundations",
+          "title": {
+            "en": "Traits, context and assessment",
+            "pa": "ਗੁਣ, ਸੰਦਰਭ ਅਤੇ ਜਾਂਚ"
+          },
+          "lessons": [
+            "personality-foundations",
+            "personality-traits-severity",
+            "personality-self-other-functioning",
+            "personality-context-culture",
+            "personality-assessment-care",
+            "personality-differential",
+            "personality-stigma-language"
+          ]
+        },
+        {
+          "id": "categories",
+          "title": {
+            "en": "The ten familiar diagnostic categories",
+            "pa": "ਦਸ ਜਾਣੀਆਂ ਨਿਦਾਨੀ ਸ਼੍ਰੇਣੀਆਂ"
+          },
+          "lessons": [
+            "pd-paranoid",
+            "pd-schizoid",
+            "pd-schizotypal",
+            "pd-antisocial",
+            "pd-borderline",
+            "pd-histrionic",
+            "pd-narcissistic",
+            "pd-avoidant",
+            "pd-dependent",
+            "pd-ocpd"
+          ]
+        },
+        {
+          "id": "care",
+          "title": {
+            "en": "Change, relationships and treatment",
+            "pa": "ਬਦਲਾਅ, ਰਿਸ਼ਤੇ ਅਤੇ ਇਲਾਜ"
+          },
+          "lessons": [
+            "personality-treatment-choices",
+            "personality-change-recovery",
+            "personality-relationships-boundaries",
+            "personality-mentalizing",
+            "personality-schemas-modes",
+            "personality-emotion-regulation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brene-brown",
+      "title": {
+        "en": "Brené Brown: six books in conversation",
+        "pa": "ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ: ਛੇ ਕਿਤਾਬਾਂ ਦੇ ਜੁੜੇ ਵਿਚਾਰ"
+      },
+      "lessonCount": 7,
+      "groups": [
+        {
+          "id": "courage",
+          "title": {
+            "en": "Shame, imperfection and courage",
+            "pa": "ਸ਼ਰਮ, ਅਪੂਰਨਤਾ ਅਤੇ ਹਿੰਮਤ"
+          },
+          "lessons": [
+            "author-brene-brown",
+            "book-brown-gifts-imperfection",
+            "book-brown-daring-greatly"
+          ]
+        },
+        {
+          "id": "connection",
+          "title": {
+            "en": "Recovering, belonging and trust",
+            "pa": "ਮੁੜ ਸੰਭਲਣਾ, ਸਾਂਝ ਅਤੇ ਭਰੋਸਾ"
+          },
+          "lessons": [
+            "book-brown-rising-strong",
+            "book-brown-braving-wilderness",
+            "book-brown-dare-to-lead"
+          ]
+        },
+        {
+          "id": "emotions",
+          "title": {
+            "en": "Naming emotional experience",
+            "pa": "ਭਾਵਨਾਤਮਕ ਅਨੁਭਵ ਨੂੰ ਨਾਂ ਦੇਣਾ"
+          },
+          "lessons": [
+            "book-brown-atlas-heart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jung",
+      "title": {
+        "en": "Jung: interpretation and self-understanding",
+        "pa": "ਯੁੰਗ: ਵਿਆਖਿਆ ਅਤੇ ਆਪਣੇ ਆਪ ਦੀ ਸਮਝ"
+      },
+      "lessonCount": 6,
+      "groups": [
+        {
+          "id": "starting",
+          "title": {
+            "en": "Starting with Jung’s language",
+            "pa": "ਯੁੰਗ ਦੀ ਭਾਸ਼ਾ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+          },
+          "lessons": [
+            "author-carl-jung",
+            "jung-persona-shadow",
+            "jung-complexes-projection"
+          ]
+        },
+        {
+          "id": "meaning",
+          "title": {
+            "en": "Meaning, development and limits",
+            "pa": "ਅਰਥ, ਵਿਕਾਸ ਅਤੇ ਹੱਦਾਂ"
+          },
+          "lessons": [
+            "jung-individuation",
+            "jung-archetypes-dreams",
+            "jung-types-limits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "therapy-books",
+      "title": {
+        "en": "Books for therapy, relationships and meaning",
+        "pa": "ਥੈਰੇਪੀ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਅਰਥ ਬਾਰੇ ਕਿਤਾਬਾਂ"
+      },
+      "lessonCount": 12,
+      "groups": [
+        {
+          "id": "everyday",
+          "title": {
+            "en": "Accessible starting points",
+            "pa": "ਸੌਖੀ ਸ਼ੁਰੂਆਤ ਲਈ ਕਿਤਾਬਾਂ"
+          },
+          "lessons": [
+            "book-mind-over-mood",
+            "author-kristin-neff",
+            "author-viktor-frankl",
+            "book-reinventing-your-life",
+            "book-loving-someone-bpd"
+          ]
+        },
+        {
+          "id": "trauma-change",
+          "title": {
+            "en": "Trauma, motivation and change",
+            "pa": "ਸਦਮਾ, ਪ੍ਰੇਰਣਾ ਅਤੇ ਬਦਲਾਅ"
+          },
+          "lessons": [
+            "author-judith-herman",
+            "book-motivational-interviewing",
+            "author-marsha-linehan"
+          ]
+        },
+        {
+          "id": "professional",
+          "title": {
+            "en": "Professional frameworks",
+            "pa": "ਪੇਸ਼ੇਵਰ ਪਹੁੰਚਾਂ"
+          },
+          "lessons": [
+            "book-cognitive-therapy-personality",
+            "book-schema-therapy",
+            "book-dbt-skills-training",
+            "book-mentalization-treatment"
+          ]
+        }
+      ]
+    }
+  ],
   "pages": [
     "psychology/aa-01-pa.html",
     "psychology/aa-01.html",
@@ -33,8 +436,104 @@
     "psychology/aa-11.html",
     "psychology/aa-12-pa.html",
     "psychology/aa-12.html",
+    "psychology/aa-amends-forgiveness-boundaries-pa.html",
+    "psychology/aa-amends-forgiveness-boundaries.html",
+    "psychology/aa-bigbook-00-pa.html",
+    "psychology/aa-bigbook-00.html",
+    "psychology/aa-bigbook-01-pa.html",
+    "psychology/aa-bigbook-01.html",
+    "psychology/aa-bigbook-02-pa.html",
+    "psychology/aa-bigbook-02.html",
+    "psychology/aa-bigbook-03-pa.html",
+    "psychology/aa-bigbook-03.html",
+    "psychology/aa-bigbook-04-pa.html",
+    "psychology/aa-bigbook-04.html",
+    "psychology/aa-bigbook-05-pa.html",
+    "psychology/aa-bigbook-05.html",
+    "psychology/aa-bigbook-06-pa.html",
+    "psychology/aa-bigbook-06.html",
+    "psychology/aa-bigbook-07-pa.html",
+    "psychology/aa-bigbook-07.html",
+    "psychology/aa-bigbook-08-pa.html",
+    "psychology/aa-bigbook-08.html",
+    "psychology/aa-bigbook-09-pa.html",
+    "psychology/aa-bigbook-09.html",
+    "psychology/aa-bigbook-10-pa.html",
+    "psychology/aa-bigbook-10.html",
+    "psychology/aa-bigbook-11-pa.html",
+    "psychology/aa-bigbook-11.html",
+    "psychology/aa-concept-01-pa.html",
+    "psychology/aa-concept-01.html",
+    "psychology/aa-concept-02-pa.html",
+    "psychology/aa-concept-02.html",
+    "psychology/aa-concept-03-pa.html",
+    "psychology/aa-concept-03.html",
+    "psychology/aa-concept-04-pa.html",
+    "psychology/aa-concept-04.html",
+    "psychology/aa-concept-05-pa.html",
+    "psychology/aa-concept-05.html",
+    "psychology/aa-concept-06-pa.html",
+    "psychology/aa-concept-06.html",
+    "psychology/aa-concept-07-pa.html",
+    "psychology/aa-concept-07.html",
+    "psychology/aa-concept-08-pa.html",
+    "psychology/aa-concept-08.html",
+    "psychology/aa-concept-09-pa.html",
+    "psychology/aa-concept-09.html",
+    "psychology/aa-concept-10-pa.html",
+    "psychology/aa-concept-10.html",
+    "psychology/aa-concept-11-pa.html",
+    "psychology/aa-concept-11.html",
+    "psychology/aa-concept-12-pa.html",
+    "psychology/aa-concept-12.html",
+    "psychology/aa-craving-relapse-plan-pa.html",
+    "psychology/aa-craving-relapse-plan.html",
+    "psychology/aa-emotional-sobriety-pa.html",
+    "psychology/aa-emotional-sobriety.html",
+    "psychology/aa-family-alanon-pa.html",
+    "psychology/aa-family-alanon.html",
+    "psychology/aa-history-and-language-pa.html",
+    "psychology/aa-history-and-language.html",
+    "psychology/aa-home-group-service-pa.html",
+    "psychology/aa-home-group-service.html",
+    "psychology/aa-honesty-open-willing-pa.html",
+    "psychology/aa-honesty-open-willing.html",
+    "psychology/aa-living-sober-pa.html",
+    "psychology/aa-living-sober.html",
+    "psychology/aa-medication-and-care-pa.html",
+    "psychology/aa-medication-and-care.html",
     "psychology/aa-overview-pa.html",
     "psychology/aa-overview.html",
+    "psychology/aa-powerlessness-agency-pa.html",
+    "psychology/aa-powerlessness-agency.html",
+    "psychology/aa-resentment-fear-inventory-pa.html",
+    "psychology/aa-resentment-fear-inventory.html",
+    "psychology/aa-spirituality-agnostic-pa.html",
+    "psychology/aa-spirituality-agnostic.html",
+    "psychology/aa-tradition-01-pa.html",
+    "psychology/aa-tradition-01.html",
+    "psychology/aa-tradition-02-pa.html",
+    "psychology/aa-tradition-02.html",
+    "psychology/aa-tradition-03-pa.html",
+    "psychology/aa-tradition-03.html",
+    "psychology/aa-tradition-04-pa.html",
+    "psychology/aa-tradition-04.html",
+    "psychology/aa-tradition-05-pa.html",
+    "psychology/aa-tradition-05.html",
+    "psychology/aa-tradition-06-pa.html",
+    "psychology/aa-tradition-06.html",
+    "psychology/aa-tradition-07-pa.html",
+    "psychology/aa-tradition-07.html",
+    "psychology/aa-tradition-08-pa.html",
+    "psychology/aa-tradition-08.html",
+    "psychology/aa-tradition-09-pa.html",
+    "psychology/aa-tradition-09.html",
+    "psychology/aa-tradition-10-pa.html",
+    "psychology/aa-tradition-10.html",
+    "psychology/aa-tradition-11-pa.html",
+    "psychology/aa-tradition-11.html",
+    "psychology/aa-tradition-12-pa.html",
+    "psychology/aa-tradition-12.html",
     "psychology/about-pa.html",
     "psychology/about.html",
     "psychology/assessment-and-diagnosis-pa.html",
@@ -55,10 +554,34 @@
     "psychology/body-and-memory.html",
     "psychology/book-body-keeps-score-pa.html",
     "psychology/book-body-keeps-score.html",
+    "psychology/book-brown-atlas-heart-pa.html",
+    "psychology/book-brown-atlas-heart.html",
+    "psychology/book-brown-braving-wilderness-pa.html",
+    "psychology/book-brown-braving-wilderness.html",
+    "psychology/book-brown-dare-to-lead-pa.html",
+    "psychology/book-brown-dare-to-lead.html",
+    "psychology/book-brown-daring-greatly-pa.html",
+    "psychology/book-brown-daring-greatly.html",
+    "psychology/book-brown-gifts-imperfection-pa.html",
+    "psychology/book-brown-gifts-imperfection.html",
+    "psychology/book-brown-rising-strong-pa.html",
+    "psychology/book-brown-rising-strong.html",
+    "psychology/book-cognitive-therapy-personality-pa.html",
+    "psychology/book-cognitive-therapy-personality.html",
+    "psychology/book-dbt-skills-training-pa.html",
+    "psychology/book-dbt-skills-training.html",
+    "psychology/book-loving-someone-bpd-pa.html",
+    "psychology/book-loving-someone-bpd.html",
+    "psychology/book-mentalization-treatment-pa.html",
+    "psychology/book-mentalization-treatment.html",
     "psychology/book-mind-over-mood-pa.html",
     "psychology/book-mind-over-mood.html",
     "psychology/book-motivational-interviewing-pa.html",
     "psychology/book-motivational-interviewing.html",
+    "psychology/book-reinventing-your-life-pa.html",
+    "psychology/book-reinventing-your-life.html",
+    "psychology/book-schema-therapy-pa.html",
+    "psychology/book-schema-therapy.html",
     "psychology/clinical-psychology-pa.html",
     "psychology/clinical-psychology.html",
     "psychology/clinical-recovery-care-pa.html",
@@ -71,10 +594,34 @@
     "psychology/glossary.html",
     "psychology/index-pa.html",
     "psychology/index.html",
+    "psychology/jung-archetypes-dreams-pa.html",
+    "psychology/jung-archetypes-dreams.html",
+    "psychology/jung-complexes-projection-pa.html",
+    "psychology/jung-complexes-projection.html",
+    "psychology/jung-individuation-pa.html",
+    "psychology/jung-individuation.html",
+    "psychology/jung-persona-shadow-pa.html",
+    "psychology/jung-persona-shadow.html",
+    "psychology/jung-types-limits-pa.html",
+    "psychology/jung-types-limits.html",
     "psychology/meetings-sponsorship-pa.html",
     "psychology/meetings-sponsorship.html",
     "psychology/mental-health-atlas-pa.html",
     "psychology/mental-health-atlas.html",
+    "psychology/path-aa-pa.html",
+    "psychology/path-aa.html",
+    "psychology/path-body-keeps-score-pa.html",
+    "psychology/path-body-keeps-score.html",
+    "psychology/path-brene-brown-pa.html",
+    "psychology/path-brene-brown.html",
+    "psychology/path-jung-pa.html",
+    "psychology/path-jung.html",
+    "psychology/path-personality-pa.html",
+    "psychology/path-personality.html",
+    "psychology/path-therapy-books-pa.html",
+    "psychology/path-therapy-books.html",
+    "psychology/paths-pa.html",
+    "psychology/paths.html",
     "psychology/pd-antisocial-pa.html",
     "psychology/pd-antisocial.html",
     "psychology/pd-avoidant-pa.html",
@@ -95,8 +642,32 @@
     "psychology/pd-schizoid.html",
     "psychology/pd-schizotypal-pa.html",
     "psychology/pd-schizotypal.html",
+    "psychology/personality-assessment-care-pa.html",
+    "psychology/personality-assessment-care.html",
+    "psychology/personality-change-recovery-pa.html",
+    "psychology/personality-change-recovery.html",
+    "psychology/personality-context-culture-pa.html",
+    "psychology/personality-context-culture.html",
+    "psychology/personality-differential-pa.html",
+    "psychology/personality-differential.html",
+    "psychology/personality-emotion-regulation-pa.html",
+    "psychology/personality-emotion-regulation.html",
     "psychology/personality-foundations-pa.html",
     "psychology/personality-foundations.html",
+    "psychology/personality-mentalizing-pa.html",
+    "psychology/personality-mentalizing.html",
+    "psychology/personality-relationships-boundaries-pa.html",
+    "psychology/personality-relationships-boundaries.html",
+    "psychology/personality-schemas-modes-pa.html",
+    "psychology/personality-schemas-modes.html",
+    "psychology/personality-self-other-functioning-pa.html",
+    "psychology/personality-self-other-functioning.html",
+    "psychology/personality-stigma-language-pa.html",
+    "psychology/personality-stigma-language.html",
+    "psychology/personality-traits-severity-pa.html",
+    "psychology/personality-traits-severity.html",
+    "psychology/personality-treatment-choices-pa.html",
+    "psychology/personality-treatment-choices.html",
     "psychology/practice-pa.html",
     "psychology/practice.html",
     "psychology/returning-to-support-pa.html",
@@ -117,6 +688,46 @@
     "psychology/section-trauma.html",
     "psychology/sources-pa.html",
     "psychology/sources.html",
+    "psychology/tbks-01-pa.html",
+    "psychology/tbks-01.html",
+    "psychology/tbks-02-pa.html",
+    "psychology/tbks-02.html",
+    "psychology/tbks-03-pa.html",
+    "psychology/tbks-03.html",
+    "psychology/tbks-04-pa.html",
+    "psychology/tbks-04.html",
+    "psychology/tbks-05-pa.html",
+    "psychology/tbks-05.html",
+    "psychology/tbks-06-pa.html",
+    "psychology/tbks-06.html",
+    "psychology/tbks-07-pa.html",
+    "psychology/tbks-07.html",
+    "psychology/tbks-08-pa.html",
+    "psychology/tbks-08.html",
+    "psychology/tbks-09-pa.html",
+    "psychology/tbks-09.html",
+    "psychology/tbks-10-pa.html",
+    "psychology/tbks-10.html",
+    "psychology/tbks-11-pa.html",
+    "psychology/tbks-11.html",
+    "psychology/tbks-12-pa.html",
+    "psychology/tbks-12.html",
+    "psychology/tbks-13-pa.html",
+    "psychology/tbks-13.html",
+    "psychology/tbks-14-pa.html",
+    "psychology/tbks-14.html",
+    "psychology/tbks-15-pa.html",
+    "psychology/tbks-15.html",
+    "psychology/tbks-16-pa.html",
+    "psychology/tbks-16.html",
+    "psychology/tbks-17-pa.html",
+    "psychology/tbks-17.html",
+    "psychology/tbks-18-pa.html",
+    "psychology/tbks-18.html",
+    "psychology/tbks-19-pa.html",
+    "psychology/tbks-19.html",
+    "psychology/tbks-20-pa.html",
+    "psychology/tbks-20.html",
     "psychology/theme-acceptance-help-pa.html",
     "psychology/theme-acceptance-help.html",
     "psychology/theme-anger-resentment-pa.html",
@@ -993,6 +1604,1358 @@
         "a-frankl",
         "a-nhs-loneliness",
         "a-aa-service"
+      ]
+    },
+    {
+      "id": "aa-tradition-01",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 1: unity with room for each person",
+        "pa": "ਪਰੰਪਰਾ 1: ਹਰ ਵਿਅਕਤੀ ਲਈ ਥਾਂ ਵਾਲੀ ਏਕਤਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-01",
+        "ax-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-tradition-02",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 2: group conscience and trusted service",
+        "pa": "ਪਰੰਪਰਾ 2: ਸਮੂਹ ਦੀ ਸੂਝ ਅਤੇ ਭਰੋਸੇਯੋਗ ਸੇਵਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-02",
+        "ax-aa-conscience"
+      ]
+    },
+    {
+      "id": "aa-tradition-03",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 3: an open door to membership",
+        "pa": "ਪਰੰਪਰਾ 3: ਮੈਂਬਰਸ਼ਿਪ ਦਾ ਖੁੱਲ੍ਹਾ ਦਰਵਾਜ਼ਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-03",
+        "ax-aa-godword",
+        "ax-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-tradition-04",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 4: autonomy with wider responsibility",
+        "pa": "ਪਰੰਪਰਾ 4: ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਅਤੇ ਵੱਡੀ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-04",
+        "ax-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-tradition-05",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 5: a clear primary purpose",
+        "pa": "ਪਰੰਪਰਾ 5: ਸਪਸ਼ਟ ਮੁੱਖ ਮਕਸਦ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-05",
+        "ax-niaaa-treatment"
+      ]
+    },
+    {
+      "id": "aa-tradition-06",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 6: cooperation without endorsement",
+        "pa": "ਪਰੰਪਰਾ 6: ਮੋਹਰ ਲਾਏ ਬਿਨਾਂ ਸਹਿਯੋਗ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-06"
+      ]
+    },
+    {
+      "id": "aa-tradition-07",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 7: voluntary self-support",
+        "pa": "ਪਰੰਪਰਾ 7: ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਸਾਂਝਾ ਖ਼ਰਚ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-07",
+        "ax-tradition-03"
+      ]
+    },
+    {
+      "id": "aa-tradition-08",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 8: peer help and paid service work",
+        "pa": "ਪਰੰਪਰਾ 8: ਸਾਥੀ ਮਦਦ ਅਤੇ ਤਨਖ਼ਾਹ ਵਾਲਾ ਸੇਵਾ-ਕੰਮ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-08",
+        "ax-aa-medication"
+      ]
+    },
+    {
+      "id": "aa-tradition-09",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 9: organized service without governing members",
+        "pa": "ਪਰੰਪਰਾ 9: ਮੈਂਬਰਾਂ ਉੱਤੇ ਹਕੂਮਤ ਤੋਂ ਬਿਨਾਂ ਵਿਵਸਥਿਤ ਸੇਵਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-09",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-tradition-10",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 10: AA's name and outside controversies",
+        "pa": "ਪਰੰਪਰਾ 10: AA ਦਾ ਨਾਮ ਅਤੇ ਬਾਹਰੀ ਵਿਵਾਦ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-10",
+        "ax-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-tradition-11",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 11: public information and personal anonymity",
+        "pa": "ਪਰੰਪਰਾ 11: ਜਨਤਕ ਜਾਣਕਾਰੀ ਅਤੇ ਨਿੱਜੀ ਗੁਮਨਾਮੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-11",
+        "ax-aa-anonymity"
+      ]
+    },
+    {
+      "id": "aa-tradition-12",
+      "section": "recovery",
+      "title": {
+        "en": "Tradition 12: principles beyond personal status",
+        "pa": "ਪਰੰਪਰਾ 12: ਨਿੱਜੀ ਦਰਜੇ ਤੋਂ ਉੱਪਰ ਅਸੂਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-tradition-12",
+        "ax-aa-safety"
+      ]
+    },
+    {
+      "id": "aa-concept-01",
+      "section": "recovery",
+      "title": {
+        "en": "Concept I: authority belongs to the Fellowship",
+        "pa": "ਸੰਕਲਪ ਪਹਿਲਾ: ਅਧਿਕਾਰ ਪੂਰੀ ਸੰਗਤ ਕੋਲ ਰਹਿੰਦਾ ਹੈ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-01",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-02",
+      "section": "recovery",
+      "title": {
+        "en": "Concept II: a delegated voice for world services",
+        "pa": "ਸੰਕਲਪ ਦੂਜਾ: ਵਿਸ਼ਵ ਸੇਵਾਵਾਂ ਲਈ ਸੌਂਪੀ ਹੋਈ ਆਵਾਜ਼"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-02",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-03",
+      "section": "recovery",
+      "title": {
+        "en": "Concept III: the Right of Decision",
+        "pa": "ਸੰਕਲਪ ਤੀਜਾ: ਫ਼ੈਸਲਾ ਕਰਨ ਦਾ ਹੱਕ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-03",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-04",
+      "section": "recovery",
+      "title": {
+        "en": "Concept IV: the Right of Participation",
+        "pa": "ਸੰਕਲਪ ਚੌਥਾ: ਸ਼ਮੂਲੀਅਤ ਦਾ ਹੱਕ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-04",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-05",
+      "section": "recovery",
+      "title": {
+        "en": "Concept V: the Right of Appeal",
+        "pa": "ਸੰਕਲਪ ਪੰਜਵਾਂ: ਅਪੀਲ ਅਤੇ ਸੁਣਵਾਈ ਦਾ ਹੱਕ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-05",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-06",
+      "section": "recovery",
+      "title": {
+        "en": "Concept VI: policy and active responsibility",
+        "pa": "ਸੰਕਲਪ ਛੇਵਾਂ: ਨੀਤੀ ਅਤੇ ਸਰਗਰਮ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-06",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-07",
+      "section": "recovery",
+      "title": {
+        "en": "Concept VII: legal powers and traditional authority",
+        "pa": "ਸੰਕਲਪ ਸੱਤਵਾਂ: ਕਾਨੂੰਨੀ ਸ਼ਕਤੀਆਂ ਅਤੇ ਪਰੰਪਰਾ ਦਾ ਅਧਿਕਾਰ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-07",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-08",
+      "section": "recovery",
+      "title": {
+        "en": "Concept VIII: oversight and day-to-day service",
+        "pa": "ਸੰਕਲਪ ਅੱਠਵਾਂ: ਨਿਗਰਾਨੀ ਅਤੇ ਰੋਜ਼ਾਨਾ ਸੇਵਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-08",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-09",
+      "section": "recovery",
+      "title": {
+        "en": "Concept IX: capable leadership and rotation",
+        "pa": "ਸੰਕਲਪ ਨੌਵਾਂ: ਯੋਗ ਅਗਵਾਈ ਅਤੇ ਵਾਰੀ ਨਾਲ ਸੇਵਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-09",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-10",
+      "section": "recovery",
+      "title": {
+        "en": "Concept X: match responsibility with clear authority",
+        "pa": "ਸੰਕਲਪ ਦਸਵਾਂ: ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਲ ਸਪਸ਼ਟ ਅਧਿਕਾਰ ਜੋੜੋ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-10",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-11",
+      "section": "recovery",
+      "title": {
+        "en": "Concept XI: capable teams and fair working arrangements",
+        "pa": "ਸੰਕਲਪ ਗਿਆਰਵਾਂ: ਯੋਗ ਟੀਮਾਂ ਅਤੇ ਨਿਰਪੱਖ ਕੰਮਕਾਜ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-11",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-concept-12",
+      "section": "recovery",
+      "title": {
+        "en": "Concept XII: the six General Warranties",
+        "pa": "ਸੰਕਲਪ ਬਾਰ੍ਹਵਾਂ: ਛੇ ਆਮ ਵਾਰੰਟੀਆਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-concept-12",
+        "ax-concepts-index",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-bigbook-00",
+      "section": "recovery",
+      "title": {
+        "en": "The Doctor's Opinion: historical language and present care",
+        "pa": "ਡਾਕਟਰ ਦੀ ਰਾਏ: ਇਤਿਹਾਸਕ ਭਾਸ਼ਾ ਅਤੇ ਅੱਜ ਦੀ ਦੇਖਭਾਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-00",
+        "ax-doctors-opinion-text",
+        "ax-niaaa-understanding"
+      ]
+    },
+    {
+      "id": "aa-bigbook-01",
+      "section": "recovery",
+      "title": {
+        "en": "Bill's Story: identification without comparison",
+        "pa": "ਬਿਲ ਦੀ ਕਹਾਣੀ: ਮੁਕਾਬਲੇ ਤੋਂ ਬਿਨਾਂ ਆਪਣਾਪਣ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-01",
+        "ax-aa-history"
+      ]
+    },
+    {
+      "id": "aa-bigbook-02",
+      "section": "recovery",
+      "title": {
+        "en": "There Is a Solution: shared experience and chosen support",
+        "pa": "ਇੱਕ ਹੱਲ ਹੈ: ਸਾਂਝਾ ਅਨੁਭਵ ਅਤੇ ਚੁਣਿਆ ਸਹਾਰਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-02",
+        "ax-aa-paths",
+        "ax-niaaa-aud"
+      ]
+    },
+    {
+      "id": "aa-bigbook-03",
+      "section": "recovery",
+      "title": {
+        "en": "More About Alcoholism: promises, patterns and help",
+        "pa": "ਸ਼ਰਾਬ ਦੀ ਸਮੱਸਿਆ ਬਾਰੇ ਹੋਰ: ਵਾਅਦੇ, ਨਮੂਨੇ ਅਤੇ ਮਦਦ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-03",
+        "ax-niaaa-understanding"
+      ]
+    },
+    {
+      "id": "aa-bigbook-04",
+      "section": "recovery",
+      "title": {
+        "en": "We Agnostics: spiritual argument and freedom of belief",
+        "pa": "ਅਸੀਂ ਅਗਨਾਸਟਿਕ: ਰੂਹਾਨੀ ਦਲੀਲ ਅਤੇ ਵਿਸ਼ਵਾਸ ਦੀ ਆਜ਼ਾਦੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-04",
+        "ax-agnostics-text",
+        "ax-aa-godword"
+      ]
+    },
+    {
+      "id": "aa-bigbook-05",
+      "section": "recovery",
+      "title": {
+        "en": "How It Works: from willingness to an honest inventory",
+        "pa": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ: ਤਿਆਰੀ ਤੋਂ ਸੱਚੀ ਸਵੈ-ਪੜਤਾਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-05",
+        "ax-aa-inventory-text",
+        "ax-step-four"
+      ]
+    },
+    {
+      "id": "aa-bigbook-06",
+      "section": "recovery",
+      "title": {
+        "en": "Into Action: disclosure, repair and continuing practice",
+        "pa": "ਕਰਮ ਵੱਲ: ਸਾਂਝਾ ਕਰਨਾ, ਭਰਪਾਈ ਅਤੇ ਲਗਾਤਾਰ ਅਭਿਆਸ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-06",
+        "ax-step-nine"
+      ]
+    },
+    {
+      "id": "aa-bigbook-07",
+      "section": "recovery",
+      "title": {
+        "en": "Working with Others: invitation, service and limits",
+        "pa": "ਹੋਰਾਂ ਨਾਲ ਕੰਮ: ਸੱਦਾ, ਸੇਵਾ ਅਤੇ ਹੱਦਾਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-07",
+        "ax-aa-sponsorship",
+        "ax-asam-withdrawal"
+      ]
+    },
+    {
+      "id": "aa-bigbook-08",
+      "section": "recovery",
+      "title": {
+        "en": "To Wives: a historical chapter, a wider family lens",
+        "pa": "ਪਤਨੀਆਂ ਲਈ: ਇਤਿਹਾਸਕ ਅਧਿਆਇ ਅਤੇ ਵੱਡੀ ਪਰਿਵਾਰਕ ਨਜ਼ਰ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-08",
+        "ax-aa-wives-authorship",
+        "ax-alanon-newcomers"
+      ]
+    },
+    {
+      "id": "aa-bigbook-09",
+      "section": "recovery",
+      "title": {
+        "en": "The Family Afterward: rebuilding without demanding trust",
+        "pa": "ਬਾਅਦ ਦਾ ਪਰਿਵਾਰ: ਭਰੋਸਾ ਮੰਗੇ ਬਿਨਾਂ ਮੁੜ ਬਣਾਉਣਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-09",
+        "ax-alanon-newcomers"
+      ]
+    },
+    {
+      "id": "aa-bigbook-10",
+      "section": "recovery",
+      "title": {
+        "en": "To Employers: recovery, work and appropriate roles",
+        "pa": "ਰੋਜ਼ਗਾਰਦਾਤਿਆਂ ਲਈ: ਰਿਕਵਰੀ, ਕੰਮ ਅਤੇ ਢੁੱਕਵੀਆਂ ਭੂਮਿਕਾਵਾਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-10"
+      ]
+    },
+    {
+      "id": "aa-bigbook-11",
+      "section": "recovery",
+      "title": {
+        "en": "A Vision for You: hope made practical through fellowship",
+        "pa": "ਤੁਹਾਡੇ ਲਈ ਦ੍ਰਿਸ਼ਟੀ: ਸੰਗਤ ਨਾਲ ਅਮਲੀ ਬਣਦੀ ਉਮੀਦ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-bigbook-11",
+        "ax-bigbook-index"
+      ]
+    },
+    {
+      "id": "aa-honesty-open-willing",
+      "section": "recovery",
+      "title": {
+        "en": "Honesty, open-mindedness and willingness",
+        "pa": "ਇਮਾਨਦਾਰੀ, ਖੁੱਲ੍ਹਾ ਮਨ ਅਤੇ ਤਿਆਰੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-spiritual-experience",
+        "ax-aa-topics"
+      ]
+    },
+    {
+      "id": "aa-powerlessness-agency",
+      "section": "recovery",
+      "title": {
+        "en": "Powerlessness, surrender and practical agency",
+        "pa": "ਬੇਵਸੀ, ਸਮਰਪਣ ਅਤੇ ਅਮਲੀ ਚੋਣ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-steps-index",
+        "ax-niaaa-aud",
+        "ax-aa-serenity",
+        "ax-aa-serenity-reflection"
+      ]
+    },
+    {
+      "id": "aa-spirituality-agnostic",
+      "section": "recovery",
+      "title": {
+        "en": "Spirituality, a Higher Power and room for doubt",
+        "pa": "ਰੂਹਾਨੀਅਤ, ਉੱਚੀ ਤਾਕਤ ਅਤੇ ਸ਼ੱਕ ਲਈ ਥਾਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-steps-index",
+        "ax-aa-paths",
+        "ax-aa-spiritual-experience"
+      ]
+    },
+    {
+      "id": "aa-resentment-fear-inventory",
+      "section": "recovery",
+      "title": {
+        "en": "Resentment, fear and a careful personal inventory",
+        "pa": "ਰੰਜ, ਡਰ ਅਤੇ ਸਾਵਧਾਨ ਸਵੈ-ਪੜਤਾਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-inventory-text",
+        "ax-step-four"
+      ]
+    },
+    {
+      "id": "aa-amends-forgiveness-boundaries",
+      "section": "recovery",
+      "title": {
+        "en": "Amends, forgiveness and boundaries",
+        "pa": "ਭਰਪਾਈ, ਮਾਫ਼ੀ ਅਤੇ ਹੱਦਾਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-step-nine",
+        "ax-steps-index"
+      ]
+    },
+    {
+      "id": "aa-emotional-sobriety",
+      "section": "recovery",
+      "title": {
+        "en": "Emotional sobriety: feelings, responses and realistic hope",
+        "pa": "ਭਾਵਨਾਤਮਕ ਸੰਜਮ: ਭਾਵਨਾਵਾਂ, ਜਵਾਬ ਅਤੇ ਹਕੀਕਤੀ ਉਮੀਦ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-emotional",
+        "ax-aa-promises",
+        "ax-niaaa-aud"
+      ]
+    },
+    {
+      "id": "aa-craving-relapse-plan",
+      "section": "recovery",
+      "title": {
+        "en": "Craving, a support plan and returning after drinking",
+        "pa": "ਤਾਂਘ, ਸਹਾਇਤਾ ਯੋਜਨਾ ਅਤੇ ਮੁੜ ਪੀਣ ਤੋਂ ਬਾਅਦ ਵਾਪਸੀ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-niaaa-cravings",
+        "ax-niaaa-recovery",
+        "ax-niaaa-treatment",
+        "ax-asam-withdrawal"
+      ]
+    },
+    {
+      "id": "aa-living-sober",
+      "section": "recovery",
+      "title": {
+        "en": "Living Sober: daily routines, HALT and one day at a time",
+        "pa": "ਸ਼ਰਾਬ ਤੋਂ ਬਿਨਾਂ ਜੀਵਨ: ਰੋਜ਼ਾਨਾ ਢੰਗ, HALT ਅਤੇ ਇੱਕ ਦਿਨ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-living-sober",
+        "ax-aa-slogans"
+      ]
+    },
+    {
+      "id": "aa-home-group-service",
+      "section": "recovery",
+      "title": {
+        "en": "Home group, sponsorship and the Three Legacies",
+        "pa": "ਆਪਣਾ ਸਮੂਹ, ਸਪਾਂਸਰਸ਼ਿਪ ਅਤੇ ਤਿੰਨ ਵਿਰਾਸਤਾਂ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-group",
+        "ax-aa-sponsorship",
+        "ax-aa-legacies",
+        "ax-service-manual"
+      ]
+    },
+    {
+      "id": "aa-family-alanon",
+      "section": "recovery",
+      "title": {
+        "en": "Family, Al-Anon and support in your own right",
+        "pa": "ਪਰਿਵਾਰ, ਅਲ-ਐਨਾਨ ਅਤੇ ਆਪਣੇ ਹੱਕ ਦੀ ਸਹਾਇਤਾ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-alanon-newcomers",
+        "ax-aa-alanon",
+        "ax-alateen"
+      ]
+    },
+    {
+      "id": "aa-medication-and-care",
+      "section": "recovery",
+      "title": {
+        "en": "Medication, withdrawal and continuing care",
+        "pa": "ਦਵਾਈ, ਵਿਡਰਾਅਲ ਅਤੇ ਲਗਾਤਾਰ ਦੇਖਭਾਲ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-medication",
+        "ax-niaaa-quality-care",
+        "ax-niaaa-treatment",
+        "ax-asam-withdrawal"
+      ]
+    },
+    {
+      "id": "aa-history-and-language",
+      "section": "recovery",
+      "title": {
+        "en": "AA history, changing language and careful reading",
+        "pa": "AA ਦਾ ਇਤਿਹਾਸ, ਬਦਲਦੀ ਭਾਸ਼ਾ ਅਤੇ ਸਾਵਧਾਨ ਪੜ੍ਹਤ"
+      },
+      "kind": "recovery-tradition",
+      "sources": [
+        "ax-aa-history",
+        "ax-bigbook-index",
+        "ax-aa-tradition-history",
+        "ax-aa-books-history",
+        "ax-concepts-index",
+        "ax-niaaa-understanding",
+        "ax-traditions-index"
+      ]
+    },
+    {
+      "id": "tbks-01",
+      "section": "books",
+      "title": {
+        "en": "1 · Recognizing trauma without reducing a person to it",
+        "pa": "੧ · ਸਦਮੇ ਨੂੰ ਸਮਝਣਾ, ਮਨੁੱਖ ਨੂੰ ਲੇਬਲ ਨਾ ਬਣਾਉਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-tbks-excerpt",
+        "bx-va-history",
+        "bx-nimh-therapy",
+        "bx-nih-ptsd"
+      ]
+    },
+    {
+      "id": "tbks-02",
+      "section": "books",
+      "title": {
+        "en": "2 · How explanations of distress change",
+        "pa": "੨ · ਤਕਲੀਫ਼ ਦੀਆਂ ਵਿਆਖਿਆਵਾਂ ਕਿਵੇਂ ਬਦਲਦੀਆਂ ਹਨ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nimh-therapy",
+        "bx-biopsychosocial"
+      ]
+    },
+    {
+      "id": "tbks-03",
+      "section": "books",
+      "title": {
+        "en": "3 · Reading brain research with care",
+        "pa": "੩ · ਦਿਮਾਗ਼ ਦੀ ਖੋਜ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-neuroscience",
+        "bx-nimh-learning"
+      ]
+    },
+    {
+      "id": "tbks-04",
+      "section": "books",
+      "title": {
+        "en": "4 · Threat responses and present choices",
+        "pa": "੪ · ਖ਼ਤਰੇ ਦੀਆਂ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ ਅਤੇ ਅੱਜ ਦੀ ਚੋਣ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-reactions",
+        "bx-va-reminders"
+      ]
+    },
+    {
+      "id": "tbks-05",
+      "section": "books",
+      "title": {
+        "en": "5 · Body signals without hidden-history claims",
+        "pa": "੫ · ਸਰੀਰ ਦੇ ਸੰਕੇਤ, ਲੁਕੇ ਇਤਿਹਾਸ ਦੇ ਦਾਅਵੇ ਨਹੀਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nccih-stress",
+        "bx-apa-memory",
+        "bx-interoception"
+      ]
+    },
+    {
+      "id": "tbks-06",
+      "section": "books",
+      "title": {
+        "en": "6 · Disconnection deserves careful assessment",
+        "pa": "੬ · ਆਪਣੇ ਆਪ ਤੋਂ ਦੂਰ ਮਹਿਸੂਸ ਹੋਣ ਦਾ ਮੁਲਾਂਕਣ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-dissociation",
+        "bx-nhs-dissociation"
+      ]
+    },
+    {
+      "id": "tbks-07",
+      "section": "books",
+      "title": {
+        "en": "7 · Responsiveness and relationship repair",
+        "pa": "੭ · ਧਿਆਨ ਨਾਲ ਜਵਾਬ ਅਤੇ ਰਿਸ਼ਤੇ ਦਾ ਸੁਧਾਰ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-harvard-response",
+        "bx-attachment-model"
+      ]
+    },
+    {
+      "id": "tbks-08",
+      "section": "books",
+      "title": {
+        "en": "8 · When relationships do not provide safety",
+        "pa": "੮ · ਜਦੋਂ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਸੁਰੱਖਿਆ ਨਾ ਮਿਲੇ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nctsn-effects"
+      ]
+    },
+    {
+      "id": "tbks-09",
+      "section": "books",
+      "title": {
+        "en": "9 · Childhood adversity, health and probability",
+        "pa": "੯ · ਬਚਪਨ ਦੀ ਔਖਿਆਈ, ਸਿਹਤ ਅਤੇ ਸੰਭਾਵਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-ace-study",
+        "bx-cdc-aces"
+      ]
+    },
+    {
+      "id": "tbks-10",
+      "section": "books",
+      "title": {
+        "en": "10 · Developmental trauma and diagnostic language",
+        "pa": "੧੦ · ਵਿਕਾਸ ਦੌਰਾਨ ਸਦਮਾ ਅਤੇ ਨਿਦਾਨ ਦੀ ਬੋਲੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nctsn-dtd",
+        "bx-va-complex"
+      ]
+    },
+    {
+      "id": "tbks-11",
+      "section": "books",
+      "title": {
+        "en": "11 · Memory, confidence and uncertainty",
+        "pa": "੧੧ · ਯਾਦ, ਯਕੀਨ ਅਤੇ ਅਣਯਕੀਨੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-apa-memory",
+        "bx-apa-memory-questions",
+        "bx-va-reminders"
+      ]
+    },
+    {
+      "id": "tbks-12",
+      "section": "books",
+      "title": {
+        "en": "12 · Remembering without pressure to disclose",
+        "pa": "੧੨ · ਖੁਲਾਸੇ ਦੇ ਦਬਾਅ ਤੋਂ ਬਿਨਾਂ ਯਾਦ ਨਾਲ ਰਹਿਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nice-ptsd",
+        "bx-va-avoidance",
+        "bx-nih-ptsd"
+      ]
+    },
+    {
+      "id": "tbks-13",
+      "section": "books",
+      "title": {
+        "en": "13 · Agency and a workable recovery plan",
+        "pa": "੧੩ · ਆਪਣੀ ਚੋਣ ਅਤੇ ਕਰ ਸਕਣਯੋਗ ਸੁਧਾਰ ਯੋਜਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-nimh-ptsd",
+        "bx-va-psychotherapy",
+        "bx-nimh-provider"
+      ]
+    },
+    {
+      "id": "tbks-14",
+      "section": "books",
+      "title": {
+        "en": "14 · Words, silence and being understood",
+        "pa": "੧੪ · ਸ਼ਬਦ, ਚੁੱਪ ਅਤੇ ਸਮਝੇ ਜਾਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-writing"
+      ]
+    },
+    {
+      "id": "tbks-15",
+      "section": "books",
+      "title": {
+        "en": "15 · Understanding EMDR before choosing care",
+        "pa": "੧੫ · ਦੇਖਭਾਲ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਈਐੱਮਡੀਆਰ ਸਮਝਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-emdr",
+        "bx-va-psychotherapy"
+      ]
+    },
+    {
+      "id": "tbks-16",
+      "section": "books",
+      "title": {
+        "en": "16 · Yoga, attention and the freedom to choose",
+        "pa": "੧੬ · ਯੋਗ, ਧਿਆਨ ਅਤੇ ਚੋਣ ਦੀ ਆਜ਼ਾਦੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-yoga-trial",
+        "bx-va-cih"
+      ]
+    },
+    {
+      "id": "tbks-17",
+      "section": "books",
+      "title": {
+        "en": "17 · Parts language and self-leadership",
+        "pa": "੧੭ · ਮਨ ਦੇ ਹਿੱਸਿਆਂ ਦੀ ਬੋਲੀ ਅਤੇ ਆਪਣੀ ਅਗਵਾਈ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-ifs-outline",
+        "bx-ifs-glossary",
+        "bx-parts-trial"
+      ]
+    },
+    {
+      "id": "tbks-18",
+      "section": "books",
+      "title": {
+        "en": "18 · Symbolic repair and support in the present",
+        "pa": "੧੮ · ਪ੍ਰਤੀਕ ਰਾਹੀਂ ਸੁਧਾਰ ਅਤੇ ਅੱਜ ਦਾ ਸਹਾਰਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-pbsp-framework",
+        "bx-pbsp-glossary",
+        "bx-pbsp-study"
+      ]
+    },
+    {
+      "id": "tbks-19",
+      "section": "books",
+      "title": {
+        "en": "19 · Neurofeedback and what a trial can show",
+        "pa": "੧੯ · ਨਿਊਰੋਫੀਡਬੈਕ ਅਤੇ ਅਜ਼ਮਾਇਸ਼ ਕੀ ਦੱਸਦੀ ਹੈ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-neurofeedback-paper",
+        "bx-va-cpg"
+      ]
+    },
+    {
+      "id": "tbks-20",
+      "section": "books",
+      "title": {
+        "en": "20 · Rhythm, theater and shared participation",
+        "pa": "੨੦ · ਤਾਲ, ਨਾਟਕ ਅਤੇ ਸਾਂਝੀ ਸ਼ਮੂਲੀਅਤ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-tbks-contents",
+        "bx-va-cpg"
+      ]
+    },
+    {
+      "id": "book-brown-gifts-imperfection",
+      "section": "books",
+      "title": {
+        "en": "The Gifts of Imperfection · worth and daily practice",
+        "pa": "ਦ ਗਿਫਟਸ ਆਫ਼ ਇੰਪਰਫੈਕਸ਼ਨ · ਆਪਣੀ ਕਦਰ ਅਤੇ ਰੋਜ਼ਾਨਾ ਅਭਿਆਸ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-gifts",
+        "bx-brown-guideposts",
+        "bx-brown-compassion",
+        "bx-brown-research"
+      ]
+    },
+    {
+      "id": "book-brown-daring-greatly",
+      "section": "books",
+      "title": {
+        "en": "Daring Greatly · vulnerability with discernment",
+        "pa": "ਡੇਅਰਿੰਗ ਗ੍ਰੇਟਲੀ · ਸਮਝਦਾਰੀ ਨਾਲ ਖੁੱਲ੍ਹਾਪਣ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-daring",
+        "bx-brown-vulnerability",
+        "bx-brown-armor"
+      ]
+    },
+    {
+      "id": "book-brown-rising-strong",
+      "section": "books",
+      "title": {
+        "en": "Rising Strong · emotion, story and repair",
+        "pa": "ਰਾਈਜ਼ਿੰਗ ਸਟ੍ਰਾਂਗ · ਭਾਵਨਾ, ਕਹਾਣੀ ਅਤੇ ਸੁਧਾਰ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-rising"
+      ]
+    },
+    {
+      "id": "book-brown-braving-wilderness",
+      "section": "books",
+      "title": {
+        "en": "Braving the Wilderness · belonging without self-erasure",
+        "pa": "ਬ੍ਰੇਵਿੰਗ ਦ ਵਾਇਲਡਰਨੈੱਸ · ਆਪਣੇ ਆਪ ਨੂੰ ਮਿਟਾਏ ਬਿਨਾਂ ਜੁੜਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-braving",
+        "bx-brown-presence",
+        "bx-brown-wildheart"
+      ]
+    },
+    {
+      "id": "book-brown-dare-to-lead",
+      "section": "books",
+      "title": {
+        "en": "Dare to Lead · courage as observable conduct",
+        "pa": "ਡੇਅਰ ਟੂ ਲੀਡ · ਹਿੰਮਤ ਨੂੰ ਦਿੱਖਦੇ ਵਰਤਾਓ ਵਿੱਚ ਲਿਆਉਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-lead",
+        "bx-brown-lead-hub",
+        "bx-brown-braving-inventory"
+      ]
+    },
+    {
+      "id": "book-brown-atlas-heart",
+      "section": "books",
+      "title": {
+        "en": "Atlas of the Heart · a more precise emotional vocabulary",
+        "pa": "ਐਟਲਸ ਆਫ਼ ਦ ਹਾਰਟ · ਭਾਵਨਾਵਾਂ ਲਈ ਵੱਧ ਸਪਸ਼ਟ ਸ਼ਬਦ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-brown-atlas",
+        "bx-brown-stress-words",
+        "bx-brown-atlas-conversation"
+      ]
+    },
+    {
+      "id": "jung-persona-shadow",
+      "section": "books",
+      "title": {
+        "en": "Jung · persona, shadow and responsibility",
+        "pa": "ਯੁੰਗ · ਸਮਾਜਿਕ ਰੂਪ, ਸ਼ੈਡੋ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-jung-persona",
+        "bx-jung-shadow"
+      ]
+    },
+    {
+      "id": "jung-complexes-projection",
+      "section": "books",
+      "title": {
+        "en": "Jung · complexes, projection and checking assumptions",
+        "pa": "ਯੁੰਗ · ਕੰਪਲੈਕਸ, ਪ੍ਰੋਜੈਕਸ਼ਨ ਅਤੇ ਧਾਰਨਾਵਾਂ ਦੀ ਜਾਂਚ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-jung-complex",
+        "bx-apa-projection"
+      ]
+    },
+    {
+      "id": "jung-individuation",
+      "section": "books",
+      "title": {
+        "en": "Jung · individuation, meaning and ordinary commitments",
+        "pa": "ਯੁੰਗ · ਇੰਡੀਵਿਜੁਏਸ਼ਨ, ਅਰਥ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜ਼ਿੰਮੇਵਾਰੀਆਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-jung-individuation",
+        "bx-jung-self",
+        "bx-jung-aa"
+      ]
+    },
+    {
+      "id": "jung-archetypes-dreams",
+      "section": "books",
+      "title": {
+        "en": "Jung · archetypes and dreams as interpretation",
+        "pa": "ਯੁੰਗ · ਆਰਕੀਟਾਈਪ ਅਤੇ ਸੁਪਨਿਆਂ ਦੀ ਵਿਆਖਿਆ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-jung-image",
+        "bx-jung-collective-abstracts",
+        "bx-jung-dreams",
+        "bx-jung-archetype-debate",
+        "bx-jung-symbols"
+      ]
+    },
+    {
+      "id": "jung-types-limits",
+      "section": "books",
+      "title": {
+        "en": "Jung · psychological types and their limits",
+        "pa": "ਯੁੰਗ · ਮਨੋਵਿਗਿਆਨਕ ਕਿਸਮਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਹੱਦਾਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "bx-jung-types",
+        "bx-jung-type-abstracts",
+        "bx-mbti-ethics",
+        "bx-mbti-limits"
+      ]
+    },
+    {
+      "id": "personality-traits-severity",
+      "section": "personality",
+      "title": {
+        "en": "Personality traits and severity: two different questions",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਗੁਣ ਅਤੇ ਗੰਭੀਰਤਾ: ਦੋ ਵੱਖਰੇ ਸਵਾਲ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-who-cddr",
+        "px-apa-personality",
+        "px-apa-measures"
+      ]
+    },
+    {
+      "id": "personality-context-culture",
+      "section": "personality",
+      "title": {
+        "en": "Personality in culture and context",
+        "pa": "ਸਭਿਆਚਾਰ ਅਤੇ ਹਾਲਾਤ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-apa-cfi",
+        "px-nice-care",
+        "px-who-cddr"
+      ]
+    },
+    {
+      "id": "personality-differential",
+      "section": "personality",
+      "title": {
+        "en": "Similar behaviours, different explanations",
+        "pa": "ਮਿਲਦਾ ਵਿਹਾਰ, ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-nimh-bpd",
+        "px-nimh-ocd",
+        "px-apa-personality",
+        "px-nice-bpd"
+      ]
+    },
+    {
+      "id": "personality-assessment-care",
+      "section": "personality",
+      "title": {
+        "en": "From assessment to a shared care plan",
+        "pa": "ਜਾਂਚ ਤੋਂ ਸਾਂਝੀ ਸੰਭਾਲ ਦੀ ਯੋਜਨਾ ਤੱਕ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-apa-bpd-guideline",
+        "px-apa-measures",
+        "px-nice-care"
+      ]
+    },
+    {
+      "id": "personality-change-recovery",
+      "section": "personality",
+      "title": {
+        "en": "Personality change and recovery over time",
+        "pa": "ਸਮੇਂ ਨਾਲ ਸ਼ਖ਼ਸੀਅਤੀ ਬਦਲਾਅ ਅਤੇ ਰਿਕਵਰੀ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-recovery-study",
+        "px-apa-bpd-update",
+        "px-nice-aspd"
+      ]
+    },
+    {
+      "id": "personality-relationships-boundaries",
+      "section": "personality",
+      "title": {
+        "en": "Relationships, support and workable boundaries",
+        "pa": "ਰਿਸ਼ਤੇ, ਸਹਾਰਾ ਅਤੇ ਵਰਤੋਂਯੋਗ ਨਿੱਜੀ ਹੱਦਾਂ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-nice-bpd",
+        "px-nimh-bpd",
+        "px-book-loving"
+      ]
+    },
+    {
+      "id": "personality-stigma-language",
+      "section": "personality",
+      "title": {
+        "en": "Language, stigma and the person behind a diagnosis",
+        "pa": "ਭਾਸ਼ਾ, ਕਲੰਕ ਅਤੇ ਨਿਦਾਨ ਤੋਂ ਪਰੇ ਮਨੁੱਖ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-apa-stigma",
+        "px-nice-care",
+        "px-apa-personality"
+      ]
+    },
+    {
+      "id": "personality-treatment-choices",
+      "section": "personality",
+      "title": {
+        "en": "Choosing treatment for personality difficulties",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤੀ ਮੁਸ਼ਕਲਾਂ ਲਈ ਇਲਾਜ ਦੀ ਚੋਣ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-apa-bpd-guideline",
+        "px-nimh-therapy",
+        "px-dbt-model",
+        "px-schema-trial"
+      ]
+    },
+    {
+      "id": "personality-mentalizing",
+      "section": "personality",
+      "title": {
+        "en": "Mentalizing: curiosity about your mind and another person’s",
+        "pa": "ਆਪਣੇ ਅਤੇ ਦੂਜੇ ਦੇ ਮਨ ਬਾਰੇ ਉਤਸੁਕ ਸਮਝ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-mbt-anna",
+        "px-mbt-stance",
+        "px-book-mbt"
+      ]
+    },
+    {
+      "id": "personality-schemas-modes",
+      "section": "personality",
+      "title": {
+        "en": "Schemas and modes: a model of recurring patterns",
+        "pa": "ਸਕੀਮਾ ਅਤੇ ਮੋਡ: ਮੁੜ ਆਉਂਦੇ ਢੰਗਾਂ ਦਾ ਇੱਕ ਮਾਡਲ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-schema-concepts",
+        "px-schema-coping",
+        "px-schema-trial",
+        "px-book-schema"
+      ]
+    },
+    {
+      "id": "personality-emotion-regulation",
+      "section": "personality",
+      "title": {
+        "en": "Emotion regulation: feelings, urges and chosen actions",
+        "pa": "ਭਾਵਨਾਵਾਂ ਦੀ ਸੰਭਾਲ: ਅਹਿਸਾਸ, ਤੀਬਰ ਇੱਛਾਵਾਂ ਅਤੇ ਚੁਣੇ ਕਰਮ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-nimh-bpd",
+        "px-dbt-model",
+        "px-dbt-trial"
+      ]
+    },
+    {
+      "id": "personality-self-other-functioning",
+      "section": "personality",
+      "title": {
+        "en": "Self and relationships: understanding personality functioning",
+        "pa": "ਆਪਣੇ ਆਪ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚ ਸ਼ਖ਼ਸੀਅਤੀ ਕੰਮਕਾਜ ਸਮਝਣਾ"
+      },
+      "kind": "clinical-education",
+      "sources": [
+        "px-apa-ampd",
+        "px-who-cddr",
+        "px-apa-measures"
+      ]
+    },
+    {
+      "id": "book-cognitive-therapy-personality",
+      "section": "books",
+      "title": {
+        "en": "Cognitive Therapy of Personality Disorders: a professional reading guide",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤੀ ਵਿਕਾਰਾਂ ਦੀ ਕਾਗਨੀਟਿਵ ਥੈਰਪੀ: ਪੇਸ਼ਾਵਰ ਕਿਤਾਬ ਲਈ ਪੜ੍ਹਨ ਦੀ ਸੇਧ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-cognitive",
+        "px-apa-personality",
+        "px-nimh-therapy"
+      ]
+    },
+    {
+      "id": "book-schema-therapy",
+      "section": "books",
+      "title": {
+        "en": "Schema Therapy: a practitioner’s guide, read with care",
+        "pa": "ਸਕੀਮਾ ਥੈਰਪੀ: ਪੇਸ਼ਾਵਰ ਸੇਧ ਨੂੰ ਸੋਚ-ਸਮਝ ਕੇ ਪੜ੍ਹਨਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-schema",
+        "px-schema-concepts",
+        "px-schema-trial"
+      ]
+    },
+    {
+      "id": "book-reinventing-your-life",
+      "section": "books",
+      "title": {
+        "en": "Reinventing Your Life: patterns, needs and everyday choices",
+        "pa": "ਰੀਇਨਵੈਂਟਿੰਗ ਯੋਰ ਲਾਈਫ਼: ਢੰਗ, ਲੋੜਾਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਚੋਣਾਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-reinventing",
+        "px-schema-coping",
+        "px-nimh-therapy",
+        "px-schema-trial"
+      ]
+    },
+    {
+      "id": "book-dbt-skills-training",
+      "section": "books",
+      "title": {
+        "en": "DBT Skills Training Manual: understanding the revised edition",
+        "pa": "DBT ਹੁਨਰ ਸਿਖਲਾਈ ਹੱਥਪੁਸਤਕ: ਸੋਧਿਆ ਸੰਸਕਰਣ ਸਮਝਣਾ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-dbt",
+        "px-dbt-model",
+        "px-dbt-trial"
+      ]
+    },
+    {
+      "id": "book-mentalization-treatment",
+      "section": "books",
+      "title": {
+        "en": "Mentalization-Based Treatment: a practical guide for professionals",
+        "pa": "ਮੈਂਟਲਾਈਜ਼ੇਸ਼ਨ ਅਧਾਰਤ ਇਲਾਜ: ਪੇਸ਼ਾਵਰਾਂ ਲਈ ਵਰਤੋਂਯੋਗ ਸੇਧ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-mbt",
+        "px-mbt-stance",
+        "px-mbt-anna"
+      ]
+    },
+    {
+      "id": "book-loving-someone-bpd",
+      "section": "books",
+      "title": {
+        "en": "Loving Someone with Borderline Personality Disorder: support and boundaries",
+        "pa": "ਬਾਰਡਰਲਾਈਨ ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਵਾਲੇ ਪਿਆਰੇ ਲਈ ਸਹਾਰਾ ਅਤੇ ਹੱਦਾਂ"
+      },
+      "kind": "author-perspective",
+      "sources": [
+        "px-book-loving",
+        "px-nimh-bpd",
+        "px-nice-bpd"
       ]
     }
   ]

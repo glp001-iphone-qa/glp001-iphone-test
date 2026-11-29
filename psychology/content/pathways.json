@@ -1,0 +1,448 @@
+{
+  "schema": "glp.psychology.paths.v1",
+  "paths": [
+    {
+      "id": "aa",
+      "title": {
+        "en": "The complete AA study path",
+        "pa": "AA ਦਾ ਪੂਰਾ ਅਧਿਐਨ ਰਾਹ"
+      },
+      "summary": {
+        "en": "Study the recovery programme, the fellowship and its service principles, with practical connections to everyday life.",
+        "pa": "ਰਿਕਵਰੀ ਪ੍ਰੋਗਰਾਮ, ਸੰਗਤ ਅਤੇ ਸੇਵਾ ਦੇ ਸਿਧਾਂਤਾਂ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਨਾਲ ਜੋੜ ਕੇ ਪੜ੍ਹੋ।"
+      },
+      "scope": {
+        "en": "This path covers all twelve Steps, all twelve Traditions, all twelve Concepts for World Service, the Doctor’s Opinion and eleven core Big Book chapters, plus practical recovery topics. The Steps concern personal recovery, the Traditions concern the fellowship, and the Concepts concern service and responsibility. These are original educational guides with official reading links; AA publishes further literature beyond this core path.",
+        "pa": "ਇਸ ਰਾਹ ਵਿੱਚ ਸਾਰੇ ਬਾਰਾਂ ਕਦਮ, ਬਾਰਾਂ ਪਰੰਪਰਾਵਾਂ, ਵਿਸ਼ਵ ਸੇਵਾ ਦੇ ਬਾਰਾਂ ਸੰਕਲਪ, ਡਾਕਟਰ ਦੀ ਰਾਏ ਅਤੇ Big Book ਦੇ ਗਿਆਰਾਂ ਮੁੱਖ ਅਧਿਆਇ, ਨਾਲ ਹੀ ਰੋਜ਼ਾਨਾ ਰਿਕਵਰੀ ਦੇ ਵਿਸ਼ੇ ਹਨ। ਕਦਮ ਨਿੱਜੀ ਰਿਕਵਰੀ ਨਾਲ, ਪਰੰਪਰਾਵਾਂ ਸੰਗਤ ਨਾਲ ਅਤੇ ਸੰਕਲਪ ਸੇਵਾ ਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਲ ਜੁੜੇ ਹਨ। ਇਹ ਮੌਲਿਕ ਸਿੱਖਿਆਤਮਕ ਗਾਈਡਾਂ ਅਧਿਕਾਰਤ ਪੜ੍ਹਾਈ ਨਾਲ ਜੁੜਦੀਆਂ ਹਨ; AA ਇਸ ਮੁੱਖ ਰਾਹ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਸਾਹਿਤ ਵੀ ਛਾਪਦਾ ਹੈ।"
+      },
+      "groups": [
+        {
+          "id": "begin",
+          "title": {
+            "en": "Begin with the foundations",
+            "pa": "ਬੁਨਿਆਦਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+          },
+          "lessons": [
+            "aa-overview",
+            "aa-history-and-language",
+            "aa-honesty-open-willing",
+            "aa-powerlessness-agency",
+            "aa-spirituality-agnostic"
+          ]
+        },
+        {
+          "id": "steps",
+          "title": {
+            "en": "The twelve Steps: personal recovery",
+            "pa": "ਬਾਰਾਂ ਕਦਮ: ਨਿੱਜੀ ਰਿਕਵਰੀ"
+          },
+          "lessons": [
+            "aa-01",
+            "aa-02",
+            "aa-03",
+            "aa-04",
+            "aa-05",
+            "aa-06",
+            "aa-07",
+            "aa-08",
+            "aa-09",
+            "aa-10",
+            "aa-11",
+            "aa-12"
+          ]
+        },
+        {
+          "id": "daily",
+          "title": {
+            "en": "Living the programme",
+            "pa": "ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਲਿਆਉਣਾ"
+          },
+          "lessons": [
+            "meetings-sponsorship",
+            "aa-resentment-fear-inventory",
+            "aa-amends-forgiveness-boundaries",
+            "aa-emotional-sobriety",
+            "aa-living-sober",
+            "aa-craving-relapse-plan",
+            "returning-to-support",
+            "aa-home-group-service",
+            "aa-family-alanon",
+            "aa-medication-and-care",
+            "clinical-recovery-care"
+          ]
+        },
+        {
+          "id": "big-book",
+          "title": {
+            "en": "Big Book topic companions",
+            "pa": "Big Book ਦੇ ਵਿਸ਼ਿਆਂ ਦੇ ਸਾਥੀ ਪਾਠ"
+          },
+          "lessons": [
+            "aa-bigbook-00",
+            "aa-bigbook-01",
+            "aa-bigbook-02",
+            "aa-bigbook-03",
+            "aa-bigbook-04",
+            "aa-bigbook-05",
+            "aa-bigbook-06",
+            "aa-bigbook-07",
+            "aa-bigbook-08",
+            "aa-bigbook-09",
+            "aa-bigbook-10",
+            "aa-bigbook-11"
+          ]
+        },
+        {
+          "id": "traditions",
+          "title": {
+            "en": "The twelve Traditions: the fellowship",
+            "pa": "ਬਾਰਾਂ ਪਰੰਪਰਾਵਾਂ: ਸੰਗਤ"
+          },
+          "lessons": [
+            "traditions-anonymity",
+            "aa-tradition-01",
+            "aa-tradition-02",
+            "aa-tradition-03",
+            "aa-tradition-04",
+            "aa-tradition-05",
+            "aa-tradition-06",
+            "aa-tradition-07",
+            "aa-tradition-08",
+            "aa-tradition-09",
+            "aa-tradition-10",
+            "aa-tradition-11",
+            "aa-tradition-12"
+          ]
+        },
+        {
+          "id": "concepts",
+          "title": {
+            "en": "The twelve Concepts: world service",
+            "pa": "ਬਾਰਾਂ ਸੰਕਲਪ: ਵਿਸ਼ਵ ਸੇਵਾ"
+          },
+          "lessons": [
+            "aa-concept-01",
+            "aa-concept-02",
+            "aa-concept-03",
+            "aa-concept-04",
+            "aa-concept-05",
+            "aa-concept-06",
+            "aa-concept-07",
+            "aa-concept-08",
+            "aa-concept-09",
+            "aa-concept-10",
+            "aa-concept-11",
+            "aa-concept-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body-keeps-score",
+      "title": {
+        "en": "The Body Keeps the Score: a study companion",
+        "pa": "The Body Keeps the Score: ਅਧਿਐਨ ਦਾ ਸਾਥੀ"
+      },
+      "summary": {
+        "en": "Explore all twenty chapter topics through original lessons on trauma, body responses, memory, relationships and recovery.",
+        "pa": "ਸਦਮੇ, ਸਰੀਰਕ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ, ਯਾਦ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਰਿਕਵਰੀ ਬਾਰੇ ਮੌਲਿਕ ਪਾਠਾਂ ਰਾਹੀਂ ਸਾਰੇ ਵੀਹ ਅਧਿਆਇਆਂ ਦੇ ਵਿਸ਼ੇ ਪੜ੍ਹੋ।"
+      },
+      "scope": {
+        "en": "Use these original topic companions alongside the book. They follow the twenty-chapter order of the verified 2015 paperback contents, identify the author’s framing, and connect it with independent clinical guidance. The source ledger states which publisher previews, descriptions and research were inspected. Reading the original book supplies the author’s complete narrative and case histories.",
+        "pa": "ਇਹ ਮੌਲਿਕ ਵਿਸ਼ਾ-ਸਾਥੀ ਪਾਠ ਕਿਤਾਬ ਦੇ ਨਾਲ ਵਰਤੋ। ਇਹ ਜਾਂਚੀ ਗਈ 2015 ਦੀ ਪੇਪਰਬੈਕ ਸੂਚੀ ਦੇ ਵੀਹ ਅਧਿਆਇਆਂ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਹਨ, ਲੇਖਕ ਦੀ ਪਹੁੰਚ ਪਛਾਣਦੇ ਹਨ ਅਤੇ ਉਸ ਨੂੰ ਸੁਤੰਤਰ ਕਲੀਨਿਕਲ ਮਾਰਗਦਰਸ਼ਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਸਰੋਤ-ਸੂਚੀ ਦੱਸਦੀ ਹੈ ਕਿ ਕਿਹੜੇ ਪ੍ਰਕਾਸ਼ਕ ਦੇ ਨਮੂਨੇ, ਵਰਣਨ ਅਤੇ ਖੋਜ ਵੇਖੇ ਗਏ। ਲੇਖਕ ਦੀ ਪੂਰੀ ਕਹਾਣੀ ਅਤੇ ਮਿਸਾਲਾਂ ਲਈ ਮੂਲ ਕਿਤਾਬ ਪੜ੍ਹੋ।"
+      },
+      "groups": [
+        {
+          "id": "orientation",
+          "title": {
+            "en": "Before the chapter topics",
+            "pa": "ਅਧਿਆਇਆਂ ਦੇ ਵਿਸ਼ਿਆਂ ਤੋਂ ਪਹਿਲਾਂ"
+          },
+          "lessons": [
+            "book-body-keeps-score"
+          ]
+        },
+        {
+          "id": "recognition",
+          "title": {
+            "en": "Chapters 1–3 · Recognizing trauma",
+            "pa": "ਅਧਿਆਇ 1–3 · ਸਦਮੇ ਨੂੰ ਸਮਝਣਾ"
+          },
+          "lessons": [
+            "tbks-01",
+            "tbks-02",
+            "tbks-03"
+          ]
+        },
+        {
+          "id": "body-brain",
+          "title": {
+            "en": "Chapters 4–6 · Body, brain and survival",
+            "pa": "ਅਧਿਆਇ 4–6 · ਸਰੀਰ, ਦਿਮਾਗ ਅਤੇ ਬਚਾਅ"
+          },
+          "lessons": [
+            "tbks-04",
+            "tbks-05",
+            "tbks-06"
+          ]
+        },
+        {
+          "id": "development",
+          "title": {
+            "en": "Chapters 7–10 · Childhood and relationships",
+            "pa": "ਅਧਿਆਇ 7–10 · ਬਚਪਨ ਅਤੇ ਰਿਸ਼ਤੇ"
+          },
+          "lessons": [
+            "tbks-07",
+            "tbks-08",
+            "tbks-09",
+            "tbks-10"
+          ]
+        },
+        {
+          "id": "memory",
+          "title": {
+            "en": "Chapters 11–12 · Trauma and memory",
+            "pa": "ਅਧਿਆਇ 11–12 · ਸਦਮਾ ਅਤੇ ਯਾਦ"
+          },
+          "lessons": [
+            "tbks-11",
+            "tbks-12"
+          ]
+        },
+        {
+          "id": "recovery",
+          "title": {
+            "en": "Chapters 13–20 · Approaches to recovery",
+            "pa": "ਅਧਿਆਇ 13–20 · ਰਿਕਵਰੀ ਦੀਆਂ ਪਹੁੰਚਾਂ"
+          },
+          "lessons": [
+            "tbks-13",
+            "tbks-14",
+            "tbks-15",
+            "tbks-16",
+            "tbks-17",
+            "tbks-18",
+            "tbks-19",
+            "tbks-20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": {
+        "en": "Personality, relationships and care",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ, ਰਿਸ਼ਤੇ ਅਤੇ ਸੰਭਾਲ"
+      },
+      "summary": {
+        "en": "Build a fuller understanding of personality patterns, all ten familiar disorder categories, professional assessment and possibilities for change.",
+        "pa": "ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਢੰਗਾਂ, ਦਸ ਜਾਣੀਆਂ ਵਿਕਾਰ-ਸ਼੍ਰੇਣੀਆਂ, ਪੇਸ਼ੇਵਰ ਜਾਂਚ ਅਤੇ ਬਦਲਾਅ ਦੀਆਂ ਸੰਭਾਵਨਾਵਾਂ ਨੂੰ ਹੋਰ ਡੂੰਘਾ ਸਮਝੋ।"
+      },
+      "scope": {
+        "en": "Begin with traits, functioning and context before reading diagnostic categories. The lessons explain professional concepts and treatment frameworks with their limits. Personal experiences, relationship difficulties or a book description do not establish a diagnosis. The related reading path identifies which books are professional manuals and which are written for general readers or families.",
+        "pa": "ਨਿਦਾਨੀ ਸ਼੍ਰੇਣੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਗੁਣਾਂ, ਕੰਮਕਾਜ ਅਤੇ ਸੰਦਰਭ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਪਾਠ ਪੇਸ਼ੇਵਰ ਧਾਰਨਾਵਾਂ ਅਤੇ ਇਲਾਜ ਦੀਆਂ ਪਹੁੰਚਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀਆਂ ਹੱਦਾਂ ਸਮੇਤ ਸਮਝਾਉਂਦੇ ਹਨ। ਨਿੱਜੀ ਅਨੁਭਵ, ਰਿਸ਼ਤਿਆਂ ਦੀ ਔਖਿਆਈ ਜਾਂ ਕਿਤਾਬ ਦਾ ਵਰਣਨ ਆਪਣੇ ਆਪ ਨਿਦਾਨ ਨਹੀਂ ਬਣਦਾ। ਜੁੜਿਆ ਪੜ੍ਹਨ ਦਾ ਰਾਹ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜੀਆਂ ਕਿਤਾਬਾਂ ਪੇਸ਼ੇਵਰ ਮੈਨੁਅਲ ਹਨ ਅਤੇ ਕਿਹੜੀਆਂ ਆਮ ਪਾਠਕਾਂ ਜਾਂ ਪਰਿਵਾਰਾਂ ਲਈ ਹਨ।"
+      },
+      "groups": [
+        {
+          "id": "foundations",
+          "title": {
+            "en": "Traits, context and assessment",
+            "pa": "ਗੁਣ, ਸੰਦਰਭ ਅਤੇ ਜਾਂਚ"
+          },
+          "lessons": [
+            "personality-foundations",
+            "personality-traits-severity",
+            "personality-self-other-functioning",
+            "personality-context-culture",
+            "personality-assessment-care",
+            "personality-differential",
+            "personality-stigma-language"
+          ]
+        },
+        {
+          "id": "categories",
+          "title": {
+            "en": "The ten familiar diagnostic categories",
+            "pa": "ਦਸ ਜਾਣੀਆਂ ਨਿਦਾਨੀ ਸ਼੍ਰੇਣੀਆਂ"
+          },
+          "lessons": [
+            "pd-paranoid",
+            "pd-schizoid",
+            "pd-schizotypal",
+            "pd-antisocial",
+            "pd-borderline",
+            "pd-histrionic",
+            "pd-narcissistic",
+            "pd-avoidant",
+            "pd-dependent",
+            "pd-ocpd"
+          ]
+        },
+        {
+          "id": "care",
+          "title": {
+            "en": "Change, relationships and treatment",
+            "pa": "ਬਦਲਾਅ, ਰਿਸ਼ਤੇ ਅਤੇ ਇਲਾਜ"
+          },
+          "lessons": [
+            "personality-treatment-choices",
+            "personality-change-recovery",
+            "personality-relationships-boundaries",
+            "personality-mentalizing",
+            "personality-schemas-modes",
+            "personality-emotion-regulation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brene-brown",
+      "title": {
+        "en": "Brené Brown: six books in conversation",
+        "pa": "ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ: ਛੇ ਕਿਤਾਬਾਂ ਦੇ ਜੁੜੇ ਵਿਚਾਰ"
+      },
+      "summary": {
+        "en": "Connect shame, courage, belonging, trust and emotional language across six of Brown’s books.",
+        "pa": "ਬ੍ਰਾਊਨ ਦੀਆਂ ਛੇ ਕਿਤਾਬਾਂ ਵਿੱਚ ਸ਼ਰਮ, ਹਿੰਮਤ, ਸਾਂਝ, ਭਰੋਸੇ ਅਤੇ ਭਾਵਨਾਵਾਂ ਦੀ ਭਾਸ਼ਾ ਦੇ ਸੰਬੰਧ ਵੇਖੋ।"
+      },
+      "scope": {
+        "en": "These original guides identify each book’s central focus and connect it with everyday reflection and source material. They distinguish an author’s framework from a clinical diagnosis or treatment recommendation. You can follow the order or choose the question that matters to you.",
+        "pa": "ਇਹ ਮੌਲਿਕ ਗਾਈਡਾਂ ਹਰ ਕਿਤਾਬ ਦਾ ਮੁੱਖ ਵਿਸ਼ਾ ਪਛਾਣਦੀਆਂ ਹਨ ਅਤੇ ਉਸ ਨੂੰ ਰੋਜ਼ਾਨਾ ਵਿਚਾਰ ਤੇ ਸਰੋਤਾਂ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ। ਲੇਖਕ ਦੀ ਪਹੁੰਚ ਨੂੰ ਕਲੀਨਿਕਲ ਨਿਦਾਨ ਜਾਂ ਇਲਾਜ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਤੋਂ ਵੱਖ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਤੁਸੀਂ ਕ੍ਰਮ ਵਿੱਚ ਪੜ੍ਹ ਸਕਦੇ ਹੋ ਜਾਂ ਆਪਣੀ ਲੋੜ ਦਾ ਸਵਾਲ ਚੁਣ ਸਕਦੇ ਹੋ।"
+      },
+      "groups": [
+        {
+          "id": "courage",
+          "title": {
+            "en": "Shame, imperfection and courage",
+            "pa": "ਸ਼ਰਮ, ਅਪੂਰਨਤਾ ਅਤੇ ਹਿੰਮਤ"
+          },
+          "lessons": [
+            "author-brene-brown",
+            "book-brown-gifts-imperfection",
+            "book-brown-daring-greatly"
+          ]
+        },
+        {
+          "id": "connection",
+          "title": {
+            "en": "Recovering, belonging and trust",
+            "pa": "ਮੁੜ ਸੰਭਲਣਾ, ਸਾਂਝ ਅਤੇ ਭਰੋਸਾ"
+          },
+          "lessons": [
+            "book-brown-rising-strong",
+            "book-brown-braving-wilderness",
+            "book-brown-dare-to-lead"
+          ]
+        },
+        {
+          "id": "emotions",
+          "title": {
+            "en": "Naming emotional experience",
+            "pa": "ਭਾਵਨਾਤਮਕ ਅਨੁਭਵ ਨੂੰ ਨਾਂ ਦੇਣਾ"
+          },
+          "lessons": [
+            "book-brown-atlas-heart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jung",
+      "title": {
+        "en": "Jung: interpretation and self-understanding",
+        "pa": "ਯੁੰਗ: ਵਿਆਖਿਆ ਅਤੇ ਆਪਣੇ ਆਪ ਦੀ ਸਮਝ"
+      },
+      "summary": {
+        "en": "Study persona, shadow, complexes, projection, individuation, dreams and psychological types with clear limits.",
+        "pa": "ਪਰਸੋਨਾ, ਸ਼ੈਡੋ, ਕੰਪਲੈਕਸ, ਪ੍ਰੋਜੈਕਸ਼ਨ, ਵਿਅਕਤੀਗਤ ਵਿਕਾਸ, ਸੁਪਨੇ ਅਤੇ ਮਨੋਵਿਗਿਆਨਕ ਕਿਸਮਾਂ ਨੂੰ ਸਪਸ਼ਟ ਹੱਦਾਂ ਨਾਲ ਪੜ੍ਹੋ।"
+      },
+      "scope": {
+        "en": "Jung’s ideas are presented as historical and interpretive frameworks. A symbol or personality type is an invitation to consider meaning, not a clinical test or a proven account of the brain. Keep interpretations tentative, grounded in the person’s context and separate from claims about Gurbani.",
+        "pa": "ਯੁੰਗ ਦੇ ਵਿਚਾਰ ਇਤਿਹਾਸਕ ਅਤੇ ਵਿਆਖਿਆਤਮਕ ਪਹੁੰਚਾਂ ਵਜੋਂ ਦਿੱਤੇ ਹਨ। ਪ੍ਰਤੀਕ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤ ਦੀ ਕਿਸਮ ਅਰਥ ਬਾਰੇ ਸੋਚਣ ਦਾ ਸੱਦਾ ਹੈ, ਕਲੀਨਿਕਲ ਟੈਸਟ ਜਾਂ ਦਿਮਾਗ ਦੀ ਸਾਬਤ ਵਿਆਖਿਆ ਨਹੀਂ। ਵਿਆਖਿਆ ਨੂੰ ਬਦਲ ਸਕਣ ਵਾਲੀ ਰੱਖੋ, ਵਿਅਕਤੀ ਦੇ ਸੰਦਰਭ ਨਾਲ ਜੋੜੋ ਅਤੇ ਗੁਰਬਾਣੀ ਬਾਰੇ ਦਾਅਵਿਆਂ ਤੋਂ ਵੱਖ ਰੱਖੋ।"
+      },
+      "groups": [
+        {
+          "id": "starting",
+          "title": {
+            "en": "Starting with Jung’s language",
+            "pa": "ਯੁੰਗ ਦੀ ਭਾਸ਼ਾ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+          },
+          "lessons": [
+            "author-carl-jung",
+            "jung-persona-shadow",
+            "jung-complexes-projection"
+          ]
+        },
+        {
+          "id": "meaning",
+          "title": {
+            "en": "Meaning, development and limits",
+            "pa": "ਅਰਥ, ਵਿਕਾਸ ਅਤੇ ਹੱਦਾਂ"
+          },
+          "lessons": [
+            "jung-individuation",
+            "jung-archetypes-dreams",
+            "jung-types-limits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "therapy-books",
+      "title": {
+        "en": "Books for therapy, relationships and meaning",
+        "pa": "ਥੈਰੇਪੀ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਅਰਥ ਬਾਰੇ ਕਿਤਾਬਾਂ"
+      },
+      "summary": {
+        "en": "Compare accessible reading with professional frameworks for thoughts, compassion, schemas, DBT and mentalization.",
+        "pa": "ਸੋਚ, ਦਇਆ, ਸਕੀਮਾ, DBT ਅਤੇ ਮਾਨਸਿਕ ਸਮਝ ਬਾਰੇ ਆਮ ਪੜ੍ਹਾਈ ਅਤੇ ਪੇਸ਼ੇਵਰ ਪਹੁੰਚਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।"
+      },
+      "scope": {
+        "en": "Each guide identifies its intended audience and what can reasonably be learned from a short introduction. Professional manuals belong within appropriate training and care. The room’s exercises are original educational prompts; they do not reproduce licensed treatment worksheets or deliver a therapy programme.",
+        "pa": "ਹਰ ਗਾਈਡ ਆਪਣੇ ਪਾਠਕ ਅਤੇ ਛੋਟੀ ਜਾਣ-ਪਛਾਣ ਤੋਂ ਕੀ ਸਿੱਖਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਇਹ ਦੱਸਦੀ ਹੈ। ਪੇਸ਼ੇਵਰ ਮੈਨੁਅਲ ਢੁਕਵੀਂ ਸਿਖਲਾਈ ਅਤੇ ਸੰਭਾਲ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਵਰਤੇ ਜਾਂਦੇ ਹਨ। ਕਮਰੇ ਦੇ ਅਭਿਆਸ ਮੌਲਿਕ ਸਿੱਖਿਆਤਮਕ ਸਵਾਲ ਹਨ; ਇਹ ਲਾਇਸੈਂਸ ਵਾਲੀਆਂ ਇਲਾਜ-ਵਰਕਸ਼ੀਟਾਂ ਨਹੀਂ ਦੁਹਰਾਉਂਦੇ ਅਤੇ ਥੈਰੇਪੀ ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ ਚਲਾਉਂਦੇ।"
+      },
+      "groups": [
+        {
+          "id": "everyday",
+          "title": {
+            "en": "Accessible starting points",
+            "pa": "ਸੌਖੀ ਸ਼ੁਰੂਆਤ ਲਈ ਕਿਤਾਬਾਂ"
+          },
+          "lessons": [
+            "book-mind-over-mood",
+            "author-kristin-neff",
+            "author-viktor-frankl",
+            "book-reinventing-your-life",
+            "book-loving-someone-bpd"
+          ]
+        },
+        {
+          "id": "trauma-change",
+          "title": {
+            "en": "Trauma, motivation and change",
+            "pa": "ਸਦਮਾ, ਪ੍ਰੇਰਣਾ ਅਤੇ ਬਦਲਾਅ"
+          },
+          "lessons": [
+            "author-judith-herman",
+            "book-motivational-interviewing",
+            "author-marsha-linehan"
+          ]
+        },
+        {
+          "id": "professional",
+          "title": {
+            "en": "Professional frameworks",
+            "pa": "ਪੇਸ਼ੇਵਰ ਪਹੁੰਚਾਂ"
+          },
+          "lessons": [
+            "book-cognitive-therapy-personality",
+            "book-schema-therapy",
+            "book-dbt-skills-training",
+            "book-mentalization-treatment"
+          ]
+        }
+      ]
+    }
+  ]
+}
